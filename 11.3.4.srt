@@ -1,0 +1,194 @@
+1
+00:00:00,800 --> 00:00:04,200
+North's grocer needs to order
+water several weeks ahead.
+
+2
+00:00:04,650 --> 00:00:07,710
+How much might demand wander
+from today's best guess?
+
+3
+00:00:08,160 --> 00:00:11,490
+Mark fifty-two cases at week
+twelve, the latest count.
+
+4
+00:00:11,940 --> 00:00:15,740
+Copy that height across the coming
+weeks for the naive forecast.
+
+5
+00:00:16,190 --> 00:00:20,180
+Now imagine demand can move up
+or down by two cases each week.
+
+6
+00:00:20,630 --> 00:00:22,600
+Use a fair coin to choose the move.
+
+7
+00:00:23,050 --> 00:00:25,550
+Heads adds two cases to the last dot.
+
+8
+00:00:26,000 --> 00:00:28,250
+Tails takes away two from the last dot.
+
+9
+00:00:28,700 --> 00:00:30,580
+Give every new week a fresh flip.
+
+10
+00:00:31,030 --> 00:00:33,710
+Each unexpected move is
+called an innovation.
+
+11
+00:00:34,160 --> 00:00:37,380
+A path is the trail of dots
+from one sequence of flips.
+
+12
+00:00:37,830 --> 00:00:41,100
+For week thirteen, draw one
+branch up to fifty-four.
+
+13
+00:00:41,550 --> 00:00:43,560
+Draw the other branch down to fifty.
+
+14
+00:00:44,010 --> 00:00:47,160
+Two paths give a range
+from fifty to fifty-four.
+
+15
+00:00:47,610 --> 00:00:50,950
+At week fourteen each path
+branches into two again.
+
+16
+00:00:51,400 --> 00:00:54,800
+Four paths now end between
+forty-eight and fifty-six.
+
+17
+00:00:55,250 --> 00:01:00,120
+Two reach fifty-two, one by going up
+first and one by going down first.
+
+18
+00:01:00,570 --> 00:01:04,710
+At week fifteen, eight paths reach
+from forty-six to fifty-eight.
+
+19
+00:01:05,160 --> 00:01:09,160
+At week sixteen, sixteen paths
+reach from forty-four to sixty.
+
+20
+00:01:09,610 --> 00:01:11,450
+Let's count the endings
+in that last column.
+
+21
+00:01:11,900 --> 00:01:13,710
+One path ends at forty-four.
+
+22
+00:01:14,160 --> 00:01:15,510
+Four end at forty-eight.
+
+23
+00:01:15,960 --> 00:01:17,290
+Six end at fifty-two.
+
+24
+00:01:17,740 --> 00:01:19,300
+Four end at fifty-six.
+
+25
+00:01:19,750 --> 00:01:21,020
+One ends at sixty.
+
+26
+00:01:21,470 --> 00:01:25,090
+The full fan opens wider as
+more moves become possible.
+
+27
+00:01:25,540 --> 00:01:30,020
+The middle stays at fifty-two because
+every upward move has a downward partner.
+
+28
+00:01:30,470 --> 00:01:35,990
+At week sixteen, shade from forty-eight
+to fifty-six, including both edges.
+
+29
+00:01:36,440 --> 00:01:41,610
+The shaded strip is a prediction band, a
+range showing where future counts may land.
+
+30
+00:01:42,060 --> 00:01:44,567
+Count the last column inside the strip:
+
+31
+00:01:44,567 --> 00:01:47,460
+four plus six plus four
+gives fourteen paths.
+
+32
+00:01:47,910 --> 00:01:50,620
+With a fair coin each
+path has the same chance.
+
+33
+00:01:51,070 --> 00:01:55,841
+So the last strip holds fourteen of the
+sixteen equally likely endings in this
+
+34
+00:01:55,841 --> 00:01:56,330
+example.
+
+35
+00:01:56,780 --> 00:01:58,116
+To make a band this way,
+
+36
+00:01:58,116 --> 00:02:02,070
+build paths with future surprises
+and mark the range you want to cover.
+
+37
+00:02:02,520 --> 00:02:07,300
+The grocer can use the range to weigh the
+cost of empty shelves against extra stock.
+
+38
+00:02:07,750 --> 00:02:11,220
+A trap is to treat the edges
+as limits on what can happen.
+
+39
+00:02:11,670 --> 00:02:14,750
+Two of our paths end
+outside the shaded strip.
+
+40
+00:02:15,200 --> 00:02:15,589
+Recap:
+
+41
+00:02:15,589 --> 00:02:21,032
+a prediction band shows a range of future
+demand using paths built from week-by-week
+
+42
+00:02:21,032 --> 00:02:21,680
+surprises.

@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:06,437
+Imagine a cookie bakery with three shifts,
+or work periods: morning, afternoon,
+
+2
+00:00:06,437 --> 00:00:07,150
+and night.
+
+3
+00:00:07,600 --> 00:00:11,430
+The quality team wants to know: do
+the shifts bake different cookies?
+
+4
+00:00:11,880 --> 00:00:17,720
+So every day, the team tests twenty cookie
+features, like weight, width, and colour.
+
+5
+00:00:18,170 --> 00:00:22,650
+A test looks at one feature, like
+weight, across the three shifts.
+
+6
+00:00:23,100 --> 00:00:26,670
+The test asks: are the shifts
+too different to be luck alone?
+
+7
+00:00:27,120 --> 00:00:32,650
+Now suppose all three shifts truly bake
+the same cookies, with no real difference.
+
+8
+00:00:33,100 --> 00:00:38,690
+Even then, luck sometimes makes the shifts
+look different, and the test says yes.
+
+9
+00:00:39,140 --> 00:00:42,267
+We call that a false alarm:
+the test says "different",
+
+10
+00:00:42,267 --> 00:00:44,120
+but nothing is really different.
+
+11
+00:00:44,570 --> 00:00:49,750
+Each test gives a false alarm on about five
+days in a hundred, or one day in twenty.
+
+12
+00:00:50,200 --> 00:00:53,130
+Here is a bar: the whole
+bar is one hundred days.
+
+13
+00:00:53,580 --> 00:00:57,816
+For one test, quiet days fill
+ninety-five days of the bar,
+
+14
+00:00:57,816 --> 00:01:00,080
+and false-alarm days fill five.
+
+15
+00:01:00,530 --> 00:01:05,830
+Now draw the twenty tests as twenty small
+lights: a light flashes on a false alarm.
+
+16
+00:01:06,280 --> 00:01:10,070
+Our question: on how many days
+does at least one light flash?
+
+17
+00:01:10,520 --> 00:01:14,500
+Think of a bag with twenty marbles:
+nineteen white and one red.
+
+18
+00:01:14,950 --> 00:01:18,930
+Each draw is like one test, and
+the red marble is a false alarm.
+
+19
+00:01:19,380 --> 00:01:24,140
+Draw one and put it back, twenty times:
+you will probably see red at least once.
+
+20
+00:01:24,590 --> 00:01:28,380
+So can we add five percent twenty
+times, and get one hundred percent?
+
+21
+00:01:28,830 --> 00:01:34,140
+No. On some days, two lights flash
+together, for example weight and colour.
+
+22
+00:01:34,590 --> 00:01:38,830
+That is only one day with a false
+alarm, but adding counts it twice.
+
+23
+00:01:39,280 --> 00:01:44,460
+Instead, ask the opposite question: on how
+many days do all the lights stay quiet?
+
+24
+00:01:44,910 --> 00:01:49,360
+Suppose the tests are independent: one
+test result does not change another.
+
+25
+00:01:49,810 --> 00:01:52,790
+Start with one hundred
+days and only five tests.
+
+26
+00:01:53,240 --> 00:01:56,660
+Test one: about ninety-five
+days stay quiet.
+
+27
+00:01:57,110 --> 00:02:02,120
+Each new test takes away one day in
+twenty from the quiet days that are left.
+
+28
+00:02:02,570 --> 00:02:05,250
+Test two: about ninety days stay quiet.
+
+29
+00:02:05,700 --> 00:02:08,430
+Test three: about eighty-six days.
+
+30
+00:02:08,880 --> 00:02:11,280
+Test four: about eighty-one days.
+
+31
+00:02:11,730 --> 00:02:14,280
+Test five: about seventy-seven days.
+
+32
+00:02:14,730 --> 00:02:18,819
+So twenty-three days in a hundred
+have at least one false alarm:
+
+33
+00:02:18,819 --> 00:02:20,800
+twenty-three percent, not five.
+
+34
+00:02:21,250 --> 00:02:26,660
+Keep going, one light at a time: after
+ten tests, about sixty days stay quiet.
+
+35
+00:02:27,110 --> 00:02:29,990
+After fifteen tests, about forty-six days.
+
+36
+00:02:30,440 --> 00:02:34,670
+After twenty tests, only about
+thirty-six days stay quiet.
+
+37
+00:02:35,120 --> 00:02:39,900
+The other sixty-four days have at least
+one false alarm: sixty-four percent.
+
+38
+00:02:40,350 --> 00:02:45,210
+That is the same chance as seeing the
+red marble at least once in twenty draws.
+
+39
+00:02:45,660 --> 00:02:50,340
+This problem has a name: multiplicity,
+which means many tests at once.
+
+40
+00:02:50,790 --> 00:02:54,070
+Now we write our steps in one
+short line, called a formula.
+
+41
+00:02:54,520 --> 00:02:57,221
+In the formula, one means the whole bar,
+
+42
+00:02:57,221 --> 00:03:00,530
+so ninety-five days becomes
+zero point nine five.
+
+43
+00:03:00,980 --> 00:03:06,120
+For twenty tests, we multiply twenty
+copies of zero point nine five together.
+
+44
+00:03:06,570 --> 00:03:10,800
+We write this as zero point nine
+five, with a small twenty up high.
+
+45
+00:03:11,250 --> 00:03:16,670
+The answer is about zero point three six:
+the same as our thirty-six quiet days.
+
+46
+00:03:17,120 --> 00:03:21,510
+The chance of at least one false alarm
+is the whole, one, minus that part.
+
+47
+00:03:21,960 --> 00:03:27,170
+One minus zero point three six is zero
+point six four: sixty-four percent.
+
+48
+00:03:27,620 --> 00:03:31,720
+Use this formula when you run many tests,
+and nothing may be really different.
+
+49
+00:03:32,170 --> 00:03:35,560
+Before you trust one alarm,
+count every test you ran.
+
+50
+00:03:36,010 --> 00:03:39,527
+One trap: the formula
+supposes independent tests,
+
+51
+00:03:39,527 --> 00:03:42,470
+where one result does not change another.
+
+52
+00:03:42,920 --> 00:03:47,720
+But weight and width move together, so
+their lights often flash on the same days.
+
+53
+00:03:48,170 --> 00:03:52,620
+Those shared days count only once,
+so more days stay fully quiet.
+
+54
+00:03:53,070 --> 00:03:58,020
+So the real chance is usually smaller,
+but usually still well above five percent.
+
+55
+00:03:58,470 --> 00:04:00,903
+A bigger trap: you test twenty features,
+
+56
+00:04:00,903 --> 00:04:03,580
+and tell your boss only
+about the one alarm.
+
+57
+00:04:04,030 --> 00:04:07,410
+Your boss thinks luck had one
+chance, but luck had twenty.
+
+58
+00:04:07,860 --> 00:04:11,460
+In the next lesson, we learn how
+to adjust tests when we run many.
+
+59
+00:04:11,910 --> 00:04:16,043
+To recap: more tests give luck
+more chances for a false alarm,
+
+60
+00:04:16,043 --> 00:04:17,910
+so count every test you run.

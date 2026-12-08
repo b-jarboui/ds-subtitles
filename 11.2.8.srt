@@ -1,0 +1,196 @@
+1
+00:00:00,800 --> 00:00:04,910
+A conference filled extra
+rooms at our hotel in week six.
+
+2
+00:00:05,360 --> 00:00:09,250
+How much of that one event should count
+when you plan for the next Saturdays?
+
+3
+00:00:09,700 --> 00:00:13,750
+Look at the cyan dots through week
+five and keep the later dots hidden.
+
+4
+00:00:14,200 --> 00:00:17,660
+Draw the guide at our usual
+count of twenty-two rooms.
+
+5
+00:00:18,110 --> 00:00:20,390
+Look at the week five dot at twenty-four.
+
+6
+00:00:20,840 --> 00:00:24,790
+The forecast for week five was
+twenty-two rooms in this example.
+
+7
+00:00:25,240 --> 00:00:27,940
+The two rooms above that guess
+are the part we couldn't predict.
+
+8
+00:00:28,390 --> 00:00:32,830
+Call that hard-to-predict part a
+surprise, also known as an innovation.
+
+9
+00:00:33,280 --> 00:00:36,000
+Keep the week six dot hidden
+while you form the guess.
+
+10
+00:00:36,450 --> 00:00:39,290
+Imagine a short echo from
+the week five surprise.
+
+11
+00:00:39,740 --> 00:00:43,150
+Half of two gives an echo
+of one room in week six.
+
+12
+00:00:43,600 --> 00:00:46,700
+Stack that one room on top
+of the usual twenty-two.
+
+13
+00:00:47,150 --> 00:00:50,660
+The two pieces reach twenty-three
+before we see the new dot.
+
+14
+00:00:51,110 --> 00:00:53,820
+Now reveal the week
+six dot at twenty-nine.
+
+15
+00:00:54,270 --> 00:00:58,500
+Draw a bracket from the expected
+twenty-three up to the real twenty-nine.
+
+16
+00:00:58,950 --> 00:01:01,960
+Twenty-nine minus
+twenty-three gives six rooms.
+
+17
+00:01:02,410 --> 00:01:04,880
+So the week six surprise is six rooms.
+
+18
+00:01:05,330 --> 00:01:07,446
+This rule combines the usual count,
+
+19
+00:01:07,446 --> 00:01:10,470
+a fresh surprise and a
+share of the last surprise.
+
+20
+00:01:10,920 --> 00:01:13,120
+This is called a
+moving-average error model.
+
+21
+00:01:13,570 --> 00:01:17,550
+We say M A one because one
+earlier surprise enters the rule.
+
+22
+00:01:18,000 --> 00:01:19,550
+Here is the rule in words.
+
+23
+00:01:20,000 --> 00:01:25,169
+The room count equals the usual count plus
+this week's surprise plus half of last
+
+24
+00:01:25,169 --> 00:01:26,190
+week's surprise.
+
+25
+00:01:26,640 --> 00:01:30,690
+For week six, twenty-two plus
+six plus one makes twenty-nine.
+
+26
+00:01:31,140 --> 00:01:34,340
+Now make the Christmas forecast
+from the end of week six.
+
+27
+00:01:34,790 --> 00:01:37,590
+A future surprise can add
+rooms or take rooms away.
+
+28
+00:01:38,040 --> 00:01:42,260
+For this model, use zero as the
+best guess for any future surprise.
+
+29
+00:01:42,710 --> 00:01:44,480
+Keep half of the conference surprise.
+
+30
+00:01:44,930 --> 00:01:46,990
+Half of six is three rooms.
+
+31
+00:01:47,440 --> 00:01:51,540
+Twenty-two plus three gives a forecast
+of twenty-five rooms for Christmas.
+
+32
+00:01:51,990 --> 00:01:56,600
+The week six surprise is two weeks back from
+New Year, so its echo ends before then.
+
+33
+00:01:57,050 --> 00:02:01,660
+Christmas’s surprise is still unknown
+when you make both holiday forecasts.
+
+34
+00:02:02,110 --> 00:02:07,380
+With no known echo to add, the New Year
+forecast is the usual twenty-two rooms.
+
+35
+00:02:07,830 --> 00:02:12,290
+Use this rule when the effect of a
+surprise lasts a set number of weeks.
+
+36
+00:02:12,740 --> 00:02:18,340
+An autoregressive rule can let a surprise
+fade more gradually through later counts.
+
+37
+00:02:18,790 --> 00:02:22,720
+The four-week moving average gave
+earlier room counts an equal say.
+
+38
+00:02:23,170 --> 00:02:26,040
+The name can trick you into
+looking at those counts again.
+
+39
+00:02:26,490 --> 00:02:31,020
+This rule uses earlier surprises, which
+we measure from the earlier forecasts.
+
+40
+00:02:31,470 --> 00:02:36,417
+A moving-average error model forecasts
+using recent surprises whose effects end
+
+41
+00:02:36,417 --> 00:02:38,170
+after a set number of weeks.

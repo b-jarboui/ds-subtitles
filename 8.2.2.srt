@@ -1,0 +1,278 @@
+1
+00:00:00,800 --> 00:00:04,230
+Imagine the city tells you that
+commuters with a pass get to work sooner.
+
+2
+00:00:04,680 --> 00:00:07,170
+How much of that gap might
+come from where they work?
+
+3
+00:00:07,620 --> 00:00:10,240
+Put the Central and Hill
+cards beside each other.
+
+4
+00:00:10,690 --> 00:00:14,180
+Give each commuter a dot and ring
+the dots for people with a pass.
+
+5
+00:00:14,630 --> 00:00:17,810
+Central has six ringed
+dots and two plain dots.
+
+6
+00:00:18,260 --> 00:00:21,100
+Hill has two ringed dots
+and six plain dots.
+
+7
+00:00:21,550 --> 00:00:24,340
+First slide all the ringed
+dots onto one line.
+
+8
+00:00:24,790 --> 00:00:27,340
+Slide all the plain
+dots onto another line.
+
+9
+00:00:27,790 --> 00:00:29,602
+Now find each line's average,
+
+10
+00:00:29,602 --> 00:00:33,350
+the total time shared equally
+across the people in the line.
+
+11
+00:00:33,800 --> 00:00:38,110
+On the ringed line, six people from
+Central take twenty-five minutes each.
+
+12
+00:00:38,560 --> 00:00:40,860
+Together that makes one
+hundred and fifty minutes.
+
+13
+00:00:41,310 --> 00:00:45,250
+Two people from Hill take forty-five
+minutes each, which makes ninety.
+
+14
+00:00:45,700 --> 00:00:49,482
+One hundred and fifty plus ninety
+is two hundred and forty minutes,
+
+15
+00:00:49,482 --> 00:00:50,780
+shared by eight people.
+
+16
+00:00:51,230 --> 00:00:52,740
+That is thirty minutes each.
+
+17
+00:00:53,190 --> 00:00:57,009
+On the plain line, two people from
+Central take thirty minutes each,
+
+18
+00:00:57,009 --> 00:00:58,020
+which makes sixty.
+
+19
+00:00:58,470 --> 00:01:02,220
+Six people from Hill take fifty minutes
+each, which makes three hundred.
+
+20
+00:01:02,670 --> 00:01:07,500
+Sixty plus three hundred is three hundred
+and sixty minutes, shared by eight people.
+
+21
+00:01:07,950 --> 00:01:09,720
+That is forty-five minutes each.
+
+22
+00:01:10,170 --> 00:01:12,820
+So the pass group looks
+fifteen minutes faster.
+
+23
+00:01:13,270 --> 00:01:14,440
+Look where the dots came from.
+
+24
+00:01:14,890 --> 00:01:19,140
+Most people with a pass work at Central,
+where trips are shorter in this example.
+
+25
+00:01:19,590 --> 00:01:23,010
+Most people without a pass work
+at Hill, where trips are longer.
+
+26
+00:01:23,460 --> 00:01:27,480
+It's like timing two groups of runners
+on routes of different lengths.
+
+27
+00:01:27,930 --> 00:01:32,440
+Mixing people from both workplaces can
+make the pass look better than it is.
+
+28
+00:01:32,890 --> 00:01:34,870
+This kind of mix-up is called confounding.
+
+29
+00:01:35,320 --> 00:01:37,833
+Here workplace location is a confounder,
+
+30
+00:01:37,833 --> 00:01:41,540
+a possible shared cause of
+getting a pass and commute time.
+
+31
+00:01:41,990 --> 00:01:46,100
+Open our arrow picture from the last lesson
+and put your finger on the pass card.
+
+32
+00:01:46,550 --> 00:01:50,920
+Walk backward along the arrow from
+pass receipt to workplace location.
+
+33
+00:01:51,370 --> 00:01:55,570
+From workplace location, walk forward
+along the arrow into commute time.
+
+34
+00:01:56,020 --> 00:01:59,840
+A route like this, from card to card
+along arrows, is called a path.
+
+35
+00:02:00,290 --> 00:02:02,145
+This one is called a backdoor path,
+
+36
+00:02:02,145 --> 00:02:05,960
+because it leaves the pass card against
+an arrow, through the back door.
+
+37
+00:02:06,410 --> 00:02:09,969
+To block this backdoor, compare
+people within one workplace,
+
+38
+00:02:09,969 --> 00:02:13,290
+so that part is the same for
+everyone in the comparison.
+
+39
+00:02:13,740 --> 00:02:16,960
+At Central, the average is
+twenty-five minutes with a pass.
+
+40
+00:02:17,410 --> 00:02:19,130
+It is thirty minutes without one.
+
+41
+00:02:19,580 --> 00:02:22,440
+Twenty-five minus thirty is negative five.
+
+42
+00:02:22,890 --> 00:02:26,640
+The minus sign means the pass
+group is five minutes faster.
+
+43
+00:02:27,090 --> 00:02:30,610
+At Hill, the average is
+forty-five minutes with a pass.
+
+44
+00:02:31,060 --> 00:02:32,740
+It is fifty minutes without one.
+
+45
+00:02:33,190 --> 00:02:36,480
+Forty-five minus fifty
+is also negative five.
+
+46
+00:02:36,930 --> 00:02:41,664
+Read the rule on the screen as pass
+average minus no-pass average,
+
+47
+00:02:41,664 --> 00:02:43,170
+inside one workplace.
+
+48
+00:02:43,620 --> 00:02:48,603
+We went from a fifteen-minute gap across
+workplaces to a five-minute gap within each
+
+49
+00:02:48,603 --> 00:02:48,840
+one.
+
+50
+00:02:49,290 --> 00:02:53,070
+Ten of the fifteen minutes came from
+where people work, not from the pass.
+
+51
+00:02:53,520 --> 00:02:57,575
+Looking for confounding tells you what
+you may need to keep alike when comparing
+
+52
+00:02:57,575 --> 00:02:57,930
+groups.
+
+53
+00:02:58,380 --> 00:03:02,763
+A common trap is calling the five-minute
+gap an effect without checking for other
+
+54
+00:03:02,763 --> 00:03:03,520
+shared causes.
+
+55
+00:03:03,970 --> 00:03:08,930
+In Try it, drag pass counts and watch
+the live gap across both workplaces.
+
+56
+00:03:09,380 --> 00:03:13,010
+Make a workplace comparison and find
+the five-minute gap at Central.
+
+57
+00:03:13,460 --> 00:03:17,740
+Then make the whole-city gap bigger
+while leaving both workplace gaps alone.
+
+58
+00:03:18,190 --> 00:03:21,820
+Tap New data to try the same
+check with fresh commute times.
+
+59
+00:03:22,270 --> 00:03:26,850
+Confounding can mix the influence of
+a shared cause into the gap you see.

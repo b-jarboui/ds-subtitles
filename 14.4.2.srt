@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:02,700
+Imagine you are back in
+your small bookshop.
+
+2
+00:00:03,150 --> 00:00:07,320
+When someone buys Trail, you want to know
+whether River is a good book to suggest.
+
+3
+00:00:07,770 --> 00:00:10,920
+Here are the same eight shopping
+baskets from our last lesson.
+
+4
+00:00:11,370 --> 00:00:14,340
+Each basket shows the books
+that someone buys together.
+
+5
+00:00:14,790 --> 00:00:17,160
+Find every basket that contains Trail.
+
+6
+00:00:17,610 --> 00:00:21,440
+Baskets one, two, three
+and four contain Trail.
+
+7
+00:00:21,890 --> 00:00:25,010
+Three of these four
+baskets also contain River.
+
+8
+00:00:25,460 --> 00:00:30,450
+So seventy-five percent of the baskets
+containing Trail also contain River.
+
+9
+00:00:30,900 --> 00:00:34,730
+Remember, we call this percentage
+the confidence of our rule.
+
+10
+00:00:35,180 --> 00:00:39,070
+Seventy-five percent sounds like a
+strong connection between the two books.
+
+11
+00:00:39,520 --> 00:00:42,740
+But what if River is already
+popular among all readers?
+
+12
+00:00:43,190 --> 00:00:46,050
+Imagine that every basket contains River.
+
+13
+00:00:46,500 --> 00:00:50,150
+Then every basket containing
+Trail also contains River.
+
+14
+00:00:50,600 --> 00:00:53,630
+That would give our rule a
+confidence of one hundred percent.
+
+15
+00:00:54,080 --> 00:00:57,310
+But River would be just as
+common in baskets without Trail.
+
+16
+00:00:57,760 --> 00:01:02,119
+So a high confidence alone does not tell
+us whether two books have a special
+
+17
+00:01:02,119 --> 00:01:02,750
+connection.
+
+18
+00:01:03,200 --> 00:01:04,900
+We need something to
+compare our rule with.
+
+19
+00:01:05,350 --> 00:01:07,460
+Return to our eight real baskets.
+
+20
+00:01:07,910 --> 00:01:12,730
+This time, look for River in every
+basket, whether it contains Trail or not.
+
+21
+00:01:13,180 --> 00:01:16,520
+River appears in baskets
+one, two, three and five.
+
+22
+00:01:16,970 --> 00:01:18,600
+That is four out of eight baskets.
+
+23
+00:01:19,050 --> 00:01:21,180
+So half of all baskets contain River.
+
+24
+00:01:21,630 --> 00:01:26,779
+Now imagine that buying Trail makes no
+difference to how likely someone is to buy
+
+25
+00:01:26,779 --> 00:01:27,160
+River.
+
+26
+00:01:27,610 --> 00:01:32,030
+We would then expect River in half of
+the baskets containing Trail, too.
+
+27
+00:01:32,480 --> 00:01:34,620
+This idea is called independence.
+
+28
+00:01:35,070 --> 00:01:39,642
+Independence means knowing about one
+purchase does not change the chance of the
+
+29
+00:01:39,642 --> 00:01:40,510
+other purchase.
+
+30
+00:01:40,960 --> 00:01:44,830
+Let's compare what we expect under
+independence with what we actually see.
+
+31
+00:01:45,280 --> 00:01:46,680
+We call this comparison lift.
+
+32
+00:01:47,130 --> 00:01:51,180
+Draw four empty baskets, one for
+each basket containing Trail.
+
+33
+00:01:51,630 --> 00:01:55,150
+We expect half of these four
+baskets to contain River.
+
+34
+00:01:55,600 --> 00:01:56,730
+Half of four is two.
+
+35
+00:01:57,180 --> 00:02:00,550
+Place River inside two baskets
+to show what we expect.
+
+36
+00:02:01,000 --> 00:02:04,680
+This is our expected count, the
+number we expect under independence.
+
+37
+00:02:05,130 --> 00:02:07,490
+Now draw the four real
+baskets beside them.
+
+38
+00:02:07,940 --> 00:02:11,280
+In the real baskets,
+River appears three times.
+
+39
+00:02:11,730 --> 00:02:14,650
+This is our observed count,
+the number we actually see.
+
+40
+00:02:15,100 --> 00:02:19,510
+We expect two baskets containing
+both books, but we observe three.
+
+41
+00:02:19,960 --> 00:02:24,610
+To measure lift, we ask how many times
+the observed count is the expected count.
+
+42
+00:02:25,060 --> 00:02:27,750
+Now we can write this
+comparison as a short formula.
+
+43
+00:02:28,200 --> 00:02:31,820
+Lift equals the observed count
+divided by the expected count.
+
+44
+00:02:32,270 --> 00:02:34,730
+Three divided by two is one point five.
+
+45
+00:02:35,180 --> 00:02:39,909
+River is one point five times as common
+in baskets containing Trail as in all
+
+46
+00:02:39,909 --> 00:02:40,400
+baskets.
+
+47
+00:02:40,850 --> 00:02:46,469
+A lift of one means we observe exactly as
+many shared purchases as we expect under
+
+48
+00:02:46,469 --> 00:02:47,360
+independence.
+
+49
+00:02:47,810 --> 00:02:52,040
+A lift above one means we observe
+more shared purchases than expected.
+
+50
+00:02:52,490 --> 00:02:56,830
+A lift below one means we observe
+fewer shared purchases than expected.
+
+51
+00:02:57,280 --> 00:03:02,029
+Our lift of one point five shows that
+Trail and River appear together more often
+
+52
+00:03:02,029 --> 00:03:02,860
+than expected.
+
+53
+00:03:03,310 --> 00:03:07,300
+The bookshop can use lift to find
+books with stronger buying connections.
+
+54
+00:03:07,750 --> 00:03:09,279
+Unlike confidence alone,
+
+55
+00:03:09,279 --> 00:03:13,230
+lift also considers how popular
+the suggested book already is.
+
+56
+00:03:13,680 --> 00:03:16,070
+But remember, we have only eight baskets.
+
+57
+00:03:16,520 --> 00:03:20,290
+With so few baskets, a strong
+lift may appear by chance.
+
+58
+00:03:20,740 --> 00:03:25,610
+And even a high lift does not prove that
+buying one book causes another purchase.
+
+59
+00:03:26,060 --> 00:03:26,641
+Remember:
+
+60
+00:03:26,641 --> 00:03:31,995
+lift compares how often two things appear
+together with how often we expect them to
+
+61
+00:03:31,995 --> 00:03:33,930
+appear together independently.

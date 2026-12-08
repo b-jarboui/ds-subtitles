@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:04,080
+In the last lesson, Sami's
+net was a little too small.
+
+2
+00:00:04,530 --> 00:00:08,670
+The reason: Sami had to guess the
+spread of deliveries, four minutes,
+
+3
+00:00:08,670 --> 00:00:10,230
+from only sixteen of them.
+
+4
+00:00:10,680 --> 00:00:12,550
+Let's see why a guessed spread matters.
+
+5
+00:00:13,000 --> 00:00:16,080
+Imagine many samples of
+sixteen deliveries again.
+
+6
+00:00:16,530 --> 00:00:20,410
+For each one, we measure how
+far its mean is from the truth.
+
+7
+00:00:20,860 --> 00:00:26,126
+We count that distance in standard
+errors: one standard error away, two away,
+
+8
+00:00:26,126 --> 00:00:26,810
+and so on.
+
+9
+00:00:27,260 --> 00:00:31,900
+If we knew the true spread, these distances
+would follow the normal bell curve.
+
+10
+00:00:32,350 --> 00:00:35,050
+But now each sample also
+guesses its own spread.
+
+11
+00:00:35,500 --> 00:00:39,850
+Sometimes the guess is too big. Then
+the distance looks smaller than it is.
+
+12
+00:00:40,300 --> 00:00:44,470
+Sometimes the guess is too small. Then
+the distance looks bigger than it is.
+
+13
+00:00:44,920 --> 00:00:48,460
+Those too-small guesses push some
+distances far out to the sides.
+
+14
+00:00:48,910 --> 00:00:53,780
+So the pile of distances is still a bell,
+but with more weight out at the far ends.
+
+15
+00:00:54,230 --> 00:00:56,680
+The far ends of a curve
+are called its tails.
+
+16
+00:00:57,130 --> 00:01:01,128
+Here are the two curves together. The
+new one is a little lower in the middle,
+
+17
+00:01:01,128 --> 00:01:02,410
+and thicker in the tails.
+
+18
+00:01:02,860 --> 00:01:05,930
+This new curve is called
+Student's t distribution.
+
+19
+00:01:06,380 --> 00:01:08,983
+Student was the pen
+name of William Gosset,
+
+20
+00:01:08,983 --> 00:01:12,010
+who worked at a brewery
+and studied small samples.
+
+21
+00:01:12,460 --> 00:01:13,784
+How thick are the tails?
+
+22
+00:01:13,784 --> 00:01:18,034
+Let's count how often a distance lands
+more than two standard errors from the
+
+23
+00:01:18,034 --> 00:01:18,420
+centre.
+
+24
+00:01:18,870 --> 00:01:22,590
+On the normal curve: about four
+or five times in a hundred.
+
+25
+00:01:23,040 --> 00:01:26,830
+On the t curve for Sami's sample:
+about six times in a hundred.
+
+26
+00:01:27,280 --> 00:01:29,686
+There is not one t curve, but a family.
+
+27
+00:01:29,686 --> 00:01:33,080
+Each member has a number
+called its degrees of freedom.
+
+28
+00:01:33,530 --> 00:01:38,300
+For one sample, the degrees of
+freedom are the sample size minus one.
+
+29
+00:01:38,750 --> 00:01:42,690
+Sami has sixteen deliveries,
+so fifteen degrees of freedom.
+
+30
+00:01:43,140 --> 00:01:47,310
+Why minus one? The spread is measured
+around the sample's own mean.
+
+31
+00:01:47,760 --> 00:01:51,483
+Once the mean is known, the last
+delivery is no longer free:
+
+32
+00:01:51,483 --> 00:01:53,530
+the other fifteen already fix it.
+
+33
+00:01:53,980 --> 00:01:56,200
+So one piece of information is used up.
+
+34
+00:01:56,650 --> 00:02:00,960
+Now the key number: the cut-off that
+keeps ninety-five percent in the middle.
+
+35
+00:02:01,410 --> 00:02:03,870
+On the normal curve it
+was one point nine six.
+
+36
+00:02:04,320 --> 00:02:07,990
+With fifteen degrees of freedom,
+it is two point one three.
+
+37
+00:02:08,440 --> 00:02:13,410
+With only three degrees of freedom, it
+is three point one eight: much bigger.
+
+38
+00:02:13,860 --> 00:02:17,890
+With thirty, it is two point
+zero four: almost normal again.
+
+39
+00:02:18,340 --> 00:02:20,800
+The more data, the
+better the spread guess,
+
+40
+00:02:20,800 --> 00:02:23,260
+and the closer t comes
+to the normal curve.
+
+41
+00:02:23,710 --> 00:02:28,580
+In short: the t curve is the normal curve,
+widened to pay for guessing the spread.
+
+42
+00:02:29,030 --> 00:02:29,897
+What is it for?
+
+43
+00:02:29,897 --> 00:02:34,290
+It gives the right cut-off when the
+spread is estimated from a small sample.
+
+44
+00:02:34,740 --> 00:02:36,240
+Here is the common trap.
+
+45
+00:02:36,690 --> 00:02:40,745
+With a small sample, it is tempting
+to keep using one point nine six.
+
+46
+00:02:40,745 --> 00:02:42,860
+That gives a net that is too narrow.
+
+47
+00:02:43,310 --> 00:02:47,297
+With large samples, t and normal
+give almost the same cut-off,
+
+48
+00:02:47,297 --> 00:02:50,190
+so the choice matters
+most when data are few.
+
+49
+00:02:50,640 --> 00:02:54,170
+And thicker tails only pay
+for guessing the spread.
+
+50
+00:02:54,170 --> 00:02:59,360
+They cannot fix an unfair sample, for
+example one that skips the busy days.
+
+51
+00:02:59,810 --> 00:03:04,650
+In the next lesson, we use two point one
+three to build Sami's corrected interval.
+
+52
+00:03:05,100 --> 00:03:09,705
+In one sentence: the t distribution
+is a bell curve with thicker tails,
+
+53
+00:03:09,705 --> 00:03:11,910
+used when the spread is estimated.

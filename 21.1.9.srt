@@ -1,0 +1,248 @@
+1
+00:00:00,800 --> 00:00:05,910
+A visitor asks: my child's picture book
+is three days late. What do I pay?
+
+2
+00:00:06,360 --> 00:00:09,510
+First, let's ask the model with
+nothing else in the prompt.
+
+3
+00:00:09,960 --> 00:00:13,650
+The model has never seen our guide.
+It only knows libraries in general.
+
+4
+00:00:14,100 --> 00:00:19,620
+It guesses a typical fee: about twenty-five
+cents a day, so seventy-five cents.
+
+5
+00:00:20,070 --> 00:00:22,030
+It sounds sure. But it is invented.
+
+6
+00:00:22,480 --> 00:00:25,010
+Now let's use everything
+we built in this chapter.
+
+7
+00:00:25,460 --> 00:00:29,860
+Step one: search the guide. Our
+search finds page four, kept whole,
+
+8
+00:00:29,860 --> 00:00:31,830
+as the chunking lesson taught.
+
+9
+00:00:32,280 --> 00:00:35,687
+Page four says: a late book
+costs twenty cents a day.
+
+10
+00:00:35,687 --> 00:00:40,700
+This late fee stops at five euros per
+book. Children's books have no late fee.
+
+11
+00:00:41,150 --> 00:00:43,910
+Step two: build the prompt in three parts.
+
+12
+00:00:44,360 --> 00:00:49,388
+Part one, the instructions: answer
+only from the passage. Name the page.
+
+13
+00:00:49,388 --> 00:00:52,880
+If the passage does not
+say, answer: I don't know.
+
+14
+00:00:53,330 --> 00:00:56,850
+Part two, the passage:
+page four, word for word.
+
+15
+00:00:57,300 --> 00:00:58,840
+Part three, the question.
+
+16
+00:00:59,290 --> 00:01:01,900
+Step three: the model writes its answer.
+
+17
+00:01:02,350 --> 00:01:06,450
+Nothing. Children's books
+have no late fee. Page four.
+
+18
+00:01:06,900 --> 00:01:11,139
+Think of an open-book exam. You do not
+answer from memory. You find the page,
+
+19
+00:01:11,139 --> 00:01:12,240
+then answer from it.
+
+20
+00:01:12,690 --> 00:01:16,190
+The passage is the evidence: the
+text that supports the answer.
+
+21
+00:01:16,640 --> 00:01:21,070
+Naming the page is called a citation. It
+lets anyone check the answer in the guide.
+
+22
+00:01:21,520 --> 00:01:24,400
+Let's try a second question,
+to see the passage at work.
+
+23
+00:01:24,850 --> 00:01:27,670
+My novel is three days
+late. What do I pay?
+
+24
+00:01:28,120 --> 00:01:30,909
+Same passage. This time the rule applies:
+
+25
+00:01:30,909 --> 00:01:33,970
+three days times twenty
+cents is sixty cents.
+
+26
+00:01:34,420 --> 00:01:38,350
+And the passage even holds a limit:
+the fee stops at five euros.
+
+27
+00:01:38,800 --> 00:01:44,540
+Five euros is five hundred cents. Five
+hundred divided by twenty is twenty-five.
+
+28
+00:01:44,990 --> 00:01:48,010
+So after twenty-five days,
+the fee stops growing.
+
+29
+00:01:48,460 --> 00:01:51,785
+Finding passages, then
+generating an answer from them,
+
+30
+00:01:51,785 --> 00:01:54,310
+is called retrieval-augmented generation.
+
+31
+00:01:54,760 --> 00:01:58,071
+Generating means writing.
+Augmented means made bigger:
+
+32
+00:01:58,071 --> 00:02:01,260
+the prompt is made bigger
+with the passage we found.
+
+33
+00:02:01,710 --> 00:02:06,250
+People often say RAG, R A G, for short.
+
+34
+00:02:06,700 --> 00:02:10,597
+In words: the answer comes from
+the model, given instructions,
+
+35
+00:02:10,597 --> 00:02:13,300
+plus retrieved passages,
+plus the question.
+
+36
+00:02:13,750 --> 00:02:17,473
+The model's inner numbers never
+change. When the guide changes,
+
+37
+00:02:17,473 --> 00:02:19,010
+you only change the pages.
+
+38
+00:02:19,460 --> 00:02:25,001
+This is what RAG is for: answers that come
+from your own documents, are up to date,
+
+39
+00:02:25,001 --> 00:02:26,270
+and can be checked.
+
+40
+00:02:26,720 --> 00:02:30,877
+Passages take room in the prompt,
+so we hand over only the best few,
+
+41
+00:02:30,877 --> 00:02:32,100
+not the whole guide.
+
+42
+00:02:32,550 --> 00:02:36,890
+Here is a common trap. The answer
+can only be as good as the passage.
+
+43
+00:02:37,340 --> 00:02:42,302
+Suppose retrieval brings the wrong
+passage: chunk A from the chunking lesson,
+
+44
+00:02:42,302 --> 00:02:44,300
+the rule without its exception.
+
+45
+00:02:44,750 --> 00:02:46,910
+Then the model answers sixty cents.
+
+46
+00:02:47,360 --> 00:02:49,960
+And it sounds just as
+sure as when it is right.
+
+47
+00:02:50,410 --> 00:02:52,342
+That is why the citation matters.
+
+48
+00:02:52,342 --> 00:02:55,680
+A reader can open page four
+and see the missing sentence.
+
+49
+00:02:56,130 --> 00:02:59,200
+And that is why the instruction
+to say I don't know matters too.
+
+50
+00:02:59,650 --> 00:03:03,139
+So far, the assistant only
+reads a fixed guide. Next,
+
+51
+00:03:03,139 --> 00:03:06,430
+it will ask the library's
+computer for live facts.
+
+52
+00:03:06,880 --> 00:03:11,464
+In one sentence: retrieval-augmented
+generation finds a passage first,
+
+53
+00:03:11,464 --> 00:03:13,690
+then answers from it and cites it.

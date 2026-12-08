@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:04,460
+Our network sees a blue left
+corner and an orange right corner.
+
+2
+00:00:04,910 --> 00:00:08,150
+Look at the connection from the
+left input to the left-only neuron.
+
+3
+00:00:08,600 --> 00:00:12,230
+We change only that weight and keep
+all the other weights the same.
+
+4
+00:00:12,680 --> 00:00:14,544
+Can we see where that change goes,
+
+5
+00:00:14,544 --> 00:00:17,450
+and how far the output ends
+up from the right answer?
+
+6
+00:00:17,900 --> 00:00:21,310
+Write the inputs, one and zero,
+at the start of a drawing.
+
+7
+00:00:21,760 --> 00:00:23,380
+Set that left weight to two.
+
+8
+00:00:23,830 --> 00:00:28,600
+Remember, a weight multiplies the input
+that travels along its connection.
+
+9
+00:00:29,050 --> 00:00:30,530
+One times two gives two.
+
+10
+00:00:30,980 --> 00:00:33,860
+Write two down, and draw an
+arrow from it to the next step.
+
+11
+00:00:34,310 --> 00:00:39,110
+The right input sends zero through a
+weight of negative one, which adds zero.
+
+12
+00:00:39,560 --> 00:00:42,150
+Draw a new step that adds the two parts.
+
+13
+00:00:42,600 --> 00:00:45,680
+Two plus zero gives two,
+so write two there.
+
+14
+00:00:46,130 --> 00:00:48,640
+Draw an arrow from that
+total to the ReLU step.
+
+15
+00:00:49,090 --> 00:00:53,700
+ReLU turns negatives into zero and
+passes positive numbers through.
+
+16
+00:00:54,150 --> 00:00:56,800
+ReLU sends two on to the output neuron.
+
+17
+00:00:57,250 --> 00:01:00,220
+The right-only neuron makes
+a second path in the drawing.
+
+18
+00:01:00,670 --> 00:01:04,710
+On that path, start with the
+right input minus the left input.
+
+19
+00:01:05,160 --> 00:01:07,550
+Zero minus one gives negative one.
+
+20
+00:01:08,000 --> 00:01:10,860
+Its ReLU turns negative one into zero.
+
+21
+00:01:11,310 --> 00:01:14,680
+Bring both activations
+together at the output neuron.
+
+22
+00:01:15,130 --> 00:01:19,360
+Start from the bias of one, take
+away two, and get negative one.
+
+23
+00:01:19,810 --> 00:01:23,240
+Take away zero, and the
+output stays at negative one.
+
+24
+00:01:23,690 --> 00:01:26,600
+The answer we want is zero,
+because the corners differ.
+
+25
+00:01:27,050 --> 00:01:28,980
+The correct answer we want
+is called the target.
+
+26
+00:01:29,430 --> 00:01:34,030
+Now draw an arrow from the output and another
+from the target to a subtraction step.
+
+27
+00:01:34,480 --> 00:01:37,230
+Negative one minus zero is negative one.
+
+28
+00:01:37,680 --> 00:01:40,060
+The output minus the target
+is called the error.
+
+29
+00:01:40,510 --> 00:01:44,000
+The negative sign tells us the
+output is below the target.
+
+30
+00:01:44,450 --> 00:01:47,610
+The size, one, tells us how far we missed.
+
+31
+00:01:48,060 --> 00:01:52,480
+At the next step, multiply the error by
+itself, which is called squaring it.
+
+32
+00:01:52,930 --> 00:01:55,810
+Negative one times negative one gives one.
+
+33
+00:01:56,260 --> 00:02:00,530
+The result is the loss, one number
+that measures how wrong the output is.
+
+34
+00:02:00,980 --> 00:02:05,500
+If the output hits the target, the
+error is zero and so is the loss.
+
+35
+00:02:05,950 --> 00:02:07,890
+Now we can write the two steps together.
+
+36
+00:02:08,340 --> 00:02:11,800
+First, the error equals the
+output minus the target.
+
+37
+00:02:12,250 --> 00:02:15,250
+Then, the loss equals the
+error times the error.
+
+38
+00:02:15,700 --> 00:02:20,245
+This drawing of small calculations and
+the arrows between them is called a
+
+39
+00:02:20,245 --> 00:02:21,350
+computation graph.
+
+40
+00:02:21,800 --> 00:02:26,970
+Each step is a node, and each node saves
+its result where later steps can read it.
+
+41
+00:02:27,420 --> 00:02:30,970
+Draw a second arrow from the output
+node to the machine's display.
+
+42
+00:02:31,420 --> 00:02:33,800
+The first arrow still leads to the error.
+
+43
+00:02:34,250 --> 00:02:37,090
+Both arrows read the same saved result.
+
+44
+00:02:37,540 --> 00:02:41,600
+Use the graph to see which steps a
+weight changes on its way to the loss.
+
+45
+00:02:42,050 --> 00:02:46,450
+A trap here is to read the output as
+a probability, the chance of a match.
+
+46
+00:02:46,900 --> 00:02:49,400
+A probability runs from zero to one,
+
+47
+00:02:49,400 --> 00:02:53,080
+and our output of negative
+one is outside that range.
+
+48
+00:02:53,530 --> 00:02:57,420
+In Try it, move the same weight
+to three and predict the loss.
+
+49
+00:02:57,870 --> 00:03:02,500
+Then lower that weight until the output
+hits the target and the loss reaches zero.
+
+50
+00:03:02,950 --> 00:03:07,740
+A computation graph shows every small
+step from the inputs to the loss.

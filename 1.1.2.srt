@@ -1,0 +1,221 @@
+1
+00:00:00,800 --> 00:00:05,530
+Here is a table from a small
+café: a grid of rows and columns.
+
+2
+00:00:05,980 --> 00:00:10,870
+It lists six orders from one morning.
+Each row, going across, is one order.
+
+3
+00:00:11,320 --> 00:00:16,370
+The owner asks you: which order had the
+longest wait time, and which the shortest?
+
+4
+00:00:16,820 --> 00:00:21,410
+One row shows the wait of only one
+order. You need all six waits together.
+
+5
+00:00:21,860 --> 00:00:25,450
+They sit in a column: a line of
+boxes running from top to bottom.
+
+6
+00:00:25,900 --> 00:00:29,526
+The name at the top is the heading.
+This one says "wait time":
+
+7
+00:00:29,526 --> 00:00:31,280
+how long each customer waited.
+
+8
+00:00:31,730 --> 00:00:34,300
+Let's read the column from
+the top, one order at a time.
+
+9
+00:00:34,750 --> 00:00:37,480
+Order one waited one
+hundred and twenty seconds.
+
+10
+00:00:37,930 --> 00:00:39,870
+Order two, ninety seconds.
+
+11
+00:00:40,320 --> 00:00:42,670
+Order three, one hundred
+and fifty seconds.
+
+12
+00:00:43,120 --> 00:00:45,120
+Order four, sixty seconds.
+
+13
+00:00:45,570 --> 00:00:47,860
+Order five, one hundred
+and eighty seconds.
+
+14
+00:00:48,310 --> 00:00:50,560
+Order six, sixty seconds again.
+
+15
+00:00:51,010 --> 00:00:55,220
+It is like asking every customer the
+same question: how long did you wait?
+
+16
+00:00:55,670 --> 00:00:58,970
+The column keeps their six
+answers, one below the other.
+
+17
+00:00:59,420 --> 00:01:03,380
+The answers differ from order to order.
+Only the two sixties are the same.
+
+18
+00:01:03,830 --> 00:01:05,960
+A column like this is called a variable.
+
+19
+00:01:06,410 --> 00:01:09,730
+A variable is one thing you
+write down about every order.
+
+20
+00:01:10,180 --> 00:01:15,090
+The name says it: its answers vary, which
+means they differ from order to order.
+
+21
+00:01:15,540 --> 00:01:19,400
+Each single answer, like ninety
+seconds, is called a value.
+
+22
+00:01:19,850 --> 00:01:23,610
+Here, value just means one answer.
+It has nothing to do with money.
+
+23
+00:01:24,060 --> 00:01:27,820
+So the wait time variable has
+six values, one for each order.
+
+24
+00:01:28,270 --> 00:01:31,420
+Now let's answer the owner,
+using only this variable.
+
+25
+00:01:31,870 --> 00:01:35,400
+Run your eye down the wait time
+column, looking for the biggest number.
+
+26
+00:01:35,850 --> 00:01:39,940
+The longest wait is one hundred and
+eighty seconds. That was order five.
+
+27
+00:01:40,390 --> 00:01:45,070
+The shortest wait is sixty seconds.
+Orders four and six both have it.
+
+28
+00:01:45,520 --> 00:01:47,460
+You did not need any other column.
+
+29
+00:01:47,910 --> 00:01:52,199
+That is what a variable is for. It
+gathers one fact about every order,
+
+30
+00:01:52,199 --> 00:01:53,240
+ready to compare.
+
+31
+00:01:53,690 --> 00:01:55,450
+The other columns work the same way.
+
+32
+00:01:55,900 --> 00:02:01,421
+The drink column notes what each customer
+chose. Its answers are words: coffee,
+
+33
+00:02:01,421 --> 00:02:02,330
+tea or juice.
+
+34
+00:02:02,780 --> 00:02:07,432
+The price column notes what each customer
+paid. Its answers are dollar amounts:
+
+35
+00:02:07,432 --> 00:02:08,610
+three, four or five.
+
+36
+00:02:09,060 --> 00:02:11,350
+So drink and price are variables too.
+
+37
+00:02:11,800 --> 00:02:15,197
+The first column, the order
+number, is only a name tag.
+
+38
+00:02:15,197 --> 00:02:18,100
+We use it to point to an
+order, not to compare.
+
+39
+00:02:18,550 --> 00:02:21,130
+Here is a trap. Look across
+the row of order one.
+
+40
+00:02:21,580 --> 00:02:26,220
+It shows two numbers side by side: three
+dollars and one hundred and twenty seconds.
+
+41
+00:02:26,670 --> 00:02:29,704
+It is tempting to add them. That
+gives one hundred and twenty-three.
+
+42
+00:02:29,704 --> 00:02:31,400
+But one hundred and twenty-three what?
+
+43
+00:02:31,850 --> 00:02:36,510
+Dollars and seconds are different things.
+Adding them across a row means nothing.
+
+44
+00:02:36,960 --> 00:02:42,160
+Adding down one column can make sense:
+waits with waits, dollars with dollars.
+
+45
+00:02:42,610 --> 00:02:46,140
+The next lesson shows which columns
+you can add, and which you cannot.
+
+46
+00:02:46,590 --> 00:02:52,512
+In short: a variable is one thing noted
+for every row. Its values fill one column,
+
+47
+00:02:52,512 --> 00:02:53,740
+ready to compare.

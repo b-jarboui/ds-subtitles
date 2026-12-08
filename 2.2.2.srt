@@ -1,0 +1,166 @@
+1
+00:00:00,800 --> 00:00:03,840
+You run the bike station and want
+to know when to bring more bikes.
+
+2
+00:00:04,290 --> 00:00:06,340
+Which hours are busiest on this weekday?
+
+3
+00:00:06,790 --> 00:00:11,400
+The station has a rental count for every
+hour from six in the morning to ten at
+
+4
+00:00:11,400 --> 00:00:11,750
+night.
+
+5
+00:00:12,200 --> 00:00:16,190
+Lay the hours across the bottom of
+a grid, from earliest to latest.
+
+6
+00:00:16,640 --> 00:00:19,770
+The ruler on the left counts
+the bikes rented in each hour.
+
+7
+00:00:20,220 --> 00:00:23,510
+At six in the morning,
+place a dot at five rentals.
+
+8
+00:00:23,960 --> 00:00:27,000
+At seven, place the next
+dot at twenty-five.
+
+9
+00:00:27,450 --> 00:00:29,360
+At eight, place a dot at sixty.
+
+10
+00:00:29,810 --> 00:00:31,850
+Join six to seven with a straight line.
+
+11
+00:00:32,300 --> 00:00:34,110
+Join seven to eight the same way.
+
+12
+00:00:34,560 --> 00:00:38,060
+Your eye can now follow the
+climb as time moves to the right.
+
+13
+00:00:38,510 --> 00:00:41,210
+At nine, the dot falls to thirty-five.
+
+14
+00:00:41,660 --> 00:00:44,140
+At ten, it falls again to fifteen.
+
+15
+00:00:44,590 --> 00:00:46,720
+Join those dots in time order too.
+
+16
+00:00:47,170 --> 00:00:50,950
+Eight in the morning is a high point
+with lower counts on both sides.
+
+17
+00:00:51,400 --> 00:00:53,080
+We call a high point like this a peak.
+
+18
+00:00:53,530 --> 00:00:56,410
+At eleven in the morning there
+are fifteen rentals again.
+
+19
+00:00:56,860 --> 00:00:58,690
+At noon the count reaches twenty.
+
+20
+00:00:59,140 --> 00:01:05,330
+At one, two, and three in the afternoon,
+it reads eighteen, fifteen, and eighteen.
+
+21
+00:01:05,780 --> 00:01:09,660
+Those midday dots make a low stretch
+between the two busy parts of the day.
+
+22
+00:01:10,110 --> 00:01:13,150
+At four in the afternoon,
+it reaches thirty rentals.
+
+23
+00:01:13,600 --> 00:01:16,500
+At five in the afternoon,
+it reaches fifty-five.
+
+24
+00:01:16,950 --> 00:01:19,250
+At six, it reaches sixty-five.
+
+25
+00:01:19,700 --> 00:01:21,950
+At seven, it drops to thirty-five.
+
+26
+00:01:22,400 --> 00:01:27,960
+At eight, nine, and ten in the evening,
+the counts fall to twenty, ten, and five.
+
+27
+00:01:28,410 --> 00:01:30,960
+That makes six in the
+evening the second big peak.
+
+28
+00:01:31,410 --> 00:01:35,640
+Both big peaks stand out as soon
+as you follow the connected dots.
+
+29
+00:01:36,090 --> 00:01:39,380
+A chart that joins the points
+this way is called a line chart.
+
+30
+00:01:39,830 --> 00:01:44,110
+To draw it, place time across the bottom
+and the measured number up the side.
+
+31
+00:01:44,560 --> 00:01:46,980
+Then join each dot to
+the next dot in time.
+
+32
+00:01:47,430 --> 00:01:51,080
+Use the two big peaks to plan
+when you need extra bikes ready.
+
+33
+00:01:51,530 --> 00:01:55,690
+A common trap is to read the line
+as a record of every moment.
+
+34
+00:01:56,140 --> 00:01:58,110
+Each dot gives a count for a whole hour.
+
+35
+00:01:58,560 --> 00:02:01,660
+The line only guides your eye
+between the recorded counts.
+
+36
+00:02:02,110 --> 00:02:06,740
+A line chart joins dots in time order so
+you can see when a number rises and falls.

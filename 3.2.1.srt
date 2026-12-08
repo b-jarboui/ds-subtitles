@@ -1,0 +1,290 @@
+1
+00:00:00,800 --> 00:00:04,250
+Imagine a small greenhouse
+full of tomato plants.
+
+2
+00:00:04,700 --> 00:00:08,810
+A small electronic sensor hangs by the
+door and measures the air temperature.
+
+3
+00:00:09,260 --> 00:00:12,833
+Every hour, it sends one reading
+to a table on a computer.
+
+4
+00:00:12,833 --> 00:00:14,620
+This table is called the log.
+
+5
+00:00:15,070 --> 00:00:19,310
+Each row of the log has the time and
+the temperature, in degrees Celsius.
+
+6
+00:00:19,760 --> 00:00:23,495
+Celsius is the temperature
+scale used in most countries.
+
+7
+00:00:23,495 --> 00:00:26,030
+Water freezes at zero degrees Celsius.
+
+8
+00:00:26,480 --> 00:00:29,240
+You want to know how warm the
+greenhouse got this morning.
+
+9
+00:00:29,690 --> 00:00:33,380
+Let's look at the readings from eight
+in the morning to one in the afternoon.
+
+10
+00:00:33,830 --> 00:00:35,880
+Eight o'clock: eighteen degrees.
+
+11
+00:00:36,330 --> 00:00:37,900
+Nine o'clock: twenty-one.
+
+12
+00:00:38,350 --> 00:00:39,940
+Ten o'clock: twenty-four.
+
+13
+00:00:40,390 --> 00:00:42,310
+Eleven o'clock: twenty-seven.
+
+14
+00:00:42,760 --> 00:00:44,700
+Twelve o'clock: eighty-six.
+
+15
+00:00:45,150 --> 00:00:46,650
+One o'clock: thirty-one.
+
+16
+00:00:47,100 --> 00:00:50,110
+Let's place each reading
+as a dot on a time line.
+
+17
+00:00:50,560 --> 00:00:54,970
+The dots climb gently, then one
+dot jumps far above all the others.
+
+18
+00:00:55,420 --> 00:00:58,890
+Eighty-six degrees would cook
+the tomatoes. Something is wrong.
+
+19
+00:00:59,340 --> 00:01:02,756
+Now, the maker of the sensor
+tells us what it can measure:
+
+20
+00:01:02,756 --> 00:01:04,640
+from minus ten to sixty degrees.
+
+21
+00:01:05,090 --> 00:01:08,660
+So any reading above sixty
+cannot be real for this sensor.
+
+22
+00:01:09,110 --> 00:01:13,365
+Let's draw this as a green band on
+the chart, from minus ten up to sixty.
+
+23
+00:01:13,365 --> 00:01:15,580
+This band is called the allowed range.
+
+24
+00:01:16,030 --> 00:01:20,106
+Let's write that down as a rule:
+a reading must be inside the band,
+
+25
+00:01:20,106 --> 00:01:21,810
+between minus ten and sixty.
+
+26
+00:01:22,260 --> 00:01:26,730
+A rule like this is called a validation
+rule. It says which values are possible.
+
+27
+00:01:27,180 --> 00:01:32,332
+Other validation rules check other things,
+for example that every row has a time,
+
+28
+00:01:32,332 --> 00:01:34,240
+or that a reading is a number.
+
+29
+00:01:34,690 --> 00:01:37,620
+Now we check every row against
+the rule, one at a time.
+
+30
+00:01:38,070 --> 00:01:41,010
+Eighteen: inside the band. It passes.
+
+31
+00:01:41,460 --> 00:01:45,120
+Twenty-one, twenty-four,
+twenty-seven: they all pass.
+
+32
+00:01:45,570 --> 00:01:48,900
+Eighty-six: above sixty.
+It breaks the rule.
+
+33
+00:01:49,350 --> 00:01:51,030
+Thirty-one: it passes.
+
+34
+00:01:51,480 --> 00:01:55,696
+We mark the eighty-six with a pink
+flag. A flag is a mark that says:
+
+35
+00:01:55,696 --> 00:01:56,750
+look at this row.
+
+36
+00:01:57,200 --> 00:01:59,903
+Now we investigate. We
+look at its neighbours:
+
+37
+00:01:59,903 --> 00:02:02,430
+the readings just before
+and just after it.
+
+38
+00:02:02,880 --> 00:02:05,635
+Before it, twenty-seven.
+After it, thirty-one.
+
+39
+00:02:05,635 --> 00:02:08,450
+So the true value was
+probably close to thirty.
+
+40
+00:02:08,900 --> 00:02:13,362
+We ask the gardener, and find out that
+this one row came from a spare sensor,
+
+41
+00:02:13,362 --> 00:02:15,970
+set to Fahrenheit,
+another temperature scale.
+
+42
+00:02:16,420 --> 00:02:21,811
+To change Fahrenheit to Celsius, subtract
+thirty-two, then multiply by five,
+
+43
+00:02:21,811 --> 00:02:23,230
+then divide by nine.
+
+44
+00:02:23,680 --> 00:02:26,520
+Eighty-six minus thirty-two is fifty-four.
+
+45
+00:02:26,970 --> 00:02:30,030
+Fifty-four times five is
+two hundred and seventy.
+
+46
+00:02:30,480 --> 00:02:33,590
+Two hundred and seventy
+divided by nine is thirty.
+
+47
+00:02:34,040 --> 00:02:38,170
+Thirty degrees fits nicely between
+twenty-seven and thirty-one.
+
+48
+00:02:38,620 --> 00:02:41,470
+So we correct the row to thirty,
+and note what we changed.
+
+49
+00:02:41,920 --> 00:02:46,340
+In short: a validation rule is a
+test that every value must pass,
+
+50
+00:02:46,340 --> 00:02:48,720
+written before you look at results.
+
+51
+00:02:49,170 --> 00:02:53,955
+Our rule, in words: a reading is
+valid if it is at least minus ten,
+
+52
+00:02:53,955 --> 00:02:55,240
+and at most sixty.
+
+53
+00:02:55,690 --> 00:02:58,952
+What is it for? It catches
+impossible values early,
+
+54
+00:02:58,952 --> 00:03:01,510
+before they spoil an average or a chart.
+
+55
+00:03:01,960 --> 00:03:06,490
+Here is a common trap. A rule only
+catches values that look impossible.
+
+56
+00:03:06,940 --> 00:03:12,463
+Suppose a Fahrenheit reading of fifty had
+slipped in. Fifty is inside our range,
+
+57
+00:03:12,463 --> 00:03:13,360
+so it passes.
+
+58
+00:03:13,810 --> 00:03:17,101
+But fifty Fahrenheit is
+really ten degrees Celsius.
+
+59
+00:03:17,101 --> 00:03:19,230
+The rule cannot see that mistake.
+
+60
+00:03:19,680 --> 00:03:24,230
+And a flag means check, not delete.
+The eighty-six was a real reading,
+
+61
+00:03:24,230 --> 00:03:25,400
+in the wrong unit.
+
+62
+00:03:25,850 --> 00:03:30,188
+In one sentence: a validation rule
+flags values that cannot be true,
+
+63
+00:03:30,188 --> 00:03:31,910
+so a person can check them.

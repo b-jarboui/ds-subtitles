@@ -1,0 +1,288 @@
+1
+00:00:00,800 --> 00:00:05,560
+So far, every parcel was independent.
+One parcel never affected another.
+
+2
+00:00:06,010 --> 00:00:11,020
+But traffic is different. A busy road
+today often means a busy road tomorrow.
+
+3
+00:00:11,470 --> 00:00:14,710
+The depot wants to simulate a
+week of traffic, day by day.
+
+4
+00:00:15,160 --> 00:00:19,810
+Each day, the road is in one of
+two conditions: clear or busy.
+
+5
+00:00:20,260 --> 00:00:22,478
+These conditions are called states.
+
+6
+00:00:22,478 --> 00:00:25,710
+A state is the situation
+the road is in on one day.
+
+7
+00:00:26,160 --> 00:00:29,010
+Here is what the depot
+has seen over many months.
+
+8
+00:00:29,460 --> 00:00:33,759
+After a clear day, the next
+day is clear nine times in ten,
+
+9
+00:00:33,759 --> 00:00:35,580
+and busy one time in ten.
+
+10
+00:00:36,030 --> 00:00:40,289
+After a busy day, the next day
+is clear three times in ten,
+
+11
+00:00:40,289 --> 00:00:42,310
+and busy seven times in ten.
+
+12
+00:00:42,760 --> 00:00:47,350
+Let's put this in a small table. Each
+row is today. Each column is tomorrow.
+
+13
+00:00:47,800 --> 00:00:51,960
+Row clear: zero point nine
+clear, zero point one busy.
+
+14
+00:00:52,410 --> 00:00:57,010
+Row busy: zero point three
+clear, zero point seven busy.
+
+15
+00:00:57,460 --> 00:01:01,240
+Each row adds up to one, because
+tomorrow must be one of the two.
+
+16
+00:01:01,690 --> 00:01:03,750
+This is called a transition table.
+
+17
+00:01:03,750 --> 00:01:06,780
+A transition is a move from
+one state to the next.
+
+18
+00:01:07,230 --> 00:01:09,430
+Now let's simulate. Monday is clear.
+
+19
+00:01:09,880 --> 00:01:13,690
+For Tuesday, we look at the clear
+row. We draw a uniform number,
+
+20
+00:01:13,690 --> 00:01:16,130
+like in the first lesson of this chapter.
+
+21
+00:01:16,580 --> 00:01:22,130
+If the draw is below zero point one,
+Tuesday is busy. Otherwise, it is clear.
+
+22
+00:01:22,580 --> 00:01:26,810
+This is the same ruler as
+before, now cut into two pieces.
+
+23
+00:01:27,260 --> 00:01:31,846
+Then, from Tuesday's state, we use
+its row to get Wednesday. And so on,
+
+24
+00:01:31,846 --> 00:01:32,750
+day after day.
+
+25
+00:01:33,200 --> 00:01:36,139
+Let's work out one chance
+by hand. Monday is clear.
+
+26
+00:01:36,139 --> 00:01:38,560
+What is the chance that Wednesday is busy?
+
+27
+00:01:39,010 --> 00:01:40,140
+There are two paths.
+
+28
+00:01:40,590 --> 00:01:44,438
+Path one: Tuesday is clear,
+then Wednesday is busy.
+
+29
+00:01:44,438 --> 00:01:49,040
+Zero point nine times zero point
+one is zero point zero nine.
+
+30
+00:01:49,490 --> 00:01:53,762
+Path two: Tuesday is busy,
+then Wednesday stays busy.
+
+31
+00:01:53,762 --> 00:01:58,840
+Zero point one times zero point
+seven is zero point zero seven.
+
+32
+00:01:59,290 --> 00:02:00,748
+Add the two paths:
+
+33
+00:02:00,748 --> 00:02:06,420
+zero point zero nine plus zero point
+zero seven is zero point one six.
+
+34
+00:02:06,870 --> 00:02:10,890
+So Wednesday is busy with a
+chance of zero point one six.
+
+35
+00:02:11,340 --> 00:02:14,270
+Now let the simulation
+run for a thousand days.
+
+36
+00:02:14,720 --> 00:02:19,750
+Seven hundred and seventy-four days are
+clear. That is close to three days in four.
+
+37
+00:02:20,200 --> 00:02:23,920
+Why three in four? Think of a room
+where people walk in and out.
+
+38
+00:02:24,370 --> 00:02:28,250
+If the crowd stays the same size,
+as many walk in as walk out.
+
+39
+00:02:28,700 --> 00:02:31,786
+In the long run, it is
+the same with busy days:
+
+40
+00:02:31,786 --> 00:02:35,070
+the moves into busy balance
+the moves out of busy.
+
+41
+00:02:35,520 --> 00:02:37,868
+If three days in four are clear,
+
+42
+00:02:37,868 --> 00:02:42,198
+the clear-to-busy moves are
+three quarters times one tenth:
+
+43
+00:02:42,198 --> 00:02:44,180
+zero point zero seven five.
+
+44
+00:02:44,630 --> 00:02:49,131
+The busy-to-clear moves are
+one quarter times three tenths:
+
+45
+00:02:49,131 --> 00:02:52,640
+also zero point zero
+seven five. They balance.
+
+46
+00:02:53,090 --> 00:02:58,400
+So in the long run, the road is clear three
+days in four, and busy one day in four.
+
+47
+00:02:58,850 --> 00:03:03,410
+A system like this is called a Markov
+chain, after the mathematician Markov.
+
+48
+00:03:03,860 --> 00:03:08,590
+Its key rule: tomorrow depends only
+on today, not on the days before.
+
+49
+00:03:09,040 --> 00:03:12,862
+The short version. The chance of
+tomorrow's state, given today's state,
+
+50
+00:03:12,862 --> 00:03:14,800
+comes from today's row of the table.
+
+51
+00:03:15,250 --> 00:03:18,210
+Nothing else is needed:
+no memory of last week.
+
+52
+00:03:18,660 --> 00:03:22,590
+What is it for? Anything that moves
+between a few states step by step.
+
+53
+00:03:23,040 --> 00:03:26,430
+Traffic, weather, a customer
+moving between web pages,
+
+54
+00:03:26,430 --> 00:03:28,690
+a machine that is working or broken.
+
+55
+00:03:29,140 --> 00:03:33,210
+With a table and a seed, you can
+simulate months of days in a second.
+
+56
+00:03:33,660 --> 00:03:37,090
+Here is a common trap. The
+chain only remembers today.
+
+57
+00:03:37,540 --> 00:03:41,767
+If roadworks keep a road busy for a
+whole week, yesterday matters too,
+
+58
+00:03:41,767 --> 00:03:43,880
+and this simple table will miss it.
+
+59
+00:03:44,330 --> 00:03:49,350
+Then you need richer states, such as busy
+for one day, and busy for several days.
+
+60
+00:03:49,800 --> 00:03:55,382
+In one sentence: a Markov chain moves from
+state to state using a transition table,
+
+61
+00:03:55,382 --> 00:03:57,870
+where tomorrow depends only on today.

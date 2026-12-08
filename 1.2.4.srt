@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:03,770
+Imagine a small class of seven students.
+
+2
+00:00:04,220 --> 00:00:07,800
+You ask each one: how many minutes
+does your trip to class take?
+
+3
+00:00:08,250 --> 00:00:12,830
+Let's hear the answers one by one, and
+place each one on a line marked in minutes.
+
+4
+00:00:13,280 --> 00:00:14,000
+Ten minutes.
+
+5
+00:00:14,450 --> 00:00:14,970
+Twelve.
+
+6
+00:00:15,420 --> 00:00:16,010
+Fifteen.
+
+7
+00:00:16,460 --> 00:00:17,000
+Eighteen.
+
+8
+00:00:17,450 --> 00:00:18,210
+Twenty-five.
+
+9
+00:00:18,660 --> 00:00:19,100
+Thirty.
+
+10
+00:00:19,550 --> 00:00:20,480
+And thirty again.
+
+11
+00:00:20,930 --> 00:00:25,600
+Each dot is one student. Short trips are
+on the left, long trips on the right.
+
+12
+00:00:26,050 --> 00:00:30,120
+These seven answers are our data.
+Data means the answers we collected.
+
+13
+00:00:30,570 --> 00:00:34,630
+Now a friend asks you: so, how long
+is the trip for your students?
+
+14
+00:00:35,080 --> 00:00:37,413
+Seven different numbers
+are hard to remember.
+
+15
+00:00:37,413 --> 00:00:39,850
+One number for the whole
+group would be easier.
+
+16
+00:00:40,300 --> 00:00:40,890
+But which number? Let's look
+for each student's fair share.
+
+17
+00:00:41,340 --> 00:00:45,800
+Let's draw each trip as a stack of
+small blocks. Each block is one minute.
+
+18
+00:00:46,250 --> 00:00:49,780
+This is only a picture.
+Nobody's real trip will change.
+
+19
+00:00:50,230 --> 00:00:54,170
+Now let's move blocks from the tall
+stacks to the short ones, one at a time.
+
+20
+00:00:54,620 --> 00:00:57,787
+We never add or remove a
+block. We only move them,
+
+21
+00:00:57,787 --> 00:01:00,510
+until all seven stacks
+are the same height.
+
+22
+00:01:00,960 --> 00:01:05,918
+Look: every stack now has twenty blocks.
+That is each student's fair share:
+
+23
+00:01:05,918 --> 00:01:06,910
+twenty minutes.
+
+24
+00:01:07,360 --> 00:01:11,211
+Statisticians call this fair
+share the mean. In everyday talk,
+
+25
+00:01:11,211 --> 00:01:12,950
+we also call it the average.
+
+26
+00:01:13,400 --> 00:01:17,840
+Here, mean is not about being unkind.
+It is the name of this fair share.
+
+27
+00:01:18,290 --> 00:01:22,681
+Why twenty, exactly? Look at the blocks
+we moved. They are all still here.
+
+28
+00:01:22,681 --> 00:01:23,690
+Not one was lost.
+
+29
+00:01:24,140 --> 00:01:26,530
+So the total number of
+blocks never changed.
+
+30
+00:01:26,980 --> 00:01:30,690
+At the end, that same total
+sits in seven equal stacks.
+
+31
+00:01:31,140 --> 00:01:36,610
+So each stack is the total, split into
+seven equal parts. That is the fair share.
+
+32
+00:01:37,060 --> 00:01:40,270
+This gives us a faster way,
+with no moving at all.
+
+33
+00:01:40,720 --> 00:01:45,240
+Step one: find the total. We add up
+the stacks, one student at a time.
+
+34
+00:01:45,690 --> 00:01:47,970
+Ten plus twelve makes twenty-two.
+
+35
+00:01:48,420 --> 00:01:50,230
+Plus fifteen makes thirty-seven.
+
+36
+00:01:50,680 --> 00:01:52,690
+Plus eighteen makes fifty-five.
+
+37
+00:01:53,140 --> 00:01:54,860
+Plus twenty-five makes eighty.
+
+38
+00:01:55,310 --> 00:01:57,450
+Plus thirty makes one hundred and ten.
+
+39
+00:01:57,900 --> 00:02:00,490
+Plus the last thirty makes
+one hundred and forty.
+
+40
+00:02:00,940 --> 00:02:05,000
+So there are one hundred and forty blocks
+in total. This total is called the sum.
+
+41
+00:02:05,450 --> 00:02:07,530
+Step two: share the total equally.
+
+42
+00:02:07,530 --> 00:02:10,710
+How many blocks does each
+of the seven students get?
+
+43
+00:02:11,160 --> 00:02:13,690
+The number of students,
+seven, is called the count.
+
+44
+00:02:14,140 --> 00:02:19,600
+We deal the blocks into seven stacks,
+one block to each stack, again and again.
+
+45
+00:02:20,050 --> 00:02:23,000
+When all the blocks are
+dealt, each stack has twenty.
+
+46
+00:02:23,450 --> 00:02:25,380
+This equal sharing is called dividing.
+
+47
+00:02:25,830 --> 00:02:28,770
+One hundred and forty
+divided by seven is twenty:
+
+48
+00:02:28,770 --> 00:02:31,290
+the same twenty we found by moving blocks.
+
+49
+00:02:31,740 --> 00:02:35,260
+Now we can write the two steps in
+one short line, called a formula.
+
+50
+00:02:35,710 --> 00:02:37,990
+Mean equals sum, divided by count.
+
+51
+00:02:38,440 --> 00:02:43,070
+In everyday words: add everything,
+then divide by how many.
+
+52
+00:02:43,520 --> 00:02:47,880
+This is what the mean is for: it describes
+a whole group with one fair number.
+
+53
+00:02:48,330 --> 00:02:52,135
+So, next time your friend asks,
+you can answer: on average,
+
+54
+00:02:52,135 --> 00:02:54,070
+the trip takes twenty minutes.
+
+55
+00:02:54,520 --> 00:02:58,232
+In the next lesson, we will see
+what else the mean is useful for,
+
+56
+00:02:58,232 --> 00:02:59,660
+and when it can go wrong.

@@ -1,0 +1,383 @@
+1
+00:00:00,800 --> 00:00:04,800
+Imagine you run a small music app.
+People pay for it month by month.
+
+2
+00:00:05,250 --> 00:00:10,370
+On the first day of each month, their plan
+renews. That day is called renewal day.
+
+3
+00:00:10,820 --> 00:00:12,383
+Some people cancel soon after.
+
+4
+00:00:12,383 --> 00:00:15,560
+You would like to spot them
+early and maybe offer a discount.
+
+5
+00:00:16,010 --> 00:00:19,217
+So you want the computer to learn
+something from your records.
+
+6
+00:00:19,217 --> 00:00:20,820
+But what can it learn, and how?
+
+7
+00:00:21,270 --> 00:00:26,330
+Here are your records on screen. Each card
+is one renewal: one customer, one month.
+
+8
+00:00:26,780 --> 00:00:30,070
+There are twenty cards from
+six customers, January to June.
+
+9
+00:00:30,520 --> 00:00:35,301
+Each card shows two facts from the month
+before renewal: hours of music played,
+
+10
+00:00:35,301 --> 00:00:36,390
+and help requests.
+
+11
+00:00:36,840 --> 00:00:41,375
+Some cards also show what happened
+next. Cyan means the customer stayed.
+
+12
+00:00:41,375 --> 00:00:44,210
+Pink means they cancelled
+within thirty days.
+
+13
+00:00:44,660 --> 00:00:47,010
+Four cards are pink. Sixteen are cyan.
+
+14
+00:00:47,460 --> 00:00:50,820
+Think about how people learn.
+There are three common ways.
+
+15
+00:00:51,270 --> 00:00:55,945
+First, a student practises with an answer
+key. They guess, check the answer,
+
+16
+00:00:55,945 --> 00:00:57,360
+and fix their mistakes.
+
+17
+00:00:57,810 --> 00:01:01,840
+Second, a person sorts a pile
+of photos with no instructions.
+
+18
+00:01:01,840 --> 00:01:05,210
+They notice for themselves
+which photos look alike.
+
+19
+00:01:05,660 --> 00:01:08,339
+Third, a dog learns
+tricks. It tries something,
+
+20
+00:01:08,339 --> 00:01:10,790
+and a treat tells it
+whether that was good.
+
+21
+00:01:11,240 --> 00:01:16,330
+A machine can learn in the same three
+ways. Let's see each one with our cards.
+
+22
+00:01:16,780 --> 00:01:18,470
+Way one: the answer key.
+
+23
+00:01:18,920 --> 00:01:22,165
+Every card already says whether
+that customer cancelled.
+
+24
+00:01:22,165 --> 00:01:24,020
+That answer is called the label.
+
+25
+00:01:24,470 --> 00:01:28,660
+The facts we know on renewal day,
+hours and help, are called features.
+
+26
+00:01:29,110 --> 00:01:32,390
+The machine tries a rule and
+checks it against the answers.
+
+27
+00:01:32,840 --> 00:01:37,420
+Take the rule: "fewer than five hours
+played means the customer will cancel."
+
+28
+00:01:37,870 --> 00:01:43,300
+Farah played one hour. The rule says
+cancel. Her card is pink. Right.
+
+29
+00:01:43,750 --> 00:01:49,880
+Ali played twenty hours in January. The
+rule says stay. His card is cyan. Right.
+
+30
+00:01:50,330 --> 00:01:56,033
+Dina played three hours in March. The
+rule says cancel. But her card is cyan.
+
+31
+00:01:56,033 --> 00:01:59,070
+She was new and still settling in. Wrong.
+
+32
+00:01:59,520 --> 00:02:02,790
+Each wrong guess tells the machine
+where its rule needs fixing.
+
+33
+00:02:03,240 --> 00:02:06,840
+Learning with the answers given
+is called supervised learning.
+
+34
+00:02:06,840 --> 00:02:09,220
+The answers supervise it, like a teacher.
+
+35
+00:02:09,670 --> 00:02:11,430
+Way two: no answer key.
+
+36
+00:02:11,880 --> 00:02:17,130
+Now cover up the cyan and pink colours.
+The machine sees only hours and help.
+
+37
+00:02:17,580 --> 00:02:20,770
+It moves the cards so that
+similar ones sit close together.
+
+38
+00:02:21,220 --> 00:02:22,600
+Two groups appear on their own.
+
+39
+00:02:23,050 --> 00:02:26,480
+One group plays a lot, about
+twenty hours a month, like Ali.
+
+40
+00:02:26,930 --> 00:02:30,950
+The other group plays very little,
+under five hours, like Farah.
+
+41
+00:02:31,400 --> 00:02:35,480
+Nobody told the machine these groups
+exist. It found them in the numbers.
+
+42
+00:02:35,930 --> 00:02:37,860
+The machine can also play a hiding game.
+
+43
+00:02:38,310 --> 00:02:42,460
+Hide Ali's June hours. His other
+months are all close to twenty.
+
+44
+00:02:42,910 --> 00:02:46,420
+So the machine guesses about
+twenty. The real value is twenty.
+
+45
+00:02:46,870 --> 00:02:50,660
+Here the machine made its own answer
+key by hiding part of the data.
+
+46
+00:02:51,110 --> 00:02:54,970
+Learning without given answers
+is called unsupervised learning.
+
+47
+00:02:55,420 --> 00:02:58,344
+When the machine hides a
+number and guesses it back,
+
+48
+00:02:58,344 --> 00:03:00,480
+it is called self-supervised learning.
+
+49
+00:03:00,930 --> 00:03:02,670
+Way three: rewards.
+
+50
+00:03:03,120 --> 00:03:05,670
+Now the app does
+something. On renewal day,
+
+51
+00:03:05,670 --> 00:03:08,220
+it either sends a
+discount or does nothing.
+
+52
+00:03:08,670 --> 00:03:12,798
+Thirty days later, it gets a signal.
+If the customer is still there,
+
+53
+00:03:12,798 --> 00:03:14,740
+it gets one point. If not, zero.
+
+54
+00:03:15,190 --> 00:03:16,540
+That point is called a reward.
+
+55
+00:03:16,990 --> 00:03:19,450
+Let's walk through it
+slowly, one try at a time.
+
+56
+00:03:19,900 --> 00:03:25,060
+Try one: imagine the app sends nothing
+to a light listener. A month later,
+
+57
+00:03:25,060 --> 00:03:27,500
+that customer is gone. Zero points.
+
+58
+00:03:27,950 --> 00:03:33,490
+Try two: imagine it sends a discount to
+another light listener. That customer stays.
+
+59
+00:03:33,490 --> 00:03:34,150
+One point.
+
+60
+00:03:34,600 --> 00:03:38,690
+After each try, the app leans a little
+towards the action that earned points.
+
+61
+00:03:39,140 --> 00:03:44,480
+After many tries, it learns which action
+earns more points, and for which customers.
+
+62
+00:03:44,930 --> 00:03:48,199
+Learning from rewards is
+called reinforcement learning.
+
+63
+00:03:48,199 --> 00:03:50,160
+Reinforce means to make stronger.
+
+64
+00:03:50,610 --> 00:03:52,510
+Here is the short version of all three.
+
+65
+00:03:52,960 --> 00:03:57,890
+Supervised: features in, label out.
+You learn to match the given answers.
+
+66
+00:03:58,340 --> 00:04:03,160
+Unsupervised: features only. You find
+groups, or you guess a hidden part.
+
+67
+00:04:03,610 --> 00:04:08,980
+Reinforcement: action in, reward back.
+You learn which actions earn more.
+
+68
+00:04:09,430 --> 00:04:10,460
+What is each one for?
+
+69
+00:04:10,910 --> 00:04:15,519
+Use supervised learning when you have past
+answers and want to predict new ones,
+
+70
+00:04:15,519 --> 00:04:17,420
+like "will this customer cancel?"
+
+71
+00:04:17,870 --> 00:04:22,825
+Use unsupervised learning when you have
+no answers, but want to find structure,
+
+72
+00:04:22,825 --> 00:04:24,330
+like kinds of listeners.
+
+73
+00:04:24,780 --> 00:04:29,079
+Use reinforcement learning when you choose
+actions and only learn later how they
+
+74
+00:04:29,079 --> 00:04:29,670
+turned out.
+
+75
+00:04:30,120 --> 00:04:34,190
+In this chapter, we use the first
+way: our cards come with answers.
+
+76
+00:04:34,640 --> 00:04:38,460
+Here is a trap. Groups found
+without answers are not predictions.
+
+77
+00:04:38,910 --> 00:04:44,470
+Look at the light listener group: Farah,
+Bea in March, Chen in April, Dina in March.
+
+78
+00:04:44,920 --> 00:04:50,110
+Turn the colours back on. Three are pink.
+But Dina's card is cyan. She stayed.
+
+79
+00:04:50,560 --> 00:04:53,967
+The machine found "light
+listeners", not "people who cancel".
+
+80
+00:04:53,967 --> 00:04:56,090
+Only the answers can tell those apart.
+
+81
+00:04:56,540 --> 00:05:01,332
+In short: a machine learns from given
+answers, from patterns it finds alone,
+
+82
+00:05:01,332 --> 00:05:03,350
+or from rewards for its actions.

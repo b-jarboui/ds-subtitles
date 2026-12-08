@@ -1,0 +1,176 @@
+1
+00:00:00,800 --> 00:00:05,450
+The teacher asks a colleague to mark the
+quizzes after the cards and sheet practice.
+
+2
+00:00:05,900 --> 00:00:08,740
+Could knowing who got the cards
+change how the colleague grades?
+
+3
+00:00:09,190 --> 00:00:11,880
+Picture two papers on a
+desk with the same answers.
+
+4
+00:00:12,330 --> 00:00:16,050
+One paper has a label that says
+the student practised with cards.
+
+5
+00:00:16,500 --> 00:00:18,460
+The other has a label
+for the review sheet.
+
+6
+00:00:18,910 --> 00:00:20,720
+Set the marking guide beside them.
+
+7
+00:00:21,170 --> 00:00:24,220
+The guide tells the grader how
+many points the answers earn.
+
+8
+00:00:24,670 --> 00:00:27,370
+By that guide, each
+paper earns six points.
+
+9
+00:00:27,820 --> 00:00:30,930
+On both papers, the same
+answer is almost right.
+
+10
+00:00:31,380 --> 00:00:33,120
+The guide gives that answer no point.
+
+11
+00:00:33,570 --> 00:00:36,070
+Suppose the grader
+expects the cards to help.
+
+12
+00:00:36,520 --> 00:00:39,490
+They give that paper one
+extra point for the answer.
+
+13
+00:00:39,940 --> 00:00:41,770
+They leave the sheet paper at six.
+
+14
+00:00:42,220 --> 00:00:46,280
+Picture seven blocks beside one
+paper and six beside the other.
+
+15
+00:00:46,730 --> 00:00:50,460
+The labels have created a gap
+between scores for identical answers.
+
+16
+00:00:50,910 --> 00:00:55,550
+Imagine another version of that afternoon
+with the same grader and the same papers.
+
+17
+00:00:56,000 --> 00:01:00,240
+This time, cover the activity labels
+before the grader sees the papers.
+
+18
+00:01:00,690 --> 00:01:04,620
+Give each paper its own code, a short
+label like the number on a coat hook.
+
+19
+00:01:05,070 --> 00:01:08,800
+The grader can read every answer
+and still use the same guide.
+
+20
+00:01:09,250 --> 00:01:14,140
+In this example, the answer papers give
+the grader no clue about the activity.
+
+21
+00:01:14,590 --> 00:01:17,360
+Keeping that information
+hidden is called blinding.
+
+22
+00:01:17,810 --> 00:01:20,670
+Here the teacher blinds
+the grader to the activity.
+
+23
+00:01:21,120 --> 00:01:24,250
+With the guide, each paper
+now earns six points.
+
+24
+00:01:24,700 --> 00:01:27,590
+Line up the blocks again and
+see that the stacks match.
+
+25
+00:01:28,040 --> 00:01:31,490
+The score gap equals the cards
+score minus the sheet score.
+
+26
+00:01:31,940 --> 00:01:35,500
+With labels showing, seven
+minus six gives one point.
+
+27
+00:01:35,950 --> 00:01:38,850
+With codes, six minus six gives zero.
+
+28
+00:01:39,300 --> 00:01:44,190
+Use blinding when knowledge of the activity
+might change how someone scores what
+
+29
+00:01:44,190 --> 00:01:44,740
+they see.
+
+30
+00:01:45,190 --> 00:01:49,867
+A common mistake is to hide the students'
+names while leaving the activity labels
+
+31
+00:01:49,867 --> 00:01:50,040
+on.
+
+32
+00:01:50,490 --> 00:01:54,930
+If the cards label is still visible,
+the grader still knows the activity.
+
+33
+00:01:55,380 --> 00:02:00,120
+The teacher keeps a private list linking
+each code to the student who wrote the
+
+34
+00:02:00,120 --> 00:02:00,480
+paper.
+
+35
+00:02:00,930 --> 00:02:03,880
+That lets them return each
+paper to the right student.
+
+36
+00:02:04,330 --> 00:02:09,863
+Blinding the grader removes one way the
+practice activity could influence the score
+
+37
+00:02:09,863 --> 00:02:10,530
+they give.

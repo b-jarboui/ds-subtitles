@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:05,650
+Imagine your depot starts using a
+new model to predict late deliveries.
+
+2
+00:00:06,100 --> 00:00:10,330
+Workers need each prediction before
+they decide whether to review a parcel.
+
+3
+00:00:10,780 --> 00:00:14,560
+But what happens if the new model
+takes too long to give its predictions?
+
+4
+00:00:15,010 --> 00:00:16,770
+Let's draw two models on the screen.
+
+5
+00:00:17,220 --> 00:00:19,220
+The earlier model is called Ash.
+
+6
+00:00:19,670 --> 00:00:21,530
+The current model is called Birch.
+
+7
+00:00:21,980 --> 00:00:24,270
+Each saved form of the
+model is called a version.
+
+8
+00:00:24,720 --> 00:00:29,250
+The team saves both versions, together with
+the settings that prepare their inputs.
+
+9
+00:00:29,700 --> 00:00:33,690
+These settings help each model receive
+information in the form it expects.
+
+10
+00:00:34,140 --> 00:00:38,250
+Keeping both versions allows the
+team to return to Ash if needed.
+
+11
+00:00:38,700 --> 00:00:41,960
+Think of keeping an earlier
+working copy of a computer program.
+
+12
+00:00:42,410 --> 00:00:45,800
+If the new copy causes problems,
+you can return to the earlier one.
+
+13
+00:00:46,250 --> 00:00:48,880
+But how does the depot decide
+when to return to Ash?
+
+14
+00:00:49,330 --> 00:00:51,940
+The team agrees on a
+rule before using Birch.
+
+15
+00:00:52,390 --> 00:00:55,070
+Let's draw four requests
+for parcel predictions.
+
+16
+00:00:55,520 --> 00:00:59,030
+A request begins when the depot
+asks the model for a score.
+
+17
+00:00:59,480 --> 00:01:02,730
+We measure the time until
+the depot receives the score.
+
+18
+00:01:03,180 --> 00:01:05,040
+This waiting time is called response time.
+
+19
+00:01:05,490 --> 00:01:10,240
+The team wants at least three of every four
+requests to finish within two seconds.
+
+20
+00:01:10,690 --> 00:01:14,690
+A request that takes exactly two
+seconds also meets the limit.
+
+21
+00:01:15,140 --> 00:01:17,820
+Now let's send four requests
+to Birch, one at a time.
+
+22
+00:01:18,270 --> 00:01:20,290
+The first request takes one second.
+
+23
+00:01:20,740 --> 00:01:23,890
+Place a green tick beside it
+because it meets the limit.
+
+24
+00:01:24,340 --> 00:01:27,400
+The second request takes three seconds.
+
+25
+00:01:27,850 --> 00:01:31,240
+Place a red cross beside it
+because it takes too long.
+
+26
+00:01:31,690 --> 00:01:34,050
+The third request takes four seconds.
+
+27
+00:01:34,500 --> 00:01:37,210
+This request also receives a red cross.
+
+28
+00:01:37,660 --> 00:01:39,760
+The fourth request takes one second.
+
+29
+00:01:40,210 --> 00:01:42,360
+This request receives a green tick.
+
+30
+00:01:42,810 --> 00:01:44,110
+Let's count the green ticks.
+
+31
+00:01:44,560 --> 00:01:47,620
+Only two of the four requests
+meet the time limit.
+
+32
+00:01:48,070 --> 00:01:49,470
+The team needs at least three.
+
+33
+00:01:49,920 --> 00:01:53,370
+Two is less than three, so
+Birch fails the agreed rule.
+
+34
+00:01:53,820 --> 00:01:58,270
+The team stops using Birch and restores
+Ash with its saved input settings.
+
+35
+00:01:58,720 --> 00:02:01,690
+Returning to an earlier model
+version is called a rollback.
+
+36
+00:02:02,140 --> 00:02:05,620
+Now let's check whether restoring
+Ash solves the speed problem.
+
+37
+00:02:06,070 --> 00:02:08,760
+We send four new requests,
+this time to Ash.
+
+38
+00:02:09,210 --> 00:02:11,220
+The first request takes one second.
+
+39
+00:02:11,670 --> 00:02:14,360
+The second request also takes one second.
+
+40
+00:02:14,810 --> 00:02:17,170
+The third request takes two seconds.
+
+41
+00:02:17,620 --> 00:02:19,720
+The fourth request takes one second.
+
+42
+00:02:20,170 --> 00:02:22,330
+All four requests receive green ticks.
+
+43
+00:02:22,780 --> 00:02:25,400
+We can express our speed
+check as a short formula.
+
+44
+00:02:25,850 --> 00:02:30,478
+Number meeting the limit equals the
+total number of requests minus the number
+
+45
+00:02:30,478 --> 00:02:31,680
+exceeding the limit.
+
+46
+00:02:32,130 --> 00:02:34,600
+For Birch, four minus two equals two.
+
+47
+00:02:35,050 --> 00:02:37,610
+For Ash, four minus zero equals four.
+
+48
+00:02:38,060 --> 00:02:40,390
+Ash meets the agreed rule in this check.
+
+49
+00:02:40,840 --> 00:02:45,694
+Rollback helps the depot restore an earlier
+working model when a new version causes
+
+50
+00:02:45,694 --> 00:02:46,220
+problems.
+
+51
+00:02:46,670 --> 00:02:51,440
+But faster predictions do not necessarily
+mean more accurate predictions.
+
+52
+00:02:51,890 --> 00:02:56,520
+The team must continue checking both
+response times and actual delivery results.
+
+53
+00:02:56,970 --> 00:02:57,483
+Remember:
+
+54
+00:02:57,483 --> 00:03:02,216
+rollback means restoring an earlier model
+version when the current version fails an
+
+55
+00:03:02,216 --> 00:03:02,900
+agreed rule.

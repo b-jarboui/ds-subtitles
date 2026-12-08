@@ -1,0 +1,310 @@
+1
+00:00:00,800 --> 00:00:02,521
+Remember our library assistant:
+
+2
+00:00:02,521 --> 00:00:05,740
+a program that answers questions
+from the library's guide.
+
+3
+00:00:06,190 --> 00:00:10,730
+We test it with ten question cards, kept
+aside so its builders never see them.
+
+4
+00:00:10,730 --> 00:00:12,010
+We call them held out.
+
+5
+00:00:12,460 --> 00:00:15,945
+Each card holds a question,
+a date, the source passage,
+
+6
+00:00:15,945 --> 00:00:18,480
+and the answer two librarians agreed on.
+
+7
+00:00:18,930 --> 00:00:23,332
+The source passage is the short piece
+of the guide, a few sentences long,
+
+8
+00:00:23,332 --> 00:00:24,900
+that answers the question.
+
+9
+00:00:25,350 --> 00:00:29,080
+On card nine, someone asks:
+"How do I book room R twelve?"
+
+10
+00:00:29,530 --> 00:00:31,280
+The assistant got it wrong. Why?
+
+11
+00:00:31,730 --> 00:00:35,720
+Before the assistant writes anything,
+a search step looks through the guide.
+
+12
+00:00:36,170 --> 00:00:41,170
+This search step is called the retriever,
+because it retrieves, or fetches,
+
+13
+00:00:41,170 --> 00:00:41,770
+passages.
+
+14
+00:00:42,220 --> 00:00:45,647
+It puts every passage in
+a list, best match first.
+
+15
+00:00:45,647 --> 00:00:48,320
+A list in order like this is a ranking.
+
+16
+00:00:48,770 --> 00:00:52,940
+The assistant cannot read the
+whole guide for every question.
+
+17
+00:00:52,940 --> 00:00:55,470
+It reads only the top three passages.
+
+18
+00:00:55,920 --> 00:00:57,740
+Then it writes its
+answer from those three.
+
+19
+00:00:58,190 --> 00:01:02,910
+So, for each card, let's ask: where did
+the source passage land in the ranking?
+
+20
+00:01:03,360 --> 00:01:06,730
+Let's line up the ten cards, and
+write that place on each one.
+
+21
+00:01:07,180 --> 00:01:09,690
+On six cards, the source
+passage came first.
+
+22
+00:01:10,140 --> 00:01:13,000
+On three more cards, it
+came second or third.
+
+23
+00:01:13,450 --> 00:01:14,990
+On card nine, it came fifth.
+
+24
+00:01:15,440 --> 00:01:19,090
+Now picture a cut line drawn
+under the top three places.
+
+25
+00:01:19,540 --> 00:01:24,000
+Above the line is what the assistant
+reads. Below the line, it never sees.
+
+26
+00:01:24,450 --> 00:01:27,610
+Card nine's passage sits at
+place five, below the line.
+
+27
+00:01:28,060 --> 00:01:32,190
+So the assistant never read the
+passage about booking room R twelve.
+
+28
+00:01:32,640 --> 00:01:36,832
+It had to answer without the right
+passage. The mistake began in the search,
+
+29
+00:01:36,832 --> 00:01:37,880
+not in the writing.
+
+30
+00:01:38,330 --> 00:01:41,510
+Let's measure this for all ten
+cards, and move the cut line.
+
+31
+00:01:41,960 --> 00:01:45,820
+Put the line under place one. Which
+cards have their source passage above it?
+
+32
+00:01:46,270 --> 00:01:49,280
+Only the six cards where
+it came first. Six of ten.
+
+33
+00:01:49,730 --> 00:01:54,140
+Six out of ten is like sixty out of
+a hundred. We say sixty percent:
+
+34
+00:01:54,140 --> 00:01:56,410
+percent means out of every hundred.
+
+35
+00:01:56,860 --> 00:01:59,420
+Now move the line down, under place three.
+
+36
+00:01:59,870 --> 00:02:04,840
+The six first places, plus the three
+at second or third. Nine of ten:
+
+37
+00:02:04,840 --> 00:02:05,920
+ninety percent.
+
+38
+00:02:06,370 --> 00:02:08,550
+Now move the line under place five.
+
+39
+00:02:09,000 --> 00:02:12,310
+Card nine joins them. Ten of
+ten: one hundred percent.
+
+40
+00:02:12,760 --> 00:02:17,040
+The share of cards whose source passage
+sits above the line is called recall.
+
+41
+00:02:17,490 --> 00:02:20,030
+Recall means how much of
+what we needed was fetched.
+
+42
+00:02:20,480 --> 00:02:25,775
+The number of places above the line
+gets a letter: k. Here, k can be one,
+
+43
+00:02:25,775 --> 00:02:26,790
+three or five.
+
+44
+00:02:27,240 --> 00:02:31,876
+So recall at one is sixty percent,
+recall at three is ninety,
+
+45
+00:02:31,876 --> 00:02:34,460
+and recall at five is one hundred.
+
+46
+00:02:34,910 --> 00:02:37,180
+Here is the rule in one line.
+
+47
+00:02:37,630 --> 00:02:41,586
+Recall at k equals the cards with
+their source passage in the top k,
+
+48
+00:02:41,586 --> 00:02:43,390
+divided by the number of cards.
+
+49
+00:02:43,840 --> 00:02:48,640
+For k equals three: nine divided
+by ten is ninety percent.
+
+50
+00:02:49,090 --> 00:02:53,430
+What is this for? It checks the search
+on its own, before any writing happens.
+
+51
+00:02:53,880 --> 00:02:56,228
+Our assistant reads three passages,
+
+52
+00:02:56,228 --> 00:02:59,650
+so recall at three is the
+number that matters here.
+
+53
+00:03:00,100 --> 00:03:05,010
+If an answer is wrong and its passage was
+below the line, fix the retriever first.
+
+54
+00:03:05,460 --> 00:03:10,560
+But good recall is not the whole story.
+Recall at three is ninety percent.
+
+55
+00:03:11,010 --> 00:03:13,170
+Yet only seven of the
+ten answers were right.
+
+56
+00:03:13,620 --> 00:03:18,535
+Cards one and five had their passage above
+the line, and still went wrong later,
+
+57
+00:03:18,535 --> 00:03:19,580
+after the search.
+
+58
+00:03:20,030 --> 00:03:24,087
+Here is a common trap. You could
+move the line to the very bottom,
+
+59
+00:03:24,087 --> 00:03:25,870
+and pass along every passage.
+
+60
+00:03:26,320 --> 00:03:29,220
+Then recall would be one
+hundred percent, every time.
+
+61
+00:03:29,670 --> 00:03:32,929
+But the assistant would get a
+pile as big as the whole guide,
+
+62
+00:03:32,929 --> 00:03:34,960
+and would have to search it all again.
+
+63
+00:03:35,410 --> 00:03:37,950
+That is not a good search.
+It is no search at all.
+
+64
+00:03:38,400 --> 00:03:42,120
+So a recall number means nothing
+unless you also say its k.
+
+65
+00:03:42,570 --> 00:03:43,665
+In one sentence:
+
+66
+00:03:43,665 --> 00:03:48,934
+recall at k is the share of questions
+whose source passage reaches the top k,
+
+67
+00:03:48,934 --> 00:03:50,440
+so always say which k.

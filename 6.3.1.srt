@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:04,540
+Imagine a small repair shop
+that fixes used phone chargers.
+
+2
+00:00:04,990 --> 00:00:08,530
+Each fixed charger, we will call it
+a part, goes through an inspection.
+
+3
+00:00:08,980 --> 00:00:13,210
+The inspection has two outcomes:
+the part passes, or it fails.
+
+4
+00:00:13,660 --> 00:00:17,010
+The owner asks one question:
+what share of our parts fail?
+
+5
+00:00:17,460 --> 00:00:20,720
+This share, in the long run,
+is called the failure rate.
+
+6
+00:00:21,170 --> 00:00:25,050
+Nobody knows the failure rate
+exactly. It is an unknown number.
+
+7
+00:00:25,500 --> 00:00:29,320
+Tomorrow, the shop will inspect
+a new batch of ten parts.
+
+8
+00:00:29,770 --> 00:00:32,810
+But before that, the owner
+already has some experience.
+
+9
+00:00:33,260 --> 00:00:35,999
+Let's draw a line from zero
+to one hundred percent.
+
+10
+00:00:35,999 --> 00:00:38,630
+Every possible failure
+rate sits somewhere on it.
+
+11
+00:00:39,080 --> 00:00:44,519
+To keep things simple, we look at only
+five candidate rates: ten, twenty, thirty,
+
+12
+00:00:44,519 --> 00:00:46,130
+forty and fifty percent.
+
+13
+00:00:46,580 --> 00:00:49,610
+A candidate is a value that
+might be the true one.
+
+14
+00:00:50,060 --> 00:00:53,331
+Real rates could sit between
+these, like twenty two percent.
+
+15
+00:00:53,331 --> 00:00:56,220
+Five candidates just keep
+the picture simple for now.
+
+16
+00:00:56,670 --> 00:01:01,370
+Now the owner has one hundred points of
+belief to share among the five candidates.
+
+17
+00:01:01,820 --> 00:01:04,620
+More points mean: I find
+this rate more believable.
+
+18
+00:01:05,070 --> 00:01:06,840
+Ten percent gets ten points.
+
+19
+00:01:07,290 --> 00:01:09,280
+Twenty percent gets thirty points.
+
+20
+00:01:09,730 --> 00:01:12,000
+Thirty percent also gets thirty points.
+
+21
+00:01:12,450 --> 00:01:14,410
+Forty percent gets twenty points.
+
+22
+00:01:14,860 --> 00:01:16,750
+Fifty percent gets ten points.
+
+23
+00:01:17,200 --> 00:01:23,279
+Let's draw each share as a blue bar above
+its rate. Ten, thirty, thirty, twenty,
+
+24
+00:01:23,279 --> 00:01:25,330
+ten. Together, one hundred.
+
+25
+00:01:25,780 --> 00:01:29,868
+The picture says: probably twenty
+or thirty percent, maybe forty,
+
+26
+00:01:29,868 --> 00:01:31,440
+less likely ten or fifty.
+
+27
+00:01:31,890 --> 00:01:34,800
+This picture is called a
+prior. Prior means before.
+
+28
+00:01:35,250 --> 00:01:39,390
+A prior is what you believe about an
+unknown number, before you see the new data.
+
+29
+00:01:39,840 --> 00:01:45,070
+Notice: it is not one number. It is a
+spread of belief over many possible values.
+
+30
+00:01:45,520 --> 00:01:49,568
+A spread like this, with shares
+that add up to one hundred percent,
+
+31
+00:01:49,568 --> 00:01:52,830
+is a distribution. You met
+distributions in unit five.
+
+32
+00:01:53,280 --> 00:01:56,130
+Why not just pick one number,
+like twenty five percent?
+
+33
+00:01:56,580 --> 00:01:58,856
+Because one number hides how sure you are.
+
+34
+00:01:58,856 --> 00:02:01,890
+The bars show both a best
+guess and the doubt around it.
+
+35
+00:02:02,340 --> 00:02:05,522
+We can still get a single
+summary from the prior: its mean,
+
+36
+00:02:05,522 --> 00:02:07,140
+the balance point of the bars.
+
+37
+00:02:07,590 --> 00:02:10,421
+First, write each share as a part of one:
+
+38
+00:02:10,421 --> 00:02:15,530
+ten points out of one hundred is one
+tenth, thirty points is three tenths.
+
+39
+00:02:15,980 --> 00:02:18,920
+Then multiply each rate
+by its share, and add.
+
+40
+00:02:19,370 --> 00:02:23,883
+Ten percent times one tenth, plus
+twenty percent times three tenths,
+
+41
+00:02:23,883 --> 00:02:25,410
+and so on for all five.
+
+42
+00:02:25,860 --> 00:02:29,240
+The total comes to twenty nine
+percent. That is the prior's centre.
+
+43
+00:02:29,690 --> 00:02:33,543
+In short: a prior gives each
+possible value a share of belief,
+
+44
+00:02:33,543 --> 00:02:36,340
+and the shares add up
+to one hundred percent.
+
+45
+00:02:36,790 --> 00:02:41,089
+Where does a prior come from? From past
+batches, from the maker's records,
+
+46
+00:02:41,089 --> 00:02:42,600
+or from expert experience.
+
+47
+00:02:43,050 --> 00:02:46,365
+What is a prior for? It lets you
+start from what you already know,
+
+48
+00:02:46,365 --> 00:02:47,570
+instead of from nothing.
+
+49
+00:02:48,020 --> 00:02:52,410
+In the next lesson, the new batch will
+make some bars grow and others shrink.
+
+50
+00:02:52,860 --> 00:02:56,890
+Here is a common trap. Never give
+a possible value zero points.
+
+51
+00:02:57,340 --> 00:03:01,820
+Suppose the owner gave fifty percent
+zero points, to tidy up the picture.
+
+52
+00:03:02,270 --> 00:03:06,657
+New data make each bar grow or
+shrink in proportion to its size.
+
+53
+00:03:06,657 --> 00:03:09,330
+A bar of zero has nothing to grow from.
+
+54
+00:03:09,780 --> 00:03:15,313
+So, even if every part in every batch
+failed, fifty percent could never come back.
+
+55
+00:03:15,313 --> 00:03:18,350
+A zero in the prior is
+a door locked forever.
+
+56
+00:03:18,800 --> 00:03:22,681
+So give small shares to
+unlikely values, but not zero,
+
+57
+00:03:22,681 --> 00:03:25,340
+unless the value is truly impossible.
+
+58
+00:03:25,790 --> 00:03:30,714
+In one sentence: a prior is your spread
+of belief over the possible values,
+
+59
+00:03:30,714 --> 00:03:33,340
+written down before the new data arrive.

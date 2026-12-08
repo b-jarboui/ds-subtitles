@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:02,520
+Imagine you own a small bookshop.
+
+2
+00:00:02,970 --> 00:00:06,020
+You want to help your readers
+discover books they may enjoy.
+
+3
+00:00:06,470 --> 00:00:10,110
+When someone buys a book called Trail,
+which other book should you suggest?
+
+4
+00:00:10,560 --> 00:00:14,720
+Perhaps the shopping baskets of earlier
+readers can help you answer this question.
+
+5
+00:00:15,170 --> 00:00:17,570
+Here are eight shopping
+baskets from your bookshop.
+
+6
+00:00:18,020 --> 00:00:21,000
+Each basket shows the books
+that someone buys together.
+
+7
+00:00:21,450 --> 00:00:23,970
+The first basket contains Trail and River.
+
+8
+00:00:24,420 --> 00:00:27,530
+The second contains
+Trail, River and Clues.
+
+9
+00:00:27,980 --> 00:00:30,340
+The third contains Trail and River.
+
+10
+00:00:30,790 --> 00:00:33,120
+The fourth contains Trail and Clues.
+
+11
+00:00:33,570 --> 00:00:35,700
+The fifth contains River and Castle.
+
+12
+00:00:36,150 --> 00:00:38,720
+The sixth contains Clues and Castle.
+
+13
+00:00:39,170 --> 00:00:41,580
+The seventh contains only Clues.
+
+14
+00:00:42,030 --> 00:00:44,510
+And the eighth contains only Castle.
+
+15
+00:00:44,960 --> 00:00:48,350
+These eight baskets are our
+data, the information we collect.
+
+16
+00:00:48,800 --> 00:00:51,780
+Imagine a new reader places
+Trail in their basket.
+
+17
+00:00:52,230 --> 00:00:55,710
+You want to know how often readers
+who buy Trail also buy River.
+
+18
+00:00:56,160 --> 00:00:59,220
+First, find every basket
+that contains Trail.
+
+19
+00:00:59,670 --> 00:01:01,760
+Basket one contains Trail.
+
+20
+00:01:02,210 --> 00:01:04,480
+So do baskets two, three and four.
+
+21
+00:01:04,930 --> 00:01:07,770
+Move these four baskets to
+the centre of the screen.
+
+22
+00:01:08,220 --> 00:01:12,280
+The other baskets do not contain
+Trail, so leave them to one side.
+
+23
+00:01:12,730 --> 00:01:15,560
+Now look for River inside
+these four baskets.
+
+24
+00:01:16,010 --> 00:01:17,980
+Basket one contains River.
+
+25
+00:01:18,430 --> 00:01:20,520
+Basket two also contains River.
+
+26
+00:01:20,970 --> 00:01:22,370
+And so does basket three.
+
+27
+00:01:22,820 --> 00:01:25,680
+Basket four contains Trail but no River.
+
+28
+00:01:26,130 --> 00:01:30,650
+So three out of four baskets
+containing Trail also contain River.
+
+29
+00:01:31,100 --> 00:01:34,835
+We can describe this pattern with
+a rule: if someone buys Trail,
+
+30
+00:01:34,835 --> 00:01:36,060
+they often buy River.
+
+31
+00:01:36,510 --> 00:01:39,250
+This kind of rule is called
+an association rule.
+
+32
+00:01:39,700 --> 00:01:42,990
+An association is a pattern in
+which things appear together.
+
+33
+00:01:43,440 --> 00:01:47,250
+Let's draw an arrow from Trail to River
+to show the direction of our rule.
+
+34
+00:01:47,700 --> 00:01:50,550
+The arrow means we start with
+Trail and look for River.
+
+35
+00:01:51,000 --> 00:01:55,700
+Now draw four equal parts of a bar,
+one for each basket containing Trail.
+
+36
+00:01:56,150 --> 00:02:00,400
+Colour three parts because three of
+these baskets also contain River.
+
+37
+00:02:00,850 --> 00:02:04,070
+Three out of four equal parts
+is seventy-five percent.
+
+38
+00:02:04,520 --> 00:02:06,640
+We call this number the
+confidence of the rule.
+
+39
+00:02:07,090 --> 00:02:12,110
+Confidence tells us how often River appears
+when Trail is already in the basket.
+
+40
+00:02:12,560 --> 00:02:16,630
+But we also want to know how common
+this pair is across all eight baskets.
+
+41
+00:02:17,080 --> 00:02:19,920
+Bring the other four
+baskets back to the centre.
+
+42
+00:02:20,370 --> 00:02:24,230
+Only three of all eight baskets
+contain both Trail and River.
+
+43
+00:02:24,680 --> 00:02:28,110
+Draw eight equal parts of a new
+bar and colour three of them.
+
+44
+00:02:28,560 --> 00:02:31,840
+Three out of eight is
+thirty-seven point five percent.
+
+45
+00:02:32,290 --> 00:02:34,040
+We call this number the
+support of the rule.
+
+46
+00:02:34,490 --> 00:02:38,100
+Support tells us how common
+the pair is across all baskets.
+
+47
+00:02:38,550 --> 00:02:40,970
+Now we can write our two short formulas.
+
+48
+00:02:41,420 --> 00:02:44,827
+Confidence equals the number of
+baskets containing both books,
+
+49
+00:02:44,827 --> 00:02:46,970
+divided by the number containing Trail.
+
+50
+00:02:47,420 --> 00:02:51,260
+Here, three divided by four
+is seventy-five percent.
+
+51
+00:02:51,710 --> 00:02:54,883
+Support equals the number of
+baskets containing both books,
+
+52
+00:02:54,883 --> 00:02:56,980
+divided by the total number of baskets.
+
+53
+00:02:57,430 --> 00:03:01,870
+Here, three divided by eight is
+thirty-seven point five percent.
+
+54
+00:03:02,320 --> 00:03:06,350
+The bookshop can use these numbers to
+decide which books to suggest together.
+
+55
+00:03:06,800 --> 00:03:10,110
+But buying Trail does not
+necessarily make someone buy River.
+
+56
+00:03:10,560 --> 00:03:13,560
+River may already be a popular
+book among all readers.
+
+57
+00:03:14,010 --> 00:03:16,650
+In the next lesson, we will
+learn how to check for this.
+
+58
+00:03:17,100 --> 00:03:20,542
+Remember: confidence tells
+us how often a rule holds,
+
+59
+00:03:20,542 --> 00:03:23,530
+while support tells us
+how common the pair is.

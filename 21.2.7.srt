@@ -1,0 +1,305 @@
+1
+00:00:00,800 --> 00:00:05,040
+Imagine the library team has built
+a new version of its assistant.
+
+2
+00:00:05,490 --> 00:00:09,853
+The assistant is a computer program that
+answers visitors' questions about the
+
+3
+00:00:09,853 --> 00:00:10,300
+library.
+
+4
+00:00:10,750 --> 00:00:16,590
+Call the old version assistant A, in blue,
+and the new one assistant B, in orange.
+
+5
+00:00:17,040 --> 00:00:19,720
+The team wants to know: which
+one do people find better?
+
+6
+00:00:20,170 --> 00:00:23,910
+To find out, we reuse our
+ten held-out question cards.
+
+7
+00:00:24,360 --> 00:00:27,040
+Held out means these
+questions were kept aside,
+
+8
+00:00:27,040 --> 00:00:29,720
+and never used while
+building either assistant.
+
+9
+00:00:30,170 --> 00:00:34,260
+Let's take one card and ask both
+assistants the same question.
+
+10
+00:00:34,710 --> 00:00:37,920
+Now place the two answers
+side by side, on one screen.
+
+11
+00:00:38,370 --> 00:00:41,760
+A person reads both answers.
+We call this person the rater.
+
+12
+00:00:42,210 --> 00:00:43,760
+The rater picks the better answer.
+
+13
+00:00:44,210 --> 00:00:48,720
+If neither is better, the rater can
+say "tie", which means equally good.
+
+14
+00:00:49,170 --> 00:00:53,450
+Both assistants faced the very same
+question, so neither got an easier one.
+
+15
+00:00:53,900 --> 00:00:58,610
+It is like two runners on the same track,
+on the same day. Only the runners differ.
+
+16
+00:00:59,060 --> 00:01:03,080
+Comparing two answers to the same
+question is called a paired comparison.
+
+17
+00:01:03,530 --> 00:01:04,667
+But there is a catch.
+
+18
+00:01:04,667 --> 00:01:08,240
+Suppose the rater knows which answer
+comes from the new assistant.
+
+19
+00:01:08,690 --> 00:01:11,130
+They might lean toward it,
+just because it is new.
+
+20
+00:01:11,580 --> 00:01:15,900
+So we hide the names. The answers
+are labeled only "left" and "right".
+
+21
+00:01:16,350 --> 00:01:19,100
+Some people also tend to pick
+whatever sits on the left.
+
+22
+00:01:19,550 --> 00:01:23,780
+So for each card, a coin flip decides
+which assistant goes on the left.
+
+23
+00:01:24,230 --> 00:01:29,250
+Hiding who wrote which answer is called
+blinding. The rater is "blind" to the names.
+
+24
+00:01:29,700 --> 00:01:33,030
+Let's watch one pick. The rater
+chooses the answer on the right.
+
+25
+00:01:33,480 --> 00:01:37,240
+Only now do we uncover the name.
+The right-hand answer came from B.
+
+26
+00:01:37,690 --> 00:01:40,590
+So we put one mark in
+a box labeled "B wins".
+
+27
+00:01:41,040 --> 00:01:44,420
+Next to it are two more
+boxes: "A wins" and "tie".
+
+28
+00:01:44,870 --> 00:01:48,240
+The rater goes through all ten
+cards this way, one at a time.
+
+29
+00:01:48,690 --> 00:01:51,220
+At the end, the B box has six marks.
+
+30
+00:01:51,670 --> 00:01:53,240
+The A box has three marks.
+
+31
+00:01:53,690 --> 00:01:55,210
+And the tie box has one mark.
+
+32
+00:01:55,660 --> 00:02:00,040
+Six plus three plus one makes
+ten: one mark for each card.
+
+33
+00:02:00,490 --> 00:02:02,960
+Now, how often did the rater prefer B?
+
+34
+00:02:03,410 --> 00:02:07,500
+The tie does not tell us which answer
+the rater liked more. So we set it aside.
+
+35
+00:02:07,950 --> 00:02:11,390
+We still write it down next to
+the result: one tie out of ten.
+
+36
+00:02:11,840 --> 00:02:14,746
+That leaves nine cards where
+the rater made a choice.
+
+37
+00:02:14,746 --> 00:02:16,610
+These are the decided comparisons.
+
+38
+00:02:17,060 --> 00:02:18,370
+B won six of these nine.
+
+39
+00:02:18,820 --> 00:02:22,280
+Picture the nine as
+three rows of three dots.
+
+40
+00:02:22,730 --> 00:02:27,770
+In every row, two dots are orange
+for B and one is blue for A.
+
+41
+00:02:28,220 --> 00:02:32,170
+So six out of nine is the same
+as two out of every three.
+
+42
+00:02:32,620 --> 00:02:35,160
+Two out of every three
+is called two thirds.
+
+43
+00:02:35,610 --> 00:02:37,750
+Percent means out of every hundred.
+
+44
+00:02:38,200 --> 00:02:40,591
+Two thirds of a hundred
+is about sixty-seven.
+
+45
+00:02:40,591 --> 00:02:43,620
+So B was preferred about
+sixty-seven percent of the time.
+
+46
+00:02:44,070 --> 00:02:46,490
+This share is called B's preference rate.
+
+47
+00:02:46,940 --> 00:02:50,120
+We can write what we just did as
+a short rule, called a formula.
+
+48
+00:02:50,570 --> 00:02:55,050
+Preference rate equals B's wins,
+divided by the decided comparisons.
+
+49
+00:02:55,500 --> 00:03:00,910
+The decided comparisons are B's wins
+plus A's wins. Ties are left out.
+
+50
+00:03:01,360 --> 00:03:06,088
+Here: six, divided by six plus
+three. That is six divided by nine,
+
+51
+00:03:06,088 --> 00:03:07,950
+about sixty-seven percent.
+
+52
+00:03:08,400 --> 00:03:13,630
+What is this for? Some qualities have no
+answer key, no list of correct answers.
+
+53
+00:03:14,080 --> 00:03:17,440
+Is the answer clear? Is it
+polite? Is it easy to follow?
+
+54
+00:03:17,890 --> 00:03:20,842
+A blinded paired comparison
+tells you, roughly,
+
+55
+00:03:20,842 --> 00:03:23,920
+which assistant raters
+prefer on these qualities.
+
+56
+00:03:24,370 --> 00:03:27,800
+Now, the trap. Preferred is
+not the same as correct.
+
+57
+00:03:28,250 --> 00:03:32,240
+A rater can prefer a long, confident
+answer, even when it is wrong.
+
+58
+00:03:32,690 --> 00:03:36,503
+So we still check each answer against
+the librarians' agreed answer,
+
+59
+00:03:36,503 --> 00:03:38,690
+as in the lesson on answer correctness.
+
+60
+00:03:39,140 --> 00:03:43,140
+Also, nine picks, all made
+by one rater, is very few.
+
+61
+00:03:43,590 --> 00:03:48,060
+If just one of B's wins had gone to A, B
+would have five of nine, just over half.
+
+62
+00:03:48,510 --> 00:03:53,030
+So about sixty-seven percent is a
+rough first look, not a final answer.
+
+63
+00:03:53,480 --> 00:03:58,677
+Recap: hide the names, compare answers
+to the same question, count the wins,
+
+64
+00:03:58,677 --> 00:04:00,250
+and set the ties aside.

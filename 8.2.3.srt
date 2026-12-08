@@ -1,0 +1,221 @@
+1
+00:00:00,800 --> 00:00:04,485
+The city asks commuters to
+volunteer for a follow-up survey,
+
+2
+00:00:04,485 --> 00:00:06,020
+a short set of questions.
+
+3
+00:00:06,470 --> 00:00:11,166
+Do commuters with passes seem less likely
+to have had delays before the pass
+
+4
+00:00:11,166 --> 00:00:11,660
+arrived?
+
+5
+00:00:12,110 --> 00:00:15,140
+Let's draw eight commuter
+cards for this survey example.
+
+6
+00:00:15,590 --> 00:00:19,570
+Make one row for people with a pass
+and one for people without one.
+
+7
+00:00:20,020 --> 00:00:21,480
+Give each row four cards.
+
+8
+00:00:21,930 --> 00:00:26,410
+Mark two cards in each row to show
+repeated delays before the pass arrived.
+
+9
+00:00:26,860 --> 00:00:29,630
+In each row, two out of
+four had repeated delays.
+
+10
+00:00:30,080 --> 00:00:31,580
+That is half in both rows.
+
+11
+00:00:32,030 --> 00:00:37,010
+So in this little group, knowing who got
+a pass tells us nothing about past delays.
+
+12
+00:00:37,460 --> 00:00:42,620
+Now imagine that people volunteer if they
+have a pass, had repeated delays, or both.
+
+13
+00:00:43,070 --> 00:00:45,620
+Move the volunteers into
+a box marked Signed up.
+
+14
+00:00:46,070 --> 00:00:48,140
+All four pass holders come into the box.
+
+15
+00:00:48,590 --> 00:00:51,700
+From the other row, only the
+two people with delays come in.
+
+16
+00:00:52,150 --> 00:00:55,200
+The two people with no pass
+and no delays stay outside.
+
+17
+00:00:55,650 --> 00:00:57,490
+The box holds six volunteers.
+
+18
+00:00:57,940 --> 00:00:59,920
+Look at the four pass holders in the box.
+
+19
+00:01:00,370 --> 00:01:01,800
+Two out of four had delays.
+
+20
+00:01:02,250 --> 00:01:04,720
+Look at the two people in
+the box without a pass.
+
+21
+00:01:05,170 --> 00:01:06,550
+Two out of two had delays.
+
+22
+00:01:07,000 --> 00:01:10,790
+Now past delays look more common
+among people without a pass.
+
+23
+00:01:11,240 --> 00:01:15,010
+Nothing about anyone's delays changed.
+We only chose whom to look at.
+
+24
+00:01:15,460 --> 00:01:18,010
+The sign-up box works like
+a door with two ways in.
+
+25
+00:01:18,460 --> 00:01:23,230
+If a volunteer had no pass, you already
+know they came in through the delays door.
+
+26
+00:01:23,680 --> 00:01:25,060
+Let's draw this as arrows.
+
+27
+00:01:25,510 --> 00:01:28,250
+Draw an arrow from pass
+receipt to signing up.
+
+28
+00:01:28,700 --> 00:01:31,770
+Draw a second arrow from
+past delays to signing up.
+
+29
+00:01:32,220 --> 00:01:36,730
+The two arrowheads meet at signing
+up, so we call signing up a collider.
+
+30
+00:01:37,180 --> 00:01:40,250
+A collider is something
+two causes both point into.
+
+31
+00:01:40,700 --> 00:01:44,720
+Left alone, a collider blocks
+the path between its two causes.
+
+32
+00:01:45,170 --> 00:01:48,680
+That is why, among everyone,
+the two shares matched.
+
+33
+00:01:49,130 --> 00:01:53,750
+Keeping only people with the same sign-up
+status is called conditioning on sign-up.
+
+34
+00:01:54,200 --> 00:01:56,180
+Here we kept only people who signed up.
+
+35
+00:01:56,630 --> 00:02:00,080
+Among all commuters, half in
+each row had past delays.
+
+36
+00:02:00,530 --> 00:02:04,840
+Among volunteers, it's half in
+one row and everyone in the other.
+
+37
+00:02:05,290 --> 00:02:09,790
+We call this opening the path, because the
+filter makes the two causes look linked.
+
+38
+00:02:10,240 --> 00:02:13,913
+The share with delays is the count with
+delays divided by the count in the group
+
+39
+00:02:13,913 --> 00:02:14,740
+you're looking at.
+
+40
+00:02:15,190 --> 00:02:19,986
+Spotting a collider helps you check whether
+a sign-up rule or a filter could create
+
+41
+00:02:19,986 --> 00:02:20,390
+a link.
+
+42
+00:02:20,840 --> 00:02:25,210
+The trap is taking the volunteers' pattern
+as the pattern among all commuters.
+
+43
+00:02:25,660 --> 00:02:29,910
+In Try it, tap the sign-up filter
+and watch the two shares change.
+
+44
+00:02:30,360 --> 00:02:33,360
+Show both rows with an
+equal share of past delays.
+
+45
+00:02:33,810 --> 00:02:38,100
+Then keep only volunteers and find
+the row where everyone had delays.
+
+46
+00:02:38,550 --> 00:02:42,880
+Tap New data to see what the same door
+can do with a fresh set of cards.
+
+47
+00:02:43,330 --> 00:02:46,470
+Filtering on a shared result
+can make its causes look linked.

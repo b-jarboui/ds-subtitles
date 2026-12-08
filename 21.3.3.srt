@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:04,600
+A visitor stands at the main gate
+of the campus, holding the map.
+
+2
+00:00:05,050 --> 00:00:09,690
+They ask the campus guide: on the map, which
+building is just left of the main gate?
+
+3
+00:00:10,140 --> 00:00:13,840
+Let's look at the map together. The gate
+is in the middle of the bottom row.
+
+4
+00:00:14,290 --> 00:00:18,700
+Just left of it is the cafeteria.
+So the right answer is cafeteria.
+
+5
+00:00:19,150 --> 00:00:21,480
+Now, how does the model find this answer?
+
+6
+00:00:21,930 --> 00:00:25,270
+A language model writes its
+answer one word at a time.
+
+7
+00:00:25,720 --> 00:00:29,152
+For the next word, it gives
+each possible word a chance,
+
+8
+00:00:29,152 --> 00:00:30,990
+a number between zero and one.
+
+9
+00:00:31,440 --> 00:00:35,220
+All the chances add up to one,
+like slices of one whole cake.
+
+10
+00:00:35,670 --> 00:00:40,470
+First, let's ask the question with no
+map at all, and draw the chances as bars.
+
+11
+00:00:40,920 --> 00:00:42,770
+Library gets zero point five.
+
+12
+00:00:43,220 --> 00:00:45,270
+Cafeteria gets zero point three.
+
+13
+00:00:45,720 --> 00:00:47,520
+Sports hall gets zero point two.
+
+14
+00:00:47,970 --> 00:00:51,600
+The tallest bar is library, so
+the model would say library.
+
+15
+00:00:52,050 --> 00:00:56,109
+That is wrong. Why library? In
+the texts the model learned from,
+
+16
+00:00:56,109 --> 00:00:59,090
+library is a very common
+answer about campuses.
+
+17
+00:00:59,540 --> 00:01:01,630
+It is a guess from
+habit, not from looking.
+
+18
+00:01:02,080 --> 00:01:06,990
+Now let's give the model the map first:
+the six vision tokens, then the question.
+
+19
+00:01:07,440 --> 00:01:10,762
+Remember, the vision tokens
+are the six map patches,
+
+20
+00:01:10,762 --> 00:01:12,870
+each turned into a tagged vector.
+
+21
+00:01:13,320 --> 00:01:14,450
+Let's draw the bars again.
+
+22
+00:01:14,900 --> 00:01:17,470
+Cafeteria jumps to zero point eight.
+
+23
+00:01:17,920 --> 00:01:20,820
+Sports hall drops to zero point one five.
+
+24
+00:01:21,270 --> 00:01:24,280
+Library drops to zero point zero five.
+
+25
+00:01:24,730 --> 00:01:28,812
+The bars still add up to one. But
+now the tallest bar is cafeteria.
+
+26
+00:01:28,812 --> 00:01:30,030
+The answer is right.
+
+27
+00:01:30,480 --> 00:01:34,290
+Same question, different answer.
+The map changed the chances.
+
+28
+00:01:34,740 --> 00:01:39,030
+Writing an answer to a question about a
+picture is called visual question answering.
+
+29
+00:01:39,480 --> 00:01:42,410
+Where did the model look? We
+can get a clue from attention.
+
+30
+00:01:42,860 --> 00:01:46,641
+Attention is how the model shares
+out its focus over the tokens,
+
+31
+00:01:46,641 --> 00:01:48,000
+while it writes a word.
+
+32
+00:01:48,450 --> 00:01:53,120
+Let's light up each patch by how much focus
+it gets. The focus also adds up to one.
+
+33
+00:01:53,570 --> 00:01:59,260
+The pond, the library and the lab building
+each get zero point zero five: very dim.
+
+34
+00:01:59,710 --> 00:02:03,270
+The cafeteria gets zero point
+four five: the brightest.
+
+35
+00:02:03,720 --> 00:02:07,280
+The main gate gets zero point
+three five: also bright.
+
+36
+00:02:07,730 --> 00:02:10,090
+The sports hall gets zero point zero five.
+
+37
+00:02:10,540 --> 00:02:15,480
+Zero point four five plus zero point
+three five is zero point eight.
+
+38
+00:02:15,930 --> 00:02:19,393
+So eighty percent of the focus sits
+on the cafeteria and the gate:
+
+39
+00:02:19,393 --> 00:02:21,020
+just the right part of the map.
+
+40
+00:02:21,470 --> 00:02:25,880
+Attention is a useful clue about where the
+model looked, but it is not a full proof.
+
+41
+00:02:26,330 --> 00:02:30,258
+Here is the short version. We
+write: the chance of each answer,
+
+42
+00:02:30,258 --> 00:02:32,440
+given the picture and the question.
+
+43
+00:02:32,890 --> 00:02:36,716
+Given means: once we know these
+things. Like the chance of rain,
+
+44
+00:02:36,716 --> 00:02:38,330
+given that the sky is dark.
+
+45
+00:02:38,780 --> 00:02:41,026
+We say the answer is conditioned on both:
+
+46
+00:02:41,026 --> 00:02:44,040
+it depends on the picture
+and on the question together.
+
+47
+00:02:44,490 --> 00:02:48,750
+What is this for? It lets you ask
+plain questions about maps, charts,
+
+48
+00:02:48,750 --> 00:02:49,800
+photos and forms.
+
+49
+00:02:50,250 --> 00:02:52,910
+You do not need to describe
+the picture in words first.
+
+50
+00:02:53,360 --> 00:02:54,895
+Here is a common trap.
+
+51
+00:02:54,895 --> 00:02:59,570
+A model can answer from text habits
+and quietly ignore the picture.
+
+52
+00:03:00,020 --> 00:03:03,450
+A smooth, confident answer
+does not prove that it looked.
+
+53
+00:03:03,900 --> 00:03:07,730
+So here is a check: ask the same question
+with the picture, and without it.
+
+54
+00:03:08,180 --> 00:03:12,620
+Here, the answer changed from library
+to cafeteria. The picture was used.
+
+55
+00:03:13,070 --> 00:03:17,235
+If the answer stays the same with and
+without the picture, be suspicious:
+
+56
+00:03:17,235 --> 00:03:18,490
+it may not be looking.
+
+57
+00:03:18,940 --> 00:03:23,150
+An even stronger check: change the
+picture, and see if the answer follows.
+
+58
+00:03:23,600 --> 00:03:24,514
+In one sentence:
+
+59
+00:03:24,514 --> 00:03:29,256
+visual question answering writes an answer
+that depends on both the picture and the
+
+60
+00:03:29,256 --> 00:03:29,770
+question.

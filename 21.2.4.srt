@@ -1,0 +1,343 @@
+1
+00:00:00,800 --> 00:00:04,620
+Imagine you borrow a laptop at the library,
+and you would like to keep it longer.
+
+2
+00:00:05,070 --> 00:00:08,590
+You ask the library's chat assistant:
+can I renew a laptop loan?
+
+3
+00:00:09,040 --> 00:00:11,218
+The assistant is a language model:
+
+4
+00:00:11,218 --> 00:00:14,550
+a computer program that
+writes answers in sentences.
+
+5
+00:00:15,000 --> 00:00:19,620
+It answers from the library's guide, a
+booklet of opening hours and lending rules.
+
+6
+00:00:20,070 --> 00:00:24,670
+A short piece of that guide, a few
+sentences long, is called a passage.
+
+7
+00:00:25,120 --> 00:00:26,162
+Before it answers,
+
+8
+00:00:26,162 --> 00:00:30,100
+a search step picks a few passages
+that seem to match your question.
+
+9
+00:00:30,550 --> 00:00:33,939
+In its answer, the assistant
+shows which passage it used.
+
+10
+00:00:33,939 --> 00:00:37,150
+Pointing to your source like
+this is called citing it.
+
+11
+00:00:37,600 --> 00:00:38,775
+Here is our question:
+
+12
+00:00:38,775 --> 00:00:42,860
+does everything the assistant says
+really come from the passage it cites?
+
+13
+00:00:43,310 --> 00:00:47,760
+This question is card seven of the
+library's ten held-out question cards.
+
+14
+00:00:48,210 --> 00:00:51,109
+Those are ten real questions
+the library set aside,
+
+15
+00:00:51,109 --> 00:00:53,610
+and never used while
+building the assistant.
+
+16
+00:00:54,060 --> 00:00:57,480
+Let's put the cited passage on
+screen, one sentence at a time.
+
+17
+00:00:57,930 --> 00:00:59,950
+"Laptops are lent for four hours."
+
+18
+00:01:00,400 --> 00:01:02,460
+"Laptop loans cannot be renewed."
+
+19
+00:01:02,910 --> 00:01:05,100
+"Return laptops to the front desk."
+
+20
+00:01:05,550 --> 00:01:09,750
+Now let's place the assistant's answer
+next to it. It has three sentences.
+
+21
+00:01:10,200 --> 00:01:12,780
+"No, laptop loans cannot be renewed."
+
+22
+00:01:13,230 --> 00:01:15,340
+"You can keep a laptop for four hours."
+
+23
+00:01:15,790 --> 00:01:18,330
+"Late laptops cost two euros per hour."
+
+24
+00:01:18,780 --> 00:01:20,999
+Let's cut the answer into small pieces,
+
+25
+00:01:20,999 --> 00:01:23,900
+each one a single fact that
+could be true or false.
+
+26
+00:01:24,350 --> 00:01:25,930
+Each such piece is called a claim.
+
+27
+00:01:26,380 --> 00:01:31,700
+A long sentence can hold several claims.
+Here, each sentence holds just one,
+
+28
+00:01:31,700 --> 00:01:33,380
+so we have three claims.
+
+29
+00:01:33,830 --> 00:01:36,700
+Claim one: laptop loans cannot be renewed.
+
+30
+00:01:37,150 --> 00:01:40,190
+Claim two: laptops are
+lent for four hours.
+
+31
+00:01:40,640 --> 00:01:44,130
+Claim three: late laptops
+cost two euros per hour.
+
+32
+00:01:44,580 --> 00:01:47,109
+Now a person, for example a librarian,
+
+33
+00:01:47,109 --> 00:01:50,370
+takes each claim and looks
+for it in the passage.
+
+34
+00:01:50,820 --> 00:01:55,469
+Claim one: the passage says "Laptop
+loans cannot be renewed." Found.
+
+35
+00:01:55,469 --> 00:01:57,110
+We mark it with a check.
+
+36
+00:01:57,560 --> 00:02:01,370
+When the passage says what the claim
+says, we call the claim supported.
+
+37
+00:02:01,820 --> 00:02:06,480
+The words do not have to be the same. The
+passage only has to say the same thing.
+
+38
+00:02:06,930 --> 00:02:07,597
+Claim two:
+
+39
+00:02:07,597 --> 00:02:13,133
+"You can keep a laptop for four hours."
+The passage says "Laptops are lent for four
+
+40
+00:02:13,133 --> 00:02:13,600
+hours."
+
+41
+00:02:14,050 --> 00:02:17,800
+Different words, same meaning.
+Supported. Another check.
+
+42
+00:02:18,250 --> 00:02:22,054
+Claim three: we read the
+passage again, line by line.
+
+43
+00:02:22,054 --> 00:02:24,350
+It says nothing about late fees.
+
+44
+00:02:24,800 --> 00:02:28,650
+So claim three is not supported.
+We mark it with a cross.
+
+45
+00:02:29,100 --> 00:02:33,500
+Maybe, in real life, late laptops
+do cost two euros an hour.
+
+46
+00:02:33,500 --> 00:02:35,920
+But this passage does not say so.
+
+47
+00:02:36,370 --> 00:02:39,490
+A reader who opens the citation
+to check will not find it there.
+
+48
+00:02:39,940 --> 00:02:43,130
+So we have three claims, and
+two of them are supported.
+
+49
+00:02:43,580 --> 00:02:46,630
+This share of supported claims
+is called groundedness.
+
+50
+00:02:47,080 --> 00:02:51,653
+Think of the passage as solid ground.
+A grounded answer stands on it,
+
+51
+00:02:51,653 --> 00:02:53,840
+with nothing floating in the air.
+
+52
+00:02:54,290 --> 00:02:58,493
+Two out of three: two divided by
+three does not come out even.
+
+53
+00:02:58,493 --> 00:03:00,730
+It is about zero point six seven.
+
+54
+00:03:01,180 --> 00:03:03,920
+Out of one hundred, that
+is about sixty-seven.
+
+55
+00:03:04,370 --> 00:03:08,240
+We say sixty-seven percent.
+Percent means out of one hundred.
+
+56
+00:03:08,690 --> 00:03:11,750
+Here is the short version of
+what we did, in one line.
+
+57
+00:03:12,200 --> 00:03:17,040
+Groundedness equals the number of supported
+claims, divided by the number of claims.
+
+58
+00:03:17,490 --> 00:03:21,950
+In our example: two divided by
+three, about sixty-seven percent.
+
+59
+00:03:22,400 --> 00:03:26,744
+What is it for? It tells you whether
+the assistant sticks to its passages,
+
+60
+00:03:26,744 --> 00:03:28,270
+or adds things of its own.
+
+61
+00:03:28,720 --> 00:03:30,404
+Because we check claim by claim,
+
+62
+00:03:30,404 --> 00:03:33,140
+it also points to the exact
+sentence that was added.
+
+63
+00:03:33,590 --> 00:03:38,120
+To test the whole assistant, you repeat
+this check on the answer to every card.
+
+64
+00:03:38,570 --> 00:03:41,870
+Now a trap. Grounded
+does not mean correct.
+
+65
+00:03:42,320 --> 00:03:46,840
+First, a claim might be true and still
+not be supported by its citation,
+
+66
+00:03:46,840 --> 00:03:47,970
+like the late fee.
+
+67
+00:03:48,420 --> 00:03:51,390
+Second, a fully supported
+answer can still be wrong.
+
+68
+00:03:51,840 --> 00:03:54,384
+That happens when the passage
+itself is out of date,
+
+69
+00:03:54,384 --> 00:03:56,830
+because the rule has changed
+since it was written.
+
+70
+00:03:57,280 --> 00:04:01,198
+So groundedness checks the link
+between the answer and its passage,
+
+71
+00:04:01,198 --> 00:04:03,070
+not whether the answer is right.
+
+72
+00:04:03,520 --> 00:04:06,690
+Checking whether the answer
+is right is the next lesson.
+
+73
+00:04:07,140 --> 00:04:07,503
+Recap:
+
+74
+00:04:07,503 --> 00:04:12,350
+groundedness is the share of an answer's
+claims that its cited passage supports.

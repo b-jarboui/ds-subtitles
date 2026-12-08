@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:05,110
+Imagine you search our library for
+reviews that describe a book as slow.
+
+2
+00:00:05,560 --> 00:00:09,860
+Another reader describes a book as
+boring without using the word slow.
+
+3
+00:00:10,310 --> 00:00:14,000
+Can we help the computer discover a
+connection between these two words?
+
+4
+00:00:14,450 --> 00:00:16,410
+Let's look at our second
+and fourth reviews.
+
+5
+00:00:16,860 --> 00:00:19,820
+In the second review, we
+find the words a slow book.
+
+6
+00:00:20,270 --> 00:00:22,890
+In the fourth review, we find
+the words a boring book.
+
+7
+00:00:23,340 --> 00:00:25,750
+Let's place these two
+phrases next to each other.
+
+8
+00:00:26,200 --> 00:00:29,930
+Both slow and boring appear
+between the words a and book.
+
+9
+00:00:30,380 --> 00:00:32,930
+The words around a word
+are called its context.
+
+10
+00:00:33,380 --> 00:00:37,050
+Words that appear in similar contexts
+often have something in common.
+
+11
+00:00:37,500 --> 00:00:41,680
+Imagine drawing a map where words that have
+something in common sit near each other.
+
+12
+00:00:42,130 --> 00:00:47,000
+Instead of showing towns and roads,
+our map shows words as glowing points.
+
+13
+00:00:47,450 --> 00:00:50,130
+Let's draw two number
+lines that cross at zero.
+
+14
+00:00:50,580 --> 00:00:53,160
+The first line measures
+position from left to right.
+
+15
+00:00:53,610 --> 00:00:56,950
+The second line measures
+position from bottom to top.
+
+16
+00:00:57,400 --> 00:01:00,800
+Each word needs two numbers to
+describe its position on this map.
+
+17
+00:01:01,250 --> 00:01:02,820
+These numbers are called coordinates.
+
+18
+00:01:03,270 --> 00:01:07,110
+Let's place the word plot at one
+step right and three steps up.
+
+19
+00:01:07,560 --> 00:01:09,620
+Its coordinates are one and three.
+
+20
+00:01:10,070 --> 00:01:12,090
+We place ending at two and three.
+
+21
+00:01:12,540 --> 00:01:14,750
+We place great at two and negative one.
+
+22
+00:01:15,200 --> 00:01:17,960
+We place slow at negative
+two and negative one.
+
+23
+00:01:18,410 --> 00:01:22,880
+A negative number means we move left
+or down instead of right or up.
+
+24
+00:01:23,330 --> 00:01:27,250
+Finally, we place boring at
+negative three and negative one.
+
+25
+00:01:27,700 --> 00:01:32,119
+These positions are examples of what a
+computer might learn by studying how words
+
+26
+00:01:32,119 --> 00:01:32,610
+are used.
+
+27
+00:01:33,060 --> 00:01:36,990
+Representing a word with a list of learned
+numbers is called a word embedding.
+
+28
+00:01:37,440 --> 00:01:39,880
+Let's see what these numbers
+can tell us about our words.
+
+29
+00:01:40,330 --> 00:01:42,760
+We draw a line between plot and ending.
+
+30
+00:01:43,210 --> 00:01:46,590
+Both points have the same height,
+with just one step between them.
+
+31
+00:01:47,040 --> 00:01:48,500
+Their distance is one.
+
+32
+00:01:48,950 --> 00:01:50,420
+Now look at slow and boring.
+
+33
+00:01:50,870 --> 00:01:53,190
+These two points also
+have a distance of one.
+
+34
+00:01:53,640 --> 00:01:56,410
+But great and slow have
+four steps between them.
+
+35
+00:01:56,860 --> 00:01:58,080
+Their distance is four.
+
+36
+00:01:58,530 --> 00:02:02,657
+What happens when two points have
+different heights and different horizontal
+
+37
+00:02:02,657 --> 00:02:03,200
+positions?
+
+38
+00:02:03,650 --> 00:02:05,670
+Let's draw a line from slow to plot.
+
+39
+00:02:06,120 --> 00:02:09,780
+We need three steps to the right
+and four steps up to reach plot.
+
+40
+00:02:10,230 --> 00:02:13,150
+But we want the length of the
+straight line between the two points.
+
+41
+00:02:13,600 --> 00:02:16,890
+First, we multiply three
+by itself, giving nine.
+
+42
+00:02:17,340 --> 00:02:20,720
+Then we multiply four by
+itself, giving sixteen.
+
+43
+00:02:21,170 --> 00:02:23,710
+Nine plus sixteen equals twenty-five.
+
+44
+00:02:24,160 --> 00:02:28,670
+Which positive number gives twenty-five
+when we multiply that number by itself?
+
+45
+00:02:29,120 --> 00:02:33,160
+Five times five equals twenty-five,
+so the distance is five.
+
+46
+00:02:33,610 --> 00:02:36,230
+Finding this number is called
+taking the square root.
+
+47
+00:02:36,680 --> 00:02:39,700
+We can now write our rule
+in one short formula.
+
+48
+00:02:40,150 --> 00:02:44,755
+Distance equals the square root of the
+two squared coordinate differences added
+
+49
+00:02:44,755 --> 00:02:45,280
+together.
+
+50
+00:02:45,730 --> 00:02:47,144
+Unlike our bag of words,
+
+51
+00:02:47,144 --> 00:02:51,800
+embeddings allow different words to sit
+at different distances from each other.
+
+52
+00:02:52,250 --> 00:02:56,210
+Real word embeddings often use hundreds
+of numbers instead of just two.
+
+53
+00:02:56,660 --> 00:03:01,220
+Search tools can use these distances
+to find related words and reviews.
+
+54
+00:03:01,670 --> 00:03:03,670
+But let's return to
+the phrase a slow book.
+
+55
+00:03:04,120 --> 00:03:07,550
+Our first review also contains
+the phrase a great book.
+
+56
+00:03:08,000 --> 00:03:10,975
+Great and slow can appear
+in the same context,
+
+57
+00:03:10,975 --> 00:03:13,820
+even though they express
+different feelings.
+
+58
+00:03:14,270 --> 00:03:17,490
+So nearby words do not
+necessarily mean the same thing.
+
+59
+00:03:17,940 --> 00:03:22,020
+In the next lesson, we will watch a
+computer learn the coordinates of a word.
+
+60
+00:03:22,470 --> 00:03:26,985
+A word embedding represents a word with
+numbers that can capture patterns in how
+
+61
+00:03:26,985 --> 00:03:28,170
+people use that word.

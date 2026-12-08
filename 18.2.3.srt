@@ -1,0 +1,396 @@
+1
+00:00:00,800 --> 00:00:05,921
+Imagine that our pottery studio wants a
+computer to study its shapes and create new
+
+2
+00:00:05,921 --> 00:00:06,230
+ones.
+
+3
+00:00:06,680 --> 00:00:10,240
+Look at this bowl, with measurements
+of two, three and five.
+
+4
+00:00:10,690 --> 00:00:15,390
+Can the computer describe this bowl with
+a latent variable, then rebuild the bowl?
+
+5
+00:00:15,840 --> 00:00:20,650
+Look at two small networks, with
+neurons drawn as circles in layers.
+
+6
+00:00:21,100 --> 00:00:24,910
+The first network receives the
+three pottery measurements.
+
+7
+00:00:25,360 --> 00:00:28,466
+Instead of producing one
+value for the latent variable,
+
+8
+00:00:28,466 --> 00:00:31,290
+this network describes a
+range of possible values.
+
+9
+00:00:31,740 --> 00:00:33,850
+We call this first network the encoder.
+
+10
+00:00:34,300 --> 00:00:37,400
+The encoder describes a
+bell-shaped distribution,
+
+11
+00:00:37,400 --> 00:00:39,930
+with most latent values near its centre.
+
+12
+00:00:40,380 --> 00:00:41,980
+The mean tells us where the centre is.
+
+13
+00:00:42,430 --> 00:00:46,010
+The standard deviation tells us how
+spread out the latent values are.
+
+14
+00:00:46,460 --> 00:00:48,884
+We also draw a reference distribution,
+
+15
+00:00:48,884 --> 00:00:52,200
+with a mean of zero and a
+standard deviation of one.
+
+16
+00:00:52,650 --> 00:00:56,919
+We want the encoder's distribution to
+stay reasonably close to this reference
+
+17
+00:00:56,919 --> 00:00:57,640
+distribution.
+
+18
+00:00:58,090 --> 00:01:02,120
+Now we sample a latent value at random
+from the encoder's distribution.
+
+19
+00:01:02,570 --> 00:01:06,898
+The second network receives this latent
+value and produces three pottery
+
+20
+00:01:06,898 --> 00:01:07,680
+measurements.
+
+21
+00:01:08,130 --> 00:01:10,300
+We call this second network the decoder.
+
+22
+00:01:10,750 --> 00:01:15,910
+In our small example, the decoder keeps
+the bottom at two and the middle at three.
+
+23
+00:01:16,360 --> 00:01:20,610
+The decoder finds the rim measurement
+by adding the latent value to three.
+
+24
+00:01:21,060 --> 00:01:26,180
+At first, the encoder's mean is zero,
+and its standard deviation is one.
+
+25
+00:01:26,630 --> 00:01:31,320
+So the reconstructed rim has a mean of
+three, although individual results vary.
+
+26
+00:01:31,770 --> 00:01:36,544
+We measure each reconstruction error by
+finding the difference between the original
+
+27
+00:01:36,544 --> 00:01:38,270
+rim and the reconstructed rim.
+
+28
+00:01:38,720 --> 00:01:42,940
+We square each error, which means
+multiplying the error by itself.
+
+29
+00:01:43,390 --> 00:01:46,932
+Half the average squared error
+is our reconstruction loss,
+
+30
+00:01:46,932 --> 00:01:49,680
+a number that measures
+how poorly we rebuild.
+
+31
+00:01:50,130 --> 00:01:52,628
+Because we sample different latent values,
+
+32
+00:01:52,628 --> 00:01:55,720
+we calculate this average
+over all possible choices.
+
+33
+00:01:56,170 --> 00:01:59,000
+Our starting reconstruction
+loss is two point five.
+
+34
+00:01:59,450 --> 00:02:03,985
+We use KL divergence from the previous
+lesson to measure how far the encoder's
+
+35
+00:02:03,985 --> 00:02:06,310
+distribution differs from the reference.
+
+36
+00:02:06,760 --> 00:02:11,570
+This gives us a second loss, called the
+KL penalty, which is currently zero.
+
+37
+00:02:12,020 --> 00:02:15,260
+Adding both losses gives a
+total loss of two point five.
+
+38
+00:02:15,710 --> 00:02:21,372
+These two networks, trained using both
+losses, form a variational autoencoder,
+
+39
+00:02:21,372 --> 00:02:21,880
+or VAE.
+
+40
+00:02:22,330 --> 00:02:25,650
+Let us train the encoder
+by changing only its mean.
+
+41
+00:02:26,100 --> 00:02:31,120
+The decoder and the standard deviation
+stay fixed throughout this example.
+
+42
+00:02:31,570 --> 00:02:35,832
+The gradient tells us how fast the total
+loss changes when we nudge the mean up a
+
+43
+00:02:35,832 --> 00:02:36,200
+little.
+
+44
+00:02:36,650 --> 00:02:41,770
+Our learning rate is zero point two five,
+which controls the size of each change.
+
+45
+00:02:42,220 --> 00:02:45,860
+In the first training step,
+the gradient is negative two.
+
+46
+00:02:46,310 --> 00:02:50,510
+We move against this gradient,
+increasing the mean by zero point five.
+
+47
+00:02:50,960 --> 00:02:53,051
+The new mean is zero point five,
+
+48
+00:02:53,051 --> 00:02:56,450
+giving a mean reconstructed
+rim of three point five.
+
+49
+00:02:56,900 --> 00:03:00,881
+The reconstruction loss falls
+to one point six two five,
+
+50
+00:03:00,881 --> 00:03:04,720
+while the KL penalty rises
+to zero point one two five.
+
+51
+00:03:05,170 --> 00:03:07,830
+The total loss falls to
+one point seven five.
+
+52
+00:03:08,280 --> 00:03:11,951
+In the second training step,
+the gradient is negative one,
+
+53
+00:03:11,951 --> 00:03:14,800
+so the mean increases
+by zero point two five.
+
+54
+00:03:15,250 --> 00:03:17,771
+The new mean is zero point seven five,
+
+55
+00:03:17,771 --> 00:03:21,620
+giving a mean reconstructed
+rim of three point seven five.
+
+56
+00:03:22,070 --> 00:03:25,411
+The reconstruction loss is
+about one point two eight,
+
+57
+00:03:25,411 --> 00:03:28,500
+and the KL penalty is
+about zero point two eight.
+
+58
+00:03:28,950 --> 00:03:31,910
+The total loss falls to
+about one point five six.
+
+59
+00:03:32,360 --> 00:03:36,594
+In the third training step, the
+gradient is negative zero point five,
+
+60
+00:03:36,594 --> 00:03:39,600
+so the mean increases by
+zero point one two five.
+
+61
+00:03:40,050 --> 00:03:42,841
+The new mean is zero
+point eight seven five,
+
+62
+00:03:42,841 --> 00:03:46,900
+giving a mean reconstructed rim
+of three point eight seven five.
+
+63
+00:03:47,350 --> 00:03:50,912
+The reconstruction loss is
+about one point one three,
+
+64
+00:03:50,912 --> 00:03:54,340
+and the KL penalty is about
+zero point three eight.
+
+65
+00:03:54,790 --> 00:03:57,610
+The total loss falls to
+about one point five two.
+
+66
+00:03:58,060 --> 00:04:03,202
+Watch the learning continue as the mean
+approaches one and the total loss approaches
+
+67
+00:04:03,202 --> 00:04:04,120
+one point five.
+
+68
+00:04:04,570 --> 00:04:07,148
+The reconstruction loss approaches one,
+
+69
+00:04:07,148 --> 00:04:10,320
+while the KL penalty
+approaches zero point five.
+
+70
+00:04:10,770 --> 00:04:14,330
+We can now write the two goals
+of our network as one formula.
+
+71
+00:04:14,780 --> 00:04:19,120
+Total loss equals reconstruction
+loss plus KL penalty.
+
+72
+00:04:19,570 --> 00:04:25,250
+In our example, removing the KL penalty
+would allow the encoder's mean to reach two.
+
+73
+00:04:25,700 --> 00:04:29,141
+The mean reconstructed rim would
+then match the original rim,
+
+74
+00:04:29,141 --> 00:04:33,540
+but the latent distribution would sit
+further from the reference distribution.
+
+75
+00:04:33,990 --> 00:04:38,807
+Keeping the latent distribution close to
+the reference helps us generate shapes
+
+76
+00:04:38,807 --> 00:04:40,880
+without needing an original shape.
+
+77
+00:04:41,330 --> 00:04:42,042
+For example,
+
+78
+00:04:42,042 --> 00:04:47,022
+choose zero point five from the reference
+distribution and send that number directly
+
+79
+00:04:47,022 --> 00:04:48,030
+into the decoder.
+
+80
+00:04:48,480 --> 00:04:52,328
+The decoder produces a new
+shape with measurements of two,
+
+81
+00:04:52,328 --> 00:04:54,120
+three and three point five.
+
+82
+00:04:54,570 --> 00:04:55,144
+Remember:
+
+83
+00:04:55,144 --> 00:05:00,498
+a variational autoencoder learns to rebuild
+examples while keeping its latent values
+
+84
+00:05:00,498 --> 00:05:02,920
+organised for generating new examples.

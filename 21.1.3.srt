@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:03,740
+A visitor types two words: late fee.
+
+2
+00:00:04,190 --> 00:00:07,770
+Before the assistant can answer, it
+must find the right page of the guide.
+
+3
+00:00:08,220 --> 00:00:12,320
+Finding the most useful pieces of text
+for a question is called retrieval.
+
+4
+00:00:12,770 --> 00:00:15,850
+Here are the six pages,
+as six glowing cards.
+
+5
+00:00:16,300 --> 00:00:20,750
+The words of the question are called
+the query. Our query is: late fee.
+
+6
+00:00:21,200 --> 00:00:23,620
+Let's look for the query
+words on every page.
+
+7
+00:00:24,070 --> 00:00:29,370
+The word late appears only on page
+four. It appears there three times.
+
+8
+00:00:29,820 --> 00:00:34,060
+The word fee appears on page four
+twice, and on page five once.
+
+9
+00:00:34,510 --> 00:00:38,590
+Pages one, two, three and
+six contain neither word.
+
+10
+00:00:39,040 --> 00:00:40,823
+So the first idea is easy:
+
+11
+00:00:40,823 --> 00:00:44,800
+a page that shares words with
+the query is a better match.
+
+12
+00:00:45,250 --> 00:00:46,930
+But not all words are worth the same.
+
+13
+00:00:47,380 --> 00:00:52,180
+Imagine the query was: the late fee. The
+word the is on four of the six pages.
+
+14
+00:00:52,630 --> 00:00:57,650
+A word found almost everywhere tells you
+almost nothing about which page to pick.
+
+15
+00:00:58,100 --> 00:01:02,952
+A rare word is a strong clue. You
+met this idea in unit nineteen:
+
+16
+00:01:02,952 --> 00:01:07,430
+TF IDF gave less credit to words
+found in nearly every text.
+
+17
+00:01:07,880 --> 00:01:12,090
+So each word gets a word score. A word
+score is how much the word counts.
+
+18
+00:01:12,540 --> 00:01:16,020
+The fewer pages a word appears
+on, the bigger its word score.
+
+19
+00:01:16,470 --> 00:01:20,440
+Late is on one page only. Its word
+score is about one and a half.
+
+20
+00:01:20,890 --> 00:01:24,570
+Fee is on two pages. Its
+word score is about one.
+
+21
+00:01:25,020 --> 00:01:28,300
+The, on four pages, would
+get less than one half.
+
+22
+00:01:28,750 --> 00:01:32,010
+The second idea: repeats
+help, but less and less.
+
+23
+00:01:32,460 --> 00:01:37,395
+Think of a friend who recommends a café.
+The second time they say it, you listen.
+
+24
+00:01:37,395 --> 00:01:39,040
+The tenth time adds little.
+
+25
+00:01:39,490 --> 00:01:43,130
+On a page of average length,
+one mention counts as one.
+
+26
+00:01:43,580 --> 00:01:47,080
+Three mentions count only about
+one and a half, not three.
+
+27
+00:01:47,530 --> 00:01:51,066
+With the usual settings,
+however many mentions there are,
+
+28
+00:01:51,066 --> 00:01:53,610
+the count never goes above two point two.
+
+29
+00:01:54,060 --> 00:01:58,440
+A count that grows slowly and stops
+below a ceiling is called capped.
+
+30
+00:01:58,890 --> 00:02:01,030
+The third idea: page length.
+
+31
+00:02:01,480 --> 00:02:05,415
+A long page shares more words
+with any query just by chance.
+
+32
+00:02:05,415 --> 00:02:09,940
+So a long page gets a small discount,
+and a short page a small bonus.
+
+33
+00:02:10,390 --> 00:02:14,520
+Our six pages are all about the same length,
+so this makes little difference here.
+
+34
+00:02:14,970 --> 00:02:17,420
+Now let's score page
+four, one word at a time.
+
+35
+00:02:17,870 --> 00:02:20,730
+Late: three mentions count
+about one and a half.
+
+36
+00:02:21,180 --> 00:02:25,420
+Times its word score, about one and a
+half. That gives about two point four.
+
+37
+00:02:25,870 --> 00:02:29,290
+Fee: two mentions count
+about one point four.
+
+38
+00:02:29,740 --> 00:02:33,280
+Times its word score, about one.
+That gives about one point four.
+
+39
+00:02:33,730 --> 00:02:36,488
+Add them: two point four
+plus one point four.
+
+40
+00:02:36,488 --> 00:02:39,000
+Page four scores about three point eight.
+
+41
+00:02:39,450 --> 00:02:44,790
+Page five has fee once. One, times a word
+score of about one. It scores about one.
+
+42
+00:02:45,240 --> 00:02:47,810
+The other four pages score zero.
+
+43
+00:02:48,260 --> 00:02:52,890
+Sorted from high to low, page four
+comes first. That is the late fee page.
+
+44
+00:02:53,340 --> 00:02:59,256
+This recipe is called BM25. You can
+think of it as an improved TF IDF,
+
+45
+00:02:59,256 --> 00:03:01,200
+made for ranking pages.
+
+46
+00:03:01,650 --> 00:03:05,689
+Matching pages by their exact
+words is called lexical retrieval.
+
+47
+00:03:05,689 --> 00:03:07,330
+Lexical means about words.
+
+48
+00:03:07,780 --> 00:03:12,651
+In words: for each query word, multiply
+its word score by its capped count.
+
+49
+00:03:12,651 --> 00:03:14,600
+Then add over the query words.
+
+50
+00:03:15,050 --> 00:03:22,046
+This is what BM25 is for: a fast, reliable
+first search, especially for names,
+
+51
+00:03:22,046 --> 00:03:23,930
+codes and rare words.
+
+52
+00:03:24,380 --> 00:03:27,850
+It needs no training. It works
+the moment you have the pages.
+
+53
+00:03:28,300 --> 00:03:34,210
+Here is a common trap. BM25 only sees
+the same words, not the same meaning.
+
+54
+00:03:34,660 --> 00:03:39,540
+Imagine the visitor asks: what happens if
+I bring a novel back after the deadline?
+
+55
+00:03:39,990 --> 00:03:45,380
+Page four never says novel, deadline
+or bring. So BM25 misses it.
+
+56
+00:03:45,830 --> 00:03:49,850
+In the next lesson, we will match
+pages by meaning instead of by words.
+
+57
+00:03:50,300 --> 00:03:55,145
+In one sentence: BM25 ranks pages
+by the query words they contain,
+
+58
+00:03:55,145 --> 00:03:59,770
+giving rare words bigger word
+scores and repeats less and less.

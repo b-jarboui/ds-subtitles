@@ -1,0 +1,287 @@
+1
+00:00:00,800 --> 00:00:05,470
+Imagine a small language model that reads
+words and tries to predict the next word.
+
+2
+00:00:05,920 --> 00:00:08,780
+We give the model four
+words: the red cup fell.
+
+3
+00:00:09,230 --> 00:00:10,300
+What word might come next?
+
+4
+00:00:10,750 --> 00:00:12,110
+To make a good prediction,
+
+5
+00:00:12,110 --> 00:00:15,250
+the model needs to connect
+information from different words.
+
+6
+00:00:15,700 --> 00:00:20,780
+For example, knowing that a cup fell may
+help the model predict the word down.
+
+7
+00:00:21,230 --> 00:00:24,760
+But how does the model find useful
+information among the four words?
+
+8
+00:00:25,210 --> 00:00:28,440
+First, let us see how the
+model represents each word.
+
+9
+00:00:28,890 --> 00:00:32,540
+A language model reads small
+pieces of text called tokens.
+
+10
+00:00:32,990 --> 00:00:36,070
+In our example, each word is one token.
+
+11
+00:00:36,520 --> 00:00:41,770
+We draw four circles below each token,
+with one number inside each circle.
+
+12
+00:00:42,220 --> 00:00:45,960
+For the, the numbers are
+one, zero, zero, zero.
+
+13
+00:00:46,410 --> 00:00:49,540
+For red, they are zero, one, zero, zero.
+
+14
+00:00:49,990 --> 00:00:53,350
+For cup, they are zero, zero, one, zero.
+
+15
+00:00:53,800 --> 00:00:57,540
+And for fell, they are
+zero, zero, zero, one.
+
+16
+00:00:57,990 --> 00:01:02,729
+An ordered group of numbers like this is
+called a vector. To keep the example clean,
+
+17
+00:01:02,729 --> 00:01:05,550
+each token gets a simple
+vector with a single one.
+
+18
+00:01:06,000 --> 00:01:10,730
+Now imagine that each token needs three
+different cards to exchange information.
+
+19
+00:01:11,180 --> 00:01:14,700
+The first card describes what
+information the token is looking for.
+
+20
+00:01:15,150 --> 00:01:19,630
+The second card helps other tokens decide
+whether this token has useful information.
+
+21
+00:01:20,080 --> 00:01:23,840
+The third card carries the
+information that this token can share.
+
+22
+00:01:24,290 --> 00:01:27,760
+The model uses groups of numbers
+instead of words on these cards.
+
+23
+00:01:28,210 --> 00:01:32,040
+This way of finding and mixing useful
+information is called attention.
+
+24
+00:01:32,490 --> 00:01:35,830
+In attention, we call the first
+group of numbers the query.
+
+25
+00:01:36,280 --> 00:01:37,890
+We call the second group the key.
+
+26
+00:01:38,340 --> 00:01:40,330
+And we call the third group the value.
+
+27
+00:01:40,780 --> 00:01:45,390
+Let us follow the token fell through
+a small network of connected circles.
+
+28
+00:01:45,840 --> 00:01:51,230
+On the left, we have its original
+four numbers: zero, zero, zero, one.
+
+29
+00:01:51,680 --> 00:01:54,980
+On the right, we draw three
+separate groups of circles.
+
+30
+00:01:55,430 --> 00:02:00,290
+The query and the key each have four
+circles, while the value has two.
+
+31
+00:02:00,740 --> 00:02:04,830
+Lines connect the original circles
+to the circles in each group.
+
+32
+00:02:05,280 --> 00:02:07,267
+Each line has a number called a weight,
+
+33
+00:02:07,267 --> 00:02:10,680
+which controls how much information
+passes through that connection.
+
+34
+00:02:11,130 --> 00:02:14,550
+A weight tells us what number to
+multiply the incoming number by.
+
+35
+00:02:15,000 --> 00:02:18,390
+Look at the fourth original
+circle, which contains one.
+
+36
+00:02:18,840 --> 00:02:22,470
+Its connection to the first
+query circle has a weight of two.
+
+37
+00:02:22,920 --> 00:02:24,200
+One times two makes two.
+
+38
+00:02:24,650 --> 00:02:28,900
+Every other connection from this circle
+has a weight of zero in our example.
+
+39
+00:02:29,350 --> 00:02:33,990
+The first three original circles contain
+zeros, so they contribute nothing.
+
+40
+00:02:34,440 --> 00:02:38,890
+Our query for fell is now
+two, zero, zero, zero.
+
+41
+00:02:39,340 --> 00:02:43,030
+Its key is zero, zero, zero, zero.
+
+42
+00:02:43,480 --> 00:02:45,490
+Its value is zero, zero.
+
+43
+00:02:45,940 --> 00:02:50,664
+Turning one vector into another through
+these weighted connections is called a
+
+44
+00:02:50,664 --> 00:02:51,330
+projection.
+
+45
+00:02:51,780 --> 00:02:56,270
+We use three separate projections because
+the three vectors have different jobs.
+
+46
+00:02:56,720 --> 00:03:00,230
+Now watch the same network
+calculate the three vectors for cup.
+
+47
+00:03:00,680 --> 00:03:04,450
+Its query becomes zero, two, zero, zero.
+
+48
+00:03:04,900 --> 00:03:08,500
+Its key becomes one, zero, zero, zero.
+
+49
+00:03:08,950 --> 00:03:11,060
+Its value becomes two, zero.
+
+50
+00:03:11,510 --> 00:03:14,320
+Look at the query for fell
+beside the key for cup.
+
+51
+00:03:14,770 --> 00:03:16,970
+Both have a positive number
+in the first circle.
+
+52
+00:03:17,420 --> 00:03:21,850
+These numbers will help the model decide
+how much information to receive from cup.
+
+53
+00:03:22,300 --> 00:03:26,680
+We can write the calculation for each
+output circle in one short formula.
+
+54
+00:03:27,130 --> 00:03:31,985
+Output equals the sum of all incoming
+numbers multiplied by their own connection
+
+55
+00:03:31,985 --> 00:03:32,470
+weights.
+
+56
+00:03:32,920 --> 00:03:36,529
+Real models learn these connection
+weights during training,
+
+57
+00:03:36,529 --> 00:03:39,220
+but our teaching example
+uses fixed weights.
+
+58
+00:03:39,670 --> 00:03:43,750
+Do not think of a query as a written
+question or a key as a written answer.
+
+59
+00:03:44,200 --> 00:03:48,240
+Both are groups of numbers that help
+the model find useful information.
+
+60
+00:03:48,690 --> 00:03:52,604
+Remember: the query looks for a
+match, the key helps find a match,
+
+61
+00:03:52,604 --> 00:03:54,620
+and the value carries information.

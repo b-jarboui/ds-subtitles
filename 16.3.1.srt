@@ -1,0 +1,252 @@
+1
+00:00:00,800 --> 00:00:02,710
+Imagine you work at a parcel depot.
+
+2
+00:00:03,160 --> 00:00:07,100
+A depot is a place where parcels
+are collected and sent for delivery.
+
+3
+00:00:07,550 --> 00:00:09,600
+Each parcel has a promised delivery time.
+
+4
+00:00:10,050 --> 00:00:12,270
+A parcel is late if it misses that time.
+
+5
+00:00:12,720 --> 00:00:15,660
+Before a parcel leaves, you want
+to know its chance of being late.
+
+6
+00:00:16,110 --> 00:00:19,185
+Should you estimate that
+chance early in the morning,
+
+7
+00:00:19,185 --> 00:00:21,100
+or just before the parcel leaves?
+
+8
+00:00:21,550 --> 00:00:22,980
+Here is a parcel called Nell.
+
+9
+00:00:23,430 --> 00:00:25,020
+Nell is booked on the North route.
+
+10
+00:00:25,470 --> 00:00:28,290
+A route is the path a parcel
+takes during delivery.
+
+11
+00:00:28,740 --> 00:00:32,100
+At six in the morning, the depot
+has some information about Nell.
+
+12
+00:00:32,550 --> 00:00:34,120
+The planned route is North.
+
+13
+00:00:34,570 --> 00:00:36,990
+The expected loading wait is two minutes.
+
+14
+00:00:37,440 --> 00:00:41,590
+The loading wait is the time a
+parcel waits before workers load it.
+
+15
+00:00:42,040 --> 00:00:45,370
+The depot sends these two pieces
+of information to a model.
+
+16
+00:00:45,820 --> 00:00:49,010
+A model is a tool that uses
+information to make a prediction.
+
+17
+00:00:49,460 --> 00:00:52,720
+A prediction is an estimate of
+something we do not yet know.
+
+18
+00:00:53,170 --> 00:00:56,920
+The model gives Nell a forty
+percent chance of late delivery.
+
+19
+00:00:57,370 --> 00:00:59,150
+Percent means out of one hundred.
+
+20
+00:00:59,600 --> 00:01:04,080
+The model expects forty out of one
+hundred parcels like Nell to arrive late.
+
+21
+00:01:04,530 --> 00:01:05,820
+We call this number Nell's score.
+
+22
+00:01:06,270 --> 00:01:08,680
+The depot saves the score
+next to Nell's name.
+
+23
+00:01:09,130 --> 00:01:12,330
+At eight in the morning,
+Nell is ready to leave.
+
+24
+00:01:12,780 --> 00:01:16,370
+Sending a parcel on its delivery
+route is called dispatch.
+
+25
+00:01:16,820 --> 00:01:19,710
+The planned route and the
+loading wait have not changed.
+
+26
+00:01:20,160 --> 00:01:22,680
+The depot can use the
+score it prepared at six.
+
+27
+00:01:23,130 --> 00:01:26,810
+The depot reviews parcels with
+scores of fifty percent or higher.
+
+28
+00:01:27,260 --> 00:01:32,140
+Nell's score is below fifty percent, so
+this rule does not request a review.
+
+29
+00:01:32,590 --> 00:01:36,910
+Giving people or systems the model
+scores they need is called serving.
+
+30
+00:01:37,360 --> 00:01:41,640
+The depot can prepare scores for many
+parcels together before dispatch.
+
+31
+00:01:42,090 --> 00:01:45,910
+Preparing and saving scores this
+way is called batch serving.
+
+32
+00:01:46,360 --> 00:01:49,390
+Now imagine a different
+morning with the same parcel.
+
+33
+00:01:49,840 --> 00:01:53,650
+At six, the depot prepares
+the same forty percent score.
+
+34
+00:01:54,100 --> 00:01:59,030
+Just before dispatch, the loading wait
+changes from two minutes to six minutes.
+
+35
+00:01:59,480 --> 00:02:01,680
+Let's find how much the
+loading wait changes.
+
+36
+00:02:02,130 --> 00:02:04,770
+Draw the old wait as a row of two blocks.
+
+37
+00:02:05,220 --> 00:02:07,750
+Draw the new wait as a row of six blocks.
+
+38
+00:02:08,200 --> 00:02:10,190
+The new row has four extra blocks.
+
+39
+00:02:10,640 --> 00:02:12,780
+Six minus two equals four minutes.
+
+40
+00:02:13,230 --> 00:02:15,530
+We can write this
+calculation as a formula.
+
+41
+00:02:15,980 --> 00:02:19,210
+Change in wait equals
+new wait minus old wait.
+
+42
+00:02:19,660 --> 00:02:24,040
+The saved score uses two minutes,
+but the current wait is six minutes.
+
+43
+00:02:24,490 --> 00:02:28,630
+The depot sends the current information
+to the model before making its decision.
+
+44
+00:02:29,080 --> 00:02:33,320
+Asking the model for a new score when
+we need one is called live serving.
+
+45
+00:02:33,770 --> 00:02:35,480
+We do not yet know the new score.
+
+46
+00:02:35,930 --> 00:02:39,480
+The model must calculate the new
+score using the six-minute wait.
+
+47
+00:02:39,930 --> 00:02:44,852
+Batch serving is useful when the information
+stays the same and scores are ready
+
+48
+00:02:44,852 --> 00:02:45,590
+when needed.
+
+49
+00:02:46,040 --> 00:02:51,053
+Live serving is useful when the decision
+needs information that can change before
+
+50
+00:02:51,053 --> 00:02:51,610
+dispatch.
+
+51
+00:02:52,060 --> 00:02:56,320
+But a live request needs time to
+reach the model and receive a score.
+
+52
+00:02:56,770 --> 00:03:01,060
+A common mistake is to use a saved score
+after important information changes.
+
+53
+00:03:01,510 --> 00:03:05,269
+Remember: prepare scores early
+when information stays the same,
+
+54
+00:03:05,269 --> 00:03:08,670
+and request live scores when
+current information matters.

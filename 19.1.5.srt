@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:03,850
+Imagine you are writing a book
+review on our library website.
+
+2
+00:00:04,300 --> 00:00:06,270
+You want to write that the
+book has a great ending.
+
+3
+00:00:06,720 --> 00:00:10,600
+You type the word great and wait for
+the computer to suggest the next word.
+
+4
+00:00:11,050 --> 00:00:13,370
+But the computer never suggests ending.
+
+5
+00:00:13,820 --> 00:00:17,210
+Why does this happen, even
+though great ending makes sense?
+
+6
+00:00:17,660 --> 00:00:19,370
+Let's return to our six reviews.
+
+7
+00:00:19,820 --> 00:00:23,340
+We highlight every word that
+comes immediately after great.
+
+8
+00:00:23,790 --> 00:00:26,250
+The word plot appears three times.
+
+9
+00:00:26,700 --> 00:00:28,020
+Book appears twice.
+
+10
+00:00:28,470 --> 00:00:30,200
+And idea appears once.
+
+11
+00:00:30,650 --> 00:00:34,880
+We draw fourteen boxes, one for
+each word in our vocabulary.
+
+12
+00:00:35,330 --> 00:00:39,730
+Let's place one small block in a box
+each time its word follows great.
+
+13
+00:00:40,180 --> 00:00:42,320
+We place three blocks under plot.
+
+14
+00:00:42,770 --> 00:00:43,840
+Two blocks under book.
+
+15
+00:00:44,290 --> 00:00:45,840
+And one block under idea.
+
+16
+00:00:46,290 --> 00:00:50,000
+We have six blocks in total,
+and eleven boxes remain empty.
+
+17
+00:00:50,450 --> 00:00:54,240
+The probability of each word is
+its share of these six blocks.
+
+18
+00:00:54,690 --> 00:00:58,490
+For plot, three out of six
+gives a probability of one half.
+
+19
+00:00:58,940 --> 00:01:02,530
+But ending has no blocks,
+so its probability is zero.
+
+20
+00:01:02,980 --> 00:01:08,191
+Our model treats great ending as impossible
+because it has never seen these words
+
+21
+00:01:08,191 --> 00:01:08,770
+together.
+
+22
+00:01:09,220 --> 00:01:12,630
+But not seeing something before
+does not mean it cannot happen.
+
+23
+00:01:13,080 --> 00:01:17,750
+Imagine we give every word one extra
+block, even if its box is empty.
+
+24
+00:01:18,200 --> 00:01:20,720
+Let's use a different colour
+for these extra blocks.
+
+25
+00:01:21,170 --> 00:01:25,590
+These extra blocks do not represent
+words we actually saw in the reviews.
+
+26
+00:01:26,040 --> 00:01:29,270
+They give every word a small
+probability of being chosen.
+
+27
+00:01:29,720 --> 00:01:32,640
+This way of adjusting
+probabilities is called smoothing.
+
+28
+00:01:33,090 --> 00:01:37,021
+Adding exactly one to every count
+is called add-one smoothing,
+
+29
+00:01:37,021 --> 00:01:39,050
+also known as Laplace smoothing.
+
+30
+00:01:39,500 --> 00:01:42,520
+Let's find our new probabilities,
+one step at a time.
+
+31
+00:01:42,970 --> 00:01:46,590
+We add one block to plot, changing
+its count from three to four.
+
+32
+00:01:47,040 --> 00:01:49,080
+We add one to book, giving us three.
+
+33
+00:01:49,530 --> 00:01:52,130
+We add one to idea, giving us two.
+
+34
+00:01:52,580 --> 00:01:57,000
+We also add one to each of the eleven
+empty boxes, including ending.
+
+35
+00:01:57,450 --> 00:02:01,060
+We had six blocks before, and
+we added fourteen new blocks.
+
+36
+00:02:01,510 --> 00:02:03,280
+Six plus fourteen equals twenty.
+
+37
+00:02:03,730 --> 00:02:07,040
+So we now share twenty blocks
+between our fourteen words.
+
+38
+00:02:07,490 --> 00:02:11,500
+Plot has four out of twenty, giving
+a probability of zero point two.
+
+39
+00:02:11,950 --> 00:02:15,590
+Book has three out of twenty,
+giving zero point one five.
+
+40
+00:02:16,040 --> 00:02:19,210
+Idea has two out of twenty,
+giving zero point one.
+
+41
+00:02:19,660 --> 00:02:23,770
+Ending has one out of twenty,
+giving zero point zero five.
+
+42
+00:02:24,220 --> 00:02:28,980
+Each of the other ten previously unseen
+words also has this small probability.
+
+43
+00:02:29,430 --> 00:02:34,280
+Together, the three previously seen
+words have nine out of twenty blocks.
+
+44
+00:02:34,730 --> 00:02:39,320
+The eleven previously unseen words
+have eleven out of twenty blocks.
+
+45
+00:02:39,770 --> 00:02:44,510
+Nine plus eleven equals twenty, so all
+our probabilities still add up to one.
+
+46
+00:02:44,960 --> 00:02:48,080
+Now we can write our two
+steps in one short formula.
+
+47
+00:02:48,530 --> 00:02:52,980
+The new probability equals the new word
+count divided by the new total count.
+
+48
+00:02:53,430 --> 00:02:56,640
+The new word count is the
+original word count plus one.
+
+49
+00:02:57,090 --> 00:03:01,777
+The new total count is the original total
+count plus the number of words in our
+
+50
+00:03:01,777 --> 00:03:02,430
+vocabulary.
+
+51
+00:03:02,880 --> 00:03:05,324
+Our model can now suggest great ending,
+
+52
+00:03:05,324 --> 00:03:08,520
+even though this pair never
+appears in our reviews.
+
+53
+00:03:08,970 --> 00:03:13,780
+Smoothing is useful when we estimate
+probabilities from a small amount of data.
+
+54
+00:03:14,230 --> 00:03:16,210
+But look again at the probability of plot.
+
+55
+00:03:16,660 --> 00:03:20,250
+Before smoothing, plot had a
+probability of zero point five.
+
+56
+00:03:20,700 --> 00:03:24,370
+After smoothing, that probability
+falls to zero point two.
+
+57
+00:03:24,820 --> 00:03:30,016
+Giving some probability to unseen words
+leaves less probability for words we have
+
+58
+00:03:30,016 --> 00:03:30,850
+already seen.
+
+59
+00:03:31,300 --> 00:03:36,450
+With many unseen words, add-one smoothing
+can give those words too much probability.
+
+60
+00:03:36,900 --> 00:03:42,532
+Smoothing gives unseen possibilities a small
+probability instead of treating them as
+
+61
+00:03:42,532 --> 00:03:43,270
+impossible.

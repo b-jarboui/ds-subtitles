@@ -1,0 +1,310 @@
+1
+00:00:00,800 --> 00:00:05,975
+Imagine you want to describe each of our
+eight teas using only a few basic flavor
+
+2
+00:00:05,975 --> 00:00:06,550
+patterns.
+
+3
+00:00:07,000 --> 00:00:10,440
+Could you describe each tea as
+a mixture of these patterns?
+
+4
+00:00:10,890 --> 00:00:14,720
+Here are our eight teas, each
+with twelve tasting scores.
+
+5
+00:00:15,170 --> 00:00:17,300
+Look at the twelve scores for tea A.
+
+6
+00:00:17,750 --> 00:00:21,840
+The first six scores are one,
+three, two, two, two and two.
+
+7
+00:00:22,290 --> 00:00:24,150
+The last six scores are all three.
+
+8
+00:00:24,600 --> 00:00:27,450
+Notice that the scores within
+each group are similar.
+
+9
+00:00:27,900 --> 00:00:31,917
+Imagine building a tasting
+profile using two basic parts,
+
+10
+00:00:31,917 --> 00:00:33,890
+like mixing two ingredients.
+
+11
+00:00:34,340 --> 00:00:38,610
+Draw the first part with a score of one
+for each of the first six attributes.
+
+12
+00:00:39,060 --> 00:00:40,840
+Its last six scores are zero.
+
+13
+00:00:41,290 --> 00:00:45,840
+Draw the second part with a score of
+one for each of the last six attributes.
+
+14
+00:00:46,290 --> 00:00:47,990
+Its first six scores are zero.
+
+15
+00:00:48,440 --> 00:00:52,610
+Take two copies of the first part
+and three copies of the second part.
+
+16
+00:00:53,060 --> 00:00:56,660
+Add these copies together to
+build one tasting profile.
+
+17
+00:00:57,110 --> 00:01:00,400
+The result has six scores of
+two and six scores of three.
+
+18
+00:01:00,850 --> 00:01:04,200
+Compare this profile with the
+original scores for tea A.
+
+19
+00:01:04,650 --> 00:01:09,680
+Ten scores match exactly, while floral
+and jasmine each differ by one.
+
+20
+00:01:10,130 --> 00:01:12,940
+Notice that we only add
+parts to build our profile.
+
+21
+00:01:13,390 --> 00:01:17,980
+Every part and every amount is
+zero or positive, never negative.
+
+22
+00:01:18,430 --> 00:01:22,020
+We call numbers that are zero or
+positive nonnegative numbers.
+
+23
+00:01:22,470 --> 00:01:26,370
+A table of numbers arranged in rows
+and columns is called a matrix.
+
+24
+00:01:26,820 --> 00:01:31,559
+Replacing one large matrix with smaller
+matrices that combine to rebuild it is
+
+25
+00:01:31,559 --> 00:01:33,260
+called matrix factorization.
+
+26
+00:01:33,710 --> 00:01:36,708
+When the parts and their
+amounts cannot be negative,
+
+27
+00:01:36,708 --> 00:01:39,360
+we call this nonnegative
+matrix factorization.
+
+28
+00:01:39,810 --> 00:01:42,850
+But how can a computer learn
+how much of each part to use?
+
+29
+00:01:43,300 --> 00:01:47,800
+For now, keep our two basic parts fixed
+and let the computer learn their amounts.
+
+30
+00:01:48,250 --> 00:01:52,440
+Start with zero copies of the first
+part and one copy of the second part.
+
+31
+00:01:52,890 --> 00:01:56,370
+Our first guess has six scores
+of zero and six scores of one.
+
+32
+00:01:56,820 --> 00:02:00,670
+Subtract each guessed score from its
+original score to find the difference.
+
+33
+00:02:01,120 --> 00:02:04,010
+Square every difference
+and add the results.
+
+34
+00:02:04,460 --> 00:02:06,870
+This gives a total squared error of fifty.
+
+35
+00:02:07,320 --> 00:02:10,690
+We use this error as our loss, a
+number we want to make smaller.
+
+36
+00:02:11,140 --> 00:02:14,520
+Find the mean of the six
+original scores in each group.
+
+37
+00:02:14,970 --> 00:02:18,040
+The first mean is two, and
+the second mean is three.
+
+38
+00:02:18,490 --> 00:02:22,800
+At each learning step, move each amount
+halfway toward its group's mean.
+
+39
+00:02:23,250 --> 00:02:27,520
+For the first step, the first amount
+increases by one, from zero to one.
+
+40
+00:02:27,970 --> 00:02:31,010
+The second amount increases
+by one, from one to two.
+
+41
+00:02:31,460 --> 00:02:33,690
+Rebuild the profile
+with these new amounts.
+
+42
+00:02:34,140 --> 00:02:36,560
+The loss falls from fifty to fourteen.
+
+43
+00:02:37,010 --> 00:02:42,030
+For the second step, the first amount
+increases by half, reaching one point five.
+
+44
+00:02:42,480 --> 00:02:46,610
+The second amount also increases
+by half, reaching two point five.
+
+45
+00:02:47,060 --> 00:02:50,200
+Rebuild the profile again,
+and the loss falls to five.
+
+46
+00:02:50,650 --> 00:02:53,990
+For the third step, increase
+each amount by one quarter.
+
+47
+00:02:54,440 --> 00:02:57,134
+The first amount reaches
+one point seven five,
+
+48
+00:02:57,134 --> 00:02:59,710
+and the second reaches
+two point seven five.
+
+49
+00:03:00,160 --> 00:03:02,320
+The loss falls to two point seven five.
+
+50
+00:03:02,770 --> 00:03:07,140
+Now repeat the steps faster and watch
+the loss curve become nearly flat.
+
+51
+00:03:07,590 --> 00:03:11,370
+The amounts approach two and three,
+while the loss approaches two.
+
+52
+00:03:11,820 --> 00:03:16,900
+The remaining loss comes from the two
+differences in floral and jasmine scores.
+
+53
+00:03:17,350 --> 00:03:22,690
+In full nonnegative matrix factorization,
+the computer also learns the basic parts.
+
+54
+00:03:23,140 --> 00:03:26,686
+The computer repeatedly improves
+the amounts and the parts,
+
+55
+00:03:26,686 --> 00:03:28,670
+keeping every number nonnegative.
+
+56
+00:03:29,120 --> 00:03:32,450
+We can write our rebuilding
+process in one short formula.
+
+57
+00:03:32,900 --> 00:03:37,700
+Rebuilt score equals the sum of each
+part's score multiplied by its amount.
+
+58
+00:03:38,150 --> 00:03:43,215
+Use nonnegative matrix factorization when
+you want to describe many nonnegative
+
+59
+00:03:43,215 --> 00:03:45,780
+measurements as mixtures of fewer parts.
+
+60
+00:03:46,230 --> 00:03:50,930
+For our teas, these parts give us a shorter
+description of each tasting profile.
+
+61
+00:03:51,380 --> 00:03:54,577
+Be careful: the learned
+parts are useful patterns,
+
+62
+00:03:54,577 --> 00:03:57,390
+not necessarily real
+ingredients in the tea.
+
+63
+00:03:57,840 --> 00:03:58,419
+Remember:
+
+64
+00:03:58,419 --> 00:04:03,570
+nonnegative matrix factorization builds
+larger profiles by adding smaller parts,
+
+65
+00:04:03,570 --> 00:04:05,630
+without ever subtracting a part.

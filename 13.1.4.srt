@@ -1,0 +1,356 @@
+1
+00:00:00,800 --> 00:00:03,660
+Imagine we want to improve
+our fruit sorting machine.
+
+2
+00:00:04,110 --> 00:00:07,440
+So far, we have compared fruits
+using their weight and hue.
+
+3
+00:00:07,890 --> 00:00:12,133
+Would measuring more things about each
+fruit help our machine make better
+
+4
+00:00:12,133 --> 00:00:12,830
+predictions?
+
+5
+00:00:13,280 --> 00:00:16,090
+Let's return to our drawing
+of the twelve known fruits.
+
+6
+00:00:16,540 --> 00:00:21,180
+Our unknown fruit weighs one hundred
+and fifty grams and has a hue of four.
+
+7
+00:00:21,630 --> 00:00:23,920
+We place it on the drawing
+as a white diamond.
+
+8
+00:00:24,370 --> 00:00:27,580
+This time, let's focus on
+just two of our known fruits.
+
+9
+00:00:28,030 --> 00:00:32,100
+One is a plum weighing one hundred
+and fifty grams, with a hue of three.
+
+10
+00:00:32,550 --> 00:00:37,070
+The other is a pear weighing one hundred
+and fifty grams, with a hue of seven.
+
+11
+00:00:37,520 --> 00:00:40,340
+Draw a line from our diamond
+to each of these fruits.
+
+12
+00:00:40,790 --> 00:00:42,750
+The plum is one grid space away.
+
+13
+00:00:43,200 --> 00:00:45,380
+The pear is three grid spaces away.
+
+14
+00:00:45,830 --> 00:00:48,400
+The pear is three times
+as far away as the plum.
+
+15
+00:00:48,850 --> 00:00:52,090
+Our machine can clearly
+tell which fruit is closer.
+
+16
+00:00:52,540 --> 00:00:56,722
+Now imagine recording extra measurements
+that tell us nothing about the type of
+
+17
+00:00:56,722 --> 00:00:57,040
+fruit.
+
+18
+00:00:57,490 --> 00:01:02,520
+For example, imagine measuring the position
+of each fruit on its packing tray.
+
+19
+00:01:02,970 --> 00:01:07,365
+Where a worker happens to place a fruit
+need not tell us whether it is a plum or
+
+20
+00:01:07,365 --> 00:01:07,640
+pear.
+
+21
+00:01:08,090 --> 00:01:12,570
+Each new measurement gives us another
+direction in which to compare the fruits.
+
+22
+00:01:13,020 --> 00:01:15,900
+Each of these measurement
+directions is called a dimension.
+
+23
+00:01:16,350 --> 00:01:19,148
+We cannot easily draw
+many dimensions together,
+
+24
+00:01:19,148 --> 00:01:21,470
+so let's use two distance bars instead.
+
+25
+00:01:21,920 --> 00:01:23,033
+For this example,
+
+26
+00:01:23,033 --> 00:01:27,880
+imagine every extra measurement differs
+by one unit for both known fruits.
+
+27
+00:01:28,330 --> 00:01:32,971
+Watch what happens as we include eight of
+these extra measurements in our distance
+
+28
+00:01:32,971 --> 00:01:33,650
+calculation.
+
+29
+00:01:34,100 --> 00:01:39,157
+Remember that we calculate distance by
+squaring the differences, adding them,
+
+30
+00:01:39,157 --> 00:01:40,930
+and taking the square root.
+
+31
+00:01:41,380 --> 00:01:46,530
+Our original distance to the plum was
+one, which gives one when squared.
+
+32
+00:01:46,980 --> 00:01:51,240
+Each extra measurement adds another
+one to this squared distance.
+
+33
+00:01:51,690 --> 00:01:53,350
+One plus eight gives nine.
+
+34
+00:01:53,800 --> 00:01:56,230
+The square root of nine is three.
+
+35
+00:01:56,680 --> 00:02:00,930
+Our plum is now three units away
+according to all these measurements.
+
+36
+00:02:01,380 --> 00:02:05,880
+The original distance to the pear was
+three, which gives nine when squared.
+
+37
+00:02:06,330 --> 00:02:08,390
+Nine plus eight gives seventeen.
+
+38
+00:02:08,840 --> 00:02:12,730
+The square root of seventeen is
+approximately four point one two.
+
+39
+00:02:13,180 --> 00:02:14,770
+Look at our two distance bars again.
+
+40
+00:02:15,220 --> 00:02:20,060
+The pear is now only about one point
+three seven times as far away as the plum.
+
+41
+00:02:20,510 --> 00:02:22,222
+Let's add even more measurements,
+
+42
+00:02:22,222 --> 00:02:25,180
+bringing the number of extra
+measurements to ninety-nine.
+
+43
+00:02:25,630 --> 00:02:29,100
+For the plum, one plus
+ninety-nine gives one hundred.
+
+44
+00:02:29,550 --> 00:02:31,780
+The square root of one hundred is ten.
+
+45
+00:02:32,230 --> 00:02:35,990
+For the pear, nine plus ninety-nine
+gives one hundred and eight.
+
+46
+00:02:36,440 --> 00:02:39,970
+Its square root is approximately
+ten point three nine.
+
+47
+00:02:40,420 --> 00:02:43,200
+Look at the bars now. Their
+lengths are almost the same.
+
+48
+00:02:43,650 --> 00:02:47,840
+The pear is only about one point zero
+four times as far away as the plum.
+
+49
+00:02:48,290 --> 00:02:52,550
+Nothing about the original weight
+or hue of either fruit has changed.
+
+50
+00:02:53,000 --> 00:02:57,464
+Yet the difference between their distances
+has become much smaller compared with the
+
+51
+00:02:57,464 --> 00:02:58,580
+distances themselves.
+
+52
+00:02:59,030 --> 00:03:04,423
+This tendency for distances to become less
+distinct as dimensions increase is called
+
+53
+00:03:04,423 --> 00:03:05,900
+distance concentration.
+
+54
+00:03:06,350 --> 00:03:09,250
+We can write our calculation
+in one short formula.
+
+55
+00:03:09,700 --> 00:03:14,827
+New distance equals the square root of the
+original distance squared plus the number
+
+56
+00:03:14,827 --> 00:03:16,170
+of extra measurements.
+
+57
+00:03:16,620 --> 00:03:21,707
+This formula works for our example because
+every extra measurement contributes
+
+58
+00:03:21,707 --> 00:03:22,490
+exactly one.
+
+59
+00:03:22,940 --> 00:03:27,275
+Understanding distance concentration helps
+us choose useful measurements for tools
+
+60
+00:03:27,275 --> 00:03:28,650
+such as nearest neighbors.
+
+61
+00:03:29,100 --> 00:03:33,815
+The trap is thinking that collecting more
+measurements must always improve our
+
+62
+00:03:33,815 --> 00:03:34,540
+predictions.
+
+63
+00:03:34,990 --> 00:03:40,056
+Extra measurements that contain no
+useful information can make it harder to
+
+64
+00:03:40,056 --> 00:03:42,420
+recognise genuinely similar fruits.
+
+65
+00:03:42,870 --> 00:03:46,011
+This does not happen in every
+collection of measurements,
+
+66
+00:03:46,011 --> 00:03:48,490
+and useful extra
+measurements can still help.
+
+67
+00:03:48,940 --> 00:03:49,519
+In Try it,
+
+68
+00:03:49,519 --> 00:03:53,920
+change the number of extra measurements
+and watch both distance bars and the
+
+69
+00:03:53,920 --> 00:03:55,020
+calculation update.
+
+70
+00:03:55,470 --> 00:04:00,940
+First, find how many extra measurements make
+the distance to the plum exactly three.
+
+71
+00:04:01,390 --> 00:04:01,708
+Next,
+
+72
+00:04:01,708 --> 00:04:06,918
+predict whether adding ninety-nine extra
+measurements makes the distance bars more
+
+73
+00:04:06,918 --> 00:04:08,570
+or less alike, then check.
+
+74
+00:04:09,020 --> 00:04:13,383
+Press New data to explore different
+starting distances and see how additional
+
+75
+00:04:13,383 --> 00:04:14,800
+measurements affect them.
+
+76
+00:04:15,250 --> 00:04:20,497
+Remember: irrelevant measurements can make
+near and far look increasingly alike,
+
+77
+00:04:20,497 --> 00:04:23,120
+weakening tools that depend on distance.

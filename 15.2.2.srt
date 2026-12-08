@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:02,830
+Let's return to our small delivery cart.
+
+2
+00:00:03,280 --> 00:00:06,730
+The cart starts in cell A and
+needs to reach the dock in cell D.
+
+3
+00:00:07,180 --> 00:00:09,440
+Imagine the cart has two possible routes.
+
+4
+00:00:09,890 --> 00:00:12,750
+On the first route, the
+cart moves right to cell B.
+
+5
+00:00:13,200 --> 00:00:15,340
+The reward for this move is zero.
+
+6
+00:00:15,790 --> 00:00:17,750
+The cart then moves down to the dock.
+
+7
+00:00:18,200 --> 00:00:20,690
+The reward for this move is ten points.
+
+8
+00:00:21,140 --> 00:00:23,180
+The delivery takes two moves.
+
+9
+00:00:23,630 --> 00:00:25,230
+Now let's watch the second route.
+
+10
+00:00:25,680 --> 00:00:28,810
+The cart moves right to cell
+B and earns zero points.
+
+11
+00:00:29,260 --> 00:00:32,960
+It moves left, back to cell
+A, and earns zero points.
+
+12
+00:00:33,410 --> 00:00:36,520
+It moves down to cell C
+and earns zero points.
+
+13
+00:00:36,970 --> 00:00:40,510
+Finally, it moves right to
+the dock and earns ten points.
+
+14
+00:00:40,960 --> 00:00:43,190
+This delivery takes four moves.
+
+15
+00:00:43,640 --> 00:00:48,080
+Let's place the rewards from both routes
+on two lines, in the order they arrive.
+
+16
+00:00:48,530 --> 00:00:50,740
+Both routes earn ten points in total.
+
+17
+00:00:51,190 --> 00:00:53,420
+But the first route
+reaches the dock sooner.
+
+18
+00:00:53,870 --> 00:00:56,420
+How can we teach the cart
+to prefer the first route?
+
+19
+00:00:56,870 --> 00:01:00,160
+Imagine someone offers you the
+same gift today or next week.
+
+20
+00:01:00,610 --> 00:01:03,780
+You might prefer to receive the
+gift today rather than wait.
+
+21
+00:01:04,230 --> 00:01:07,900
+We can give the cart a similar
+reason to prefer earlier rewards.
+
+22
+00:01:08,350 --> 00:01:11,410
+Let's count the reward from the
+first move at its full value.
+
+23
+00:01:11,860 --> 00:01:14,920
+For the second move, we count
+only half of the reward.
+
+24
+00:01:15,370 --> 00:01:19,390
+For the third move, we count half
+of that half, which is one quarter.
+
+25
+00:01:19,840 --> 00:01:24,120
+For every extra move, we reduce the
+value of the reward by half again.
+
+26
+00:01:24,570 --> 00:01:26,950
+This reduction in value
+is called discounting.
+
+27
+00:01:27,400 --> 00:01:32,160
+The number we multiply by after each
+extra move is called the discount factor.
+
+28
+00:01:32,610 --> 00:01:36,180
+Our discount factor is one
+half, or zero point five.
+
+29
+00:01:36,630 --> 00:01:38,888
+When we add the rewards after discounting,
+
+30
+00:01:38,888 --> 00:01:41,200
+the result is called
+the discounted return.
+
+31
+00:01:41,650 --> 00:01:44,860
+Let's calculate the discounted
+return for our first route.
+
+32
+00:01:45,310 --> 00:01:48,500
+The first reward is zero,
+and we count its full value.
+
+33
+00:01:48,950 --> 00:01:53,410
+The second reward is ten, and we
+count half of ten, which is five.
+
+34
+00:01:53,860 --> 00:01:55,970
+Zero plus five makes five.
+
+35
+00:01:56,420 --> 00:01:59,370
+The discounted return for
+the first route is five.
+
+36
+00:01:59,820 --> 00:02:02,990
+Now let's calculate the discounted
+return for the second route.
+
+37
+00:02:03,440 --> 00:02:07,790
+The first three rewards are zero, so
+discounting them still gives zero.
+
+38
+00:02:08,240 --> 00:02:10,110
+The fourth reward is ten points.
+
+39
+00:02:10,560 --> 00:02:12,900
+We count half of ten, which is five.
+
+40
+00:02:13,350 --> 00:02:16,030
+We count half of five,
+which is two point five.
+
+41
+00:02:16,480 --> 00:02:19,930
+We count half of two point five,
+which is one point two five.
+
+42
+00:02:20,380 --> 00:02:23,950
+The discounted return for the
+second route is one point two five.
+
+43
+00:02:24,400 --> 00:02:28,460
+Notice that the cart still earns ten
+real reward points on either route.
+
+44
+00:02:28,910 --> 00:02:33,370
+Discounting only changes how we value
+those rewards when comparing routes.
+
+45
+00:02:33,820 --> 00:02:36,560
+We can now write the
+calculation as a short formula.
+
+46
+00:02:37,010 --> 00:02:39,670
+Discounted return equals the first reward,
+
+47
+00:02:39,670 --> 00:02:43,660
+plus the discount factor times
+the remaining discounted return.
+
+48
+00:02:44,110 --> 00:02:47,380
+We repeat this calculation
+until there are no more rewards.
+
+49
+00:02:47,830 --> 00:02:52,418
+We use discounted return to compare routes
+that earn different rewards at different
+
+50
+00:02:52,418 --> 00:02:52,750
+times.
+
+51
+00:02:53,200 --> 00:02:57,940
+Our cart prefers the first route because
+five is greater than one point two five.
+
+52
+00:02:58,390 --> 00:02:59,293
+But be careful:
+
+53
+00:02:59,293 --> 00:03:03,690
+the discount factor controls how much
+the cart cares about later rewards.
+
+54
+00:03:04,140 --> 00:03:08,820
+If the discount factor is one, we
+count every reward at its full value.
+
+55
+00:03:09,270 --> 00:03:11,750
+Both of our routes then
+have a return of ten.
+
+56
+00:03:12,200 --> 00:03:17,655
+A very small discount factor can make an
+important reward far in the future almost
+
+57
+00:03:17,655 --> 00:03:18,320
+worthless.
+
+58
+00:03:18,770 --> 00:03:22,330
+We choose the discount factor to suit
+the goal we want the cart to reach.
+
+59
+00:03:22,780 --> 00:03:23,339
+Remember:
+
+60
+00:03:23,339 --> 00:03:28,241
+discounted return combines a route's
+rewards into one number that gives earlier
+
+61
+00:03:28,241 --> 00:03:29,420
+rewards more value.

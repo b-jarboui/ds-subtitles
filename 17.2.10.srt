@@ -1,0 +1,305 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine our neural network is learning
+to read the digits on parcel labels.
+
+2
+00:00:05,430 --> 00:00:09,780
+Some people draw a digit with thick
+lines, while others use thin lines.
+
+3
+00:00:10,230 --> 00:00:14,510
+We want our network to recognise the
+digit even when these details change.
+
+4
+00:00:14,960 --> 00:00:18,400
+Look at our network, with its
+neurons arranged in layers.
+
+5
+00:00:18,850 --> 00:00:22,667
+We send a picture through the network
+and watch the numbers travel along the
+
+6
+00:00:22,667 --> 00:00:23,270
+connections.
+
+7
+00:00:23,720 --> 00:00:26,570
+Let us focus on four
+neurons in one hidden layer.
+
+8
+00:00:27,020 --> 00:00:31,820
+These four neurons give us activations
+of two, four, six and eight.
+
+9
+00:00:32,270 --> 00:00:37,080
+During training, the network may learn
+to depend too much on a few neurons.
+
+10
+00:00:37,530 --> 00:00:41,020
+Imagine a team of four people
+who work together every day.
+
+11
+00:00:41,470 --> 00:00:44,022
+If one person always solves every problem,
+
+12
+00:00:44,022 --> 00:00:47,000
+the others may not learn
+to solve those problems.
+
+13
+00:00:47,450 --> 00:00:50,620
+What if different team members are
+sometimes absent during practice?
+
+14
+00:00:51,070 --> 00:00:53,840
+The team needs to learn other
+ways to complete its work.
+
+15
+00:00:54,290 --> 00:00:57,080
+We can encourage something
+similar inside our network.
+
+16
+00:00:57,530 --> 00:01:01,660
+During each training step, we set
+some activations to zero at random.
+
+17
+00:01:02,110 --> 00:01:03,630
+This method is called dropout.
+
+18
+00:01:04,080 --> 00:01:09,054
+Let us give each of our four neurons an
+equal chance of staying active or becoming
+
+19
+00:01:09,054 --> 00:01:09,600
+inactive.
+
+20
+00:01:10,050 --> 00:01:13,190
+Imagine tossing a coin
+separately for each neuron.
+
+21
+00:01:13,640 --> 00:01:15,690
+One side means we keep the activation.
+
+22
+00:01:16,140 --> 00:01:19,400
+The other side means we replace
+the activation with zero.
+
+23
+00:01:19,850 --> 00:01:21,130
+Watch our four coins fall.
+
+24
+00:01:21,580 --> 00:01:24,980
+This time, we keep the
+first and third activations.
+
+25
+00:01:25,430 --> 00:01:28,310
+The second and fourth
+activations become zero.
+
+26
+00:01:28,760 --> 00:01:33,020
+Our activations are now
+two, zero, six and zero.
+
+27
+00:01:33,470 --> 00:01:36,429
+Look at the network:
+two neurons become dark,
+
+28
+00:01:36,429 --> 00:01:39,190
+and their outgoing connections carry zero.
+
+29
+00:01:39,640 --> 00:01:42,630
+We have not removed these
+neurons from the network.
+
+30
+00:01:43,080 --> 00:01:46,420
+We only set their activations to
+zero during this training step.
+
+31
+00:01:46,870 --> 00:01:51,810
+But replacing some activations with zero
+makes the activations smaller on average.
+
+32
+00:01:52,260 --> 00:01:56,280
+To balance this, we increase the
+activations that stay active.
+
+33
+00:01:56,730 --> 00:02:00,375
+Each activation has a probability,
+the chance that it happens,
+
+34
+00:02:00,375 --> 00:02:02,550
+of zero point five of staying active.
+
+35
+00:02:03,000 --> 00:02:05,880
+We divide each kept activation
+by this probability.
+
+36
+00:02:06,330 --> 00:02:09,090
+Two divided by zero point five gives four.
+
+37
+00:02:09,540 --> 00:02:12,530
+Six divided by zero
+point five gives twelve.
+
+38
+00:02:12,980 --> 00:02:17,700
+Our four activations are now
+four, zero, twelve and zero.
+
+39
+00:02:18,150 --> 00:02:21,383
+These activations travel through
+the remaining connections,
+
+40
+00:02:21,383 --> 00:02:23,410
+and the network makes its prediction.
+
+41
+00:02:23,860 --> 00:02:27,410
+We measure the loss and use the
+gradients to update the weights.
+
+42
+00:02:27,860 --> 00:02:30,990
+At the next training step, we
+toss our four coins again.
+
+43
+00:02:31,440 --> 00:02:34,960
+A different group of neurons
+may now become inactive.
+
+44
+00:02:35,410 --> 00:02:38,950
+Watch the active connections
+change as training continues.
+
+45
+00:02:39,400 --> 00:02:44,090
+Let us follow the third neuron and keep
+its original activation fixed at six.
+
+46
+00:02:44,540 --> 00:02:47,610
+Whenever we keep this
+activation, it becomes twelve.
+
+47
+00:02:48,060 --> 00:02:51,210
+Whenever we drop this
+activation, it becomes zero.
+
+48
+00:02:51,660 --> 00:02:55,480
+Over many coin tosses, we keep the
+activation about half the time.
+
+49
+00:02:55,930 --> 00:03:00,500
+The mean of these new activations comes
+close to six, our original activation.
+
+50
+00:03:00,950 --> 00:03:04,150
+This is why we increase the
+activations that stay active.
+
+51
+00:03:04,600 --> 00:03:07,320
+We can write our rule
+in one short formula.
+
+52
+00:03:07,770 --> 00:03:08,783
+During training,
+
+53
+00:03:08,783 --> 00:03:13,723
+a kept activation equals the original
+activation divided by the probability of
+
+54
+00:03:13,723 --> 00:03:14,420
+keeping it.
+
+55
+00:03:14,870 --> 00:03:17,190
+A dropped activation equals zero.
+
+56
+00:03:17,640 --> 00:03:22,170
+Now imagine training is finished, and
+someone gives us a new parcel label.
+
+57
+00:03:22,620 --> 00:03:27,630
+When making a prediction, we normally
+turn dropout off and use every neuron.
+
+58
+00:03:28,080 --> 00:03:34,090
+Our original four activations pass through
+unchanged: two, four, six and eight.
+
+59
+00:03:34,540 --> 00:03:39,030
+Dropout helps reduce the network's dependence
+on particular neurons during training.
+
+60
+00:03:39,480 --> 00:03:43,761
+This can help the network make better
+predictions on pictures it has never seen
+
+61
+00:03:43,761 --> 00:03:44,140
+before.
+
+62
+00:03:44,590 --> 00:03:47,890
+But dropping too many activations
+can make learning difficult.
+
+63
+00:03:48,340 --> 00:03:52,352
+Remember: dropout sets random
+activations to zero during training,
+
+64
+00:03:52,352 --> 00:03:56,120
+so the network learns without
+depending on particular neurons.

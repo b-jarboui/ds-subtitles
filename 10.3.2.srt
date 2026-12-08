@@ -1,0 +1,267 @@
+1
+00:00:00,800 --> 00:00:05,550
+How can our clinic predict the chance of
+coming after each number of reminders?
+
+2
+00:00:06,000 --> 00:00:08,940
+Line up the appointment
+records in three rows.
+
+3
+00:00:09,390 --> 00:00:12,620
+With no reminder, seventy-five
+out of one hundred patients come.
+
+4
+00:00:13,070 --> 00:00:15,750
+With one reminder, ninety
+out of one hundred come.
+
+5
+00:00:16,200 --> 00:00:18,930
+With two reminders, twenty-seven
+out of twenty-eight come.
+
+6
+00:00:19,380 --> 00:00:22,990
+Put a dot above each reminder
+count to show the share that comes.
+
+7
+00:00:23,440 --> 00:00:26,630
+The dots rise quickly at
+first and then level out.
+
+8
+00:00:27,080 --> 00:00:31,400
+Picture an S-shaped curve that rises
+and then flattens near the top.
+
+9
+00:00:31,850 --> 00:00:35,080
+A number called a score runs
+along the bottom of the curve.
+
+10
+00:00:35,530 --> 00:00:37,140
+The chance of coming runs up the side.
+
+11
+00:00:37,590 --> 00:00:41,810
+Start at a score, go up to the curve
+and then across to read the chance.
+
+12
+00:00:42,260 --> 00:00:46,080
+At a score of zero, the curve
+gives a chance of fifty percent.
+
+13
+00:00:46,530 --> 00:00:49,370
+At the far left, the chance
+comes close to zero.
+
+14
+00:00:49,820 --> 00:00:52,860
+At the far right, the chance comes
+close to one hundred percent.
+
+15
+00:00:53,310 --> 00:00:56,090
+This S-shaped translator
+is called the sigmoid.
+
+16
+00:00:56,540 --> 00:00:59,980
+We give every extra reminder
+the same step on the score line.
+
+17
+00:01:00,430 --> 00:01:05,304
+A rule that uses this line and sigmoid
+to predict a chance is called logistic
+
+18
+00:01:05,304 --> 00:01:06,000
+regression.
+
+19
+00:01:06,450 --> 00:01:09,070
+How do we find a good step
+size for these patients?
+
+20
+00:01:09,520 --> 00:01:12,550
+The starting score is the score
+for patients with no reminder.
+
+21
+00:01:13,000 --> 00:01:16,910
+Keep it at about one point one, which
+gives about seventy-five percent.
+
+22
+00:01:17,360 --> 00:01:20,820
+For the first try, add zero
+for each extra reminder.
+
+23
+00:01:21,270 --> 00:01:23,790
+That gives every group the same score.
+
+24
+00:01:24,240 --> 00:01:28,568
+Now the curve predicts about seventy-five
+of the hundred patients with one reminder
+
+25
+00:01:28,568 --> 00:01:29,090
+will come.
+
+26
+00:01:29,540 --> 00:01:32,120
+Ninety really come, so
+that guess is too low.
+
+27
+00:01:32,570 --> 00:01:36,640
+To grade a guess, look at the chance it
+gives to each answer that really happens.
+
+28
+00:01:37,090 --> 00:01:40,450
+A lower chance for a real
+answer earns a higher cost.
+
+29
+00:01:40,900 --> 00:01:43,470
+We add those costs into
+a total called loss.
+
+30
+00:01:43,920 --> 00:01:47,420
+With a step of zero, the loss
+is about one hundred and five.
+
+31
+00:01:47,870 --> 00:01:51,350
+Raise the step to about zero
+point six nine and check again.
+
+32
+00:01:51,800 --> 00:01:55,070
+Now it predicts about eighty-six
+of the hundred with one reminder.
+
+33
+00:01:55,520 --> 00:01:58,750
+It predicts about twenty-six of the
+twenty-eight with two reminders.
+
+34
+00:01:59,200 --> 00:02:02,480
+That is still low, but the loss
+drops to about ninety-four.
+
+35
+00:02:02,930 --> 00:02:05,550
+Raise the step again,
+to about one point one.
+
+36
+00:02:06,000 --> 00:02:09,100
+Now it predicts about ninety of
+the hundred with one reminder.
+
+37
+00:02:09,550 --> 00:02:13,420
+It also predicts about twenty-seven of
+the twenty-eight with two reminders.
+
+38
+00:02:13,870 --> 00:02:15,810
+The loss drops to about ninety-three.
+
+39
+00:02:16,260 --> 00:02:20,980
+Watch the loss curve flatten as smaller
+changes give almost no improvement.
+
+40
+00:02:21,430 --> 00:02:26,125
+Picking the numbers that make the recorded
+answers most likely is called maximum
+
+41
+00:02:26,125 --> 00:02:26,770
+likelihood.
+
+42
+00:02:27,220 --> 00:02:30,900
+Here the best step is about one
+point one, like the starting score.
+
+43
+00:02:31,350 --> 00:02:34,970
+With two reminders, that gives a
+score of about three point three.
+
+44
+00:02:35,420 --> 00:02:39,530
+Trace that score up to the S, then
+across to about ninety-six percent.
+
+45
+00:02:39,980 --> 00:02:44,760
+The curve has a short formula that uses
+e, a fixed number near two point seven.
+
+46
+00:02:45,210 --> 00:02:48,670
+A calculator has a button
+for e to a given power.
+
+47
+00:02:49,120 --> 00:02:52,330
+The result grows as the
+number in the power grows.
+
+48
+00:02:52,780 --> 00:02:54,520
+The power here is the score.
+
+49
+00:02:54,970 --> 00:03:00,130
+Chance equals e to the power of the score,
+divided by one plus that same result.
+
+50
+00:03:00,580 --> 00:03:03,990
+At score zero, e to the
+power zero equals one.
+
+51
+00:03:04,440 --> 00:03:07,840
+One divided by one plus one
+gives a chance of one half.
+
+52
+00:03:08,290 --> 00:03:12,530
+Use logistic regression when you want
+the chance of a yes-or-no outcome.
+
+53
+00:03:12,980 --> 00:03:16,910
+One trap is treating the score
+step as a fixed change in percent.
+
+54
+00:03:17,360 --> 00:03:21,130
+Near the top of the S, the same
+step moves the chance less.
+
+55
+00:03:21,580 --> 00:03:26,550
+Logistic regression fits a straight score
+line and turns that score into a chance.

@@ -1,0 +1,314 @@
+1
+00:00:00,800 --> 00:00:03,660
+Imagine you manage bicycle
+stations across a city.
+
+2
+00:00:04,110 --> 00:00:06,860
+You want to find stations that
+are used in similar ways.
+
+3
+00:00:07,310 --> 00:00:12,580
+During one morning hour, you count bicycles
+leaving and returning at six stations.
+
+4
+00:00:13,030 --> 00:00:17,750
+Let's draw a grid, with bicycles leaving
+across and bicycles returning up.
+
+5
+00:00:18,200 --> 00:00:22,050
+At station A, one bicycle
+leaves and one returns.
+
+6
+00:00:22,500 --> 00:00:25,530
+At station B, two leave and two return.
+
+7
+00:00:25,980 --> 00:00:29,430
+At station C, three
+leave and three return.
+
+8
+00:00:29,880 --> 00:00:33,200
+At station D, seven leave and one returns.
+
+9
+00:00:33,650 --> 00:00:36,960
+At station E, eight leave and two return.
+
+10
+00:00:37,410 --> 00:00:40,750
+At station F, nine leave and six return.
+
+11
+00:00:41,200 --> 00:00:44,870
+Each dot now describes how one
+station was used during that hour.
+
+12
+00:00:45,320 --> 00:00:47,440
+But how do we decide which
+stations are similar?
+
+13
+00:00:47,890 --> 00:00:51,920
+Imagine stretching a piece of
+string directly between two dots.
+
+14
+00:00:52,370 --> 00:00:54,740
+A short string means
+their numbers are close.
+
+15
+00:00:55,190 --> 00:00:57,900
+A long string means their
+numbers are far apart.
+
+16
+00:00:58,350 --> 00:01:01,390
+This straight-line distance
+is called Euclidean distance.
+
+17
+00:01:01,840 --> 00:01:05,950
+Look at stations A and D, which
+sit on the same horizontal line.
+
+18
+00:01:06,400 --> 00:01:09,470
+The string between them is
+exactly six units long.
+
+19
+00:01:09,920 --> 00:01:13,850
+Now connect A and C, which
+sit diagonally apart.
+
+20
+00:01:14,300 --> 00:01:18,420
+From A to C, we move two
+units across and two units up.
+
+21
+00:01:18,870 --> 00:01:21,770
+Let's draw a square along
+each of these two movements.
+
+22
+00:01:22,220 --> 00:01:26,060
+Each square contains two times
+two, or four small squares.
+
+23
+00:01:26,510 --> 00:01:29,590
+Together, they contain
+eight small squares.
+
+24
+00:01:30,040 --> 00:01:34,170
+A square drawn along our diagonal
+string has that same area.
+
+25
+00:01:34,620 --> 00:01:36,071
+To find its side length,
+
+26
+00:01:36,071 --> 00:01:39,700
+we need a number that gives
+eight when multiplied by itself.
+
+27
+00:01:40,150 --> 00:01:42,940
+Finding that number is called
+taking the square root.
+
+28
+00:01:43,390 --> 00:01:46,510
+The square root of eight is
+approximately two point eight three.
+
+29
+00:01:46,960 --> 00:01:49,780
+That is the straight-line
+distance between A and C.
+
+30
+00:01:50,230 --> 00:01:51,280
+Our formula is:
+
+31
+00:01:51,280 --> 00:01:56,460
+distance equals the square root of the
+sum of the two squared differences.
+
+32
+00:01:56,910 --> 00:02:01,630
+Squared means multiplying a number by itself,
+just as we did with the two movements.
+
+33
+00:02:02,080 --> 00:02:05,910
+But what if you care about the balance
+between bicycles leaving and returning?
+
+34
+00:02:06,360 --> 00:02:09,120
+Draw an arrow from zero
+to each station dot.
+
+35
+00:02:09,570 --> 00:02:10,904
+Look at A, B and C:
+
+36
+00:02:10,904 --> 00:02:16,240
+their arrows have different lengths but
+point in exactly the same direction.
+
+37
+00:02:16,690 --> 00:02:21,180
+At all three stations, just as
+many bicycles return as leave.
+
+38
+00:02:21,630 --> 00:02:25,310
+Now look at D, where many more
+bicycles leave than return.
+
+39
+00:02:25,760 --> 00:02:27,950
+Its arrow points in a different direction.
+
+40
+00:02:28,400 --> 00:02:31,209
+We can measure how different
+two arrow directions are,
+
+41
+00:02:31,209 --> 00:02:33,030
+without caring about their lengths.
+
+42
+00:02:33,480 --> 00:02:35,710
+This measurement is
+called cosine distance.
+
+43
+00:02:36,160 --> 00:02:40,910
+Arrows pointing in exactly the same
+direction have a cosine distance of zero.
+
+44
+00:02:41,360 --> 00:02:44,530
+Let's calculate the cosine
+distance between A and D.
+
+45
+00:02:44,980 --> 00:02:49,570
+First, multiply their horizontal
+numbers: one times seven makes seven.
+
+46
+00:02:50,020 --> 00:02:54,050
+Then multiply their vertical
+numbers: one times one makes one.
+
+47
+00:02:54,500 --> 00:02:56,590
+Add those two results to get eight.
+
+48
+00:02:57,040 --> 00:03:01,160
+Next, measure the two arrow lengths
+using our straight-line distance rule.
+
+49
+00:03:01,610 --> 00:03:04,650
+Multiplying those lengths
+gives exactly ten.
+
+50
+00:03:05,100 --> 00:03:07,716
+Divide eight by ten to
+get zero point eight,
+
+51
+00:03:07,716 --> 00:03:10,570
+a measure of how closely
+their directions agree.
+
+52
+00:03:11,020 --> 00:03:15,100
+Subtract that number from one to get
+a cosine distance of zero point two.
+
+53
+00:03:15,550 --> 00:03:16,483
+The formula is:
+
+54
+00:03:16,483 --> 00:03:21,457
+cosine distance equals one minus the sum
+of the matching products divided by the
+
+55
+00:03:21,457 --> 00:03:23,260
+product of the arrow lengths.
+
+56
+00:03:23,710 --> 00:03:27,320
+Now connect C to E and C to
+F with straight strings.
+
+57
+00:03:27,770 --> 00:03:33,120
+E is closer to C in position, but F's
+arrow points closer to C's direction.
+
+58
+00:03:33,570 --> 00:03:38,172
+Use Euclidean distance when you want stations
+with similar numbers of departures and
+
+59
+00:03:38,172 --> 00:03:38,610
+returns.
+
+60
+00:03:39,060 --> 00:03:43,645
+Use cosine distance when you want stations
+with a similar balance between departures
+
+61
+00:03:43,645 --> 00:03:44,300
+and returns.
+
+62
+00:03:44,750 --> 00:03:45,504
+Be careful:
+
+63
+00:03:45,504 --> 00:03:50,920
+cosine distance can treat a quiet station
+and a very busy station as identical.
+
+64
+00:03:51,370 --> 00:03:56,840
+It also cannot compare an arrow with no
+length, when no bicycles leave or return.
+
+65
+00:03:57,290 --> 00:04:00,609
+Remember: Euclidean distance
+compares where the dots are,
+
+66
+00:04:00,609 --> 00:04:03,870
+while cosine distance compares
+where their arrows point.

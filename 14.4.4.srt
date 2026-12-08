@@ -1,0 +1,313 @@
+1
+00:00:00,800 --> 00:00:03,710
+Imagine your bookshop wants to
+tell readers about a new book.
+
+2
+00:00:04,160 --> 00:00:08,480
+You want to find readers whose
+recommendations may reach many other readers.
+
+3
+00:00:08,930 --> 00:00:13,460
+Here are our four readers:
+Ana, Ben, Cara and Dan.
+
+4
+00:00:13,910 --> 00:00:15,390
+Ana is friends with Ben.
+
+5
+00:00:15,840 --> 00:00:17,360
+Ben is also friends with Cara.
+
+6
+00:00:17,810 --> 00:00:19,640
+Cara is also friends with Dan.
+
+7
+00:00:20,090 --> 00:00:24,470
+Draw these four readers as circles,
+with lines showing their friendships.
+
+8
+00:00:24,920 --> 00:00:27,660
+Imagine that each reader
+recommends their friends.
+
+9
+00:00:28,110 --> 00:00:31,170
+Each recommendation can give
+another reader some importance.
+
+10
+00:00:31,620 --> 00:00:35,550
+But a recommendation from an important
+reader should carry more importance.
+
+11
+00:00:36,000 --> 00:00:39,960
+Imagine giving each reader a
+collection of small glowing points.
+
+12
+00:00:40,410 --> 00:00:45,626
+The number of points represents how important
+that reader is within this network of
+
+13
+00:00:45,626 --> 00:00:46,380
+friendships.
+
+14
+00:00:46,830 --> 00:00:50,400
+Each reader shares most of their
+points equally among their friends.
+
+15
+00:00:50,850 --> 00:00:53,420
+Readers who receive more
+points become more important.
+
+16
+00:00:53,870 --> 00:00:56,000
+Then everyone shares
+their new points again.
+
+17
+00:00:56,450 --> 00:01:00,750
+This repeated sharing is the idea
+behind a method called PageRank.
+
+18
+00:01:01,200 --> 00:01:03,790
+Let's see how PageRank
+works, one round at a time.
+
+19
+00:01:04,240 --> 00:01:08,730
+Give each reader twenty-five points, so
+everyone starts with the same importance.
+
+20
+00:01:09,180 --> 00:01:12,400
+Together, the four readers
+have one hundred points.
+
+21
+00:01:12,850 --> 00:01:16,840
+In each round, readers send eighty
+percent of their points to their friends.
+
+22
+00:01:17,290 --> 00:01:21,990
+The remaining twenty percent goes into
+a shared collection for all readers.
+
+23
+00:01:22,440 --> 00:01:26,260
+This gives us twenty shared points,
+or five points for each reader.
+
+24
+00:01:26,710 --> 00:01:31,130
+In our first round, Ana sends twenty
+points to Ben, her only friend.
+
+25
+00:01:31,580 --> 00:01:36,290
+Ben shares twenty points equally,
+sending ten to Ana and ten to Cara.
+
+26
+00:01:36,740 --> 00:01:39,720
+Cara sends ten points
+to Ben and ten to Dan.
+
+27
+00:01:40,170 --> 00:01:42,040
+Dan sends twenty points to Cara.
+
+28
+00:01:42,490 --> 00:01:46,120
+Everyone sends points using their
+scores from the start of the round.
+
+29
+00:01:46,570 --> 00:01:51,440
+Now Ana receives ten from Ben, plus
+five shared points, giving her fifteen.
+
+30
+00:01:51,890 --> 00:01:57,880
+Ben receives twenty from Ana and ten from
+Cara, plus five, giving him thirty-five.
+
+31
+00:01:58,330 --> 00:02:04,100
+Cara receives ten from Ben and twenty from
+Dan, plus five, giving her thirty-five.
+
+32
+00:02:04,550 --> 00:02:08,780
+Dan receives ten from Cara,
+plus five, giving him fifteen.
+
+33
+00:02:09,230 --> 00:02:12,670
+Ben and Cara now have more
+points than Ana and Dan.
+
+34
+00:02:13,120 --> 00:02:16,200
+Let's begin our second round
+using these new scores.
+
+35
+00:02:16,650 --> 00:02:21,660
+Ana and Dan each have fifteen points, so
+each sends twelve to their only friend.
+
+36
+00:02:22,110 --> 00:02:26,430
+Ben and Cara each have thirty-five
+points, so each sends twenty-eight.
+
+37
+00:02:26,880 --> 00:02:30,750
+They each have two friends, so each
+friend receives fourteen points.
+
+38
+00:02:31,200 --> 00:02:35,406
+Ana and Dan each receive
+fourteen, plus five shared points,
+
+39
+00:02:35,406 --> 00:02:37,260
+giving them nineteen each.
+
+40
+00:02:37,710 --> 00:02:41,885
+Ben and Cara each receive twelve
+plus fourteen, plus five,
+
+41
+00:02:41,885 --> 00:02:43,900
+giving them thirty-one each.
+
+42
+00:02:44,350 --> 00:02:48,370
+Notice how the importance scores
+change again as the points travel.
+
+43
+00:02:48,820 --> 00:02:50,140
+Now begin our third round.
+
+44
+00:02:50,590 --> 00:02:54,760
+Ana and Dan each send fifteen point
+two points to their only friend.
+
+45
+00:02:55,210 --> 00:02:58,838
+Ben and Cara each send
+twenty-four point eight points,
+
+46
+00:02:58,838 --> 00:03:01,190
+shared equally between two friends.
+
+47
+00:03:01,640 --> 00:03:04,460
+So each of their friends receives
+twelve point four points.
+
+48
+00:03:04,910 --> 00:03:08,657
+Ana and Dan each receive
+twelve point four plus five,
+
+49
+00:03:08,657 --> 00:03:10,990
+giving them seventeen point four.
+
+50
+00:03:11,440 --> 00:03:17,180
+Ben and Cara each receive fifteen point
+two plus twelve point four plus five.
+
+51
+00:03:17,630 --> 00:03:21,150
+This gives Ben and Cara
+thirty-two point six points each.
+
+52
+00:03:21,600 --> 00:03:26,190
+Now repeat the sharing faster and watch
+how much the scores change between rounds.
+
+53
+00:03:26,640 --> 00:03:31,890
+The total size of these changes falls from
+forty to sixteen, then to six point four.
+
+54
+00:03:32,340 --> 00:03:35,193
+Eventually, the scores
+nearly stop changing,
+
+55
+00:03:35,193 --> 00:03:38,240
+and the curve of total
+changes approaches zero.
+
+56
+00:03:38,690 --> 00:03:41,400
+Ana and Dan settle near eighteen points,
+
+57
+00:03:41,400 --> 00:03:44,720
+while Ben and Cara settle
+near thirty-two points.
+
+58
+00:03:45,170 --> 00:03:47,811
+We can now write our rule as a formula:
+
+59
+00:03:47,811 --> 00:03:51,670
+new importance equals incoming
+points plus shared points.
+
+60
+00:03:52,120 --> 00:03:56,896
+PageRank uses this rule to find important
+people or web pages through their
+
+61
+00:03:56,896 --> 00:03:57,660
+connections.
+
+62
+00:03:58,110 --> 00:04:02,122
+But importance in a network does
+not tell us whether someone is kind,
+
+63
+00:04:02,122 --> 00:04:03,460
+helpful or trustworthy.
+
+64
+00:04:03,910 --> 00:04:04,490
+Remember:
+
+65
+00:04:04,490 --> 00:04:09,839
+PageRank repeatedly shares importance along
+connections until the importance scores
+
+66
+00:04:09,839 --> 00:04:10,290
+settle.

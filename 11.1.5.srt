@@ -1,0 +1,252 @@
+1
+00:00:00,800 --> 00:00:05,000
+In the last lesson, we paired each
+bakery day with a day from the past.
+
+2
+00:00:05,450 --> 00:00:09,310
+Now the owner asks: how much does
+last week really tell me about today?
+
+3
+00:00:09,760 --> 00:00:12,260
+We need one number that says
+how strong the link is.
+
+4
+00:00:12,710 --> 00:00:15,950
+Let's look at the lag seven
+pairs again: today's sales,
+
+5
+00:00:15,950 --> 00:00:18,130
+and the same weekday one week before.
+
+6
+00:00:18,580 --> 00:00:22,290
+There are twenty-one pairs. Each
+one is a dot on a scatterplot.
+
+7
+00:00:22,740 --> 00:00:26,800
+Across: sales seven days
+earlier. Up: sales today.
+
+8
+00:00:27,250 --> 00:00:30,990
+Look at the dots. They lie almost
+on a straight rising line.
+
+9
+00:00:31,440 --> 00:00:34,952
+A high Saturday sits next
+to another high Saturday.
+
+10
+00:00:34,952 --> 00:00:38,050
+A low Monday sits next
+to another low Monday.
+
+11
+00:00:38,500 --> 00:00:41,060
+Knowing last week, you can
+guess today quite well.
+
+12
+00:00:41,510 --> 00:00:44,200
+You already know a number
+for this: the correlation.
+
+13
+00:00:44,650 --> 00:00:48,065
+Remember the correlation from
+the chapter on relationships:
+
+14
+00:00:48,065 --> 00:00:52,580
+it measures how close dots are to a
+straight line, from minus one to plus one.
+
+15
+00:00:53,030 --> 00:00:57,970
+Plus one means a perfect rising line.
+Zero means no straight-line link at all.
+
+16
+00:00:58,420 --> 00:01:03,085
+For the lag seven pairs, the correlation
+is about zero point nine nine.
+
+17
+00:01:03,085 --> 00:01:04,070
+Almost perfect.
+
+18
+00:01:04,520 --> 00:01:09,490
+Now let's try lag one: today against
+yesterday. That gives twenty-seven pairs.
+
+19
+00:01:09,940 --> 00:01:14,860
+These dots are more scattered. The
+correlation is about zero point seven eight.
+
+20
+00:01:15,310 --> 00:01:20,100
+Still a clear link, but weaker. Yesterday
+is often a different kind of day.
+
+21
+00:01:20,550 --> 00:01:26,010
+Now lag three: today against three
+days earlier. Twenty-five pairs.
+
+22
+00:01:26,460 --> 00:01:30,360
+A Saturday is paired with a
+Wednesday, a Monday with a Friday.
+
+23
+00:01:30,810 --> 00:01:36,060
+The dots form a shapeless cloud. The
+correlation is about zero point zero nine,
+
+24
+00:01:36,060 --> 00:01:37,190
+close to no link.
+
+25
+00:01:37,640 --> 00:01:40,550
+So the strength of the link
+depends on how far back we look.
+
+26
+00:01:41,000 --> 00:01:45,690
+The correlation of a series with its own
+lagged values is called autocorrelation.
+
+27
+00:01:46,140 --> 00:01:50,750
+Auto means self. The series is
+compared with itself, shifted in time.
+
+28
+00:01:51,200 --> 00:01:54,250
+Think of an echo. A clap
+comes back after a fixed time.
+
+29
+00:01:54,700 --> 00:01:58,960
+Autocorrelation listens for echoes
+in the data, at each delay.
+
+30
+00:01:59,410 --> 00:02:03,940
+Let's draw one bar for each lag, with
+the bar as tall as its autocorrelation.
+
+31
+00:02:04,390 --> 00:02:11,320
+Lag one: a fairly tall bar. Lag three:
+almost no bar. Lag seven: the tallest bar.
+
+32
+00:02:11,770 --> 00:02:14,552
+The tall bar at seven is the weekly echo:
+
+33
+00:02:14,552 --> 00:02:17,470
+the seasonality we
+found by stacking weeks.
+
+34
+00:02:17,920 --> 00:02:18,543
+In words:
+
+35
+00:02:18,543 --> 00:02:24,083
+the autocorrelation at lag seven is the
+correlation between today and seven days
+
+36
+00:02:24,083 --> 00:02:24,360
+ago.
+
+37
+00:02:24,810 --> 00:02:26,838
+This is what autocorrelation is for:
+
+38
+00:02:26,838 --> 00:02:30,670
+it tells you which past days carry
+the most information about today.
+
+39
+00:02:31,120 --> 00:02:32,654
+It also finds the period.
+
+40
+00:02:32,654 --> 00:02:36,520
+The lag with the tallest echo is
+often the length of the cycle.
+
+41
+00:02:36,970 --> 00:02:40,800
+Here is a common trap: a
+trend also creates echoes.
+
+42
+00:02:41,250 --> 00:02:43,436
+Try lag fourteen, two weeks back.
+
+43
+00:02:43,436 --> 00:02:46,880
+The correlation is again
+about zero point nine nine.
+
+44
+00:02:47,330 --> 00:02:52,367
+Part of that is the weekly pattern. But
+part is just the trend: early days are low,
+
+45
+00:02:52,367 --> 00:02:53,520
+late days are high.
+
+46
+00:02:53,970 --> 00:02:58,750
+When every day rises with the trend,
+almost any pair of days looks linked.
+
+47
+00:02:59,200 --> 00:03:03,920
+So, with a trend, high autocorrelation
+does not always mean a real echo.
+
+48
+00:03:04,370 --> 00:03:07,715
+One more note. Software uses
+a slightly different recipe,
+
+49
+00:03:07,715 --> 00:03:11,470
+so its numbers can come out a bit
+smaller. The idea is the same.
+
+50
+00:03:11,920 --> 00:03:12,209
+Next,
+
+51
+00:03:12,209 --> 00:03:17,060
+we ask what a series looks like when its
+level and its echoes stay steady over time.
+
+52
+00:03:17,510 --> 00:03:23,258
+In one sentence: autocorrelation is the
+correlation of a series with its own past,
+
+53
+00:03:23,258 --> 00:03:24,730
+measured at each lag.

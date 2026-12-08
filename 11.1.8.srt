@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:04,440
+In this chapter, we found two
+things in the bakery's sales.
+
+2
+00:00:04,890 --> 00:00:09,130
+A slow rise, the trend. And a
+weekly pattern, the seasonality.
+
+3
+00:00:09,580 --> 00:00:12,760
+Today's question: how much of each
+day's sales comes from each one?
+
+4
+00:00:13,210 --> 00:00:17,830
+Let's pick one day: Saturday of
+week three. It sold eighty loaves.
+
+5
+00:00:18,280 --> 00:00:22,570
+We want to split this eighty into parts,
+like splitting a bill into items.
+
+6
+00:00:23,020 --> 00:00:24,280
+Part one: the trend.
+
+7
+00:00:24,730 --> 00:00:30,022
+Let's draw a straight line through the
+four weekly averages: fifty, fifty-seven,
+
+8
+00:00:30,022 --> 00:00:31,610
+sixty-four, seventy-one.
+
+9
+00:00:32,060 --> 00:00:35,248
+Number the days from one to
+twenty-eight. On this line,
+
+10
+00:00:35,248 --> 00:00:38,030
+each day is one loaf higher
+than the day before.
+
+11
+00:00:38,480 --> 00:00:43,990
+Saturday of week three is day twenty.
+The trend line there is at sixty-six.
+
+12
+00:00:44,440 --> 00:00:48,080
+So, from the trend alone, we
+would expect sixty-six loaves.
+
+13
+00:00:48,530 --> 00:00:50,740
+Part two: the Saturday effect.
+
+14
+00:00:51,190 --> 00:00:54,960
+For each Saturday, let's measure how
+far it sits above the trend line.
+
+15
+00:00:55,410 --> 00:01:00,530
+Week one: sixty-seven, minus the
+trend of fifty-two. Fifteen above.
+
+16
+00:01:00,980 --> 00:01:07,790
+Week two: sixteen above. Week three:
+fourteen above. Week four: fifteen above.
+
+17
+00:01:08,240 --> 00:01:13,054
+The average of these four gaps is
+fifteen. That is the Saturday effect:
+
+18
+00:01:13,054 --> 00:01:14,410
+plus fifteen loaves.
+
+19
+00:01:14,860 --> 00:01:17,100
+We do the same for every weekday.
+
+20
+00:01:17,550 --> 00:01:25,252
+Monday and Tuesday: minus ten each. Wednesday:
+minus five. Thursday: zero. Friday:
+
+21
+00:01:25,252 --> 00:01:30,230
+plus five. Saturday: plus
+fifteen. Sunday: plus five.
+
+22
+00:01:30,680 --> 00:01:35,910
+These seven effects add up to zero. They
+only move sales around inside the week.
+
+23
+00:01:36,360 --> 00:01:41,328
+Back to our Saturday. Trend sixty-six,
+plus Saturday effect fifteen,
+
+24
+00:01:41,328 --> 00:01:42,570
+makes eighty-one.
+
+25
+00:01:43,020 --> 00:01:45,060
+Part three: what is left over.
+
+26
+00:01:45,510 --> 00:01:49,290
+The bakery actually sold eighty,
+one less than eighty-one.
+
+27
+00:01:49,740 --> 00:01:51,770
+So the leftover is minus one.
+
+28
+00:01:52,220 --> 00:01:56,647
+Check: sixty-six, plus fifteen,
+minus one, makes eighty.
+
+29
+00:01:56,647 --> 00:01:58,860
+Every loaf is accounted for.
+
+30
+00:01:59,310 --> 00:02:03,450
+Splitting a series into these parts
+is called seasonal decomposition.
+
+31
+00:02:03,900 --> 00:02:08,720
+The three parts have names: the trend,
+the seasonal part, and the remainder.
+
+32
+00:02:09,170 --> 00:02:14,762
+The remainder is what neither the trend
+nor the season explains: a rainy day,
+
+33
+00:02:14,762 --> 00:02:16,650
+a big order, plain chance.
+
+34
+00:02:17,100 --> 00:02:21,776
+Think of a pay slip. Base pay, plus
+a weekend bonus, plus small extras,
+
+35
+00:02:21,776 --> 00:02:22,830
+gives the total.
+
+36
+00:02:23,280 --> 00:02:28,020
+Here: trend, plus weekday effect,
+plus remainder, gives the sales.
+
+37
+00:02:28,470 --> 00:02:32,879
+Our trend is a straight line. In
+longer data the trend can bend,
+
+38
+00:02:32,879 --> 00:02:35,910
+and tools draw it as a
+smooth curve instead.
+
+39
+00:02:36,360 --> 00:02:41,380
+The short version: sales equals trend,
+plus seasonal part, plus remainder.
+
+40
+00:02:41,830 --> 00:02:46,710
+Let's do this for all twenty-eight days
+and draw three lines, one under the other.
+
+41
+00:02:47,160 --> 00:02:49,570
+The trend line: a calm straight rise.
+
+42
+00:02:50,020 --> 00:02:54,230
+The seasonal line: the same weekly
+wave, repeating four times.
+
+43
+00:02:54,680 --> 00:03:00,140
+The remainder line: small wiggles, never
+more than two loaves away from zero.
+
+44
+00:03:00,590 --> 00:03:04,870
+This is what decomposition is for:
+each part answers its own question.
+
+45
+00:03:05,320 --> 00:03:07,931
+The trend says if the bakery is growing.
+
+46
+00:03:07,931 --> 00:03:11,390
+The seasonal part says how
+much to bake each weekday.
+
+47
+00:03:11,840 --> 00:03:17,150
+The remainder flags unusual days. A big
+remainder is a day worth asking about.
+
+48
+00:03:17,600 --> 00:03:22,160
+Here is a common trap: trusting the parts
+when the remainder still has a pattern.
+
+49
+00:03:22,610 --> 00:03:27,620
+If the leftovers still rise, or still repeat
+every week, the split missed something.
+
+50
+00:03:28,070 --> 00:03:32,632
+A good remainder looks like noise:
+small, random wiggles around zero,
+
+51
+00:03:32,632 --> 00:03:34,020
+with no pattern left.
+
+52
+00:03:34,470 --> 00:03:38,660
+In the next chapter, we use these
+ideas to forecast the future.
+
+53
+00:03:39,110 --> 00:03:43,721
+In one sentence: seasonal decomposition
+splits a series into trend,
+
+54
+00:03:43,721 --> 00:03:47,850
+seasonal part and remainder, so
+each can be read on its own.

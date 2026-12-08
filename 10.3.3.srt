@@ -1,0 +1,212 @@
+1
+00:00:00,800 --> 00:00:05,010
+How can we describe the way coming to the
+clinic changes with each extra reminder?
+
+2
+00:00:05,460 --> 00:00:07,680
+Look at the hundred
+patients with no reminder.
+
+3
+00:00:08,130 --> 00:00:11,260
+Seventy-five teal dots
+show the people who come.
+
+4
+00:00:11,710 --> 00:00:14,870
+Twenty-five red dots show
+the people who miss.
+
+5
+00:00:15,320 --> 00:00:19,780
+Arrange the teal dots in piles,
+with twenty-five dots in each pile.
+
+6
+00:00:20,230 --> 00:00:22,870
+There are three teal
+piles for one red pile.
+
+7
+00:00:23,320 --> 00:00:26,390
+So for every one patient
+who misses, three come.
+
+8
+00:00:26,840 --> 00:00:30,780
+We call this the odds of coming:
+three to one, or just three.
+
+9
+00:00:31,230 --> 00:00:34,570
+To get odds, divide the number
+who come by the number who miss.
+
+10
+00:00:35,020 --> 00:00:38,560
+To get the chance of coming, compare
+the people who come with everyone.
+
+11
+00:00:39,010 --> 00:00:43,920
+Here seventy-five out of a hundred come,
+so the chance is seventy-five percent.
+
+12
+00:00:44,370 --> 00:00:46,830
+Now show the hundred
+patients with one reminder.
+
+13
+00:00:47,280 --> 00:00:48,980
+Ninety come and ten miss.
+
+14
+00:00:49,430 --> 00:00:52,110
+Ninety divided by ten gives odds of nine.
+
+15
+00:00:52,560 --> 00:00:55,160
+Now show the twenty-eight
+patients with two reminders.
+
+16
+00:00:55,610 --> 00:00:57,790
+Twenty-seven come and one misses.
+
+17
+00:00:58,240 --> 00:01:01,770
+Twenty-seven divided by one
+gives odds of twenty-seven.
+
+18
+00:01:02,220 --> 00:01:05,860
+In order, the odds are three,
+nine and twenty-seven.
+
+19
+00:01:06,310 --> 00:01:08,270
+Nine is three times the odds of three.
+
+20
+00:01:08,720 --> 00:01:11,470
+Twenty-seven is three
+times the odds of nine.
+
+21
+00:01:11,920 --> 00:01:16,690
+To compare the groups, ask how many times
+one group's odds fit into the other's.
+
+22
+00:01:17,140 --> 00:01:18,820
+That number is the odds ratio.
+
+23
+00:01:19,270 --> 00:01:24,180
+For one reminder compared with none,
+that is nine divided by three, or three.
+
+24
+00:01:24,630 --> 00:01:27,020
+How does this show up on the
+score line from the last lesson?
+
+25
+00:01:27,470 --> 00:01:30,260
+Place the odds beside the
+scores for the three groups.
+
+26
+00:01:30,710 --> 00:01:34,150
+Every extra reminder
+multiplies the odds by three.
+
+27
+00:01:34,600 --> 00:01:38,580
+On the score line, every extra
+reminder adds about one point one.
+
+28
+00:01:39,030 --> 00:01:44,040
+A logarithm, or log, turns multiplication
+into addition on a new scale.
+
+29
+00:01:44,490 --> 00:01:47,880
+The log that uses the number
+e is called the natural log.
+
+30
+00:01:48,330 --> 00:01:52,600
+In this model the score is the natural
+log of the odds, called the log odds.
+
+31
+00:01:53,050 --> 00:01:57,070
+A calculator can reverse the natural
+log using that same number e.
+
+32
+00:01:57,520 --> 00:02:00,080
+You met e when we used the S-shaped curve.
+
+33
+00:02:00,530 --> 00:02:04,900
+Use its button for e to a power,
+with the score step as the power.
+
+34
+00:02:05,350 --> 00:02:10,103
+That turns an adding step of about one
+point one back into a multiplier of about
+
+35
+00:02:10,103 --> 00:02:10,460
+three.
+
+36
+00:02:10,910 --> 00:02:14,870
+The number added to the score for
+one more reminder is its coefficient.
+
+37
+00:02:15,320 --> 00:02:18,840
+Odds ratio equals e to the
+power of the coefficient.
+
+38
+00:02:19,290 --> 00:02:23,690
+Use the odds ratio to describe how
+odds change for one more reminder.
+
+39
+00:02:24,140 --> 00:02:29,470
+If the model also uses age, this multiplier
+compares patients of the same age.
+
+40
+00:02:29,920 --> 00:02:34,570
+That is a conditional comparison, a
+comparison with another fact held fixed.
+
+41
+00:02:35,020 --> 00:02:39,020
+One trap is treating triple
+the odds as triple the chance.
+
+42
+00:02:39,470 --> 00:02:42,530
+The chance rises from
+seventy-five to ninety percent.
+
+43
+00:02:42,980 --> 00:02:46,720
+Ninety divided by seventy-five
+is only one point two.
+
+44
+00:02:47,170 --> 00:02:51,900
+An odds ratio tells you how many times the
+odds change, here for one more reminder.

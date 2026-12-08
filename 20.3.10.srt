@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:05,630
+In the morning rush, many students ask
+the campus assistant questions at once.
+
+2
+00:00:06,080 --> 00:00:09,980
+The assistant runs on one machine.
+How can it serve them all quickly?
+
+3
+00:00:10,430 --> 00:00:14,327
+Let's time one decoding step:
+the model writing one next token,
+
+4
+00:00:14,327 --> 00:00:15,750
+as in the first lesson.
+
+5
+00:00:16,200 --> 00:00:21,420
+We measure time in milliseconds. A
+millisecond is one thousandth of a second.
+
+6
+00:00:21,870 --> 00:00:25,770
+For one student alone, one step
+takes twenty milliseconds.
+
+7
+00:00:26,220 --> 00:00:31,980
+So in one second, the machine writes one
+thousand divided by twenty: fifty tokens.
+
+8
+00:00:32,430 --> 00:00:33,680
+Now here is a surprise.
+
+9
+00:00:34,130 --> 00:00:38,130
+The machine can write the next token
+for four students in one shared step.
+
+10
+00:00:38,580 --> 00:00:41,609
+That shared step takes
+twenty-five milliseconds,
+
+11
+00:00:41,609 --> 00:00:44,260
+only a little longer than for one student.
+
+12
+00:00:44,710 --> 00:00:49,091
+Why? Much of the time goes into reading
+the model's weights, its learned numbers,
+
+13
+00:00:49,091 --> 00:00:49,740
+from memory.
+
+14
+00:00:50,190 --> 00:00:55,040
+In a shared step, the weights are read
+once and used for all four students.
+
+15
+00:00:55,490 --> 00:00:58,067
+In one second, there are forty such steps,
+
+16
+00:00:58,067 --> 00:01:01,320
+because one thousand divided
+by twenty-five is forty.
+
+17
+00:01:01,770 --> 00:01:04,680
+Each step gives four
+tokens, one per student.
+
+18
+00:01:05,130 --> 00:01:09,090
+Forty times four makes one hundred
+and sixty tokens per second.
+
+19
+00:01:09,540 --> 00:01:14,050
+One hundred and sixty against fifty:
+more than three times as much work done.
+
+20
+00:01:14,500 --> 00:01:18,370
+Grouping requests into one step
+like this is called batching.
+
+21
+00:01:18,820 --> 00:01:22,840
+Each student's question is called a
+request. The group is called a batch.
+
+22
+00:01:23,290 --> 00:01:26,450
+The number of tokens written per
+second is called the throughput.
+
+23
+00:01:26,900 --> 00:01:31,490
+In words: throughput equals tokens
+per step, divided by time per step.
+
+24
+00:01:31,940 --> 00:01:36,570
+Alone: one token per twenty
+milliseconds, so fifty per second.
+
+25
+00:01:37,020 --> 00:01:40,429
+Batch of four: four tokens
+per twenty-five milliseconds,
+
+26
+00:01:40,429 --> 00:01:42,620
+so one hundred and sixty per second.
+
+27
+00:01:43,070 --> 00:01:45,660
+But students do not all
+arrive at the same moment.
+
+28
+00:01:46,110 --> 00:01:47,850
+Let's put four students on a timeline.
+
+29
+00:01:48,300 --> 00:01:55,222
+Student one asks at zero milliseconds.
+Student two at ten. Student three at twenty.
+
+30
+00:01:55,222 --> 00:01:57,140
+Student four at thirty.
+
+31
+00:01:57,590 --> 00:02:02,550
+To fill a batch of four, the machine waits
+for student four, at thirty milliseconds.
+
+32
+00:02:03,000 --> 00:02:08,770
+Student one waited thirty milliseconds.
+Student two, twenty. Student three, ten.
+
+33
+00:02:08,770 --> 00:02:10,140
+Student four, zero.
+
+34
+00:02:10,590 --> 00:02:14,680
+Together that is sixty milliseconds
+of waiting, shared by four students.
+
+35
+00:02:15,130 --> 00:02:19,620
+Sixty divided by four: an average
+wait of fifteen milliseconds.
+
+36
+00:02:20,070 --> 00:02:22,380
+This waiting in line is
+called queuing delay.
+
+37
+00:02:22,830 --> 00:02:24,240
+So batching is a trade.
+
+38
+00:02:24,690 --> 00:02:27,610
+The machine produces many
+more tokens per second.
+
+39
+00:02:28,060 --> 00:02:31,700
+But each student may wait a little
+before the first token appears.
+
+40
+00:02:32,150 --> 00:02:32,880
+What is it for?
+
+41
+00:02:33,330 --> 00:02:38,300
+It lets one machine serve many people at
+once, which makes each answer much cheaper.
+
+42
+00:02:38,750 --> 00:02:43,090
+Service builders choose the batch size
+and how long they are willing to wait.
+
+43
+00:02:43,540 --> 00:02:46,347
+A common rule: start the
+batch when it is full,
+
+44
+00:02:46,347 --> 00:02:49,990
+or when a short waiting time
+runs out, whichever comes first.
+
+45
+00:02:50,440 --> 00:02:54,940
+Many servers also let a new request
+join a running batch between two steps,
+
+46
+00:02:54,940 --> 00:02:57,640
+so nobody waits for a
+whole answer to finish.
+
+47
+00:02:58,090 --> 00:02:58,710
+Now the trap.
+
+48
+00:02:59,160 --> 00:03:00,850
+Bigger is not always better.
+
+49
+00:03:01,300 --> 00:03:05,100
+A very large batch fills slowly
+when few students are online,
+
+50
+00:03:05,100 --> 00:03:07,530
+so the first students wait a long time.
+
+51
+00:03:07,980 --> 00:03:12,080
+And each step gets slower as the batch
+grows, because there is more work in it.
+
+52
+00:03:12,530 --> 00:03:17,000
+High throughput does not mean
+a fast reply for each person.
+
+53
+00:03:17,450 --> 00:03:21,055
+Recap: inference batching groups
+requests into shared steps,
+
+54
+00:03:21,055 --> 00:03:24,720
+producing more tokens per second
+at the cost of some waiting.

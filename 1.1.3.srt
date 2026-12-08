@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:02,440
+Imagine you run a small café.
+
+2
+00:00:02,890 --> 00:00:06,000
+Every time someone orders, you
+write it down in a notebook.
+
+3
+00:00:06,450 --> 00:00:10,850
+Here is one morning, between eight
+and nine o'clock: six orders.
+
+4
+00:00:11,300 --> 00:00:13,710
+When the hour ends,
+you have two questions.
+
+5
+00:00:14,160 --> 00:00:17,170
+First: how much money did
+the customers pay in total?
+
+6
+00:00:17,620 --> 00:00:19,830
+Second: which drink sells best?
+
+7
+00:00:20,280 --> 00:00:22,240
+Each row of the notebook is one order.
+
+8
+00:00:22,690 --> 00:00:25,990
+Each column records one
+thing about every order.
+
+9
+00:00:26,440 --> 00:00:30,680
+Each single entry, like "tea" or
+"four dollars", is called a value.
+
+10
+00:00:31,130 --> 00:00:33,270
+Let's see which columns
+can answer your questions.
+
+11
+00:00:33,720 --> 00:00:39,500
+Start with the price column. The prices,
+in dollars, are three, four, five, four,
+
+12
+00:00:39,500 --> 00:00:40,570
+four and three.
+
+13
+00:00:41,020 --> 00:00:43,620
+Three plus four plus five makes twelve.
+
+14
+00:00:44,070 --> 00:00:47,512
+Then four more makes sixteen,
+four more makes twenty,
+
+15
+00:00:47,512 --> 00:00:49,720
+and three more makes twenty-three.
+
+16
+00:00:50,170 --> 00:00:54,740
+Twenty-three dollars: that answers the
+first question. This total means something.
+
+17
+00:00:55,190 --> 00:00:58,710
+The wait column shows how many
+seconds each customer waited.
+
+18
+00:00:59,160 --> 00:01:03,850
+The longest wait is one hundred and
+eighty seconds. The shortest is sixty.
+
+19
+00:01:04,300 --> 00:01:07,710
+One hundred and eighty minus sixty
+leaves one hundred and twenty.
+
+20
+00:01:08,160 --> 00:01:12,209
+So the slowest customer waited one
+hundred and twenty seconds longer than the
+
+21
+00:01:12,209 --> 00:01:14,260
+quickest. That gap means something too.
+
+22
+00:01:14,710 --> 00:01:17,070
+Now the drink column,
+for the second question.
+
+23
+00:01:17,520 --> 00:01:20,080
+What is coffee plus tea?
+There is no answer.
+
+24
+00:01:20,530 --> 00:01:25,360
+These values are names, not amounts. You
+cannot add names, but you can count them.
+
+25
+00:01:25,810 --> 00:01:29,060
+Counting tells you how many
+orders fall in each group.
+
+26
+00:01:29,510 --> 00:01:33,723
+Three coffees, two teas, and
+one juice. Coffee sells best:
+
+27
+00:01:33,723 --> 00:01:36,120
+that answers the second question.
+
+28
+00:01:36,570 --> 00:01:40,080
+So the columns come in two
+kinds: names and amounts.
+
+29
+00:01:40,530 --> 00:01:45,910
+Each drink is a name. It puts the order
+into a group: coffee, tea or juice.
+
+30
+00:01:46,360 --> 00:01:48,370
+A group like this is called a category.
+
+31
+00:01:48,820 --> 00:01:52,540
+As you saw in the last lesson, a
+column like this is called a variable.
+
+32
+00:01:52,990 --> 00:01:56,350
+So a column of names is called
+a categorical variable.
+
+33
+00:01:56,800 --> 00:02:02,001
+In the price and wait columns, each value
+measures an amount: how many dollars,
+
+34
+00:02:02,001 --> 00:02:03,120
+how many seconds.
+
+35
+00:02:03,570 --> 00:02:06,540
+A column of amounts is
+called a numerical variable.
+
+36
+00:02:06,990 --> 00:02:11,270
+Three more columns are left:
+takeaway, size, and the order number.
+
+37
+00:02:11,720 --> 00:02:15,360
+Takeaway says if the customer
+took the drink away: yes or no.
+
+38
+00:02:15,810 --> 00:02:21,490
+Like the drinks, yes and no are names for
+two groups. So takeaway is categorical.
+
+39
+00:02:21,940 --> 00:02:27,510
+Size is small, medium or large:
+two small, three medium, one large.
+
+40
+00:02:27,960 --> 00:02:33,180
+Small plus large means nothing. These are
+names for groups, so size is categorical.
+
+41
+00:02:33,630 --> 00:02:38,580
+Sizes do go from small to large, but
+you cannot say how much bigger large is.
+
+42
+00:02:39,030 --> 00:02:43,300
+For now, treat sizes as groups.
+The next lesson looks closer.
+
+43
+00:02:43,750 --> 00:02:48,810
+Now a trap: the order number. This
+column is full of numbers, one to six.
+
+44
+00:02:49,260 --> 00:02:54,650
+Add them up: one plus two plus three,
+all the way to six, makes twenty-one.
+
+45
+00:02:55,100 --> 00:02:57,090
+Twenty-one what? It means nothing.
+
+46
+00:02:57,540 --> 00:03:01,230
+These numbers are only name tags, like
+the ticket number you get at a counter.
+
+47
+00:03:01,680 --> 00:03:05,838
+A bigger ticket number only means a
+later turn. It is not more coffee,
+
+48
+00:03:05,838 --> 00:03:06,670
+or more money.
+
+49
+00:03:07,120 --> 00:03:08,880
+Numbers are not always amounts.
+
+50
+00:03:09,330 --> 00:03:11,010
+Here is a good test for any column.
+
+51
+00:03:11,460 --> 00:03:14,920
+Ask: does each value measure
+how much of something there is?
+
+52
+00:03:15,370 --> 00:03:20,750
+If yes, the variable is numerical.
+Here, adding and subtracting make sense.
+
+53
+00:03:21,200 --> 00:03:26,710
+If the value only names a group, the variable
+is categorical. You count each group.
+
+54
+00:03:27,160 --> 00:03:32,390
+Price: yes, it measures dollars.
+Order number: no, it is a name tag.
+
+55
+00:03:32,840 --> 00:03:36,370
+Why does this matter? The kind of column
+tells you what you can calculate.
+
+56
+00:03:36,820 --> 00:03:40,240
+The money question needed a total,
+so it used a numerical column.
+
+57
+00:03:40,690 --> 00:03:44,690
+The best-drink question needed counts,
+so it used a categorical column.
+
+58
+00:03:45,140 --> 00:03:50,200
+In short: ask whether a column holds
+names or amounts. Names you count;
+
+59
+00:03:50,200 --> 00:03:51,340
+amounts you add.

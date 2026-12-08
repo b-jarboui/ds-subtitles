@@ -1,0 +1,403 @@
+1
+00:00:00,800 --> 00:00:03,020
+Imagine you run the used-bike shop again.
+
+2
+00:00:03,470 --> 00:00:07,270
+You want a price rule that works on next
+month's bikes, not only last month's.
+
+3
+00:00:07,720 --> 00:00:08,940
+So here is the question:
+
+4
+00:00:08,940 --> 00:00:12,500
+can a rule that fits your old bikes
+a little worse be the better rule?
+
+5
+00:00:12,950 --> 00:00:14,460
+Let's look at the six bikes on screen.
+
+6
+00:00:14,910 --> 00:00:18,661
+For each bike we know three
+inputs: its age, its mileage,
+
+7
+00:00:18,661 --> 00:00:20,570
+and how many stickers it has.
+
+8
+00:00:21,020 --> 00:00:24,230
+An input is something we know
+about a bike before we price it.
+
+9
+00:00:24,680 --> 00:00:27,020
+Mileage means how far
+the bike has been ridden.
+
+10
+00:00:27,470 --> 00:00:31,669
+Older bikes have been ridden more,
+so age and mileage rise together.
+
+11
+00:00:31,669 --> 00:00:32,780
+Both measure wear.
+
+12
+00:00:33,230 --> 00:00:35,300
+Stickers have nothing to do with price.
+
+13
+00:00:35,750 --> 00:00:38,110
+Our price rule gives each input a weight.
+
+14
+00:00:38,560 --> 00:00:42,480
+A weight is a number that says how
+strongly that input moves the price.
+
+15
+00:00:42,930 --> 00:00:46,840
+A minus weight pulls the price
+down. A plus weight pushes it up.
+
+16
+00:00:47,290 --> 00:00:53,360
+Think of three dials on a music mixing
+desk. Each dial sets how loud one input is.
+
+17
+00:00:53,810 --> 00:00:59,420
+We first rescale the inputs so a one-step
+turn means the same on every dial.
+
+18
+00:00:59,870 --> 00:01:04,845
+Here is rule A. Its dials are minus
+three for age, plus one for mileage,
+
+19
+00:01:04,845 --> 00:01:07,540
+and plus zero point three for stickers.
+
+20
+00:01:07,990 --> 00:01:13,290
+For each old bike, the rule guesses a price.
+The gap to the real price is the miss.
+
+21
+00:01:13,740 --> 00:01:15,700
+The screen shows each miss.
+
+22
+00:01:16,150 --> 00:01:21,250
+We square each miss, which means multiplying
+it by itself. Then we take the average.
+
+23
+00:01:21,700 --> 00:01:25,000
+The average is the total shared
+equally among the six bikes.
+
+24
+00:01:25,000 --> 00:01:26,650
+We call it the training error.
+
+25
+00:01:27,100 --> 00:01:29,680
+Rule A's training error
+is about one point nine.
+
+26
+00:01:30,130 --> 00:01:35,497
+Here is rule B. Its dials are minus
+one for age, minus one for mileage,
+
+27
+00:01:35,497 --> 00:01:37,160
+and zero for stickers.
+
+28
+00:01:37,610 --> 00:01:40,960
+Rule B's training error is
+two. That is a little worse.
+
+29
+00:01:41,410 --> 00:01:44,190
+So should you pick rule A?
+Look at its dials first.
+
+30
+00:01:44,640 --> 00:01:49,500
+Rule A turns its dials hard. It even
+listens to stickers, which mean nothing.
+
+31
+00:01:49,950 --> 00:01:51,893
+Big dials make a rule jumpy.
+
+32
+00:01:51,893 --> 00:01:55,780
+A bike with one unusual input
+gets a wildly wrong price.
+
+33
+00:01:56,230 --> 00:01:59,970
+A rule like that learns the luck of
+its old bikes, not the real pattern.
+
+34
+00:02:00,420 --> 00:02:05,970
+This is called overfitting: fitting old
+data so closely that new data goes wrong.
+
+35
+00:02:06,420 --> 00:02:10,390
+So here is the idea: charge the rule
+a fee for turning its dials hard.
+
+36
+00:02:10,840 --> 00:02:14,600
+To measure how hard, we square
+each weight, then add them up.
+
+37
+00:02:15,050 --> 00:02:20,050
+Squaring makes every weight positive,
+because minus times minus is plus.
+
+38
+00:02:20,500 --> 00:02:22,990
+It also makes big weights count much more.
+
+39
+00:02:23,440 --> 00:02:25,700
+We call this sum the size of the weights.
+
+40
+00:02:26,150 --> 00:02:28,954
+Next, we multiply the
+size by a penalty weight.
+
+41
+00:02:28,954 --> 00:02:31,280
+This is a number you choose in advance.
+
+42
+00:02:31,730 --> 00:02:36,100
+Today the penalty weight is one half.
+The result is called the penalty.
+
+43
+00:02:36,550 --> 00:02:41,700
+Finally, we add the training error and
+the penalty. The lowest total wins.
+
+44
+00:02:42,150 --> 00:02:46,930
+Adding a penalty for big weights to the
+training error is called regularization.
+
+45
+00:02:47,380 --> 00:02:49,240
+Let's work it out. Rule A first.
+
+46
+00:02:49,690 --> 00:02:53,050
+Minus three squared is
+nine. One squared is one.
+
+47
+00:02:53,050 --> 00:02:56,480
+Zero point three squared
+is about zero point one.
+
+48
+00:02:56,930 --> 00:03:02,440
+Nine plus one plus zero point one is
+about ten. So rule A's size is about ten.
+
+49
+00:03:02,890 --> 00:03:06,300
+Half of ten is five. That
+is rule A's penalty.
+
+50
+00:03:06,750 --> 00:03:12,450
+Its training error, one point nine, plus
+its penalty, five, makes about seven.
+
+51
+00:03:12,900 --> 00:03:13,860
+Now rule B.
+
+52
+00:03:14,310 --> 00:03:20,370
+Minus one squared is one. Minus one
+squared is one again. Zero squared is zero.
+
+53
+00:03:20,820 --> 00:03:25,400
+One plus one plus zero is
+two. So rule B's size is two.
+
+54
+00:03:25,850 --> 00:03:29,170
+Half of two is one. That
+is rule B's penalty.
+
+55
+00:03:29,620 --> 00:03:34,120
+Its training error, two, plus
+its penalty, one, makes three.
+
+56
+00:03:34,570 --> 00:03:37,300
+Rule B wins, three against about seven.
+
+57
+00:03:37,750 --> 00:03:40,560
+Now the real test: six
+new bikes from next month.
+
+58
+00:03:41,010 --> 00:03:46,870
+On those, rule A's error jumps to four.
+Rule B's error is only two and a half.
+
+59
+00:03:47,320 --> 00:03:51,430
+So yes: the rule that fit the old bikes
+a little worse is the better rule.
+
+60
+00:03:51,880 --> 00:03:55,440
+In practice, you don't
+compare two ready-made rules.
+
+61
+00:03:55,890 --> 00:04:00,910
+Training tries weight after weight, step
+by step, looking for the lowest total.
+
+62
+00:04:01,360 --> 00:04:03,780
+Now the short version, in the formula box.
+
+63
+00:04:04,230 --> 00:04:05,819
+Total equals training error,
+
+64
+00:04:05,819 --> 00:04:09,280
+plus the penalty weight times
+the sum of the squared weights.
+
+65
+00:04:09,730 --> 00:04:13,555
+The penalty weight is often written
+with the Greek letter lambda,
+
+66
+00:04:13,555 --> 00:04:14,850
+like an upside-down y.
+
+67
+00:04:15,300 --> 00:04:17,060
+So what is regularization for?
+
+68
+00:04:17,510 --> 00:04:22,696
+Use it when your rule has many inputs,
+and some are useless or overlap,
+
+69
+00:04:22,696 --> 00:04:24,230
+like age and mileage.
+
+70
+00:04:24,680 --> 00:04:29,140
+It keeps the weights small and calm, so
+the rule tends to work better on new bikes.
+
+71
+00:04:29,590 --> 00:04:33,242
+Notice that stickers lost
+their dial in rule B.
+
+72
+00:04:33,242 --> 00:04:38,760
+A penalty pushes useless dials toward
+zero, but rarely exactly to zero.
+
+73
+00:04:39,210 --> 00:04:42,020
+Now, the trap: choosing
+the penalty weight.
+
+74
+00:04:42,470 --> 00:04:47,290
+Set it too small, and almost nothing
+changes. The rule still overfits.
+
+75
+00:04:47,740 --> 00:04:51,710
+Set it too big, and every
+dial is squeezed toward zero.
+
+76
+00:04:52,160 --> 00:04:54,935
+Then the rule even misses
+the real wear effect.
+
+77
+00:04:54,935 --> 00:04:57,120
+It fits both old and new bikes badly.
+
+78
+00:04:57,570 --> 00:04:59,833
+So don't guess it. Try several values,
+
+79
+00:04:59,833 --> 00:05:03,050
+and score each one on bikes
+the rule never trained on.
+
+80
+00:05:03,500 --> 00:05:07,550
+In Try it, drag the three weight
+sliders and the penalty slider.
+
+81
+00:05:08,000 --> 00:05:11,690
+Watch the training error, the
+penalty and the total change live.
+
+82
+00:05:12,140 --> 00:05:17,740
+Challenges: first, find weights with
+a total below seven, rule A's score.
+
+83
+00:05:18,190 --> 00:05:22,490
+Then set the penalty weight to zero,
+and predict which rule wins now.
+
+84
+00:05:22,940 --> 00:05:27,140
+Press New data to check that the
+idea still holds on other bikes.
+
+85
+00:05:27,590 --> 00:05:31,948
+Recap: regularization adds a fee for
+big weights to the training error,
+
+86
+00:05:31,948 --> 00:05:34,280
+so the rule works better on new bikes.

@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:06,450
+Imagine a help desk. Customers send in
+tickets. A ticket is one request for help.
+
+2
+00:00:06,900 --> 00:00:09,169
+The desk is trying a new reply script.
+
+3
+00:00:09,169 --> 00:00:12,990
+A script is a written guide that
+agents follow when they answer.
+
+4
+00:00:13,440 --> 00:00:17,480
+With the old script, about half of all
+tickets were resolved at first contact.
+
+5
+00:00:17,930 --> 00:00:22,350
+Resolved at first contact means the
+problem was fixed in the very first answer.
+
+6
+00:00:22,800 --> 00:00:27,338
+Here are the first ten tickets with the
+new script. Green tick means resolved.
+
+7
+00:00:27,338 --> 00:00:28,560
+Grey cross means not.
+
+8
+00:00:29,010 --> 00:00:31,620
+Tick, tick, tick, cross, tick,
+tick, tick, tick, tick, tick.
+
+9
+00:00:32,070 --> 00:00:36,141
+Nine ticks out of ten. Your question:
+is the new script really better,
+
+10
+00:00:36,141 --> 00:00:37,130
+or was this luck?
+
+11
+00:00:37,580 --> 00:00:42,230
+Before we looked, we wrote down the claim:
+the new script resolves more than half.
+
+12
+00:00:42,680 --> 00:00:46,475
+So the null hypothesis,
+the claim of no change, is:
+
+13
+00:00:46,475 --> 00:00:49,600
+the chance of resolving is still one half.
+
+14
+00:00:50,050 --> 00:00:55,200
+If the null is true, each ticket is like
+a fair coin flip. Heads is resolved,
+
+15
+00:00:55,200 --> 00:00:56,070
+tails is not.
+
+16
+00:00:56,520 --> 00:01:00,550
+So we ask: how often would ten fair
+coins give nine heads or more?
+
+17
+00:01:01,000 --> 00:01:05,280
+With a coin, we can count this
+exactly. No shortcut is needed.
+
+18
+00:01:05,730 --> 00:01:10,670
+The first ticket can go two ways, the
+second two ways, and so on, ten times.
+
+19
+00:01:11,120 --> 00:01:16,190
+Ten twos multiplied together make one
+thousand and twenty-four possible patterns of
+
+20
+00:01:16,190 --> 00:01:17,290
+ticks and crosses.
+
+21
+00:01:17,740 --> 00:01:20,920
+Under the null, every
+pattern is equally likely.
+
+22
+00:01:21,370 --> 00:01:24,570
+How many patterns have
+all ten ticks? Only one.
+
+23
+00:01:25,020 --> 00:01:31,031
+How many have exactly nine ticks? The
+one cross can sit in any of ten places.
+
+24
+00:01:31,031 --> 00:01:32,280
+So ten patterns.
+
+25
+00:01:32,730 --> 00:01:36,090
+Together: eleven patterns
+with nine ticks or more.
+
+26
+00:01:36,540 --> 00:01:40,310
+Eleven out of one thousand and
+twenty-four is about one in a hundred.
+
+27
+00:01:40,760 --> 00:01:44,400
+In decimals, that is about
+zero point zero one one.
+
+28
+00:01:44,850 --> 00:01:50,077
+This chance is our p-value. It is the
+chance of a result this extreme, or more,
+
+29
+00:01:50,077 --> 00:01:51,400
+if the null is true.
+
+30
+00:01:51,850 --> 00:01:55,880
+One in a hundred is small. Luck
+alone rarely gives nine out of ten.
+
+31
+00:01:56,330 --> 00:01:59,873
+So we reject the null: we set
+the no-change claim aside.
+
+32
+00:01:59,873 --> 00:02:02,530
+The new script looks better than one half.
+
+33
+00:02:02,980 --> 00:02:08,670
+Here is the picture. We draw a bar for every
+possible count, from zero ticks to ten.
+
+34
+00:02:09,120 --> 00:02:12,630
+The bar height is the chance of
+that count, if the null is true.
+
+35
+00:02:13,080 --> 00:02:17,100
+The tallest bar is at five, because
+half of ten is what we expect.
+
+36
+00:02:17,550 --> 00:02:20,853
+Our result, nine, sits
+far out in the right tail.
+
+37
+00:02:20,853 --> 00:02:23,550
+The tail is the thin end of the picture.
+
+38
+00:02:24,000 --> 00:02:28,490
+The p-value is the area of the bars
+at nine and ten, added together.
+
+39
+00:02:28,940 --> 00:02:32,582
+You met these bars before. They
+are the binomial distribution:
+
+40
+00:02:32,582 --> 00:02:34,990
+counts of yes in a fixed number of tries.
+
+41
+00:02:35,440 --> 00:02:38,170
+That is why this is called
+the exact binomial test.
+
+42
+00:02:38,620 --> 00:02:40,872
+Exact means we add the real chances,
+
+43
+00:02:40,872 --> 00:02:44,500
+instead of using a smooth
+bell-shaped curve as a shortcut.
+
+44
+00:02:44,950 --> 00:02:46,391
+In short, the formula:
+
+45
+00:02:46,391 --> 00:02:51,436
+p-value equals the sum of the binomial
+chances for counts as extreme as ours,
+
+46
+00:02:51,436 --> 00:02:51,960
+or more.
+
+47
+00:02:52,410 --> 00:02:56,618
+Read it: add up how likely each
+count at least as far out would be,
+
+48
+00:02:56,618 --> 00:02:58,000
+if the null were true.
+
+49
+00:02:58,450 --> 00:03:03,560
+What is it for? Any yes or no count,
+compared with a chance you fixed in advance.
+
+50
+00:03:04,010 --> 00:03:08,610
+For example, a pass rate, a click
+rate, or a share of defects.
+
+51
+00:03:09,060 --> 00:03:12,700
+It works even with very few
+cases, like our ten tickets.
+
+52
+00:03:13,150 --> 00:03:17,300
+Here is a common trap: choosing the
+direction after you see the data.
+
+53
+00:03:17,750 --> 00:03:21,680
+We said "better than half" before
+looking. So we added only the right tail.
+
+54
+00:03:22,130 --> 00:03:26,094
+If we had not chosen a direction,
+we must add both tails.
+
+55
+00:03:26,094 --> 00:03:29,640
+Then the p-value doubles
+to about two in a hundred.
+
+56
+00:03:30,090 --> 00:03:32,252
+Another trap: ten tickets are few.
+
+57
+00:03:32,252 --> 00:03:35,622
+A small p-value says luck
+is an unlikely explanation.
+
+58
+00:03:35,622 --> 00:03:39,120
+It does not say the new rate
+is exactly ninety percent.
+
+59
+00:03:39,570 --> 00:03:40,563
+In one sentence:
+
+60
+00:03:40,563 --> 00:03:45,405
+the exact binomial test counts how often
+pure chance would give a yes count as
+
+61
+00:03:45,405 --> 00:03:46,460
+extreme as yours.

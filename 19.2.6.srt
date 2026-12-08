@@ -1,0 +1,317 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:08,490
+The model wants to predict
+the next token after fell.
+
+3
+00:00:08,940 --> 00:00:11,680
+Knowing what fell may help
+the model make its prediction.
+
+4
+00:00:12,130 --> 00:00:15,810
+Knowing the colour of the cup may
+also provide useful information.
+
+5
+00:00:16,260 --> 00:00:19,580
+But can the model collect different
+kinds of information at the same time?
+
+6
+00:00:20,030 --> 00:00:23,870
+Let us place our four tokens on the
+screen with their original vectors.
+
+7
+00:00:24,320 --> 00:00:29,050
+Below them, draw our familiar network
+of circles and weighted connections.
+
+8
+00:00:29,500 --> 00:00:35,190
+This network creates queries, keys and
+values, then calculates attention weights.
+
+9
+00:00:35,640 --> 00:00:38,230
+Imagine two people
+reading the same sentence.
+
+10
+00:00:38,680 --> 00:00:43,600
+One person pays more attention to the
+object, while the other notices its colour.
+
+11
+00:00:44,050 --> 00:00:47,520
+Both read the same words, but they
+collect different information.
+
+12
+00:00:47,970 --> 00:00:52,110
+Our model can do something similar by
+using two separate attention networks.
+
+13
+00:00:52,560 --> 00:00:56,210
+Each network receives the
+same original token vectors.
+
+14
+00:00:56,660 --> 00:01:00,881
+But each network has its own connection
+weights for creating queries,
+
+15
+00:01:00,881 --> 00:01:01,860
+keys and values.
+
+16
+00:01:02,310 --> 00:01:05,070
+Each of these attention networks
+is called an attention head.
+
+17
+00:01:05,520 --> 00:01:09,690
+Using several attention heads together
+is called multi-head attention.
+
+18
+00:01:10,140 --> 00:01:12,280
+Let us draw our two heads side by side.
+
+19
+00:01:12,730 --> 00:01:15,800
+We will follow the token
+fell through both heads.
+
+20
+00:01:16,250 --> 00:01:20,280
+Head one uses the same connection
+weights as our previous lessons.
+
+21
+00:01:20,730 --> 00:01:24,390
+Its query for fell is
+two, zero, zero, zero.
+
+22
+00:01:24,840 --> 00:01:30,332
+Comparing this query with the four keys
+gives scaled scores of zero, zero, one,
+
+23
+00:01:30,332 --> 00:01:30,680
+zero.
+
+24
+00:01:31,130 --> 00:01:36,400
+Softmax gives cup approximately forty-seven
+point five percent of the attention.
+
+25
+00:01:36,850 --> 00:01:41,030
+Each other token receives approximately
+seventeen point five percent.
+
+26
+00:01:41,480 --> 00:01:44,320
+Watch the thick connection
+carrying information from cup.
+
+27
+00:01:44,770 --> 00:01:47,840
+Mixing the four value
+vectors produces two numbers.
+
+28
+00:01:48,290 --> 00:01:54,330
+The result is approximately zero point nine
+five one and zero point three five zero.
+
+29
+00:01:54,780 --> 00:01:57,710
+Now follow the same original
+token through head two.
+
+30
+00:01:58,160 --> 00:02:04,310
+Its different connection weights produce
+a different query: zero, two, zero, zero.
+
+31
+00:02:04,760 --> 00:02:08,870
+In this head, only the key for red
+contains a number other than zero.
+
+32
+00:02:09,320 --> 00:02:13,080
+That key contains zero, one, zero, zero.
+
+33
+00:02:13,530 --> 00:02:19,590
+Comparing the query with all four keys gives
+scaled scores of zero, one, zero, zero.
+
+34
+00:02:20,040 --> 00:02:25,610
+Red now receives approximately forty-seven
+point five percent of the attention.
+
+35
+00:02:26,060 --> 00:02:30,240
+Each other token receives approximately
+seventeen point five percent.
+
+36
+00:02:30,690 --> 00:02:34,400
+Watch the connection from red become
+the thickest connection in head two.
+
+37
+00:02:34,850 --> 00:02:37,590
+Head two also creates
+different value vectors.
+
+38
+00:02:38,040 --> 00:02:40,050
+The carries zero, negative one.
+
+39
+00:02:40,500 --> 00:02:42,080
+Red carries zero, one.
+
+40
+00:02:42,530 --> 00:02:44,450
+Cup carries two, negative one.
+
+41
+00:02:44,900 --> 00:02:47,340
+Fell carries zero, negative one.
+
+42
+00:02:47,790 --> 00:02:50,330
+Only cup contributes to
+the first output number.
+
+43
+00:02:50,780 --> 00:02:56,073
+Taking approximately seventeen point five
+percent of two gives approximately zero
+
+44
+00:02:56,073 --> 00:02:57,510
+point three five zero.
+
+45
+00:02:57,960 --> 00:02:59,834
+For the second output number,
+
+46
+00:02:59,834 --> 00:03:04,100
+red contributes approximately
+positive zero point four seven five.
+
+47
+00:03:04,550 --> 00:03:10,516
+The other three tokens each contribute
+approximately negative zero point one seven
+
+48
+00:03:10,516 --> 00:03:10,880
+five.
+
+49
+00:03:11,330 --> 00:03:16,627
+Adding these contributions gives approximately
+negative zero point zero four nine,
+
+50
+00:03:16,627 --> 00:03:17,660
+before rounding.
+
+51
+00:03:18,110 --> 00:03:23,507
+Head two therefore produces approximately
+zero point three five zero and negative
+
+52
+00:03:23,507 --> 00:03:25,240
+zero point zero four nine.
+
+53
+00:03:25,690 --> 00:03:31,106
+Place the two output circles from head one
+beside the two output circles from head
+
+54
+00:03:31,106 --> 00:03:31,370
+two.
+
+55
+00:03:31,820 --> 00:03:36,430
+We now have one group of four numbers
+containing both mixtures of information.
+
+56
+00:03:36,880 --> 00:03:40,230
+Joining vectors in this way
+is called concatenation.
+
+57
+00:03:40,680 --> 00:03:45,080
+A final network of weighted connections
+can then mix these four numbers again.
+
+58
+00:03:45,530 --> 00:03:48,287
+This network is called
+the output projection,
+
+59
+00:03:48,287 --> 00:03:51,350
+and our example leaves the
+four numbers unchanged.
+
+60
+00:03:51,800 --> 00:03:53,146
+Our short formula is:
+
+61
+00:03:53,146 --> 00:03:57,890
+multi-head output equals the output
+projection of the joined head outputs.
+
+62
+00:03:58,340 --> 00:04:02,552
+Multi-head attention helps the model
+collect several different mixtures of
+
+63
+00:04:02,552 --> 00:04:04,430
+information from the same tokens.
+
+64
+00:04:04,880 --> 00:04:08,590
+Real attention heads learn their
+connection weights during training.
+
+65
+00:04:09,040 --> 00:04:14,240
+Do not assume that each head always looks
+for one particular thing, such as colour.
+
+66
+00:04:14,690 --> 00:04:18,357
+Remember: each head collects
+its own mixture of information,
+
+67
+00:04:18,357 --> 00:04:20,680
+and the model combines these mixtures.

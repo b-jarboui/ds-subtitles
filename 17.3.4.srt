@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:04,510
+A ceramics workshop uses a
+camera to check tiles for chips.
+
+2
+00:00:04,960 --> 00:00:08,040
+Can a bigger step miss where
+bright glaze turns dark?
+
+3
+00:00:08,490 --> 00:00:11,700
+The tile photo has four
+rows of four squares.
+
+4
+00:00:12,150 --> 00:00:13,760
+Bright glaze reads four.
+
+5
+00:00:14,210 --> 00:00:15,710
+The dark chip reads one.
+
+6
+00:00:16,160 --> 00:00:19,960
+In the second row, the readings
+are four, four, one, one.
+
+7
+00:00:20,410 --> 00:00:23,690
+Imagine a short ruler that
+covers two squares at a time.
+
+8
+00:00:24,140 --> 00:00:26,360
+This two-square strip is our filter.
+
+9
+00:00:26,810 --> 00:00:29,470
+Start with the filter
+over the first two fours.
+
+10
+00:00:29,920 --> 00:00:32,790
+Take the right reading away
+from the left reading.
+
+11
+00:00:33,240 --> 00:00:34,790
+Four minus four gives zero.
+
+12
+00:00:35,240 --> 00:00:36,970
+Zero is the score for this pair.
+
+13
+00:00:37,420 --> 00:00:39,890
+Move two squares right to the two ones.
+
+14
+00:00:40,340 --> 00:00:42,370
+One minus one gives another zero.
+
+15
+00:00:42,820 --> 00:00:45,060
+The size of each step
+is called the stride.
+
+16
+00:00:45,510 --> 00:00:50,620
+A stride of two checks both dark squares
+and skips the pair across the chip edge.
+
+17
+00:00:51,070 --> 00:00:53,060
+Start again and use a stride of one.
+
+18
+00:00:53,510 --> 00:00:56,490
+The filter now fits in three places.
+
+19
+00:00:56,940 --> 00:00:59,720
+At the middle pair, four
+minus one gives three.
+
+20
+00:01:00,170 --> 00:01:03,390
+A score above zero marks a drop
+in brightness from left to right.
+
+21
+00:01:03,840 --> 00:01:05,230
+Set the stride back to two.
+
+22
+00:01:05,680 --> 00:01:07,380
+Add one square at each end.
+
+23
+00:01:07,830 --> 00:01:09,530
+Give each added square a zero.
+
+24
+00:01:09,980 --> 00:01:13,490
+We add these zeros ourselves.
+They are not part of the photo.
+
+25
+00:01:13,940 --> 00:01:16,048
+The added squares are called padding.
+
+26
+00:01:16,048 --> 00:01:19,067
+Padding stops the row of
+scores from getting shorter,
+
+27
+00:01:19,067 --> 00:01:22,940
+and it lets the edge squares be
+checked as often as the middle ones.
+
+28
+00:01:23,390 --> 00:01:26,860
+Start on the left zero, one
+square farther left than before.
+
+29
+00:01:27,310 --> 00:01:30,670
+Zero minus four means
+taking four away from zero.
+
+30
+00:01:31,120 --> 00:01:32,970
+That gives a score of negative four.
+
+31
+00:01:33,420 --> 00:01:36,170
+The new start changes which
+pairs the filter checks.
+
+32
+00:01:36,620 --> 00:01:40,780
+The next two-square step now lands on
+the four and the one at the chip edge.
+
+33
+00:01:41,230 --> 00:01:42,890
+Four minus one gives three.
+
+34
+00:01:43,340 --> 00:01:47,360
+One more step puts the filter over
+the last one and the added zero.
+
+35
+00:01:47,810 --> 00:01:49,430
+One minus zero gives one.
+
+36
+00:01:49,880 --> 00:01:52,430
+That drop comes from the
+zero outside the photo.
+
+37
+00:01:52,880 --> 00:01:54,100
+How many scores will you get?
+
+38
+00:01:54,550 --> 00:01:56,640
+Hide the padding and use a stride of two.
+
+39
+00:01:57,090 --> 00:01:59,430
+The filter makes one
+score before it moves.
+
+40
+00:01:59,880 --> 00:02:02,130
+One full move gives a second score.
+
+41
+00:02:02,580 --> 00:02:03,500
+Bring back the padding.
+
+42
+00:02:03,950 --> 00:02:08,660
+Six squares minus the two covered by
+the filter leaves four squares to move.
+
+43
+00:02:09,110 --> 00:02:12,890
+Four divided by two tells you
+how many two-square moves fit.
+
+44
+00:02:13,340 --> 00:02:16,390
+Two moves plus the first
+position give three scores.
+
+45
+00:02:16,840 --> 00:02:19,370
+Hide the padding again
+and try a stride of three.
+
+46
+00:02:19,820 --> 00:02:23,140
+Four minus two leaves
+only two squares to move.
+
+47
+00:02:23,590 --> 00:02:27,870
+A three-square step cannot fit, so
+only the first position gives a score.
+
+48
+00:02:28,320 --> 00:02:33,520
+For any row where the filter fits, subtract
+the filter width from the row width,
+
+49
+00:02:33,520 --> 00:02:34,950
+including any padding.
+
+50
+00:02:35,400 --> 00:02:36,480
+Divide by the stride.
+
+51
+00:02:36,930 --> 00:02:38,980
+Round down to count only full moves.
+
+52
+00:02:39,430 --> 00:02:41,670
+Add one for the score
+at the first position.
+
+53
+00:02:42,120 --> 00:02:45,330
+Use the rule to predict
+how many scores you’ll get.
+
+54
+00:02:45,780 --> 00:02:50,070
+Look at the pairs to see whether the
+filter crosses the edge you care about.
+
+55
+00:02:50,520 --> 00:02:52,098
+Stride sets the step size,
+
+56
+00:02:52,098 --> 00:02:56,830
+and padding adds border squares that can
+change which pairs the filter checks.

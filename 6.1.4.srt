@@ -1,0 +1,302 @@
+1
+00:00:00,800 --> 00:00:04,075
+Two recipes guess the bottle
+plant's true average fill,
+
+2
+00:00:04,075 --> 00:00:06,040
+five hundred and one millilitres.
+
+3
+00:00:06,490 --> 00:00:10,160
+Recipe A has no lean, but
+its guesses scatter widely.
+
+4
+00:00:10,610 --> 00:00:15,400
+Recipe B leans half a millilitre low,
+but its guesses stay close together.
+
+5
+00:00:15,850 --> 00:00:18,860
+Which one should the plant
+use? We need one fair score.
+
+6
+00:00:19,310 --> 00:00:23,450
+What we really care about is simple:
+how far is each guess from the truth?
+
+7
+00:00:23,900 --> 00:00:26,883
+Let's measure every guess
+against the gold line,
+
+8
+00:00:26,883 --> 00:00:29,120
+not against the recipe's own centre.
+
+9
+00:00:29,570 --> 00:00:31,900
+This distance is the error of a guess.
+
+10
+00:00:32,350 --> 00:00:35,060
+Here are the four samples. Recipe A first.
+
+11
+00:00:35,510 --> 00:00:40,230
+Its errors are plus one, minus one,
+plus a half, and minus a half.
+
+12
+00:00:40,680 --> 00:00:43,860
+Now recipe B, measured
+from the gold line too.
+
+13
+00:00:44,310 --> 00:00:49,740
+Its errors are zero, minus one, minus
+a quarter, and minus three quarters.
+
+14
+00:00:50,190 --> 00:00:54,090
+Most of B's errors are below the
+line. That is its lean, showing up.
+
+15
+00:00:54,540 --> 00:00:59,181
+To score a recipe, we square each
+error, so misses on both sides count,
+
+16
+00:00:59,181 --> 00:01:00,880
+and big misses count more.
+
+17
+00:01:01,330 --> 00:01:07,750
+For recipe A, the squares are one, one, a
+quarter and a quarter. All positive now.
+
+18
+00:01:08,200 --> 00:01:11,470
+Then we average the squares
+over many, many days.
+
+19
+00:01:11,920 --> 00:01:16,290
+This score is called the mean squared
+error. Mean means average, as always.
+
+20
+00:01:16,740 --> 00:01:20,350
+Smaller is better. Zero would
+mean every guess is perfect.
+
+21
+00:01:20,800 --> 00:01:25,610
+Now here is the beautiful part. This score
+splits into two pieces we already know.
+
+22
+00:01:26,060 --> 00:01:29,200
+Picture each pink dot's
+error as two steps.
+
+23
+00:01:29,650 --> 00:01:33,154
+The first step goes from the gold
+line to the pink hill's centre.
+
+24
+00:01:33,154 --> 00:01:34,340
+That step is the bias.
+
+25
+00:01:34,790 --> 00:01:38,824
+The second step goes from the
+hill's centre to the dot itself.
+
+26
+00:01:38,824 --> 00:01:40,450
+That step is the scatter.
+
+27
+00:01:40,900 --> 00:01:43,840
+Take sample two. Recipe
+B said five hundred.
+
+28
+00:01:43,840 --> 00:01:49,120
+The pink centre is five hundred and a
+half, the gold line five hundred and one.
+
+29
+00:01:49,570 --> 00:01:53,568
+So its error, minus one, is
+a bias step of minus a half,
+
+30
+00:01:53,568 --> 00:01:56,710
+plus a scatter step of
+another minus a half.
+
+31
+00:01:57,160 --> 00:02:00,890
+Square and average the scatter
+steps, and you get the variance.
+
+32
+00:02:01,340 --> 00:02:04,300
+Square the bias step, and
+you get the bias squared.
+
+33
+00:02:04,750 --> 00:02:08,980
+Add them: mean squared error
+equals variance plus bias squared.
+
+34
+00:02:09,430 --> 00:02:14,440
+Why only these two pieces? The scatter
+steps point up as often as down. So,
+
+35
+00:02:14,440 --> 00:02:17,580
+on average, they add
+nothing extra to the lean.
+
+36
+00:02:18,030 --> 00:02:19,700
+Let's compute recipe A.
+
+37
+00:02:20,150 --> 00:02:25,550
+Its variance is one. Its bias is
+zero, and zero squared is zero.
+
+38
+00:02:26,000 --> 00:02:29,260
+One plus zero: recipe A scores one.
+
+39
+00:02:29,710 --> 00:02:31,000
+Now recipe B.
+
+40
+00:02:31,450 --> 00:02:33,310
+Its variance is one quarter.
+
+41
+00:02:33,760 --> 00:02:39,490
+Its bias is minus a half. Minus a half
+times minus a half is plus one quarter.
+
+42
+00:02:39,940 --> 00:02:44,250
+One quarter plus one quarter:
+recipe B scores one half.
+
+43
+00:02:44,700 --> 00:02:51,220
+Recipe B scores half as much as recipe
+A. So, here, B is the better guesser.
+
+44
+00:02:51,670 --> 00:02:54,280
+A little lean bought a big cut in scatter.
+
+45
+00:02:54,730 --> 00:02:56,358
+Think of the archers again.
+
+46
+00:02:56,358 --> 00:03:00,820
+A small steady pull to one side can
+beat wild shots all around the centre.
+
+47
+00:03:01,270 --> 00:03:06,130
+In a formula: M S E equals
+variance plus bias squared.
+
+48
+00:03:06,580 --> 00:03:09,884
+M S E is short for mean
+squared error. Read it:
+
+49
+00:03:09,884 --> 00:03:13,680
+average squared miss equals
+scatter plus lean squared.
+
+50
+00:03:14,130 --> 00:03:18,330
+What is it for? It compares any
+two recipes with one number,
+
+51
+00:03:18,330 --> 00:03:20,920
+even when one leans and one does not.
+
+52
+00:03:21,370 --> 00:03:24,902
+It is the trade-off behind
+many tools in data science:
+
+53
+00:03:24,902 --> 00:03:27,910
+accept a little bias to
+cut a lot of variance.
+
+54
+00:03:28,360 --> 00:03:33,677
+Here is a common trap. Recipe B wins
+only because the dial, five hundred,
+
+55
+00:03:33,677 --> 00:03:35,280
+is close to the truth.
+
+56
+00:03:35,730 --> 00:03:39,950
+Imagine a repair moves the true
+average to five hundred and three.
+
+57
+00:03:40,400 --> 00:03:45,008
+B's centre is now halfway between five
+hundred and three and five hundred:
+
+58
+00:03:45,008 --> 00:03:47,000
+five hundred and one and a half.
+
+59
+00:03:47,450 --> 00:03:52,420
+Its bias is minus one and a half.
+Squared, that is two and a quarter.
+
+60
+00:03:52,870 --> 00:03:57,839
+Its score becomes one quarter plus
+two and a quarter: two and a half.
+
+61
+00:03:57,839 --> 00:04:00,360
+Now plain recipe A, with one, wins.
+
+62
+00:04:00,810 --> 00:04:05,120
+And since the truth is hidden, we never
+know for sure if the dial is close.
+
+63
+00:04:05,570 --> 00:04:10,725
+In one sentence: mean squared error scores
+a recipe by its average squared miss,
+
+64
+00:04:10,725 --> 00:04:13,560
+which is its variance
+plus its bias squared.

@@ -1,0 +1,222 @@
+1
+00:00:00,800 --> 00:00:03,070
+Imagine a game booth at a school fair.
+
+2
+00:00:03,520 --> 00:00:07,050
+The booth has a spinner: a flat
+wheel with an arrow in the middle.
+
+3
+00:00:07,500 --> 00:00:10,790
+The wheel is cut into four
+equal slices, like a cake.
+
+4
+00:00:11,240 --> 00:00:15,770
+One slice is grey, two slices
+are blue, and one slice is gold.
+
+5
+00:00:16,220 --> 00:00:20,850
+You flick the arrow. It turns,
+slows down, and stops on one slice.
+
+6
+00:00:21,300 --> 00:00:23,920
+Each slice has the same
+chance: one in four.
+
+7
+00:00:24,370 --> 00:00:29,310
+The booth pays a bonus in tokens. A token
+is a small coin you can spend at the fair.
+
+8
+00:00:29,760 --> 00:00:31,290
+Grey pays zero tokens.
+
+9
+00:00:31,740 --> 00:00:34,140
+Each blue slice pays two tokens.
+
+10
+00:00:34,590 --> 00:00:36,140
+Gold pays four tokens.
+
+11
+00:00:36,590 --> 00:00:40,371
+A full game has two rounds,
+with one spin in each. For now,
+
+12
+00:00:40,371 --> 00:00:42,230
+let's look at round one only.
+
+13
+00:00:42,680 --> 00:00:45,610
+Your question is simple:
+how many tokens will I get?
+
+14
+00:00:46,060 --> 00:00:51,000
+Let's list the possible outcomes first.
+An outcome is one way the spin can end.
+
+15
+00:00:51,450 --> 00:00:55,170
+There are four: grey, blue
+one, blue two, and gold.
+
+16
+00:00:55,620 --> 00:00:59,890
+Earlier in this unit, we called this
+full list of outcomes the sample space.
+
+17
+00:01:00,340 --> 00:01:03,240
+Now let's draw an arrow from
+each outcome to its payout.
+
+18
+00:01:03,690 --> 00:01:04,780
+Grey goes to zero.
+
+19
+00:01:05,230 --> 00:01:06,400
+Blue one goes to two.
+
+20
+00:01:06,850 --> 00:01:08,470
+Blue two also goes to two.
+
+21
+00:01:08,920 --> 00:01:09,890
+Gold goes to four.
+
+22
+00:01:10,340 --> 00:01:13,690
+Look: four outcomes, but only
+three different numbers.
+
+23
+00:01:14,140 --> 00:01:18,460
+Two outcomes share the same number,
+because both blue slices pay two.
+
+24
+00:01:18,910 --> 00:01:22,050
+This arrow rule is the
+whole idea of this lesson.
+
+25
+00:01:22,500 --> 00:01:25,560
+It takes each outcome and
+gives it exactly one number.
+
+26
+00:01:26,010 --> 00:01:28,160
+This rule is called a random variable.
+
+27
+00:01:28,610 --> 00:01:31,290
+Random means we do not know
+the result before the spin.
+
+28
+00:01:31,740 --> 00:01:34,040
+Variable means it can
+take different values.
+
+29
+00:01:34,490 --> 00:01:38,910
+We give it a short name: capital
+X. X means the round one payout.
+
+30
+00:01:39,360 --> 00:01:42,660
+Before the spin, X could
+be zero, two or four.
+
+31
+00:01:43,110 --> 00:01:48,520
+After the spin, X is one number. Say
+the arrow stops on gold: X is four.
+
+32
+00:01:48,970 --> 00:01:50,810
+Why turn colours into numbers?
+
+33
+00:01:51,260 --> 00:01:53,870
+Because we cannot add
+colours or average them.
+
+34
+00:01:54,320 --> 00:01:56,950
+We can add tokens, and
+later we will average them.
+
+35
+00:01:57,400 --> 00:02:01,250
+The booth has a second round too.
+Its payout gets its own name, Y.
+
+36
+00:02:01,700 --> 00:02:06,880
+In short: a random variable is a rule
+that turns each outcome into a number.
+
+37
+00:02:07,330 --> 00:02:11,090
+On screen we write it like
+this: X of gold equals four.
+
+38
+00:02:11,540 --> 00:02:15,210
+Read it: the rule X gives the
+gold outcome the number four.
+
+39
+00:02:15,660 --> 00:02:21,190
+In the same way, X of grey equals
+zero, and X of each blue equals two.
+
+40
+00:02:21,640 --> 00:02:25,049
+What is it for? It turns a
+chance result, like a colour,
+
+41
+00:02:25,049 --> 00:02:27,240
+into a number we can calculate with.
+
+42
+00:02:27,690 --> 00:02:32,880
+Dice, sales, waiting times and test scores
+are all random variables in data science.
+
+43
+00:02:33,330 --> 00:02:37,050
+Here is a common trap. Do not mix
+up the outcome and the number.
+
+44
+00:02:37,500 --> 00:02:42,000
+Blue one and blue two are different
+outcomes, but they give the same value.
+
+45
+00:02:42,450 --> 00:02:47,200
+So the chance of getting two tokens is
+not one in four. It is two in four.
+
+46
+00:02:47,650 --> 00:02:50,820
+In the next lesson, we collect
+the chance for each payout.
+
+47
+00:02:51,270 --> 00:02:56,640
+In one sentence: a random variable gives
+each outcome of a chance event one number.

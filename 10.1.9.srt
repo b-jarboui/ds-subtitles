@@ -1,0 +1,187 @@
+1
+00:00:00,800 --> 00:00:05,500
+Our slope interval ran from about eight
+and a half to eleven and a half dollars.
+
+2
+00:00:05,950 --> 00:00:09,860
+That interval rested on promises
+about the data, called assumptions.
+
+3
+00:00:10,310 --> 00:00:14,130
+One assumption is that the mean rent
+really follows a straight line.
+
+4
+00:00:14,580 --> 00:00:18,440
+Another is that the noise has
+a similar size everywhere.
+
+5
+00:00:18,890 --> 00:00:21,390
+Today we look at a
+third one: independence.
+
+6
+00:00:21,840 --> 00:00:26,060
+Independent means that one apartment's
+residual tells you nothing about another's.
+
+7
+00:00:26,510 --> 00:00:32,890
+Let's colour the dots by building. Building
+X is cyan, Y is amber, and Z is pink.
+
+8
+00:00:33,340 --> 00:00:35,830
+Now look at building X's four residuals.
+
+9
+00:00:36,280 --> 00:00:40,040
+Plus sixty, plus forty, plus
+fifty and plus seventy.
+
+10
+00:00:40,490 --> 00:00:44,740
+All four sit above the line. On
+average, fifty-five dollars above.
+
+11
+00:00:45,190 --> 00:00:46,310
+Now building Z.
+
+12
+00:00:46,760 --> 00:00:51,030
+Minus thirty, minus sixty,
+minus sixty and minus fifty.
+
+13
+00:00:51,480 --> 00:00:55,450
+All four sit below the line. On
+average, fifty dollars below.
+
+14
+00:00:55,900 --> 00:01:01,050
+Building Y is mixed: two above, two
+below, on average five dollars below.
+
+15
+00:01:01,500 --> 00:01:04,810
+So apartments in the same
+building lean the same way.
+
+16
+00:01:05,260 --> 00:01:10,200
+That makes sense. They share a landlord,
+a street, an elevator and a view.
+
+17
+00:01:10,650 --> 00:01:14,330
+Here is a comparison. Ask
+twelve strangers a question,
+
+18
+00:01:14,330 --> 00:01:16,920
+and you hear twelve separate opinions.
+
+19
+00:01:17,370 --> 00:01:22,790
+Ask three families, four people each,
+and family members often echo each other.
+
+20
+00:01:23,240 --> 00:01:26,770
+Our twelve apartments are a
+bit like those three families.
+
+21
+00:01:27,220 --> 00:01:30,660
+When errors lean together like
+this, they are called correlated.
+
+22
+00:01:31,110 --> 00:01:36,058
+The usual interval treated the twelve
+apartments as twelve independent pieces of
+
+23
+00:01:36,058 --> 00:01:36,800
+information.
+
+24
+00:01:37,250 --> 00:01:40,460
+But apartments in one building
+partly repeat each other.
+
+25
+00:01:40,910 --> 00:01:44,870
+So the interval from the last lesson
+can no longer be trusted as it stands.
+
+26
+00:01:45,320 --> 00:01:48,554
+In many real datasets,
+it ends up too narrow.
+
+27
+00:01:48,554 --> 00:01:52,220
+It claims more certainty
+than the data really give.
+
+28
+00:01:52,670 --> 00:01:55,670
+The slope of ten still
+describes these apartments.
+
+29
+00:01:55,670 --> 00:01:58,010
+What is in doubt is how sure we can be.
+
+30
+00:01:58,460 --> 00:02:02,180
+What can you do? Look at the
+residuals group by group, as we did.
+
+31
+00:02:02,630 --> 00:02:07,150
+Then use methods that treat each
+building as one group, called a cluster.
+
+32
+00:02:07,600 --> 00:02:11,770
+Cluster-aware standard errors do
+this. They come later in the course.
+
+33
+00:02:12,220 --> 00:02:15,286
+What is this lesson for?
+Before trusting an interval,
+
+34
+00:02:15,286 --> 00:02:17,080
+check the promises it rests on.
+
+35
+00:02:17,530 --> 00:02:21,756
+Here is the trap. A high R-squared,
+like ninety-six percent,
+
+36
+00:02:21,756 --> 00:02:24,010
+says nothing about independence.
+
+37
+00:02:24,460 --> 00:02:28,940
+A line can fit beautifully and still
+give a falsely precise interval.
+
+38
+00:02:29,390 --> 00:02:33,678
+In one sentence: an interval is
+only as good as its assumptions,
+
+39
+00:02:33,678 --> 00:02:36,760
+and shared building errors
+break independence.

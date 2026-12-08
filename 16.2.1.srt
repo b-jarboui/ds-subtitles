@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:04,580
+Imagine a small bakery with
+two shops: North and South.
+
+2
+00:00:05,030 --> 00:00:09,260
+The bakery wants to predict how many
+dollars it will receive from sales each day.
+
+3
+00:00:09,710 --> 00:00:11,780
+This prediction is called a forecast.
+
+4
+00:00:12,230 --> 00:00:16,610
+To make a forecast, the bakery
+needs the records of past sales.
+
+5
+00:00:17,060 --> 00:00:21,830
+Each time a shop makes a sale, its computer
+creates a small record called a ticket.
+
+6
+00:00:22,280 --> 00:00:25,610
+Each ticket has a different name,
+so we can tell the tickets apart.
+
+7
+00:00:26,060 --> 00:00:29,650
+Let's watch the tickets arrive at
+the bakery's main computer on Monday.
+
+8
+00:00:30,100 --> 00:00:34,350
+At nine in the morning, ticket A
+arrives from North, for four dollars.
+
+9
+00:00:34,800 --> 00:00:39,050
+At ten in the morning, ticket C
+arrives from South, for six dollars.
+
+10
+00:00:39,500 --> 00:00:43,280
+At eleven in the morning, North makes
+another sale, for eight dollars.
+
+11
+00:00:43,730 --> 00:00:47,720
+But North loses its internet connection,
+so ticket B stays at the shop.
+
+12
+00:00:48,170 --> 00:00:51,660
+At noon, ticket D arrives
+from South, for ten dollars.
+
+13
+00:00:52,110 --> 00:00:56,400
+At two in the afternoon, ticket E
+arrives from South, for fourteen dollars.
+
+14
+00:00:56,850 --> 00:01:00,980
+These tickets are our data, the
+information we collect about the sales.
+
+15
+00:01:01,430 --> 00:01:03,390
+How should the bakery
+work with these tickets?
+
+16
+00:01:03,840 --> 00:01:05,270
+Let's look at two different ways.
+
+17
+00:01:05,720 --> 00:01:10,190
+Imagine a person who collects tickets in a
+tray and works through them each morning.
+
+18
+00:01:10,640 --> 00:01:12,219
+At six on Tuesday morning,
+
+19
+00:01:12,219 --> 00:01:16,350
+the bakery copies the Monday tickets
+its main computer has received.
+
+20
+00:01:16,800 --> 00:01:21,580
+Look at the fixed stack of
+tickets: A, C, D and E.
+
+21
+00:01:22,030 --> 00:01:25,760
+The computer knows where this list
+starts and where this list ends.
+
+22
+00:01:26,210 --> 00:01:28,780
+A fixed group of records
+like this is called a batch.
+
+23
+00:01:29,230 --> 00:01:32,830
+Reading the records and doing something
+with them is called processing.
+
+24
+00:01:33,280 --> 00:01:36,120
+Working through a batch is
+called batch processing.
+
+25
+00:01:36,570 --> 00:01:39,500
+Let's use this batch to
+find Monday's total so far.
+
+26
+00:01:39,950 --> 00:01:42,020
+Four plus six makes ten dollars.
+
+27
+00:01:42,470 --> 00:01:44,590
+Plus ten makes twenty dollars.
+
+28
+00:01:45,040 --> 00:01:47,500
+Plus fourteen makes thirty-four dollars.
+
+29
+00:01:47,950 --> 00:01:51,410
+The computer reaches the end of
+the list and finishes its work.
+
+30
+00:01:51,860 --> 00:01:53,630
+Now imagine a different way of working.
+
+31
+00:01:54,080 --> 00:01:56,585
+Instead of collecting tickets in a tray,
+
+32
+00:01:56,585 --> 00:01:59,780
+imagine a moving belt that
+carries each new ticket.
+
+33
+00:02:00,230 --> 00:02:03,820
+Let's return to Monday morning
+and watch the same tickets arrive.
+
+34
+00:02:04,270 --> 00:02:07,870
+Ticket A arrives at nine, and
+the computer can read the ticket.
+
+35
+00:02:08,320 --> 00:02:12,380
+Ticket C arrives at ten, and the
+computer can read the next ticket.
+
+36
+00:02:12,830 --> 00:02:15,570
+Tickets D and E follow when they arrive.
+
+37
+00:02:16,020 --> 00:02:18,300
+The belt continues into Tuesday morning.
+
+38
+00:02:18,750 --> 00:02:21,553
+At eight, ticket B finally
+arrives from North,
+
+39
+00:02:21,553 --> 00:02:23,990
+carrying Monday's sale of eight dollars.
+
+40
+00:02:24,440 --> 00:02:28,190
+At ten, ticket F arrives from
+North, for eight dollars.
+
+41
+00:02:28,640 --> 00:02:32,860
+At eleven, ticket G arrives
+from South, for twelve dollars.
+
+42
+00:02:33,310 --> 00:02:36,710
+Unlike the fixed stack, this
+belt has no planned last ticket.
+
+43
+00:02:37,160 --> 00:02:41,150
+A flow of records that can continue
+without a planned end is called a stream.
+
+44
+00:02:41,600 --> 00:02:45,380
+Working with records as they arrive
+is called stream processing.
+
+45
+00:02:45,830 --> 00:02:50,430
+With batch processing, the computer
+works through a fixed list and finishes.
+
+46
+00:02:50,880 --> 00:02:52,172
+With stream processing,
+
+47
+00:02:52,172 --> 00:02:55,600
+the computer stays ready to work
+with newly received records.
+
+48
+00:02:56,050 --> 00:03:00,790
+Batch processing is useful when you
+need a report at a set time each day.
+
+49
+00:03:01,240 --> 00:03:06,130
+Stream processing is useful when you
+need updates as new records arrive.
+
+50
+00:03:06,580 --> 00:03:09,020
+But remember the thirty-four
+dollars from our morning batch.
+
+51
+00:03:09,470 --> 00:03:14,240
+The computer finishes the entire list,
+but Monday's ticket B is still missing.
+
+52
+00:03:14,690 --> 00:03:18,000
+A finished batch does not
+mean every sale has arrived.
+
+53
+00:03:18,450 --> 00:03:22,350
+In the next lesson, we will learn how to
+give a late ticket to the correct day.
+
+54
+00:03:22,800 --> 00:03:27,990
+Remember: a batch has a fixed end, while
+a stream stays open for new records.

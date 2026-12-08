@@ -1,0 +1,284 @@
+1
+00:00:00,800 --> 00:00:02,440
+Imagine you run a small café.
+
+2
+00:00:02,890 --> 00:00:05,190
+Eight morning customers wait for drinks.
+
+3
+00:00:05,640 --> 00:00:08,060
+You write down how many
+whole minutes each waited.
+
+4
+00:00:08,510 --> 00:00:10,570
+Which wait happened most
+often this morning?
+
+5
+00:00:11,020 --> 00:00:13,560
+Let's place each wait on
+a line marked in minutes.
+
+6
+00:00:14,010 --> 00:00:17,820
+The first wait is three minutes,
+so one dot lands above three.
+
+7
+00:00:18,270 --> 00:00:19,760
+Each dot is one customer.
+
+8
+00:00:20,210 --> 00:00:23,160
+Next come one minute, four
+minutes, and two minutes.
+
+9
+00:00:23,610 --> 00:00:27,900
+Another customer waits three minutes,
+stacking a dot above the first.
+
+10
+00:00:28,350 --> 00:00:30,370
+Then six minutes lands above six.
+
+11
+00:00:30,820 --> 00:00:34,810
+Next, another customer waits two
+minutes, stacking a second dot there.
+
+12
+00:00:35,260 --> 00:00:39,870
+Finally, one more customer waits three
+minutes, stacking a third dot there.
+
+13
+00:00:40,320 --> 00:00:42,100
+These eight waits are our data.
+
+14
+00:00:42,550 --> 00:00:44,480
+Data means the facts we collected.
+
+15
+00:00:44,930 --> 00:00:47,510
+Think of each customer as
+voting for their wait.
+
+16
+00:00:47,960 --> 00:00:49,710
+The winner is the tallest stack.
+
+17
+00:00:50,160 --> 00:00:53,030
+One, four, and six
+minutes each have one dot.
+
+18
+00:00:53,480 --> 00:00:56,090
+Two minutes has two
+dots, and five has none.
+
+19
+00:00:56,540 --> 00:00:59,050
+The tallest stack sits
+above three minutes.
+
+20
+00:00:59,500 --> 00:01:02,560
+Statisticians call this most
+common result the mode.
+
+21
+00:01:03,010 --> 00:01:07,320
+Here, three customers waited three
+minutes, so both numbers are three.
+
+22
+00:01:07,770 --> 00:01:10,970
+Suppose a ninth customer
+also waits three minutes.
+
+23
+00:01:11,420 --> 00:01:15,120
+Now four customers waited three
+minutes, making four dots.
+
+24
+00:01:15,570 --> 00:01:17,330
+Four is the count, not the mode.
+
+25
+00:01:17,780 --> 00:01:20,880
+The mode is the wait below
+the stack: three minutes.
+
+26
+00:01:21,330 --> 00:01:25,640
+Now suppose the coffee machine jams for
+the customer who waited four minutes.
+
+27
+00:01:26,090 --> 00:01:30,000
+Their wait stretches to fourteen
+minutes, sliding that dot far right.
+
+28
+00:01:30,450 --> 00:01:34,850
+An average shares waiting time equally,
+so that long wait pulls it up.
+
+29
+00:01:35,300 --> 00:01:37,860
+Pause and guess: does it
+also change the mode?
+
+30
+00:01:38,310 --> 00:01:39,960
+Take a moment to look at the stacks.
+
+31
+00:01:40,410 --> 00:01:41,680
+Only a single dot moved.
+
+32
+00:01:42,130 --> 00:01:46,940
+The stack above three minutes is still
+tallest, so the mode stays three minutes.
+
+33
+00:01:47,390 --> 00:01:51,860
+Stretching that long wait even
+farther never pulls the mode along.
+
+34
+00:01:52,310 --> 00:01:55,120
+The mode also works with
+words, not just numbers.
+
+35
+00:01:55,570 --> 00:01:59,860
+Imagine you want the café's top
+drink: coffee, tea, or juice.
+
+36
+00:02:00,310 --> 00:02:01,860
+Add one dot for each order.
+
+37
+00:02:02,310 --> 00:02:04,070
+First comes coffee, then tea.
+
+38
+00:02:04,520 --> 00:02:06,810
+Next, a second coffee, then juice.
+
+39
+00:02:07,260 --> 00:02:10,280
+Finally, a third coffee, and a second tea.
+
+40
+00:02:10,730 --> 00:02:12,530
+Let's find the mode in two steps.
+
+41
+00:02:12,980 --> 00:02:14,970
+Step one: count each drink.
+
+42
+00:02:15,420 --> 00:02:18,940
+Coffee has three, tea has
+two, and juice has one.
+
+43
+00:02:19,390 --> 00:02:22,030
+Step two: pick the drink
+with the highest count.
+
+44
+00:02:22,480 --> 00:02:25,560
+Coffee wins with three
+orders, so the mode is coffee.
+
+45
+00:02:26,010 --> 00:02:28,820
+Both examples used the same two pieces.
+
+46
+00:02:29,270 --> 00:02:32,850
+In everyday life, value
+means a price or a number.
+
+47
+00:02:33,300 --> 00:02:36,520
+In data, a value is any recorded answer.
+
+48
+00:02:36,970 --> 00:02:40,520
+Three minutes, coffee, tea,
+and juice are all values.
+
+49
+00:02:40,970 --> 00:02:46,350
+Just as frequent means often,
+frequency is how often a value appears.
+
+50
+00:02:46,800 --> 00:02:50,420
+Coffee is one value, and
+its frequency is three.
+
+51
+00:02:50,870 --> 00:02:52,130
+That gives one short rule.
+
+52
+00:02:52,580 --> 00:02:55,130
+The mode is the value with
+the highest frequency.
+
+53
+00:02:55,580 --> 00:02:59,420
+Use the mode to spot the most common
+choice, like a café's top drink.
+
+54
+00:02:59,870 --> 00:03:02,810
+One trap: the mode does
+not always give one winner.
+
+55
+00:03:03,260 --> 00:03:06,850
+On our drink stacks, coffee
+has three and tea has two.
+
+56
+00:03:07,300 --> 00:03:09,250
+Suppose one more customer orders tea.
+
+57
+00:03:09,700 --> 00:03:13,500
+Now they tie at three, giving
+two modes: coffee and tea.
+
+58
+00:03:13,950 --> 00:03:15,940
+What if every customer
+picks a different drink?
+
+59
+00:03:16,390 --> 00:03:19,890
+Then every drink appears
+once, so nothing stands out.
+
+60
+00:03:20,340 --> 00:03:23,010
+When nothing repeats, we
+say there is no mode.
+
+61
+00:03:23,460 --> 00:03:28,800
+Remember: the mode is the value that
+appears most often, in numbers or words.

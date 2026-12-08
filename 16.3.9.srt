@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:04,940
+Imagine your depot collects information
+about each parcel before delivery.
+
+2
+00:00:05,390 --> 00:00:09,560
+Some information helps the model predict
+whether a parcel will arrive late.
+
+3
+00:00:10,010 --> 00:00:12,850
+Other information helps
+workers deliver the parcel.
+
+4
+00:00:13,300 --> 00:00:16,430
+But does the model need
+everything the depot collects?
+
+5
+00:00:16,880 --> 00:00:18,440
+Let's look at our parcel called Nell.
+
+6
+00:00:18,890 --> 00:00:20,480
+Nell is booked on the North route.
+
+7
+00:00:20,930 --> 00:00:23,080
+Nell's loading wait is two minutes.
+
+8
+00:00:23,530 --> 00:00:27,010
+The depot also has the phone number
+of the person receiving Nell.
+
+9
+00:00:27,460 --> 00:00:29,570
+Let's draw a table with three columns.
+
+10
+00:00:30,020 --> 00:00:33,500
+A column holds one kind of
+information for all our parcels.
+
+11
+00:00:33,950 --> 00:00:36,030
+The first column contains
+the planned route.
+
+12
+00:00:36,480 --> 00:00:38,770
+The second column contains
+the loading wait.
+
+13
+00:00:39,220 --> 00:00:41,700
+The third column contains
+the recipient's phone number.
+
+14
+00:00:42,150 --> 00:00:45,100
+The recipient is the person
+who receives the parcel.
+
+15
+00:00:45,550 --> 00:00:47,700
+Now let's draw our
+model beside this table.
+
+16
+00:00:48,150 --> 00:00:50,430
+Draw an arrow from the
+planned route to the model.
+
+17
+00:00:50,880 --> 00:00:53,840
+Draw another arrow from the
+loading wait to the model.
+
+18
+00:00:54,290 --> 00:00:58,180
+The model uses these two pieces of
+information to make its prediction.
+
+19
+00:00:58,630 --> 00:01:00,610
+But the model never
+reads the phone number.
+
+20
+00:01:01,060 --> 00:01:03,670
+Think of a driver who needs
+a map to choose a road.
+
+21
+00:01:04,120 --> 00:01:06,650
+The driver does not need your
+phone number to read that map.
+
+22
+00:01:07,100 --> 00:01:08,079
+In the same way,
+
+23
+00:01:08,079 --> 00:01:12,360
+our model does not need every piece
+of information the depot collects.
+
+24
+00:01:12,810 --> 00:01:16,740
+A phone number is personal information
+because it can help identify a person.
+
+25
+00:01:17,190 --> 00:01:21,520
+Keeping unnecessary personal
+information creates an extra risk.
+
+26
+00:01:21,970 --> 00:01:26,040
+For example, someone without permission
+might gain access to the table.
+
+27
+00:01:26,490 --> 00:01:30,060
+Why keep information in the model's
+table when the model never uses it?
+
+28
+00:01:30,510 --> 00:01:34,991
+Keeping only the information needed
+for a particular task is called data
+
+29
+00:01:34,991 --> 00:01:35,800
+minimization.
+
+30
+00:01:36,250 --> 00:01:38,860
+Let's apply data
+minimization to our table.
+
+31
+00:01:39,310 --> 00:01:42,030
+Keep the planned route
+because the model uses it.
+
+32
+00:01:42,480 --> 00:01:45,200
+Keep the loading wait
+because the model uses it.
+
+33
+00:01:45,650 --> 00:01:48,780
+Remove the phone number column
+because the model never reads it.
+
+34
+00:01:49,230 --> 00:01:51,850
+Look at our table before
+and after the change.
+
+35
+00:01:52,300 --> 00:01:55,970
+Before the change, the table
+contains three columns.
+
+36
+00:01:56,420 --> 00:01:59,820
+After the change, the
+table contains two columns.
+
+37
+00:02:00,270 --> 00:02:02,180
+Three minus one equals two.
+
+38
+00:02:02,630 --> 00:02:05,180
+We can write this calculation
+as a short formula.
+
+39
+00:02:05,630 --> 00:02:10,790
+Remaining column count equals original
+column count minus removed column count.
+
+40
+00:02:11,240 --> 00:02:14,780
+Now let's send Nell's information
+from the smaller table to the model.
+
+41
+00:02:15,230 --> 00:02:17,770
+The model receives North
+as the planned route.
+
+42
+00:02:18,220 --> 00:02:21,070
+The model receives two
+minutes as the loading wait.
+
+43
+00:02:21,520 --> 00:02:24,510
+The model still gives Nell
+a score of forty percent.
+
+44
+00:02:24,960 --> 00:02:29,010
+We remove unnecessary information
+without changing the prediction.
+
+45
+00:02:29,460 --> 00:02:34,394
+Data minimization helps reduce the amount
+of personal information that a system
+
+46
+00:02:34,394 --> 00:02:36,080
+collects, stores or shares.
+
+47
+00:02:36,530 --> 00:02:41,580
+But removing information from one table
+does not mean removing it from every table.
+
+48
+00:02:42,030 --> 00:02:45,310
+A delivery driver may still need
+the recipient's phone number.
+
+49
+00:02:45,760 --> 00:02:49,430
+The delivery team keeps phone
+numbers in a separate contact list.
+
+50
+00:02:49,880 --> 00:02:52,820
+Only people with permission
+can use that contact list.
+
+51
+00:02:53,270 --> 00:02:56,410
+Each task receives the
+information that the task needs.
+
+52
+00:02:56,860 --> 00:03:02,300
+Remember: data minimization means using only
+the information necessary for the task.

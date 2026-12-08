@@ -1,0 +1,350 @@
+1
+00:00:00,800 --> 00:00:03,340
+Let's return to our
+delivery cart in cell B.
+
+2
+00:00:03,790 --> 00:00:07,170
+The cart has a fifty percent
+chance of moving down to the dock.
+
+3
+00:00:07,620 --> 00:00:11,180
+It also has a fifty percent
+chance of moving left to cell A.
+
+4
+00:00:11,630 --> 00:00:15,410
+Under our original policy, moving
+down gives a return of ten.
+
+5
+00:00:15,860 --> 00:00:18,280
+Moving left gives an
+expected return of two.
+
+6
+00:00:18,730 --> 00:00:23,190
+The state value of cell B is six,
+the mean return we expect from there.
+
+7
+00:00:23,640 --> 00:00:26,590
+Can the cart learn to choose
+the better move more often?
+
+8
+00:00:27,040 --> 00:00:29,910
+Imagine a wheel divided
+into two equal parts.
+
+9
+00:00:30,360 --> 00:00:34,870
+One part represents moving down, and
+the other represents moving left.
+
+10
+00:00:35,320 --> 00:00:38,360
+The cart spins the wheel each
+time it needs to choose a move.
+
+11
+00:00:38,810 --> 00:00:43,120
+When a move gives a better return than
+expected, we make its part larger.
+
+12
+00:00:43,570 --> 00:00:47,520
+When a move gives a worse return than
+expected, we make its part smaller.
+
+13
+00:00:47,970 --> 00:00:52,973
+We measure how much better a move is by
+comparing its expected return with the state
+
+14
+00:00:52,973 --> 00:00:53,330
+value.
+
+15
+00:00:53,780 --> 00:00:56,750
+For moving down, ten minus six gives four.
+
+16
+00:00:57,200 --> 00:01:00,750
+For moving left, two minus
+six gives negative four.
+
+17
+00:01:01,200 --> 00:01:02,990
+This difference is called the advantage.
+
+18
+00:01:03,440 --> 00:01:08,230
+A positive advantage means the move is
+better than the policy's usual return.
+
+19
+00:01:08,680 --> 00:01:11,860
+A negative advantage
+means the move is worse.
+
+20
+00:01:12,310 --> 00:01:16,863
+We can improve the policy by changing the
+chances of choosing moves according to
+
+21
+00:01:16,863 --> 00:01:17,830
+their advantages.
+
+22
+00:01:18,280 --> 00:01:21,580
+One method for doing this is
+called policy gradient learning.
+
+23
+00:01:22,030 --> 00:01:25,400
+Let's add a number that controls the
+sizes of the two parts of our wheel.
+
+24
+00:01:25,850 --> 00:01:28,090
+We call this number the
+preference for moving down.
+
+25
+00:01:28,540 --> 00:01:32,270
+A preference of zero gives
+both moves equal chances.
+
+26
+00:01:32,720 --> 00:01:34,591
+As the preference increases,
+
+27
+00:01:34,591 --> 00:01:38,400
+the chance of moving down
+increases along a smooth curve.
+
+28
+00:01:38,850 --> 00:01:42,120
+The chance of moving left
+decreases by the same amount.
+
+29
+00:01:42,570 --> 00:01:46,900
+Let's start with a preference of zero
+and a learning rate of zero point one.
+
+30
+00:01:47,350 --> 00:01:51,450
+We keep our original advantage estimates
+for the first three learning steps.
+
+31
+00:01:51,900 --> 00:01:56,400
+For our first step, the wheel chooses
+down, which has an advantage of four.
+
+32
+00:01:56,850 --> 00:01:59,162
+We adjust the preference
+using the learning rate,
+
+33
+00:01:59,162 --> 00:02:01,380
+the advantage and the
+chance of the other move.
+
+34
+00:02:01,830 --> 00:02:06,450
+Zero point one times four times zero
+point five gives zero point two.
+
+35
+00:02:06,900 --> 00:02:10,210
+We add zero point two to
+our old preference of zero.
+
+36
+00:02:10,660 --> 00:02:16,041
+Our curve converts this new preference into
+a chance of about fifty-five percent for
+
+37
+00:02:16,041 --> 00:02:16,810
+moving down.
+
+38
+00:02:17,260 --> 00:02:20,100
+Let's return the cart to cell
+B and spin the wheel again.
+
+39
+00:02:20,550 --> 00:02:24,260
+The wheel chooses down again, so
+we use the advantage of four.
+
+40
+00:02:24,710 --> 00:02:28,600
+The chance of the other move is
+now about forty-five percent,
+
+41
+00:02:28,600 --> 00:02:30,130
+or zero point four five.
+
+42
+00:02:30,580 --> 00:02:35,868
+Zero point one times four times zero
+point four five gives about zero point one
+
+43
+00:02:35,868 --> 00:02:36,270
+eight.
+
+44
+00:02:36,720 --> 00:02:41,410
+We add this change to our old preference,
+giving about zero point three eight.
+
+45
+00:02:41,860 --> 00:02:45,800
+The chance of moving down rises to
+about fifty-nine point four percent.
+
+46
+00:02:46,250 --> 00:02:51,220
+For our third step, the wheel chooses left,
+which has an advantage of negative four.
+
+47
+00:02:51,670 --> 00:02:52,908
+Because we chose left,
+
+48
+00:02:52,908 --> 00:02:56,790
+increasing its chance would require
+reducing the preference for down.
+
+49
+00:02:57,240 --> 00:03:00,814
+So this time, we use the
+negative chance of moving down,
+
+50
+00:03:00,814 --> 00:03:03,430
+about negative zero point five nine four.
+
+51
+00:03:03,880 --> 00:03:09,829
+Zero point one times negative four times
+negative zero point five nine four gives
+
+52
+00:03:09,829 --> 00:03:12,400
+about positive zero point two four.
+
+53
+00:03:12,850 --> 00:03:17,430
+We add this change to our old preference,
+giving about zero point six two.
+
+54
+00:03:17,880 --> 00:03:22,230
+The chance of moving down now
+rises to about sixty-five percent.
+
+55
+00:03:22,680 --> 00:03:27,158
+Notice that choosing the worse move helps
+the cart learn to choose that move less
+
+56
+00:03:27,158 --> 00:03:27,490
+often.
+
+57
+00:03:27,940 --> 00:03:31,840
+Let's draw the expected return from
+cell B after each learning step.
+
+58
+00:03:32,290 --> 00:03:37,330
+The gap between our expected return and
+the best possible return falls from four to
+
+59
+00:03:37,330 --> 00:03:38,970
+about two point seven five.
+
+60
+00:03:39,420 --> 00:03:43,350
+Let's update our advantage estimates
+and run many more learning steps.
+
+61
+00:03:43,800 --> 00:03:48,543
+Watch the chance of moving down approach
+one hundred percent as the expected return
+
+62
+00:03:48,543 --> 00:03:49,400
+approaches ten.
+
+63
+00:03:49,850 --> 00:03:53,600
+We can now write the rule for changing
+our preference as a short formula.
+
+64
+00:03:54,050 --> 00:03:58,918
+Preference change equals learning rate times
+advantage times a factor that describes
+
+65
+00:03:58,918 --> 00:04:01,120
+how the chosen move's chance responds.
+
+66
+00:04:01,570 --> 00:04:06,477
+This factor measures how the preference
+changes the natural logarithm of the chosen
+
+67
+00:04:06,477 --> 00:04:07,600
+move's probability.
+
+68
+00:04:08,050 --> 00:04:12,364
+We use policy gradients to learn
+rules for choosing actions directly,
+
+69
+00:04:12,364 --> 00:04:15,240
+rather than learning
+every action value first.
+
+70
+00:04:15,690 --> 00:04:16,601
+But be careful:
+
+71
+00:04:16,601 --> 00:04:21,340
+inaccurate advantage estimates can lead
+to changes that make the policy worse.
+
+72
+00:04:21,790 --> 00:04:22,433
+Remember:
+
+73
+00:04:22,433 --> 00:04:28,007
+policy gradient learning changes the
+chances of choosing moves to increase the
+
+74
+00:04:28,007 --> 00:04:29,150
+expected return.

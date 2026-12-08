@@ -1,0 +1,253 @@
+1
+00:00:00,800 --> 00:00:03,120
+Our factory again, with one hundred parts.
+
+2
+00:00:03,570 --> 00:00:07,860
+Ten are faulty, in orange.
+Ninety are sound, in teal.
+
+3
+00:00:08,310 --> 00:00:12,220
+The manager asks a simple question:
+how often does the scanner beep?
+
+4
+00:00:12,670 --> 00:00:16,810
+She needs to know, because every beep
+means a worker checks the part by hand.
+
+5
+00:00:17,260 --> 00:00:21,832
+On today's grid we could count the rings.
+But tomorrow's parts are not made yet,
+
+6
+00:00:21,832 --> 00:00:23,490
+so there is nothing to count.
+
+7
+00:00:23,940 --> 00:00:28,100
+What we do know are the scanner's habits:
+how often it beeps for each kind of part.
+
+8
+00:00:28,550 --> 00:00:33,380
+Here are the habits. The scanner beeps
+for ninety percent of faulty parts.
+
+9
+00:00:33,830 --> 00:00:37,170
+And it beeps, by mistake, for
+ten percent of sound parts.
+
+10
+00:00:37,620 --> 00:00:39,670
+Let's draw the tree from two lessons ago.
+
+11
+00:00:40,120 --> 00:00:44,920
+First split: faulty, ten percent,
+or sound, ninety percent.
+
+12
+00:00:45,370 --> 00:00:47,640
+Second split: beep, or no beep.
+
+13
+00:00:48,090 --> 00:00:51,640
+Now the key idea. A beep can
+happen in two different ways.
+
+14
+00:00:52,090 --> 00:00:55,060
+Way one: the part is faulty, and it beeps.
+
+15
+00:00:55,510 --> 00:00:58,710
+Way two: the part is sound,
+and it beeps anyway.
+
+16
+00:00:59,160 --> 00:01:04,200
+These two ways never overlap. A part
+cannot be faulty and sound at once.
+
+17
+00:01:04,650 --> 00:01:09,090
+So the chance of a beep is the chance
+of way one, plus the chance of way two.
+
+18
+00:01:09,540 --> 00:01:11,250
+Let's find way one with the product rule.
+
+19
+00:01:11,700 --> 00:01:15,090
+Ten percent are faulty.
+Ninety percent of those beep.
+
+20
+00:01:15,540 --> 00:01:18,520
+Ninety percent of ten
+percent is nine percent.
+
+21
+00:01:18,970 --> 00:01:19,790
+Now way two.
+
+22
+00:01:20,240 --> 00:01:23,320
+Ninety percent are sound.
+Ten percent of those beep.
+
+23
+00:01:23,770 --> 00:01:26,920
+Ten percent of ninety
+percent is also nine percent.
+
+24
+00:01:27,370 --> 00:01:28,500
+Now add the two ways.
+
+25
+00:01:28,950 --> 00:01:32,130
+Nine percent plus nine
+percent is eighteen percent.
+
+26
+00:01:32,580 --> 00:01:35,930
+So the scanner beeps for eighteen
+parts out of every hundred.
+
+27
+00:01:36,380 --> 00:01:42,021
+Let's check with today's grid. Count all
+the white rings: nine orange, nine teal,
+
+28
+00:01:42,021 --> 00:01:44,110
+eighteen in total. It matches.
+
+29
+00:01:44,560 --> 00:01:48,804
+Here is an everyday comparison. To
+count all the people in a building,
+
+30
+00:01:48,804 --> 00:01:51,350
+you count each floor, then add the floors.
+
+31
+00:01:51,800 --> 00:01:55,170
+Each group, faulty or
+sound, is like one floor.
+
+32
+00:01:55,620 --> 00:01:58,360
+This method is called the
+law of total probability.
+
+33
+00:01:58,810 --> 00:02:02,140
+Total, because it collects
+every way the beep can happen.
+
+34
+00:02:02,590 --> 00:02:04,640
+Now the short version, in one line.
+
+35
+00:02:05,090 --> 00:02:08,130
+Chance of a beep equals
+two parts added together.
+
+36
+00:02:08,580 --> 00:02:12,710
+Part one: chance of faulty, times
+chance of beep given faulty.
+
+37
+00:02:13,160 --> 00:02:17,190
+Part two: chance of sound, times
+chance of beep given sound.
+
+38
+00:02:17,640 --> 00:02:22,449
+In everyday words: split into groups,
+find the chance inside each group,
+
+39
+00:02:22,449 --> 00:02:24,920
+weight it by the group size, and add.
+
+40
+00:02:25,370 --> 00:02:27,877
+Weight means: a bigger
+group counts for more.
+
+41
+00:02:27,877 --> 00:02:30,440
+It is like the weighted
+mean from chapter one.
+
+42
+00:02:30,890 --> 00:02:36,020
+This tool is for an overall chance when
+you only know the chance inside each group.
+
+43
+00:02:36,470 --> 00:02:39,171
+For example: the overall
+pass rate of a school,
+
+44
+00:02:39,171 --> 00:02:42,620
+from the pass rate of each class
+and the size of each class.
+
+45
+00:02:43,070 --> 00:02:46,840
+Here is a common trap. Do not
+just average the two beep rates.
+
+46
+00:02:47,290 --> 00:02:50,830
+Ninety percent and ten percent
+average to fifty percent.
+
+47
+00:02:50,830 --> 00:02:52,980
+That is far from eighteen percent.
+
+48
+00:02:53,430 --> 00:02:57,757
+The groups have different sizes. Sound
+parts are nine times more common,
+
+49
+00:02:57,757 --> 00:02:59,320
+so their rate weighs more.
+
+50
+00:02:59,770 --> 00:03:03,730
+Notice something surprising. Half
+of the beeps come from sound parts.
+
+51
+00:03:04,180 --> 00:03:08,760
+So a beep does not prove a fault. It
+does not mean the part is surely faulty.
+
+52
+00:03:08,760 --> 00:03:11,080
+The next lesson turns this into a rule.
+
+53
+00:03:11,530 --> 00:03:16,379
+In one sentence: to get an overall
+chance, add the chance from every group,
+
+54
+00:03:16,379 --> 00:03:18,060
+each weighted by its size.

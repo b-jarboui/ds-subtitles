@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:05,780
+Imagine you are helping a railway team
+understand how platform temperatures change.
+
+2
+00:00:06,230 --> 00:00:09,550
+A sensor is a device that measures
+the temperature at a station.
+
+3
+00:00:10,000 --> 00:00:14,340
+At Central, the sensor sends a
+new temperature every ten minutes.
+
+4
+00:00:14,790 --> 00:00:17,910
+At nine o'clock, the temperature
+is twenty-one degrees.
+
+5
+00:00:18,360 --> 00:00:21,900
+At nine ten, the temperature
+is twenty-two degrees.
+
+6
+00:00:22,350 --> 00:00:25,880
+At nine twenty, the temperature
+is twenty-one degrees again.
+
+7
+00:00:26,330 --> 00:00:30,390
+To work with smaller numbers, we
+subtract twenty from each temperature.
+
+8
+00:00:30,840 --> 00:00:33,860
+Our three numbers are
+now one, two and one.
+
+9
+00:00:34,310 --> 00:00:38,900
+Should we remember only the latest reading,
+or also keep some earlier information?
+
+10
+00:00:39,350 --> 00:00:42,680
+Let's draw a small network of
+circles connected by lines.
+
+11
+00:00:43,130 --> 00:00:45,090
+Each new reading enters the network.
+
+12
+00:00:45,540 --> 00:00:49,730
+The network holds a number that carries
+information from earlier readings.
+
+13
+00:00:50,180 --> 00:00:52,720
+Remember: we call this
+number the hidden state.
+
+14
+00:00:53,170 --> 00:00:57,080
+Before the first reading arrives,
+the hidden state is zero.
+
+15
+00:00:57,530 --> 00:01:00,670
+Now imagine mixing water
+from two cups into one cup.
+
+16
+00:01:01,120 --> 00:01:05,100
+You can fill the new cup entirely from
+one cup, or take a share from each.
+
+17
+00:01:05,550 --> 00:01:08,690
+Our network can mix
+information in a similar way.
+
+18
+00:01:09,140 --> 00:01:11,100
+One circle holds the old state.
+
+19
+00:01:11,550 --> 00:01:15,670
+Another circle holds a possible
+new state that the network creates.
+
+20
+00:01:16,120 --> 00:01:19,220
+We call this possible new
+state the candidate state.
+
+21
+00:01:19,670 --> 00:01:23,900
+In our example, the three candidate
+states happen to be one, two and one.
+
+22
+00:01:24,350 --> 00:01:28,290
+The network has a gate that chooses
+how much of the candidate state to use.
+
+23
+00:01:28,740 --> 00:01:30,520
+This gate is called the update gate.
+
+24
+00:01:30,970 --> 00:01:34,790
+The update gate chooses the
+candidate's share, from zero to one.
+
+25
+00:01:35,240 --> 00:01:38,960
+Zero means none of the candidate
+state, and one means all of it.
+
+26
+00:01:39,410 --> 00:01:44,090
+The old state gets the remaining share,
+so the two shares always add to one.
+
+27
+00:01:44,540 --> 00:01:50,030
+A recurrent network that mixes its hidden
+state this way is called a gated recurrent
+
+28
+00:01:50,030 --> 00:01:50,880
+unit, or GRU.
+
+29
+00:01:51,330 --> 00:01:53,821
+A GRU is a simpler cousin of the LSTM:
+
+30
+00:01:53,821 --> 00:01:58,870
+its update gate does the work of the
+forget gate and the input gate together.
+
+31
+00:01:59,320 --> 00:02:02,990
+The first reading arrives, and
+the candidate state is one.
+
+32
+00:02:03,440 --> 00:02:05,610
+The update gate chooses a share of one.
+
+33
+00:02:06,060 --> 00:02:09,120
+We keep none of the old state
+and all of the candidate state.
+
+34
+00:02:09,570 --> 00:02:10,940
+Our new state is one.
+
+35
+00:02:11,390 --> 00:02:15,220
+The second reading arrives,
+and the candidate state is two.
+
+36
+00:02:15,670 --> 00:02:18,280
+The update gate again
+chooses a share of one.
+
+37
+00:02:18,730 --> 00:02:22,900
+We replace the old state completely,
+and our new state is two.
+
+38
+00:02:23,350 --> 00:02:26,910
+The third reading arrives, and
+the candidate state is one.
+
+39
+00:02:27,360 --> 00:02:30,730
+This time, the update gate
+chooses a share of one half.
+
+40
+00:02:31,180 --> 00:02:33,390
+This leaves a share of one
+half for the old state.
+
+41
+00:02:33,840 --> 00:02:36,150
+Half of the old state, two, gives us one.
+
+42
+00:02:36,600 --> 00:02:40,550
+Half of the candidate state,
+one, gives us zero point five.
+
+43
+00:02:41,000 --> 00:02:42,720
+We join these two parts together.
+
+44
+00:02:43,170 --> 00:02:46,290
+One plus zero point five
+gives us one point five.
+
+45
+00:02:46,740 --> 00:02:51,160
+Our new state holds information from both
+earlier readings and the latest reading.
+
+46
+00:02:51,610 --> 00:02:54,420
+Look at how the state changes
+across the three readings.
+
+47
+00:02:54,870 --> 00:02:59,247
+It starts at zero, then becomes
+one, two, and one point five:
+
+48
+00:02:59,247 --> 00:03:03,050
+a different rule from the
+LSTM, so different numbers.
+
+49
+00:03:03,500 --> 00:03:06,730
+We can write this mixing
+process in one short formula.
+
+50
+00:03:07,180 --> 00:03:10,640
+The old state's share equals
+one minus the update gate.
+
+51
+00:03:11,090 --> 00:03:14,056
+The new state equals the
+old state times its share,
+
+52
+00:03:14,056 --> 00:03:16,440
+plus the candidate state times its share.
+
+53
+00:03:16,890 --> 00:03:17,742
+During training,
+
+54
+00:03:17,742 --> 00:03:21,470
+the network learns how to choose
+useful shares for different readings.
+
+55
+00:03:21,920 --> 00:03:26,670
+A real GRU also has a second gate, the
+reset gate, which we leave out here.
+
+56
+00:03:27,120 --> 00:03:31,454
+But keeping too much old information
+can make the network slow to respond to
+
+57
+00:03:31,454 --> 00:03:32,480
+important changes.
+
+58
+00:03:32,930 --> 00:03:37,258
+Keeping too little can make the network
+lose useful information from earlier
+
+59
+00:03:37,258 --> 00:03:37,770
+readings.
+
+60
+00:03:38,220 --> 00:03:43,890
+Remember: a GRU uses a gate to control
+how much old and new information it keeps.

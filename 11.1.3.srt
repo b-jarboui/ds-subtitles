@@ -1,0 +1,222 @@
+1
+00:00:00,800 --> 00:00:05,210
+In the last lesson, the bakery's
+sales climbed slowly, week after week.
+
+2
+00:00:05,210 --> 00:00:06,390
+That was the trend.
+
+3
+00:00:06,840 --> 00:00:09,830
+But the line also went up
+and down inside every week.
+
+4
+00:00:10,280 --> 00:00:14,710
+Today's question: is that up and down
+random, or does it follow a pattern?
+
+5
+00:00:15,160 --> 00:00:18,430
+Here is a trick. Let's cut the
+long line into its four weeks.
+
+6
+00:00:18,880 --> 00:00:23,663
+A week is a cycle: a stretch of time
+that starts again once it ends,
+
+7
+00:00:23,663 --> 00:00:25,070
+Monday after Sunday.
+
+8
+00:00:25,520 --> 00:00:29,500
+Now let's stack the four weeks on top of
+each other, like four sheets of paper.
+
+9
+00:00:29,950 --> 00:00:34,870
+The across axis now shows only the
+days of the week: Monday to Sunday.
+
+10
+00:00:35,320 --> 00:00:39,350
+Week one is drawn in one colour,
+week two in another, and so on.
+
+11
+00:00:39,800 --> 00:00:43,210
+Look at week one. It starts
+low on Monday, at thirty-seven.
+
+12
+00:00:43,660 --> 00:00:47,440
+It climbs through the week and
+peaks on Saturday, at sixty-seven.
+
+13
+00:00:47,890 --> 00:00:50,180
+Sunday is a little lower, at fifty-eight.
+
+14
+00:00:50,630 --> 00:00:56,560
+Now look at week two. Same shape: low
+Monday, peak on Saturday, a bit lower Sunday.
+
+15
+00:00:57,010 --> 00:01:00,090
+Week three and week four:
+the same shape again.
+
+16
+00:01:00,540 --> 00:01:02,760
+The four lines are like
+four copies of one drawing.
+
+17
+00:01:03,210 --> 00:01:06,499
+Each copy sits a little
+higher than the one before.
+
+18
+00:01:06,499 --> 00:01:10,690
+That gap is the trend we already
+know: about seven loaves a week.
+
+19
+00:01:11,140 --> 00:01:14,700
+Let's check the shape with numbers,
+using Saturday and Monday.
+
+20
+00:01:15,150 --> 00:01:21,710
+Week one: Saturday sixty-seven, Monday
+thirty-seven. Saturday sells thirty more.
+
+21
+00:01:22,160 --> 00:01:26,410
+Week two: seventy-five against
+forty-four. Thirty-one more.
+
+22
+00:01:26,860 --> 00:01:30,850
+Week three: eighty against
+fifty-one. Twenty-nine more.
+
+23
+00:01:31,300 --> 00:01:35,040
+Week four: eighty-eight against
+fifty-eight. Thirty more.
+
+24
+00:01:35,490 --> 00:01:39,490
+Every week, Saturday sells about
+thirty more loaves than Monday.
+
+25
+00:01:39,940 --> 00:01:43,740
+That is not luck. People buy more
+bread at the weekend, every weekend.
+
+26
+00:01:44,190 --> 00:01:48,620
+A pattern that repeats at the same points
+of a fixed cycle is called seasonality.
+
+27
+00:01:49,070 --> 00:01:53,100
+The word comes from the seasons of the
+year, but the cycle can be any length.
+
+28
+00:01:53,550 --> 00:01:57,381
+Here the cycle is one week.
+Shops often have a weekly cycle,
+
+29
+00:01:57,381 --> 00:01:59,360
+and many have a yearly one too.
+
+30
+00:01:59,810 --> 00:02:04,220
+The length of one cycle is called the
+period. Here the period is seven days.
+
+31
+00:02:04,670 --> 00:02:09,830
+Think of a song with a chorus. After a fixed
+number of lines, the chorus comes back.
+
+32
+00:02:10,280 --> 00:02:12,784
+Seasonality is the chorus of the data.
+
+33
+00:02:12,784 --> 00:02:15,880
+The period tells you how
+long until it returns.
+
+34
+00:02:16,330 --> 00:02:19,150
+How do we find a seasonal
+pattern? Three steps.
+
+35
+00:02:19,600 --> 00:02:22,200
+Step one: guess the cycle, here one week.
+
+36
+00:02:22,650 --> 00:02:26,410
+Step two: cut the series
+into cycles and stack them.
+
+37
+00:02:26,860 --> 00:02:30,380
+Step three: if the shapes line
+up, there is seasonality.
+
+38
+00:02:30,830 --> 00:02:32,806
+This is what seasonality is for:
+
+39
+00:02:32,806 --> 00:02:36,140
+it tells you what to expect
+on each part of the cycle.
+
+40
+00:02:36,590 --> 00:02:41,440
+The baker can bake more for Saturday and
+less for Monday, and waste less bread.
+
+41
+00:02:41,890 --> 00:02:45,660
+Here is a common trap: mixing
+up seasonality and trend.
+
+42
+00:02:46,110 --> 00:02:50,320
+A high Saturday is not the bakery
+growing. It is just Saturday.
+
+43
+00:02:50,770 --> 00:02:55,790
+To see growth, compare Saturday with
+last Saturday, not Saturday with Monday.
+
+44
+00:02:56,240 --> 00:03:01,460
+That idea, comparing a day with the same
+day a week earlier, is our next lesson.
+
+45
+00:03:01,910 --> 00:03:06,362
+In one sentence: seasonality is a
+pattern that repeats every cycle,
+
+46
+00:03:06,362 --> 00:03:09,220
+and the period is the
+length of that cycle.

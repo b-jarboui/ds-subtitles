@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:04,330
+Imagine that our workshop wants to
+repair the chipped surface of a tile.
+
+2
+00:00:04,780 --> 00:00:08,940
+We want to repair only the damaged part,
+without touching the smooth surface.
+
+3
+00:00:09,390 --> 00:00:11,970
+A box around a chip tells
+us where the chip is.
+
+4
+00:00:12,420 --> 00:00:15,990
+But a chip may have an uneven
+shape that does not fill the box.
+
+5
+00:00:16,440 --> 00:00:19,450
+Can we find exactly which
+pixels belong to the chip?
+
+6
+00:00:19,900 --> 00:00:23,910
+Look again at our tile picture
+with four rows and four columns.
+
+7
+00:00:24,360 --> 00:00:26,720
+The picture contains sixteen pixels.
+
+8
+00:00:27,170 --> 00:00:29,620
+The smooth surface has
+brightness readings of four.
+
+9
+00:00:30,070 --> 00:00:32,520
+The chipped surface has
+brightness readings of one.
+
+10
+00:00:32,970 --> 00:00:35,800
+Let's draw an empty grid
+beside our original picture.
+
+11
+00:00:36,250 --> 00:00:40,380
+Every square in the new grid has a
+matching pixel in the original picture.
+
+12
+00:00:40,830 --> 00:00:43,100
+Imagine that you have two colored pens.
+
+13
+00:00:43,550 --> 00:00:45,870
+You use one pen to mark chipped pixels.
+
+14
+00:00:46,320 --> 00:00:48,850
+You use the other pen
+to mark sound pixels.
+
+15
+00:00:49,300 --> 00:00:52,290
+Here, sound means that
+the surface has no damage.
+
+16
+00:00:52,740 --> 00:00:55,660
+These two groups, chipped and
+sound, are called classes.
+
+17
+00:00:56,110 --> 00:00:59,840
+Giving every pixel a class is
+called semantic segmentation.
+
+18
+00:01:00,290 --> 00:01:02,390
+The word semantic refers to meaning.
+
+19
+00:01:02,840 --> 00:01:06,650
+We want to know what each pixel
+represents, not just how bright it is.
+
+20
+00:01:07,100 --> 00:01:10,340
+Let's see how a small neural
+network could produce this new grid.
+
+21
+00:01:10,790 --> 00:01:15,760
+Draw the sixteen brightness readings
+inside circles in the input column of our
+
+22
+00:01:15,760 --> 00:01:16,270
+network.
+
+23
+00:01:16,720 --> 00:01:20,400
+The readings travel through connected
+circles toward the output column.
+
+24
+00:01:20,850 --> 00:01:26,060
+The output column contains sixteen
+circles, one for each original pixel.
+
+25
+00:01:26,510 --> 00:01:30,530
+For this example, we use a small
+network that follows a fixed rule.
+
+26
+00:01:30,980 --> 00:01:33,760
+A brightness reading of one
+gives the class chipped.
+
+27
+00:01:34,210 --> 00:01:36,970
+A brightness reading of
+four gives the class sound.
+
+28
+00:01:37,420 --> 00:01:39,620
+We give the chipped class a label of one.
+
+29
+00:01:40,070 --> 00:01:42,290
+We give the sound class a label of zero.
+
+30
+00:01:42,740 --> 00:01:46,390
+These labels describe the classes,
+not the brightness readings.
+
+31
+00:01:46,840 --> 00:01:49,960
+Let's follow the readings from
+the first row through our network.
+
+32
+00:01:50,410 --> 00:01:51,670
+All four readings are four.
+
+33
+00:01:52,120 --> 00:01:55,070
+Our network produces four labels of zero.
+
+34
+00:01:55,520 --> 00:01:58,430
+Place these four labels in
+the first row of our new grid.
+
+35
+00:01:58,880 --> 00:02:01,660
+Now look at the second row
+of the original picture.
+
+36
+00:02:02,110 --> 00:02:04,850
+The readings are four, four, one and one.
+
+37
+00:02:05,300 --> 00:02:09,680
+Our network produces the labels
+zero, zero, one and one.
+
+38
+00:02:10,130 --> 00:02:12,820
+Place these labels in the
+second row of our new grid.
+
+39
+00:02:13,270 --> 00:02:17,130
+The third row has the same readings,
+so it produces the same labels.
+
+40
+00:02:17,580 --> 00:02:22,290
+The fourth row contains four readings
+of four, so it produces four zeros.
+
+41
+00:02:22,740 --> 00:02:25,970
+Our new grid now has a
+label for every pixel.
+
+42
+00:02:26,420 --> 00:02:29,660
+This grid of class labels is
+called a segmentation map.
+
+43
+00:02:30,110 --> 00:02:33,200
+We can write our example rule
+in a short mathematical form.
+
+44
+00:02:33,650 --> 00:02:36,800
+The label equals one when
+the brightness equals one.
+
+45
+00:02:37,250 --> 00:02:40,330
+The label equals zero when
+the brightness equals four.
+
+46
+00:02:40,780 --> 00:02:43,660
+Let's count the labels of
+one in our segmentation map.
+
+47
+00:02:44,110 --> 00:02:48,820
+Two in the second row and two in the
+third row give us four chipped pixels.
+
+48
+00:02:49,270 --> 00:02:53,850
+The remaining twelve pixels have labels
+of zero and belong to the sound class.
+
+49
+00:02:54,300 --> 00:02:59,286
+Unlike a bounding box, a segmentation
+map can follow an uneven shape,
+
+50
+00:02:59,286 --> 00:03:00,370
+pixel by pixel.
+
+51
+00:03:00,820 --> 00:03:05,730
+Semantic segmentation helps us find the
+shape and size of damaged areas in pictures.
+
+52
+00:03:06,180 --> 00:03:09,870
+But imagine that a shadow makes
+a sound pixel appear dark.
+
+53
+00:03:10,320 --> 00:03:11,853
+If its brightness is one,
+
+54
+00:03:11,853 --> 00:03:15,470
+our small network will wrongly
+label that pixel as chipped.
+
+55
+00:03:15,920 --> 00:03:21,010
+Real vision networks can learn to use
+surrounding pixels and other patterns,
+
+56
+00:03:21,010 --> 00:03:22,350
+not just brightness.
+
+57
+00:03:22,800 --> 00:03:23,368
+Remember:
+
+58
+00:03:23,368 --> 00:03:28,415
+semantic segmentation gives every pixel
+a class to show which parts of a picture
+
+59
+00:03:28,415 --> 00:03:29,740
+belong to each group.

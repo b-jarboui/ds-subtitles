@@ -1,0 +1,222 @@
+1
+00:00:00,800 --> 00:00:05,720
+ANOVA said at least one batch differs.
+Now the lab wants to see every pair.
+
+2
+00:00:06,170 --> 00:00:12,560
+With three batches there are three
+pairs: B and A, C and A, C and B.
+
+3
+00:00:13,010 --> 00:00:15,480
+The gaps between their
+means are easy to find.
+
+4
+00:00:15,930 --> 00:00:20,020
+B minus A: twenty minus
+seventeen is three hours.
+
+5
+00:00:20,470 --> 00:00:24,930
+C minus A: twenty-three
+minus seventeen is six hours.
+
+6
+00:00:25,380 --> 00:00:29,810
+C minus B: twenty-three
+minus twenty is three hours.
+
+7
+00:00:30,260 --> 00:00:33,790
+Why not run three separate
+t-tests, one per pair?
+
+8
+00:00:34,240 --> 00:00:38,850
+Each test has a five percent chance of a
+false alarm, when there is no real gap.
+
+9
+00:00:39,300 --> 00:00:41,370
+Three tests give three chances.
+
+10
+00:00:41,370 --> 00:00:46,110
+The chance of at least one false
+alarm grows to about fourteen percent.
+
+11
+00:00:46,560 --> 00:00:49,361
+With ten groups, there
+would be forty-five pairs,
+
+12
+00:00:49,361 --> 00:00:52,220
+and at least one false
+alarm would be very likely.
+
+13
+00:00:52,670 --> 00:00:55,920
+So we want a margin that
+protects all the pairs at once.
+
+14
+00:00:56,370 --> 00:01:01,549
+Picture each gap as a dot on a line,
+with a bar stretching on both sides:
+
+15
+00:01:01,549 --> 00:01:02,400
+an interval.
+
+16
+00:01:02,850 --> 00:01:07,961
+If a bar crosses zero, the gap could
+be zero. If it stays clear of zero,
+
+17
+00:01:07,961 --> 00:01:09,310
+the gap looks real.
+
+18
+00:01:09,760 --> 00:01:12,458
+Step one: the wobble of one batch mean.
+
+19
+00:01:12,458 --> 00:01:15,570
+The within-batch variance
+from ANOVA is four.
+
+20
+00:01:16,020 --> 00:01:20,970
+Four divided by four batteries is one.
+The square root of one is one hour.
+
+21
+00:01:21,420 --> 00:01:25,970
+Step two: a multiplier that is wide
+enough for all three pairs together.
+
+22
+00:01:26,420 --> 00:01:31,549
+The statistician Tukey worked it out: for
+three groups and nine degrees of freedom,
+
+23
+00:01:31,549 --> 00:01:33,650
+it is about three point nine five.
+
+24
+00:01:34,100 --> 00:01:36,355
+It is bigger than a single test would use,
+
+25
+00:01:36,355 --> 00:01:40,758
+because it must hold even for the largest
+gap that chance could make among all the
+
+26
+00:01:40,758 --> 00:01:41,080
+pairs.
+
+27
+00:01:41,530 --> 00:01:45,727
+Step three: the margin is three
+point nine five times one,
+
+28
+00:01:45,727 --> 00:01:47,970
+so three point nine five hours.
+
+29
+00:01:48,420 --> 00:01:53,580
+Now build each interval: the gap,
+plus or minus three point nine five.
+
+30
+00:01:54,030 --> 00:01:59,830
+B minus A: three, from about minus
+one to about seven. It crosses zero.
+
+31
+00:02:00,280 --> 00:02:05,880
+C minus A: six, from about two to
+about ten. It stays clear of zero.
+
+32
+00:02:06,330 --> 00:02:12,290
+C minus B: three, from about minus
+one to about seven. It crosses zero.
+
+33
+00:02:12,740 --> 00:02:17,330
+So only one pair is shown to differ:
+batch C lasts longer than batch A.
+
+34
+00:02:17,780 --> 00:02:21,540
+B might sit between them, but four
+batteries are not enough to tell.
+
+35
+00:02:21,990 --> 00:02:26,377
+This method is called Tukey's
+honestly significant difference,
+
+36
+00:02:26,377 --> 00:02:31,400
+or simply Tukey comparisons. Significant
+means hard to blame on chance.
+
+37
+00:02:31,850 --> 00:02:32,580
+The formula:
+
+38
+00:02:32,580 --> 00:02:37,633
+the margin equals the Tukey multiplier
+times the square root of the within variance
+
+39
+00:02:37,633 --> 00:02:38,850
+over the group size.
+
+40
+00:02:39,300 --> 00:02:44,580
+In words: one shared margin, wide enough
+to keep every pair honest together.
+
+41
+00:02:45,030 --> 00:02:48,275
+What is it for? Comparing
+all pairs after ANOVA,
+
+42
+00:02:48,275 --> 00:02:50,980
+when you had no single planned question.
+
+43
+00:02:51,430 --> 00:02:52,557
+Here is the trap.
+
+44
+00:02:52,557 --> 00:02:57,000
+An interval that crosses zero does
+not prove two batches are equal.
+
+45
+00:02:57,450 --> 00:03:00,400
+It only says this small test
+cannot tell them apart.
+
+46
+00:03:00,850 --> 00:03:05,847
+In one sentence: Tukey comparisons give
+one interval for every pair of means,
+
+47
+00:03:05,847 --> 00:03:10,260
+with a margin that keeps the total
+false-alarm risk at five percent.

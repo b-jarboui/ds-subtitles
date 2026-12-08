@@ -1,0 +1,230 @@
+1
+00:00:00,800 --> 00:00:04,930
+We found a score for apartment B
+using its area and building age.
+
+2
+00:00:05,380 --> 00:00:07,730
+How can we score every
+apartment with the same rule?
+
+3
+00:00:08,190 --> 00:00:11,200
+Slide the three cards into
+a stack with A at the top.
+
+4
+00:00:11,650 --> 00:00:13,750
+Put B next and C at the bottom.
+
+5
+00:00:14,200 --> 00:00:18,190
+Line up the area numbers in one
+column and the ages in the next.
+
+6
+00:00:18,640 --> 00:00:20,500
+A column runs down the table.
+
+7
+00:00:20,950 --> 00:00:24,010
+A row runs across it and
+holds one apartment's numbers.
+
+8
+00:00:24,460 --> 00:00:27,340
+Each measurement used in the
+score is called a feature.
+
+9
+00:00:27,790 --> 00:00:30,850
+A rectangular table of
+numbers is called a matrix.
+
+10
+00:00:31,300 --> 00:00:36,230
+This particular table of apartments and
+their features is our design matrix.
+
+11
+00:00:36,680 --> 00:00:39,230
+It has three rows and two columns.
+
+12
+00:00:39,680 --> 00:00:42,670
+Now place the two weights in
+a single vertical column.
+
+13
+00:00:43,120 --> 00:00:45,100
+The area weight of two goes on top.
+
+14
+00:00:45,550 --> 00:00:48,090
+The age weight of negative
+one goes beneath it.
+
+15
+00:00:48,540 --> 00:00:52,610
+That column is itself a matrix
+with two rows and one column.
+
+16
+00:00:53,060 --> 00:00:56,580
+Its two rows match the two
+columns of apartment features.
+
+17
+00:00:57,030 --> 00:01:01,560
+Imagine a spotlight sliding down the
+apartment table, one row at a time.
+
+18
+00:01:02,010 --> 00:01:06,380
+At each stop, light up the area in the
+row and the area weight at the top.
+
+19
+00:01:06,830 --> 00:01:10,520
+Next, light up the age in the row
+and the age weight at the bottom.
+
+20
+00:01:10,970 --> 00:01:14,870
+Multiply each pair and add the
+results, just like our dot product.
+
+21
+00:01:15,320 --> 00:01:16,020
+Start with A.
+
+22
+00:01:16,470 --> 00:01:19,600
+Three area chunks times
+two gives six points.
+
+23
+00:01:20,050 --> 00:01:23,350
+Fourteen years times negative
+one takes away fourteen.
+
+24
+00:01:23,800 --> 00:01:26,330
+Six minus fourteen gives negative eight.
+
+25
+00:01:26,780 --> 00:01:29,250
+Write that score in the
+first row of a new column.
+
+26
+00:01:29,700 --> 00:01:31,060
+Move the spotlight to B.
+
+27
+00:01:31,510 --> 00:01:33,150
+Six times two gives twelve.
+
+28
+00:01:33,600 --> 00:01:36,210
+Two times negative one takes away two.
+
+29
+00:01:36,660 --> 00:01:39,670
+Twelve minus two gives
+ten for the second row.
+
+30
+00:01:40,120 --> 00:01:41,570
+Move the spotlight to C.
+
+31
+00:01:42,020 --> 00:01:44,050
+Nine times two gives eighteen.
+
+32
+00:01:44,500 --> 00:01:47,550
+Fourteen times negative
+one takes away fourteen.
+
+33
+00:01:48,000 --> 00:01:50,910
+Eighteen minus fourteen
+gives four for the third row.
+
+34
+00:01:51,360 --> 00:01:55,678
+Doing these dot products by matching
+rows with columns is called matrix
+
+35
+00:01:55,678 --> 00:01:56,590
+multiplication.
+
+36
+00:01:57,040 --> 00:02:02,420
+For any answer entry, find the input row
+and weight column in that entry’s position.
+
+37
+00:02:02,870 --> 00:02:06,730
+The answer entry equals the dot
+product of that row and column.
+
+38
+00:02:07,180 --> 00:02:11,360
+Our weight matrix has one column,
+so each apartment gets one answer.
+
+39
+00:02:11,810 --> 00:02:14,840
+The answer matrix has
+three rows and one column.
+
+40
+00:02:15,290 --> 00:02:19,600
+Use matrix multiplication to apply the
+same scoring rule to a whole table.
+
+41
+00:02:20,050 --> 00:02:23,560
+A common trap is leaving the rent
+column in the design matrix.
+
+42
+00:02:24,010 --> 00:02:28,480
+Now the apartment row would have three
+entries to match to just two weights.
+
+43
+00:02:28,930 --> 00:02:33,050
+Each feature in a row needs its
+own matching weight in the column.
+
+44
+00:02:33,500 --> 00:02:37,230
+In Try it, place the two weights
+and check the first score.
+
+45
+00:02:37,680 --> 00:02:41,787
+Then predict which two scores move by
+the same amount when you change the age
+
+46
+00:02:41,787 --> 00:02:42,160
+weight.
+
+47
+00:02:42,610 --> 00:02:45,920
+Tap New data to score a
+fresh set of apartments.
+
+48
+00:02:46,370 --> 00:02:51,695
+Matrix multiplication applies one rule to
+every apartment by matching each row with
+
+49
+00:02:51,695 --> 00:02:52,850
+the weight column.

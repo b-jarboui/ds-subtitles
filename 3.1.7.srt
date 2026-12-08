@@ -1,0 +1,236 @@
+1
+00:00:00,800 --> 00:00:04,023
+Last time, our left join
+kept all six sales rows.
+
+2
+00:00:04,023 --> 00:00:07,180
+The total stayed one
+hundred and thirty dollars.
+
+3
+00:00:07,630 --> 00:00:09,220
+Then someone updates the catalog.
+
+4
+00:00:09,670 --> 00:00:14,680
+They add a hardcover edition of Star Atlas.
+But they give it the same code: B two.
+
+5
+00:00:15,130 --> 00:00:20,060
+So now the catalog has two rows for B
+two: the paperback, and the hardcover.
+
+6
+00:00:20,510 --> 00:00:23,310
+Let's run the very same
+left join again, and watch.
+
+7
+00:00:23,760 --> 00:00:28,060
+The first sales row, B one,
+finds one match. One row out.
+
+8
+00:00:28,510 --> 00:00:32,520
+The second sales row, B two,
+looks for B two in the catalog.
+
+9
+00:00:32,970 --> 00:00:35,980
+It finds two matches:
+paperback and hardcover.
+
+10
+00:00:36,430 --> 00:00:42,210
+A join makes one output row for every
+match. So this one sale becomes two rows.
+
+11
+00:00:42,660 --> 00:00:47,530
+Both rows say: order one oh
+one, one copy, twenty dollars.
+
+12
+00:00:47,980 --> 00:00:51,150
+The B three row finds
+one match. One row out.
+
+13
+00:00:51,600 --> 00:00:57,820
+The next B two sale, from order one oh three,
+again finds two matches. Two rows out.
+
+14
+00:00:58,270 --> 00:01:02,554
+The other B three row finds one
+match. And B four finds none,
+
+15
+00:01:02,554 --> 00:01:04,450
+but the left join keeps it.
+
+16
+00:01:04,900 --> 00:01:08,470
+Let's count. Six sales rows
+went in. Eight rows came out.
+
+17
+00:01:08,920 --> 00:01:12,170
+Two sales were copied. Nobody
+bought those extra books.
+
+18
+00:01:12,620 --> 00:01:17,710
+This is called join multiplication: one
+row matches several, and gets copied.
+
+19
+00:01:18,160 --> 00:01:23,611
+It is like a party guest whose name is on
+the guest list twice. They get two seats,
+
+20
+00:01:23,611 --> 00:01:24,530
+and two meals.
+
+21
+00:01:24,980 --> 00:01:27,430
+Now let's add up the
+money in the joined table.
+
+22
+00:01:27,880 --> 00:01:30,530
+The real total was one
+hundred and thirty dollars.
+
+23
+00:01:30,980 --> 00:01:35,110
+The first B two sale, twenty
+dollars, is now counted twice.
+
+24
+00:01:35,560 --> 00:01:39,890
+The second B two sale, twenty
+dollars, is also counted twice.
+
+25
+00:01:40,340 --> 00:01:43,720
+So twenty plus twenty extra:
+forty dollars too much.
+
+26
+00:01:44,170 --> 00:01:47,580
+One hundred and thirty plus forty
+makes one hundred and seventy.
+
+27
+00:01:48,030 --> 00:01:50,708
+The report would say one
+hundred and seventy dollars.
+
+28
+00:01:50,708 --> 00:01:52,830
+The shop only made one hundred and thirty.
+
+29
+00:01:53,280 --> 00:01:56,650
+There is no error message. The numbers
+just look better than they are.
+
+30
+00:01:57,100 --> 00:02:00,560
+Why did this happen? Remember
+keys, from a few lessons ago.
+
+31
+00:02:01,010 --> 00:02:05,448
+The catalog's grain should be one
+row per book. Its key, the book code,
+
+32
+00:02:05,448 --> 00:02:06,510
+should be unique.
+
+33
+00:02:06,960 --> 00:02:10,390
+Here, B two is not unique.
+That broke the join.
+
+34
+00:02:10,840 --> 00:02:12,800
+Here is the rule, in one line.
+
+35
+00:02:13,250 --> 00:02:18,220
+For each sales row, count its matches.
+A row with no match still counts as one.
+
+36
+00:02:18,670 --> 00:02:22,400
+Our six rows give: one, two,
+one, two, one, and one.
+
+37
+00:02:22,850 --> 00:02:27,570
+One plus two plus one plus two
+plus one plus one makes eight.
+
+38
+00:02:28,020 --> 00:02:32,320
+In everyday words: every extra
+match is an extra copy of the row.
+
+39
+00:02:32,770 --> 00:02:35,630
+So how do we protect
+ourselves? Three checks.
+
+40
+00:02:36,080 --> 00:02:40,290
+First, before the join, test that
+the key is unique in the catalog.
+
+41
+00:02:40,740 --> 00:02:45,150
+Second, count rows before and
+after. Six in should mean six out.
+
+42
+00:02:45,600 --> 00:02:50,210
+Third, compare totals. The money
+should not change because of a join.
+
+43
+00:02:50,660 --> 00:02:54,630
+If the catalog really needs two
+editions, give them different codes,
+
+44
+00:02:54,630 --> 00:02:56,440
+or pick one row per book first.
+
+45
+00:02:56,890 --> 00:03:01,260
+These checks take seconds, and they
+protect every total built on top.
+
+46
+00:03:01,710 --> 00:03:05,520
+The trap is easy to miss because the
+extra rows look perfectly normal.
+
+47
+00:03:05,970 --> 00:03:09,750
+Next, we will turn many rows
+into one total for each shop.
+
+48
+00:03:10,200 --> 00:03:15,182
+In one sentence: when a join key repeats,
+rows get copied and totals grow,
+
+49
+00:03:15,182 --> 00:03:18,010
+so always check the key and the row count.

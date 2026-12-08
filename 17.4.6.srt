@@ -1,0 +1,309 @@
+1
+00:00:00,800 --> 00:00:05,350
+Imagine you are training a network to
+predict temperatures at Central station.
+
+2
+00:00:05,800 --> 00:00:08,020
+You have five temperature
+readings from an earlier day.
+
+3
+00:00:08,470 --> 00:00:11,590
+At nine o'clock, the temperature
+is twenty-one degrees.
+
+4
+00:00:12,040 --> 00:00:15,580
+At nine ten, the temperature
+is twenty-two degrees.
+
+5
+00:00:16,030 --> 00:00:19,520
+At nine twenty, the temperature
+is twenty-one degrees.
+
+6
+00:00:19,970 --> 00:00:23,410
+At nine thirty, the temperature
+is twenty-three degrees.
+
+7
+00:00:23,860 --> 00:00:27,410
+At nine forty, the temperature
+is twenty-four degrees.
+
+8
+00:00:27,860 --> 00:00:31,510
+We subtract twenty from each temperature
+to work with smaller numbers.
+
+9
+00:00:31,960 --> 00:00:35,520
+Our five numbers are one,
+two, one, three and four.
+
+10
+00:00:35,970 --> 00:00:39,200
+Let's use the first three
+numbers to predict the last two.
+
+11
+00:00:39,650 --> 00:00:43,469
+We already know the last two numbers
+because these readings come from an earlier
+
+12
+00:00:43,469 --> 00:00:43,660
+day.
+
+13
+00:00:44,110 --> 00:00:46,810
+This means we can check how
+good our predictions are.
+
+14
+00:00:47,260 --> 00:00:51,030
+Let's draw our network as groups
+of circles connected by lines.
+
+15
+00:00:51,480 --> 00:00:52,681
+Remember the encoder,
+
+16
+00:00:52,681 --> 00:00:56,970
+the part that reads earlier readings
+and carries their information forward.
+
+17
+00:00:57,420 --> 00:01:02,110
+After the first three readings, our encoder
+holds the number two point two five.
+
+18
+00:01:02,560 --> 00:01:06,650
+The decoder, the part that makes
+predictions, receives this number.
+
+19
+00:01:07,100 --> 00:01:11,540
+In our example, the decoder adds one
+to its starting number at each step.
+
+20
+00:01:11,990 --> 00:01:15,320
+Let's follow what happens when the
+decoder uses its own predictions.
+
+21
+00:01:15,770 --> 00:01:19,150
+Two point two five plus one
+gives us three point two five.
+
+22
+00:01:19,600 --> 00:01:23,010
+This is our first prediction,
+but the real answer is three.
+
+23
+00:01:23,460 --> 00:01:26,640
+Our prediction is too high
+by zero point two five.
+
+24
+00:01:27,090 --> 00:01:31,200
+Now the decoder sends its prediction
+along a line to the next step.
+
+25
+00:01:31,650 --> 00:01:35,100
+Three point two five plus one
+gives us four point two five.
+
+26
+00:01:35,550 --> 00:01:37,830
+But the real answer for this step is four.
+
+27
+00:01:38,280 --> 00:01:42,090
+Our second prediction is also
+too high by zero point two five.
+
+28
+00:01:42,540 --> 00:01:45,880
+Look at how the first error passes
+into the second prediction.
+
+29
+00:01:46,330 --> 00:01:49,860
+Imagine a student solving a
+problem that has several steps.
+
+30
+00:01:50,310 --> 00:01:51,787
+If the first answer is wrong,
+
+31
+00:01:51,787 --> 00:01:54,740
+the student may start the next
+step with the wrong number.
+
+32
+00:01:55,190 --> 00:01:59,186
+A teacher can give the student the correct
+previous answer before the next step
+
+33
+00:01:59,186 --> 00:01:59,540
+begins.
+
+34
+00:01:59,990 --> 00:02:04,178
+This allows the student to practise the
+next step without carrying the earlier
+
+35
+00:02:04,178 --> 00:02:04,500
+error.
+
+36
+00:02:04,950 --> 00:02:07,200
+We can train our network in a similar way.
+
+37
+00:02:07,650 --> 00:02:10,800
+Let's start again with the same
+decoder and the same numbers.
+
+38
+00:02:11,250 --> 00:02:14,630
+Two point two five plus one
+gives us three point two five.
+
+39
+00:02:15,080 --> 00:02:19,170
+The real answer is three, so the
+first prediction still has an error.
+
+40
+00:02:19,620 --> 00:02:23,010
+We keep this error so the network
+can learn from it during training.
+
+41
+00:02:23,460 --> 00:02:27,120
+But this time, we do not send three
+point two five into the next step.
+
+42
+00:02:27,570 --> 00:02:31,060
+Instead, we send the real
+previous reading, which is three.
+
+43
+00:02:31,510 --> 00:02:34,800
+The decoder now starts its
+second step with three.
+
+44
+00:02:35,250 --> 00:02:37,130
+Three plus one gives us four.
+
+45
+00:02:37,580 --> 00:02:39,620
+The real answer is also four.
+
+46
+00:02:40,070 --> 00:02:43,310
+In this example, the second
+prediction has no error.
+
+47
+00:02:43,760 --> 00:02:48,145
+Using the real previous answer instead of
+the predicted answer during training is
+
+48
+00:02:48,145 --> 00:02:49,390
+called teacher forcing.
+
+49
+00:02:49,840 --> 00:02:52,540
+Let's place the results of
+our two methods side by side.
+
+50
+00:02:52,990 --> 00:02:54,626
+Using its own predictions,
+
+51
+00:02:54,626 --> 00:02:58,780
+the decoder produces three point
+two five and four point two five.
+
+52
+00:02:59,230 --> 00:03:04,440
+Using teacher forcing, the decoder
+produces three point two five and four.
+
+53
+00:03:04,890 --> 00:03:07,670
+We can write the second
+prediction as a short formula.
+
+54
+00:03:08,120 --> 00:03:12,010
+Next prediction equals the real
+previous reading plus one.
+
+55
+00:03:12,460 --> 00:03:14,766
+The addition rule belongs to our example,
+
+56
+00:03:14,766 --> 00:03:18,140
+while teacher forcing chooses
+the number entering that rule.
+
+57
+00:03:18,590 --> 00:03:23,022
+Teacher forcing helps a network learn each
+step without carrying errors from its
+
+58
+00:03:23,022 --> 00:03:24,130
+earlier predictions.
+
+59
+00:03:24,580 --> 00:03:28,890
+But when we predict tomorrow's temperatures,
+we do not yet know the real answers.
+
+60
+00:03:29,340 --> 00:03:32,970
+The decoder may need to use
+its own predictions instead.
+
+61
+00:03:33,420 --> 00:03:38,449
+A network trained only with teacher forcing
+may struggle when its own predictions
+
+62
+00:03:38,449 --> 00:03:39,380
+contain errors.
+
+63
+00:03:39,830 --> 00:03:44,520
+That is why we also test the network without
+giving it the correct previous answers.
+
+64
+00:03:44,970 --> 00:03:45,518
+Remember:
+
+65
+00:03:45,518 --> 00:03:50,630
+teacher forcing uses the real previous answer
+to help a network learn the next step.

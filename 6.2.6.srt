@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:04,260
+So far, our nets needed a
+formula for the standard error.
+
+2
+00:00:04,710 --> 00:00:08,770
+But many estimates, like the
+median, have no simple formula.
+
+3
+00:00:09,220 --> 00:00:13,647
+Wouldn't it be nice to just draw many new
+samples from the route and watch how much
+
+4
+00:00:13,647 --> 00:00:14,660
+the estimate moves?
+
+5
+00:00:15,110 --> 00:00:19,130
+Sadly, Sami cannot drive the
+route ten thousand more times.
+
+6
+00:00:19,580 --> 00:00:20,940
+Here is a clever trick.
+
+7
+00:00:21,390 --> 00:00:25,900
+Write each of Sami's sixteen delivery times
+on a card, and put the cards in a hat.
+
+8
+00:00:26,350 --> 00:00:28,160
+Draw one card and write down its time.
+
+9
+00:00:28,610 --> 00:00:29,880
+Then put the card back in the hat.
+
+10
+00:00:30,330 --> 00:00:33,490
+Shake, and draw again.
+Do this sixteen times.
+
+11
+00:00:33,940 --> 00:00:36,670
+Putting each card back is called
+drawing with replacement.
+
+12
+00:00:37,120 --> 00:00:40,388
+Because cards go back, the same
+card can come out twice or more,
+
+13
+00:00:40,388 --> 00:00:41,920
+and some cards never come out.
+
+14
+00:00:42,370 --> 00:00:43,670
+Here is one such draw.
+
+15
+00:00:44,120 --> 00:00:49,500
+Thirty appears three times.
+Thirty-four also appears three times.
+
+16
+00:00:49,950 --> 00:00:52,550
+Twenty-three, twenty-eight, twenty-nine,
+
+17
+00:00:52,550 --> 00:00:55,930
+thirty-two and thirty-seven
+did not come out at all.
+
+18
+00:00:56,380 --> 00:01:00,860
+In fact, each card has about a one in
+three chance of being left out of a draw.
+
+19
+00:01:01,310 --> 00:01:04,070
+This new set of sixteen
+is called a resample.
+
+20
+00:01:04,520 --> 00:01:06,485
+Its mean is about thirty
+point nine minutes,
+
+21
+00:01:06,485 --> 00:01:08,450
+a little different from
+the original thirty.
+
+22
+00:01:08,900 --> 00:01:13,210
+Now repeat: ten thousand
+resamples, each with its own mean.
+
+23
+00:01:13,660 --> 00:01:17,091
+Let's stack the ten thousand
+means as a histogram:
+
+24
+00:01:17,091 --> 00:01:20,110
+a bar chart of how often
+each value appears.
+
+25
+00:01:20,560 --> 00:01:22,360
+They form a pile around thirty.
+
+26
+00:01:22,810 --> 00:01:27,010
+This pile stands in for the many
+real samples Sami could not draw.
+
+27
+00:01:27,460 --> 00:01:29,410
+The whole trick is called the bootstrap.
+
+28
+00:01:29,860 --> 00:01:34,171
+The name comes from the saying: to pull
+yourself up by your own bootstraps.
+
+29
+00:01:34,171 --> 00:01:35,550
+The sample helps itself.
+
+30
+00:01:36,000 --> 00:01:40,125
+Nonparametric means we assume no
+curve shape for the deliveries.
+
+31
+00:01:40,125 --> 00:01:42,510
+We use only the sixteen times we saw.
+
+32
+00:01:42,960 --> 00:01:44,990
+Now measure how wide the pile is.
+
+33
+00:01:45,440 --> 00:01:49,889
+The standard deviation of the ten thousand
+means is about zero point nine eight
+
+34
+00:01:49,889 --> 00:01:50,340
+minutes.
+
+35
+00:01:50,790 --> 00:01:55,040
+Remember the formula's standard error:
+four divided by four, one minute.
+
+36
+00:01:55,490 --> 00:01:59,840
+The bootstrap found almost the same
+answer, without using any formula.
+
+37
+00:02:00,290 --> 00:02:00,855
+In short:
+
+38
+00:02:00,855 --> 00:02:05,810
+the bootstrap standard error is the spread
+of the estimate over many resamples.
+
+39
+00:02:06,260 --> 00:02:07,207
+What is it for?
+
+40
+00:02:07,207 --> 00:02:11,690
+It shows how much almost any estimate
+could vary from sample to sample.
+
+41
+00:02:12,140 --> 00:02:17,980
+A mean, a median, a ratio between
+two numbers: the recipe is the same.
+
+42
+00:02:18,430 --> 00:02:21,570
+The idea: your sample is a
+small picture of the route,
+
+43
+00:02:21,570 --> 00:02:25,000
+so drawing from the sample
+imitates drawing from the route.
+
+44
+00:02:25,450 --> 00:02:26,960
+Here is the common trap.
+
+45
+00:02:27,410 --> 00:02:30,080
+The bootstrap cannot
+create new information.
+
+46
+00:02:30,530 --> 00:02:35,250
+If the sample is tiny or unusual,
+the resamples copy its flaws.
+
+47
+00:02:35,700 --> 00:02:41,032
+For example, no resample can contain a
+delivery slower than thirty-seven minutes,
+
+48
+00:02:41,032 --> 00:02:42,810
+because Sami never saw one.
+
+49
+00:02:43,260 --> 00:02:46,680
+In the next lesson, we turn the
+bootstrap pile into an interval.
+
+50
+00:02:47,130 --> 00:02:48,081
+In one sentence:
+
+51
+00:02:48,081 --> 00:02:52,956
+the bootstrap resamples your own data with
+replacement to see how much an estimate
+
+52
+00:02:52,956 --> 00:02:53,610
+could vary.

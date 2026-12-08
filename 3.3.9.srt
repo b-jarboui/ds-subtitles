@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:05,030
+Our survey is finished. The
+answers now sit in a table.
+
+2
+00:00:05,480 --> 00:00:10,430
+A table is a grid: one row for each
+student, one column for each question.
+
+3
+00:00:10,880 --> 00:00:14,190
+Let's zoom in on one single box
+of the grid. It is called a cell.
+
+4
+00:00:14,640 --> 00:00:17,240
+The row is student number
+two hundred and seventeen.
+
+5
+00:00:17,690 --> 00:00:21,550
+The column is called commute
+minutes. The cell says forty-five.
+
+6
+00:00:22,000 --> 00:00:24,350
+It looks like a plain number.
+But where did it come from?
+
+7
+00:00:24,800 --> 00:00:27,090
+Let's walk backwards, one step at a time.
+
+8
+00:00:27,540 --> 00:00:29,119
+Step one: the survey asked,
+
+9
+00:00:29,119 --> 00:00:32,570
+how many minutes did your trip
+to campus take this morning?
+
+10
+00:00:33,020 --> 00:00:37,710
+Step two: the survey was sent by the
+student office, in week three of the term.
+
+11
+00:00:38,160 --> 00:00:43,130
+Step three: student two hundred and
+seventeen typed: three quarters of an hour.
+
+12
+00:00:43,580 --> 00:00:47,968
+Step four: during cleaning, the step
+where messy answers are made tidy,
+
+13
+00:00:47,968 --> 00:00:51,120
+someone turned those words
+into forty-five minutes.
+
+14
+00:00:51,570 --> 00:00:55,060
+Each step is a link in a chain,
+from the person to the cell.
+
+15
+00:00:55,510 --> 00:00:59,748
+The full history of a value, where
+it came from and how it changed,
+
+16
+00:00:59,748 --> 00:01:01,330
+is called its provenance.
+
+17
+00:01:01,780 --> 00:01:06,365
+Art experts use the same word for the
+history of a painting: where it was made,
+
+18
+00:01:06,365 --> 00:01:07,700
+who owned it, and when.
+
+19
+00:01:08,150 --> 00:01:11,650
+Why does provenance matter? Because it
+tells you what the number really means.
+
+20
+00:01:12,100 --> 00:01:16,340
+Forty-five here is one morning,
+remembered and typed by the student.
+
+21
+00:01:16,340 --> 00:01:18,210
+It is not a stopwatch reading.
+
+22
+00:01:18,660 --> 00:01:21,107
+If another column came
+from phone measurements,
+
+23
+00:01:21,107 --> 00:01:23,450
+you should not mix the
+two without saying so.
+
+24
+00:01:23,900 --> 00:01:28,020
+Now the second half of the story.
+The data belongs to a promise.
+
+25
+00:01:28,470 --> 00:01:32,060
+Before answering, every
+student saw a short message.
+
+26
+00:01:32,510 --> 00:01:36,602
+It said: your answer will be used
+only to plan bus timetables,
+
+27
+00:01:36,602 --> 00:01:38,780
+and shown only as group averages.
+
+28
+00:01:39,230 --> 00:01:42,540
+Each student then agreed. This
+agreement is called consent.
+
+29
+00:01:42,990 --> 00:01:46,260
+Consent sets the rules for
+how the data may be used.
+
+30
+00:01:46,710 --> 00:01:49,170
+Let's test three uses against the promise.
+
+31
+00:01:49,620 --> 00:01:54,824
+Use one: the bus office uses the averages
+to plan new timetables. Allowed.
+
+32
+00:01:54,824 --> 00:01:56,230
+That is the promise.
+
+33
+00:01:56,680 --> 00:02:01,399
+Use two: a teacher asks which
+students live far away. Not allowed.
+
+34
+00:02:01,399 --> 00:02:03,330
+That shows single students.
+
+35
+00:02:03,780 --> 00:02:07,955
+Use three: a parking company asks
+to buy the list. Not allowed.
+
+36
+00:02:07,955 --> 00:02:10,540
+That is a new purpose nobody agreed to.
+
+37
+00:02:10,990 --> 00:02:13,100
+Here is the idea in one line.
+
+38
+00:02:13,550 --> 00:02:18,520
+Every value carries two labels: where it
+came from, and what it may be used for.
+
+39
+00:02:18,970 --> 00:02:21,914
+In everyday words: know
+the story of your data,
+
+40
+00:02:21,914 --> 00:02:24,920
+and keep the promise made
+when it was collected.
+
+41
+00:02:25,370 --> 00:02:27,760
+This is what provenance
+and consent are for.
+
+42
+00:02:28,210 --> 00:02:31,021
+Provenance lets you
+trust and check a number.
+
+43
+00:02:31,021 --> 00:02:34,020
+Consent keeps the trust
+of the people behind it.
+
+44
+00:02:34,470 --> 00:02:35,910
+Here is a common trap.
+
+45
+00:02:35,910 --> 00:02:40,100
+Thinking that data on your computer
+is free to use for anything.
+
+46
+00:02:40,550 --> 00:02:44,450
+Having the data is not the same
+as being allowed to use it.
+
+47
+00:02:44,900 --> 00:02:50,100
+Another trap is losing the history while
+cleaning. Write down every change you make.
+
+48
+00:02:50,550 --> 00:02:54,426
+If people feel their answers were
+misused, they stop answering.
+
+49
+00:02:54,426 --> 00:02:56,210
+Then every survey gets worse.
+
+50
+00:02:56,660 --> 00:02:58,940
+That ends this chapter on
+where evidence comes from.
+
+51
+00:02:59,390 --> 00:03:04,487
+Who we ask, which list we use, how we
+pick, who replies, how well they answer,
+
+52
+00:03:04,487 --> 00:03:07,428
+who chose the groups,
+and the data's history:
+
+53
+00:03:07,428 --> 00:03:10,630
+each one decides how far
+a number can be trusted.
+
+54
+00:03:11,080 --> 00:03:14,916
+In one sentence: every number
+has a history and a promise,
+
+55
+00:03:14,916 --> 00:03:16,900
+and good data work keeps both.

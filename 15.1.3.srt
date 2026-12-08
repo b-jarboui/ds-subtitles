@@ -1,0 +1,282 @@
+1
+00:00:00,800 --> 00:00:04,420
+Imagine your study app must choose
+a prompt for each new learner.
+
+2
+00:00:04,870 --> 00:00:07,340
+Prompt A invites the
+learner to try a quiz.
+
+3
+00:00:07,790 --> 00:00:10,200
+Prompt B reminds the learner to practise.
+
+4
+00:00:10,650 --> 00:00:14,490
+The app wants as many learners as
+possible to return the next day.
+
+5
+00:00:14,940 --> 00:00:18,140
+Our first learner receives A and returns.
+
+6
+00:00:18,590 --> 00:00:21,580
+Our second learner receives
+B and does not return.
+
+7
+00:00:22,030 --> 00:00:25,070
+A has an estimated return
+rate of one hundred percent.
+
+8
+00:00:25,520 --> 00:00:28,330
+B has an estimated return
+rate of zero percent.
+
+9
+00:00:28,780 --> 00:00:33,120
+But if we always choose A, we may
+never discover how well B works.
+
+10
+00:00:33,570 --> 00:00:36,470
+How can we use what we know
+while continuing to learn?
+
+11
+00:00:36,920 --> 00:00:39,980
+Imagine a wheel with four equal sections.
+
+12
+00:00:40,430 --> 00:00:43,720
+Three sections tell the app to
+choose the prompt that looks best.
+
+13
+00:00:44,170 --> 00:00:47,350
+The fourth section tells the app
+to choose a prompt at random.
+
+14
+00:00:47,800 --> 00:00:51,860
+Choosing at random means giving A and
+B an equal chance of being chosen.
+
+15
+00:00:52,310 --> 00:00:55,220
+Before choosing a prompt,
+the app spins the wheel.
+
+16
+00:00:55,670 --> 00:01:01,120
+Three sections out of four give us a
+seventy-five percent chance of choosing what
+
+17
+00:01:01,120 --> 00:01:01,860
+looks best.
+
+18
+00:01:02,310 --> 00:01:06,890
+One section out of four gives us a twenty-five
+percent chance of choosing at random.
+
+19
+00:01:07,340 --> 00:01:10,180
+We call this chance of
+choosing at random epsilon.
+
+20
+00:01:10,630 --> 00:01:14,310
+Choosing what looks best now is
+also called greedy selection.
+
+21
+00:01:14,760 --> 00:01:19,100
+The rule that combines these two choices
+is called epsilon-greedy selection.
+
+22
+00:01:19,550 --> 00:01:22,680
+Let's watch the app use this rule
+with our next four learners.
+
+23
+00:01:23,130 --> 00:01:25,550
+The first spin tells us to
+choose what looks best.
+
+24
+00:01:26,000 --> 00:01:28,610
+A looks best, so the app chooses A.
+
+25
+00:01:29,060 --> 00:01:32,890
+The learner does not return,
+and A receives a reward of zero.
+
+26
+00:01:33,340 --> 00:01:37,340
+A now has one return from two
+learners, giving fifty percent.
+
+27
+00:01:37,790 --> 00:01:39,980
+The second spin tells
+us to choose at random.
+
+28
+00:01:40,430 --> 00:01:44,760
+We use a second wheel with two
+equal sections, one for each prompt.
+
+29
+00:01:45,210 --> 00:01:46,850
+The second wheel selects B.
+
+30
+00:01:47,300 --> 00:01:51,260
+This time, the learner returns,
+and B receives a reward of one.
+
+31
+00:01:51,710 --> 00:01:56,360
+B now has one return from two
+learners, giving fifty percent.
+
+32
+00:01:56,810 --> 00:01:59,300
+The third spin tells us to
+choose what looks best.
+
+33
+00:01:59,750 --> 00:02:03,710
+Both prompts have the same
+estimate, so our rule chooses A.
+
+34
+00:02:04,160 --> 00:02:05,790
+The learner does not return.
+
+35
+00:02:06,240 --> 00:02:10,970
+A now has one return from three learners,
+giving about thirty-three percent.
+
+36
+00:02:11,420 --> 00:02:13,950
+The fourth spin tells us to
+choose what looks best again.
+
+37
+00:02:14,400 --> 00:02:18,120
+This time, B has the higher
+estimate, so the app chooses B.
+
+38
+00:02:18,570 --> 00:02:19,720
+The learner returns.
+
+39
+00:02:20,170 --> 00:02:25,120
+B now has two returns from three learners,
+giving about sixty-seven percent.
+
+40
+00:02:25,570 --> 00:02:28,840
+Look at what happens as we
+continue with many more learners.
+
+41
+00:02:29,290 --> 00:02:31,700
+Both prompts continue
+to receive new results.
+
+42
+00:02:32,150 --> 00:02:35,970
+Their estimates tend to move
+closer to their true return rates.
+
+43
+00:02:36,420 --> 00:02:40,230
+B begins to receive more choices as
+the app learns that B works better.
+
+44
+00:02:40,680 --> 00:02:43,590
+Now let's write our wheel
+rule as two short lines.
+
+45
+00:02:44,040 --> 00:02:46,860
+The chance of choosing at
+random equals epsilon.
+
+46
+00:02:47,310 --> 00:02:51,550
+The chance of choosing what looks best
+equals one hundred percent minus epsilon.
+
+47
+00:02:52,000 --> 00:02:56,310
+If epsilon is zero percent, the
+app always chooses what looks best.
+
+48
+00:02:56,760 --> 00:03:00,780
+If epsilon is one hundred percent,
+the app always chooses at random.
+
+49
+00:03:01,230 --> 00:03:05,220
+Changing epsilon lets us control
+how much the app explores.
+
+50
+00:03:05,670 --> 00:03:10,140
+This is useful when the app needs to earn
+rewards while still learning which prompt
+
+51
+00:03:10,140 --> 00:03:10,840
+works better.
+
+52
+00:03:11,290 --> 00:03:16,950
+But twenty-five percent does not mean exactly
+one random choice in every four spins.
+
+53
+00:03:17,400 --> 00:03:20,750
+The wheel can select the same
+section several times in a row.
+
+54
+00:03:21,200 --> 00:03:25,855
+Another problem is that the app keeps
+exploring even when it knows both prompts
+
+55
+00:03:25,855 --> 00:03:26,150
+well.
+
+56
+00:03:26,600 --> 00:03:30,750
+In the next lesson, we will explore
+more when we know less about a prompt.
+
+57
+00:03:31,200 --> 00:03:31,783
+Remember:
+
+58
+00:03:31,783 --> 00:03:37,220
+epsilon-greedy selection usually chooses
+what looks best but leaves room to discover
+
+59
+00:03:37,220 --> 00:03:38,320
+something better.

@@ -1,0 +1,201 @@
+1
+00:00:00,800 --> 00:00:04,870
+Imagine an apartment website adds
+another column for floor area.
+
+2
+00:00:05,320 --> 00:00:09,390
+Does that new column tell us anything
+new about the three apartments?
+
+3
+00:00:09,840 --> 00:00:14,070
+Put the old table on screen with
+its area and building age columns.
+
+4
+00:00:14,520 --> 00:00:18,810
+The original area column counts
+floor chunks of ten square metres.
+
+5
+00:00:19,260 --> 00:00:23,880
+Now the website also counts smaller
+floor chunks of five square metres.
+
+6
+00:00:24,330 --> 00:00:28,730
+Imagine splitting each old floor
+chunk into two equal pieces.
+
+7
+00:00:29,180 --> 00:00:32,680
+For A, the three old chunks
+become six new chunks.
+
+8
+00:00:33,130 --> 00:00:36,680
+For B, the six old chunks
+become twelve new chunks.
+
+9
+00:00:37,130 --> 00:00:40,650
+For C, the nine old chunks
+become eighteen new chunks.
+
+10
+00:00:41,100 --> 00:00:43,330
+Put the two area columns side by side.
+
+11
+00:00:43,780 --> 00:00:47,570
+For each apartment, the same rule goes
+from the old amount to the new one.
+
+12
+00:00:48,020 --> 00:00:51,440
+The new area number always equals
+twice the old area number.
+
+13
+00:00:51,890 --> 00:00:55,260
+We could cover the new column
+and rebuild it using the old one.
+
+14
+00:00:55,710 --> 00:00:57,824
+That makes the new column redundant,
+
+15
+00:00:57,824 --> 00:01:00,820
+which means it repeats
+information already present.
+
+16
+00:01:01,270 --> 00:01:06,231
+A linear combination is what you get when
+you multiply columns by fixed numbers and
+
+17
+00:01:06,231 --> 00:01:06,470
+add.
+
+18
+00:01:06,920 --> 00:01:11,690
+Picture one tray for the old area
+column and one for the age column.
+
+19
+00:01:12,140 --> 00:01:15,990
+Take two copies from the area tray
+and zero copies from the age tray.
+
+20
+00:01:16,440 --> 00:01:18,610
+Add across the copies
+one apartment at a time.
+
+21
+00:01:19,060 --> 00:01:22,810
+So the new column is a linear
+combination of the original columns.
+
+22
+00:01:23,260 --> 00:01:26,669
+When one column can be rebuilt
+this way from the others,
+
+23
+00:01:26,669 --> 00:01:28,800
+the columns are linearly dependent.
+
+24
+00:01:29,250 --> 00:01:32,440
+The same fixed numbers have to
+work in every apartment row.
+
+25
+00:01:32,890 --> 00:01:35,450
+Check the area and age
+columns on their own.
+
+26
+00:01:35,900 --> 00:01:39,440
+A and C have the same building
+age of fourteen years.
+
+27
+00:01:39,890 --> 00:01:42,510
+Yet their old area counts
+are three and nine.
+
+28
+00:01:42,960 --> 00:01:46,850
+No single multiplier can send both
+those area counts to fourteen.
+
+29
+00:01:47,300 --> 00:01:52,358
+The same age also cannot become two
+different area counts under one fixed
+
+30
+00:01:52,358 --> 00:01:53,120
+multiplier.
+
+31
+00:01:53,570 --> 00:01:57,060
+The two original columns therefore
+contain different information.
+
+32
+00:01:57,510 --> 00:02:03,150
+The short rule here is new area equals
+two times old area plus zero times age.
+
+33
+00:02:03,600 --> 00:02:08,158
+Check for linear dependence to spot
+information you already have before you score
+
+34
+00:02:08,158 --> 00:02:08,890
+the listings.
+
+35
+00:02:09,340 --> 00:02:12,110
+Watch out if you give points to
+both versions of floor area.
+
+36
+00:02:12,560 --> 00:02:15,580
+You would be giving two
+contributions to the same feature.
+
+37
+00:02:16,030 --> 00:02:20,370
+In Try it, change an old area count
+and match the new area count to it.
+
+38
+00:02:20,820 --> 00:02:26,023
+Then try to find one multiplier that turns
+both A’s and C’s area counts into their
+
+39
+00:02:26,023 --> 00:02:26,340
+ages.
+
+40
+00:02:26,790 --> 00:02:30,980
+Tap New data to see the two
+chunk sizes on fresh listings.
+
+41
+00:02:31,430 --> 00:02:36,428
+Linear dependence means one column can be
+rebuilt by multiplying other columns by
+
+42
+00:02:36,428 --> 00:02:37,970
+fixed numbers and adding.

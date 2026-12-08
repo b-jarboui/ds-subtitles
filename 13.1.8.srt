@@ -1,0 +1,341 @@
+1
+00:00:00,800 --> 00:00:05,380
+Imagine our fruit sorter needs to separate
+plums from apples using a straight line.
+
+2
+00:00:05,830 --> 00:00:09,830
+But several different lines can
+separate our known fruits correctly.
+
+3
+00:00:10,280 --> 00:00:12,080
+Which line should the machine choose?
+
+4
+00:00:12,530 --> 00:00:16,220
+Here are our four plums and four
+apples on the familiar drawing.
+
+5
+00:00:16,670 --> 00:00:20,020
+The heaviest plum weighs
+one hundred and fifty grams.
+
+6
+00:00:20,470 --> 00:00:23,380
+The lightest apple weighs
+two hundred grams.
+
+7
+00:00:23,830 --> 00:00:27,960
+Both have a hue of three, placing them
+on the same horizontal grid line.
+
+8
+00:00:28,410 --> 00:00:32,850
+Between these two fruits, we
+have fifty grams of empty space.
+
+9
+00:00:33,300 --> 00:00:37,692
+Imagine building a walking path between
+the two groups without stepping on any
+
+10
+00:00:37,692 --> 00:00:38,030
+fruit.
+
+11
+00:00:38,480 --> 00:00:41,120
+A narrow path leaves
+little room for mistakes.
+
+12
+00:00:41,570 --> 00:00:45,440
+A wider path gives us more room
+before we reach either group.
+
+13
+00:00:45,890 --> 00:00:50,420
+Let's draw a dividing line with an empty
+strip of equal width on both sides.
+
+14
+00:00:50,870 --> 00:00:55,560
+We want this strip to be as wide as
+possible without crossing any known fruit.
+
+15
+00:00:56,010 --> 00:00:59,840
+The distance from the dividing line to
+the nearest fruit is called the margin.
+
+16
+00:01:00,290 --> 00:01:04,899
+A tool that finds a separating boundary with
+the largest possible margin is called a
+
+17
+00:01:04,899 --> 00:01:06,820
+hard-margin support vector machine.
+
+18
+00:01:07,270 --> 00:01:10,830
+Let's watch a small search that
+illustrates how we can find this boundary.
+
+19
+00:01:11,280 --> 00:01:14,390
+Each attempt to improve our
+answer is called an iteration.
+
+20
+00:01:14,840 --> 00:01:19,290
+For our first iteration, place the
+line at one hundred and sixty grams.
+
+21
+00:01:19,740 --> 00:01:25,040
+The nearest plum is ten grams away, while
+the nearest apple is forty grams away.
+
+22
+00:01:25,490 --> 00:01:29,660
+In grid units, these gaps are zero
+point two and zero point eight.
+
+23
+00:01:30,110 --> 00:01:32,990
+The smaller gap limits our
+margin to zero point two.
+
+24
+00:01:33,440 --> 00:01:39,220
+Our empty strip extends equally on both
+sides, giving a total width of twenty grams.
+
+25
+00:01:39,670 --> 00:01:43,810
+For our second iteration, move the
+line ten grams towards the apple.
+
+26
+00:01:44,260 --> 00:01:47,000
+The line is now at one
+hundred and seventy grams.
+
+27
+00:01:47,450 --> 00:01:51,750
+The nearest gaps become twenty grams on
+the left and thirty grams on the right.
+
+28
+00:01:52,200 --> 00:01:57,760
+Our margin grows to zero point four grid
+units, giving a strip forty grams wide.
+
+29
+00:01:58,210 --> 00:02:02,970
+For our third iteration, move the line
+another five grams towards the apple.
+
+30
+00:02:03,420 --> 00:02:06,520
+The line is now at one hundred
+and seventy-five grams.
+
+31
+00:02:06,970 --> 00:02:11,600
+Both gaps are twenty-five grams, so
+neither side has more room than the other.
+
+32
+00:02:12,050 --> 00:02:17,690
+Our margin is now zero point five grid
+units, and the strip is fifty grams wide.
+
+33
+00:02:18,140 --> 00:02:22,090
+Moving the line in either direction
+would make one of these gaps smaller.
+
+34
+00:02:22,540 --> 00:02:27,807
+Tilting the line cannot give us a wider
+strip between these two closest fruits
+
+35
+00:02:27,807 --> 00:02:28,280
+either.
+
+36
+00:02:28,730 --> 00:02:33,260
+These two fruits determine the best
+boundary, so we call them support vectors.
+
+37
+00:02:33,710 --> 00:02:37,470
+Here, a vector means a list of
+measurements describing a fruit.
+
+38
+00:02:37,920 --> 00:02:39,996
+To understand how the machine searches,
+
+39
+00:02:39,996 --> 00:02:43,190
+let's turn our margin into a
+number we want to make smaller.
+
+40
+00:02:43,640 --> 00:02:48,411
+Divide one by the margin measured in grid
+units to get a number called the weight
+
+41
+00:02:48,411 --> 00:02:49,000
+magnitude.
+
+42
+00:02:49,450 --> 00:02:53,490
+Our first margin of zero point two
+gives a weight magnitude of five.
+
+43
+00:02:53,940 --> 00:02:57,320
+Our second margin of zero point
+four gives two point five.
+
+44
+00:02:57,770 --> 00:03:00,950
+Our final margin of zero
+point five gives two.
+
+45
+00:03:01,400 --> 00:03:06,135
+The machine uses a cost called the
+objective to compare possible separating
+
+46
+00:03:06,135 --> 00:03:06,830
+boundaries.
+
+47
+00:03:07,280 --> 00:03:12,920
+The formula is: objective equals the
+weight magnitude squared, divided by two.
+
+48
+00:03:13,370 --> 00:03:16,830
+Our first boundary has an
+objective of twelve point five.
+
+49
+00:03:17,280 --> 00:03:21,370
+Our second boundary has an objective
+of three point one two five.
+
+50
+00:03:21,820 --> 00:03:27,200
+Our final boundary has an objective of two,
+the smallest possible for these fruits.
+
+51
+00:03:27,650 --> 00:03:33,216
+Watch the objective curve fall and settle
+as our illustrative search reaches the
+
+52
+00:03:33,216 --> 00:03:34,120
+widest strip.
+
+53
+00:03:34,570 --> 00:03:39,595
+Actual support vector machines use
+mathematical search methods to find this best
+
+54
+00:03:39,595 --> 00:03:40,160
+boundary.
+
+55
+00:03:40,610 --> 00:03:45,470
+Our unknown fruit weighs one hundred and
+fifty grams, placing it on the plum side.
+
+56
+00:03:45,920 --> 00:03:51,367
+This tool is useful when we want a separating
+boundary with as much room as possible
+
+57
+00:03:51,367 --> 00:03:52,340
+between groups.
+
+58
+00:03:52,790 --> 00:03:57,542
+But a hard-margin machine cannot find a
+valid boundary when the groups cannot be
+
+59
+00:03:57,542 --> 00:03:58,730
+separated perfectly.
+
+60
+00:03:59,180 --> 00:04:03,536
+In Try it, press Step to explore
+one candidate boundary at a time,
+
+61
+00:04:03,536 --> 00:04:05,780
+watching its margin and objective.
+
+62
+00:04:06,230 --> 00:04:07,217
+Use Play, Pause,
+
+63
+00:04:07,217 --> 00:04:11,780
+and the speed slider to follow the
+search and its growing objective curve.
+
+64
+00:04:12,230 --> 00:04:16,136
+After pressing Reset, predict which
+direction the line should move,
+
+65
+00:04:16,136 --> 00:04:17,360
+then check with Step.
+
+66
+00:04:17,810 --> 00:04:23,326
+Try reaching an objective of two in as few
+moves as possible by adjusting the size
+
+67
+00:04:23,326 --> 00:04:24,200
+of each move.
+
+68
+00:04:24,650 --> 00:04:30,044
+Press New data and move an apple among the
+plums until no straight separating line
+
+69
+00:04:30,044 --> 00:04:30,570
+can fit.
+
+70
+00:04:31,020 --> 00:04:31,608
+Remember:
+
+71
+00:04:31,608 --> 00:04:36,833
+a hard-margin support vector machine finds
+the widest possible separating strip,
+
+72
+00:04:36,833 --> 00:04:39,250
+guided by the closest known examples.

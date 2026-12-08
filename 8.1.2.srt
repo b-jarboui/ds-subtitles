@@ -1,0 +1,212 @@
+1
+00:00:00,800 --> 00:00:03,900
+Our teacher wants to compare quiz
+cards with the review sheet.
+
+2
+00:00:04,350 --> 00:00:06,670
+What happens if students
+pick their own activity?
+
+3
+00:00:07,120 --> 00:00:09,410
+Picture four students at four desks.
+
+4
+00:00:09,860 --> 00:00:14,310
+Above each desk, write the student's
+score from a quiz they took before today.
+
+5
+00:00:14,760 --> 00:00:16,630
+The first two each scored four.
+
+6
+00:00:17,080 --> 00:00:18,790
+The next two each scored eight.
+
+7
+00:00:19,240 --> 00:00:22,200
+Suppose both students who
+scored eight choose cards.
+
+8
+00:00:22,650 --> 00:00:25,200
+Both students who scored
+four choose the sheet.
+
+9
+00:00:25,650 --> 00:00:28,320
+Look at the two groups
+before they have practised.
+
+10
+00:00:28,770 --> 00:00:32,750
+The cards group started at eight,
+and the sheet group started at four.
+
+11
+00:00:33,200 --> 00:00:35,010
+Eight is four points above four.
+
+12
+00:00:35,460 --> 00:00:37,401
+If the cards group scores higher later,
+
+13
+00:00:37,401 --> 00:00:39,790
+some of that gap could
+come from the head start.
+
+14
+00:00:40,240 --> 00:00:43,110
+What if a coin picked the
+activity for each student?
+
+15
+00:00:43,560 --> 00:00:45,680
+Picture a coin above each desk.
+
+16
+00:00:46,130 --> 00:00:49,930
+We use a fair coin, which gives each
+side the same chance of landing up.
+
+17
+00:00:50,380 --> 00:00:54,200
+Flip it again for each student,
+with the same rules every time.
+
+18
+00:00:54,650 --> 00:00:56,490
+Heads sends that student to cards.
+
+19
+00:00:56,940 --> 00:00:59,140
+Tails sends that student to the sheet.
+
+20
+00:00:59,590 --> 00:01:01,080
+See the first coin land heads.
+
+21
+00:01:01,530 --> 00:01:03,430
+Move that student's dot to cards.
+
+22
+00:01:03,880 --> 00:01:05,370
+See the next coin land tails.
+
+23
+00:01:05,820 --> 00:01:07,670
+Move that student's dot to the sheet.
+
+24
+00:01:08,120 --> 00:01:12,120
+Letting chance choose who gets which
+activity is called random assignment.
+
+25
+00:01:12,570 --> 00:01:15,100
+How often does each
+student end up with cards?
+
+26
+00:01:15,550 --> 00:01:18,370
+Let's list every way the four
+coins could land together.
+
+27
+00:01:18,820 --> 00:01:24,943
+One coin can land two ways, and each new
+coin doubles the count: two, four, eight,
+
+28
+00:01:24,943 --> 00:01:25,540
+sixteen.
+
+29
+00:01:25,990 --> 00:01:29,985
+Picture sixteen rows in a
+table, one for each way,
+
+30
+00:01:29,985 --> 00:01:33,260
+and each row just as likely as any other.
+
+31
+00:01:33,710 --> 00:01:36,390
+Follow the first student who
+scored four down the rows.
+
+32
+00:01:36,840 --> 00:01:39,780
+That student gets cards in
+eight of the sixteen rows.
+
+33
+00:01:40,230 --> 00:01:42,300
+Eight out of sixteen is one in two.
+
+34
+00:01:42,750 --> 00:01:47,210
+Every other student also gets cards in
+eight rows, whatever their earlier score.
+
+35
+00:01:47,660 --> 00:01:50,790
+Now watch the two students
+who scored four together.
+
+36
+00:01:51,240 --> 00:01:54,520
+Add up their cards rows: eight
+plus eight makes sixteen.
+
+37
+00:01:54,970 --> 00:01:59,230
+Share those sixteen across the
+sixteen rows, and you get one per row.
+
+38
+00:01:59,680 --> 00:02:02,580
+So on average, one of that
+pair lands in the cards group.
+
+39
+00:02:03,030 --> 00:02:07,200
+The pair who started at eight also
+averages one student in the cards group.
+
+40
+00:02:07,650 --> 00:02:11,799
+Use random assignment when you want to
+compare activities without letting prior
+
+41
+00:02:11,799 --> 00:02:13,270
+skills decide who gets what.
+
+42
+00:02:13,720 --> 00:02:18,460
+One row still gives both higher scorers
+the cards and both lower scorers the sheet.
+
+43
+00:02:18,910 --> 00:02:22,490
+That is the same uneven split
+we saw when students chose.
+
+44
+00:02:22,940 --> 00:02:27,490
+It has a one-in-sixteen chance, small
+but real, even with a fair setup.
+
+45
+00:02:27,940 --> 00:02:32,281
+Random assignment gives each student
+the same chance at either activity,
+
+46
+00:02:32,281 --> 00:02:34,090
+whatever their starting score.

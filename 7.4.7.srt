@@ -1,0 +1,206 @@
+1
+00:00:00,800 --> 00:00:04,580
+You help check whether cookie weights
+differ between two bakery shifts.
+
+2
+00:00:05,030 --> 00:00:07,900
+The team plans to test once,
+at the end of the week.
+
+3
+00:00:08,350 --> 00:00:13,310
+A supervisor wants to test each day and
+stop as soon as the result looks strong.
+
+4
+00:00:13,760 --> 00:00:16,880
+Does that change how often
+the team gets a false alarm?
+
+5
+00:00:17,330 --> 00:00:21,290
+Draw five boxes, one for each
+day we collect fresh weights.
+
+6
+00:00:21,740 --> 00:00:25,880
+For an end-of-week test, there is just
+one test mark, under the last box.
+
+7
+00:00:26,330 --> 00:00:29,780
+For the daily plan, put a
+test mark under every box.
+
+8
+00:00:30,230 --> 00:00:33,620
+Each test uses all the weights
+collected so far that week.
+
+9
+00:00:34,070 --> 00:00:37,220
+Suppose the shifts truly have
+the same average weight.
+
+10
+00:00:37,670 --> 00:00:40,510
+An alarm that says they differ
+would then be a false alarm.
+
+11
+00:00:40,960 --> 00:00:43,810
+Think of each test mark as
+another chance for that alarm.
+
+12
+00:00:44,260 --> 00:00:48,120
+Picture a notebook where each
+day adds a new page of weights.
+
+13
+00:00:48,570 --> 00:00:52,280
+At each test, read every
+page collected so far.
+
+14
+00:00:52,730 --> 00:00:55,740
+Start on the first day with
+just the first box of weights.
+
+15
+00:00:56,190 --> 00:00:59,180
+Assume equal means and that
+the test conditions hold.
+
+16
+00:00:59,630 --> 00:01:04,980
+A p-value is the chance of getting a result
+at least as extreme as the one we saw.
+
+17
+00:01:05,430 --> 00:01:10,300
+A p-value below zero point zero five
+triggers the alarm in this plan.
+
+18
+00:01:10,750 --> 00:01:15,670
+If the first day’s p-value reaches the line
+or stays above it, the supervisor waits.
+
+19
+00:01:16,120 --> 00:01:19,560
+On day two, add the second
+box of weights to the first.
+
+20
+00:01:20,010 --> 00:01:21,690
+Test again with both boxes.
+
+21
+00:01:22,140 --> 00:01:27,280
+If the p-value now falls below the line,
+stop and mark this week as an alarm.
+
+22
+00:01:27,730 --> 00:01:31,130
+On a week with no alarm yet,
+add the third box on day three.
+
+23
+00:01:31,580 --> 00:01:34,860
+Test all the weights so far
+again and use the same line.
+
+24
+00:01:35,310 --> 00:01:37,737
+Keep the alarm mark for
+any week that stops,
+
+25
+00:01:37,737 --> 00:01:40,550
+even if a later test would
+give a different result.
+
+26
+00:01:41,000 --> 00:01:45,220
+Stopping as soon as a result meets
+the rule is called optional stopping.
+
+27
+00:01:45,670 --> 00:01:50,680
+Now compare the plans over many weeks when
+the shifts really have the same average.
+
+28
+00:01:51,130 --> 00:01:54,670
+Draw a tally of weeks with at
+least one alarm for each plan.
+
+29
+00:01:55,120 --> 00:01:59,420
+With just the test planned for the end,
+expect about five alarms per hundred weeks.
+
+30
+00:01:59,870 --> 00:02:03,890
+In our example, two looks give about
+eight alarms per hundred weeks.
+
+31
+00:02:04,340 --> 00:02:07,260
+Five daily looks give about
+fourteen per hundred weeks.
+
+32
+00:02:07,710 --> 00:02:10,403
+With ten planned chances
+to look in this example,
+
+33
+00:02:10,403 --> 00:02:13,150
+there are about nineteen
+alarms per hundred weeks.
+
+34
+00:02:13,600 --> 00:02:16,350
+Here is how to count the chance
+in the repeated example.
+
+35
+00:02:16,800 --> 00:02:20,860
+Divide the number of weeks with any
+alarm by the number of weeks tested.
+
+36
+00:02:21,310 --> 00:02:25,856
+The five-look plan raises the false-alarm
+rate to nearly three times the planned
+
+37
+00:02:25,856 --> 00:02:26,140
+rate.
+
+38
+00:02:26,590 --> 00:02:31,170
+Plan your test date in advance if you want
+to use the usual cutoff for one test.
+
+39
+00:02:31,620 --> 00:02:36,130
+A common trap is to treat each look
+as a fresh test with unrelated data.
+
+40
+00:02:36,580 --> 00:02:41,610
+The later tests reuse earlier weights, so
+the alarm rates depend on the schedule.
+
+41
+00:02:42,060 --> 00:02:47,085
+Stopping at the first small p-value gives
+false alarms more chances than testing
+
+42
+00:02:47,085 --> 00:02:48,090
+once as planned.

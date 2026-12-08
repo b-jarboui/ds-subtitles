@@ -1,0 +1,293 @@
+1
+00:00:00,800 --> 00:00:05,160
+The workshop camera checks a clay
+tile's smooth glaze for a chip.
+
+2
+00:00:05,610 --> 00:00:10,080
+An earlier step scores how sharply
+brightness drops at the chip edge.
+
+3
+00:00:10,530 --> 00:00:14,020
+How can a new step add a correction
+without erasing that edge score?
+
+4
+00:00:14,470 --> 00:00:18,660
+Look at the top-left patch of edge
+scores: two rows, two columns.
+
+5
+00:00:19,110 --> 00:00:23,230
+Every square holds zero except the
+bottom right, which holds three.
+
+6
+00:00:23,680 --> 00:00:27,300
+That three marks the edge between
+bright glaze and dark chip.
+
+7
+00:00:27,750 --> 00:00:33,300
+Place these four incoming scores into four
+left circles, row by row, one per square.
+
+8
+00:00:33,750 --> 00:00:37,570
+Next to them sit a middle
+column and four right circles.
+
+9
+00:00:38,020 --> 00:00:42,070
+Lines pass scores forward, and
+each circle adds what arrives.
+
+10
+00:00:42,520 --> 00:00:46,090
+Light blue lines push scores up,
+and pink lines push scores down.
+
+11
+00:00:46,540 --> 00:00:50,590
+A thicker line pushes harder,
+and that strength is a weight.
+
+12
+00:00:51,040 --> 00:00:55,020
+In this neural network, circles
+are neurons and columns are layers.
+
+13
+00:00:55,470 --> 00:00:59,220
+Scores enter the left input layer
+and leave the right output layer.
+
+14
+00:00:59,670 --> 00:01:03,880
+The middle column is the hidden
+layer, working inside between them.
+
+15
+00:01:04,330 --> 00:01:07,050
+Send the incoming scores along two paths.
+
+16
+00:01:07,500 --> 00:01:11,880
+The top path carries the incoming
+scores straight across unchanged.
+
+17
+00:01:12,330 --> 00:01:17,170
+The lower path runs incoming scores
+through the hidden layer for corrections.
+
+18
+00:01:17,620 --> 00:01:22,160
+Imagine keeping a base map and writing
+corrections on a clear sheet on top.
+
+19
+00:01:22,610 --> 00:01:27,330
+Each output neuron adds its incoming
+score to its matching correction.
+
+20
+00:01:27,780 --> 00:01:29,790
+The direct top path is the shortcut.
+
+21
+00:01:30,240 --> 00:01:35,030
+During training, the network learns
+weights from examples to reduce mistakes.
+
+22
+00:01:35,480 --> 00:01:37,830
+So we call the lower
+path the learned branch.
+
+23
+00:01:38,280 --> 00:01:41,720
+The formal name for each leftover
+correction is a residual.
+
+24
+00:01:42,170 --> 00:01:45,470
+Adding the shortcut and correction
+is a residual connection.
+
+25
+00:01:45,920 --> 00:01:51,230
+On our patch, the shortcut carries zero
+everywhere except three at the bottom right.
+
+26
+00:01:51,680 --> 00:01:53,121
+On the learned branch,
+
+27
+00:01:53,121 --> 00:01:57,510
+hidden layer weights combine incoming
+scores into four corrections.
+
+28
+00:01:57,960 --> 00:02:02,460
+Here, the corrections are zero everywhere
+except one at the bottom left.
+
+29
+00:02:02,910 --> 00:02:05,800
+That one marks a weak
+extra edge near the chip.
+
+30
+00:02:06,250 --> 00:02:09,730
+Now each output neuron fills
+one square of the new patch.
+
+31
+00:02:10,180 --> 00:02:14,060
+Both top squares get zero
+plus zero, which equals zero.
+
+32
+00:02:14,510 --> 00:02:18,360
+The bottom left square gets zero
+plus one, which equals one.
+
+33
+00:02:18,810 --> 00:02:23,107
+The bottom right square gets three
+plus zero, which equals three,
+
+34
+00:02:23,107 --> 00:02:24,760
+so that three stays safe.
+
+35
+00:02:25,210 --> 00:02:28,900
+The new patch holds zeros on
+top, with one and three below.
+
+36
+00:02:29,350 --> 00:02:34,400
+If every correction is zero, the
+whole incoming patch stays unchanged.
+
+37
+00:02:34,850 --> 00:02:39,843
+Corrections can be positive,
+negative, or zero: raising, lowering,
+
+38
+00:02:39,843 --> 00:02:41,280
+or keeping a score.
+
+39
+00:02:41,730 --> 00:02:44,549
+The formula box shows this addition rule:
+
+40
+00:02:44,549 --> 00:02:47,850
+new score equals incoming
+score plus correction.
+
+41
+00:02:48,300 --> 00:02:52,210
+Deep networks stack many
+layers to spot complex shapes.
+
+42
+00:02:52,660 --> 00:02:57,289
+Residual connections protect incoming
+scores because each layer only learns a
+
+43
+00:02:57,289 --> 00:02:57,950
+correction.
+
+44
+00:02:58,400 --> 00:03:02,885
+When a layer does not help, training can
+easily set its corrections near zero,
+
+45
+00:03:02,885 --> 00:03:04,380
+so the layer does no harm.
+
+46
+00:03:04,830 --> 00:03:08,110
+During training, the network
+checks its mistake at the output.
+
+47
+00:03:08,560 --> 00:03:13,050
+An error signal, shown in gold, flows
+right to left to update weights.
+
+48
+00:03:13,500 --> 00:03:16,540
+Each layer multiplies that
+error signal by its weights.
+
+49
+00:03:16,990 --> 00:03:18,416
+Across many layers,
+
+50
+00:03:18,416 --> 00:03:23,670
+small weights weaken that signal
+until early layers learn very slowly.
+
+51
+00:03:24,120 --> 00:03:28,750
+The shortcut carries the error signal
+straight back without multiplying by weights.
+
+52
+00:03:29,200 --> 00:03:32,960
+So the error signal stays strong,
+and early layers keep learning.
+
+53
+00:03:33,410 --> 00:03:37,080
+Avoid one trap: you can only
+add patches of the same size.
+
+54
+00:03:37,530 --> 00:03:41,420
+Each shortcut square needs a
+partner at the same row and column.
+
+55
+00:03:41,870 --> 00:03:46,550
+Sometimes the learned branch joins nearby
+squares and makes its patch smaller.
+
+56
+00:03:47,000 --> 00:03:52,370
+Resize the shortcut first by joining its
+nearby squares too, so both patches match.
+
+57
+00:03:52,820 --> 00:03:57,695
+A residual connection carries incoming
+scores on a shortcut and adds learned
+
+58
+00:03:57,695 --> 00:03:59,620
+corrections, called residuals.
+
+59
+00:04:00,070 --> 00:04:04,800
+In Try it, set every correction to
+zero and predict the output patch.
+
+60
+00:04:05,250 --> 00:04:09,350
+Then try a negative correction at the
+bottom right and watch that output square
+
+61
+00:04:09,350 --> 00:04:09,610
+drop.

@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:03,100
+Our delivery cart is back in cell A.
+
+2
+00:00:03,550 --> 00:00:06,620
+The cart can move right to
+cell B or down to cell C.
+
+3
+00:00:07,070 --> 00:00:10,240
+Both moves are allowed, but how
+should the cart choose between them?
+
+4
+00:00:10,690 --> 00:00:13,260
+Imagine you give the cart
+a coin to help it decide.
+
+5
+00:00:13,710 --> 00:00:18,040
+The coin has two sides, and each side
+has an equal chance of appearing.
+
+6
+00:00:18,490 --> 00:00:21,420
+If the coin shows one
+side, the cart moves right.
+
+7
+00:00:21,870 --> 00:00:24,710
+If the coin shows the other
+side, the cart moves down.
+
+8
+00:00:25,160 --> 00:00:27,980
+Each move has a fifty percent
+chance of being chosen.
+
+9
+00:00:28,430 --> 00:00:31,840
+Let's draw two arrows from
+cell A, one for each move.
+
+10
+00:00:32,290 --> 00:00:36,980
+We make both arrows equally wide
+because both moves have equal chances.
+
+11
+00:00:37,430 --> 00:00:39,940
+Now let's give the cart
+the same rule in cell B.
+
+12
+00:00:40,390 --> 00:00:43,790
+The cart has a fifty percent
+chance of moving left to cell A.
+
+13
+00:00:44,240 --> 00:00:47,380
+It has a fifty percent chance
+of moving down to the dock.
+
+14
+00:00:47,830 --> 00:00:50,660
+But in cell C, let's give
+the cart a different rule.
+
+15
+00:00:51,110 --> 00:00:53,450
+The cart always moves right to the dock.
+
+16
+00:00:53,900 --> 00:00:56,530
+Moving right has a one
+hundred percent chance.
+
+17
+00:00:56,980 --> 00:00:59,090
+Moving up has a zero percent chance.
+
+18
+00:00:59,540 --> 00:01:04,730
+We draw a wide arrow towards the dock
+and a thin, grey arrow towards cell A.
+
+19
+00:01:05,180 --> 00:01:09,120
+We now have a rule that tells the
+cart how to choose in every cell.
+
+20
+00:01:09,570 --> 00:01:11,220
+This rule is called a policy.
+
+21
+00:01:11,670 --> 00:01:14,639
+A policy gives each available
+action a probability,
+
+22
+00:01:14,639 --> 00:01:16,910
+which means its chance of being chosen.
+
+23
+00:01:17,360 --> 00:01:21,580
+The probabilities in each cell
+must add to one hundred percent.
+
+24
+00:01:22,030 --> 00:01:25,310
+This is because the cart must
+choose one of its available moves.
+
+25
+00:01:25,760 --> 00:01:29,250
+Cell D needs no rule because
+the delivery ends there.
+
+26
+00:01:29,700 --> 00:01:34,670
+When a policy uses chance to choose between
+moves, we call it a stochastic policy.
+
+27
+00:01:35,120 --> 00:01:39,091
+When a policy always chooses
+the same move in every cell,
+
+28
+00:01:39,091 --> 00:01:41,460
+we call it a deterministic policy.
+
+29
+00:01:41,910 --> 00:01:46,780
+Our policy uses chance in cells
+A and B, but not in cell C.
+
+30
+00:01:47,230 --> 00:01:49,950
+Let's see how this policy
+affects the cart's journey.
+
+31
+00:01:50,400 --> 00:01:54,070
+Imagine one hundred carts start
+separate deliveries from cell A.
+
+32
+00:01:54,520 --> 00:01:57,790
+We expect about fifty carts
+to move right to cell B.
+
+33
+00:01:58,240 --> 00:02:01,400
+We expect the other fifty
+to move down to cell C.
+
+34
+00:02:01,850 --> 00:02:06,360
+Of the fifty carts in cell B, we
+expect half to move towards the dock.
+
+35
+00:02:06,810 --> 00:02:10,250
+That gives us twenty-five carts
+reaching the dock in two moves.
+
+36
+00:02:10,700 --> 00:02:14,200
+All fifty carts in cell C
+move directly to the dock.
+
+37
+00:02:14,650 --> 00:02:18,470
+That gives us another fifty carts
+reaching the dock in two moves.
+
+38
+00:02:18,920 --> 00:02:22,090
+Twenty-five plus fifty makes seventy-five.
+
+39
+00:02:22,540 --> 00:02:27,410
+So each cart has a seventy-five percent
+chance of finishing in exactly two moves.
+
+40
+00:02:27,860 --> 00:02:31,620
+The remaining carts need more
+moves to complete their deliveries.
+
+41
+00:02:32,070 --> 00:02:35,410
+We can also calculate the chance
+of following one particular route.
+
+42
+00:02:35,860 --> 00:02:39,160
+Let's choose the route from cell
+A to cell B, then to the dock.
+
+43
+00:02:39,610 --> 00:02:41,990
+The chance of the first move is one half.
+
+44
+00:02:42,440 --> 00:02:47,340
+The chance of the second move, once the
+cart reaches cell B, is also one half.
+
+45
+00:02:47,790 --> 00:02:51,320
+We multiply one half by one
+half, which gives one quarter.
+
+46
+00:02:51,770 --> 00:02:54,000
+One quarter is twenty-five percent.
+
+47
+00:02:54,450 --> 00:02:57,810
+Here is our short formula for
+the chance of following a route.
+
+48
+00:02:58,260 --> 00:03:02,340
+Multiply the probabilities of
+choosing each move along the route.
+
+49
+00:03:02,790 --> 00:03:07,152
+This formula works here because our cart
+always arrives where its chosen move takes
+
+50
+00:03:07,152 --> 00:03:07,310
+it.
+
+51
+00:03:07,760 --> 00:03:12,730
+We use policies to control how machines
+make choices in different situations.
+
+52
+00:03:13,180 --> 00:03:17,700
+By changing the policy, we can change how
+often the cart reaches the dock quickly.
+
+53
+00:03:18,150 --> 00:03:19,159
+But be careful:
+
+54
+00:03:19,159 --> 00:03:24,406
+a fifty percent chance does not promise
+exactly fifty successes in one hundred
+
+55
+00:03:24,406 --> 00:03:24,810
+tries.
+
+56
+00:03:25,260 --> 00:03:28,830
+The actual number can change each
+time we repeat the deliveries.
+
+57
+00:03:29,280 --> 00:03:32,241
+A policy tells us the
+chances of choosing moves,
+
+58
+00:03:32,241 --> 00:03:34,770
+not the exact route the cart will follow.
+
+59
+00:03:35,220 --> 00:03:35,818
+Remember:
+
+60
+00:03:35,818 --> 00:03:40,800
+a policy is a rule that gives each
+available move a chance of being chosen.

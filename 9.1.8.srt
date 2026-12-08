@@ -1,0 +1,230 @@
+1
+00:00:00,800 --> 00:00:04,440
+Imagine the apartment grid is
+printed on a stretchy sheet.
+
+2
+00:00:04,890 --> 00:00:09,090
+Which arrows still point along their
+original line when we stretch the sheet?
+
+3
+00:00:09,540 --> 00:00:12,350
+Put the zero marks back at
+the average area and age.
+
+4
+00:00:12,800 --> 00:00:15,370
+Draw three test arrows
+from that starting point.
+
+5
+00:00:15,820 --> 00:00:19,200
+One points diagonally up
+and right by one step each.
+
+6
+00:00:19,650 --> 00:00:23,070
+One points diagonally down
+and right by one step each.
+
+7
+00:00:23,520 --> 00:00:25,320
+One goes a single step straight right.
+
+8
+00:00:25,770 --> 00:00:29,430
+Now imagine a rule that sends
+every arrow to a new arrow.
+
+9
+00:00:29,880 --> 00:00:33,670
+Watch the tip of each arrow move
+while its tail stays at zero.
+
+10
+00:00:34,120 --> 00:00:38,320
+Notice how both diagonal arrows
+stay on the lines where they began.
+
+11
+00:00:38,770 --> 00:00:44,090
+A rule that turns every input arrow into an
+output arrow is called a transformation.
+
+12
+00:00:44,540 --> 00:00:48,330
+Write the rule in a matrix, a
+rectangular table of numbers.
+
+13
+00:00:48,780 --> 00:00:52,460
+It is square because it has
+two rows and two columns.
+
+14
+00:00:52,910 --> 00:00:55,210
+The first row reads two, then one.
+
+15
+00:00:55,660 --> 00:00:57,930
+The second row reads one, then two.
+
+16
+00:00:58,380 --> 00:01:01,430
+Use the first row to find
+the new step across.
+
+17
+00:01:01,880 --> 00:01:05,400
+Double the old step across,
+then add the old step up.
+
+18
+00:01:05,850 --> 00:01:08,180
+Use the second row to
+find the new step up.
+
+19
+00:01:08,630 --> 00:01:11,900
+Keep the old step across and
+add twice the old step up.
+
+20
+00:01:12,350 --> 00:01:17,360
+Each new step uses a dot product between
+one matrix row and the old arrow’s steps.
+
+21
+00:01:17,810 --> 00:01:20,790
+Try the up and right arrow
+with steps one and one.
+
+22
+00:01:21,240 --> 00:01:25,390
+The new horizontal step is two
+times one plus one, which is three.
+
+23
+00:01:25,840 --> 00:01:29,810
+The new vertical step is one plus
+two times one, which is three.
+
+24
+00:01:30,260 --> 00:01:33,450
+So the new arrow takes
+three right and three up.
+
+25
+00:01:33,900 --> 00:01:37,690
+It points along the same line and
+has three times the original length.
+
+26
+00:01:38,140 --> 00:01:42,240
+Now try the down and right arrow
+whose steps are one and negative one.
+
+27
+00:01:42,690 --> 00:01:46,070
+The new horizontal step is
+two minus one, which is one.
+
+28
+00:01:46,520 --> 00:01:50,300
+The new vertical step is one
+minus two, which is negative one.
+
+29
+00:01:50,750 --> 00:01:52,760
+That arrow stays just as it was.
+
+30
+00:01:53,210 --> 00:01:58,840
+An eigenvector is a nonzero arrow that
+a rule turns into a multiple of itself.
+
+31
+00:01:59,290 --> 00:02:03,950
+A negative multiplier would point the new
+arrow the other way along the same line.
+
+32
+00:02:04,400 --> 00:02:07,010
+A zero multiplier would
+put its tip at zero.
+
+33
+00:02:07,460 --> 00:02:09,440
+The multiplier is called the eigenvalue.
+
+34
+00:02:09,890 --> 00:02:12,740
+Our up and right arrow
+has eigenvalue three.
+
+35
+00:02:13,190 --> 00:02:16,230
+Our down and right arrow
+has eigenvalue one.
+
+36
+00:02:16,680 --> 00:02:17,237
+In words,
+
+37
+00:02:17,237 --> 00:02:22,000
+the matrix times an eigenvector equals
+the eigenvalue times that same vector.
+
+38
+00:02:22,450 --> 00:02:26,030
+That gives you directions where you
+can predict the result using just one
+
+39
+00:02:26,030 --> 00:02:26,570
+multiplier.
+
+40
+00:02:27,020 --> 00:02:29,470
+Watch what happens to the arrow
+that starts straight right.
+
+41
+00:02:29,920 --> 00:02:33,270
+It goes from one right and zero
+up to two right and one up.
+
+42
+00:02:33,720 --> 00:02:37,540
+Its line changes, so this
+arrow is not an eigenvector.
+
+43
+00:02:37,990 --> 00:02:41,900
+Watch out for choosing the zero arrow,
+which has no direction to test.
+
+44
+00:02:42,350 --> 00:02:45,890
+In Try it, find the arrow that
+grows three times as long.
+
+45
+00:02:46,340 --> 00:02:48,130
+Then find the arrow that stays put.
+
+46
+00:02:48,580 --> 00:02:52,490
+Tap New data to look for directions
+on a newly stretched grid.
+
+47
+00:02:52,940 --> 00:02:57,878
+An eigenvector stays on its original line
+because the transformation only multiplies
+
+48
+00:02:57,878 --> 00:02:59,230
+that arrow by a number.

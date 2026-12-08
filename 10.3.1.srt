@@ -1,0 +1,274 @@
+1
+00:00:00,800 --> 00:00:04,370
+Imagine a clinic that sends text
+reminders before appointments.
+
+2
+00:00:04,820 --> 00:00:08,970
+Can the clinic use its records to predict
+the share of patients who will come?
+
+3
+00:00:09,420 --> 00:00:11,680
+Look at the row for patients
+who get no reminder.
+
+4
+00:00:12,130 --> 00:00:14,420
+Seventy-five of one hundred patients come.
+
+5
+00:00:14,870 --> 00:00:18,250
+In the row for one reminder,
+ninety of one hundred come.
+
+6
+00:00:18,700 --> 00:00:21,280
+Percent tells you how
+many out of a hundred.
+
+7
+00:00:21,730 --> 00:00:25,480
+These two shares are
+seventy-five and ninety percent.
+
+8
+00:00:25,930 --> 00:00:28,510
+Percent tells you how
+many out of a hundred.
+
+9
+00:00:28,960 --> 00:00:32,170
+Put the number of reminders
+along the bottom of the picture.
+
+10
+00:00:32,620 --> 00:00:36,540
+Put a dot above each reminder
+count, as high as its share.
+
+11
+00:00:36,990 --> 00:00:38,400
+Join the dots with a ruler.
+
+12
+00:00:38,850 --> 00:00:42,070
+The line rises by fifteen
+points for one more reminder.
+
+13
+00:00:42,520 --> 00:00:46,200
+Extend the line to where it predicts
+the share for two reminders.
+
+14
+00:00:46,650 --> 00:00:49,750
+Ninety plus fifteen gives
+one hundred and five percent.
+
+15
+00:00:50,200 --> 00:00:53,290
+Every patient coming would
+give only one hundred percent.
+
+16
+00:00:53,740 --> 00:00:56,370
+Look at the actual row for two reminders.
+
+17
+00:00:56,820 --> 00:01:00,570
+Twenty-seven of twenty-eight patients
+come, about ninety-six percent.
+
+18
+00:01:01,020 --> 00:01:04,220
+We need a rule that keeps the
+prediction within the possible range.
+
+19
+00:01:04,670 --> 00:01:06,950
+Keep the ruler, but put
+it on a separate scale.
+
+20
+00:01:07,400 --> 00:01:10,180
+On that scale the line gives
+a number we call a score.
+
+21
+00:01:10,630 --> 00:01:13,070
+The score can go below zero or above one.
+
+22
+00:01:13,520 --> 00:01:16,280
+Picture an S-shaped curve
+beside the score line.
+
+23
+00:01:16,730 --> 00:01:21,460
+The curve turns each score into a share
+between zero and one hundred percent.
+
+24
+00:01:21,910 --> 00:01:25,650
+Start with a score of one
+point one at zero reminders.
+
+25
+00:01:26,100 --> 00:01:28,410
+That starting score is
+called the intercept.
+
+26
+00:01:28,860 --> 00:01:32,070
+The curve sends that score to
+about seventy-five percent.
+
+27
+00:01:32,520 --> 00:01:35,720
+Now add one point one to the
+score for each extra reminder.
+
+28
+00:01:36,170 --> 00:01:38,670
+The amount added each
+time is called the slope.
+
+29
+00:01:39,120 --> 00:01:41,720
+One reminder gives a
+score of two point two.
+
+30
+00:01:42,170 --> 00:01:44,860
+The curve sends that score
+to about ninety percent.
+
+31
+00:01:45,310 --> 00:01:48,010
+Two reminders give a score
+of three point three.
+
+32
+00:01:48,460 --> 00:01:51,080
+On the curve, that is
+about ninety-six percent.
+
+33
+00:01:51,530 --> 00:01:56,160
+Mark each patient who comes with a one
+and each patient who misses with a zero.
+
+34
+00:01:56,610 --> 00:02:01,612
+Share the total of those marks equally
+across all the patients to get the average,
+
+35
+00:02:01,612 --> 00:02:02,100
+or mean.
+
+36
+00:02:02,550 --> 00:02:07,120
+Only the people who come add to the total,
+so that average is the share who come.
+
+37
+00:02:07,570 --> 00:02:10,580
+So the curve turns the score
+into a prediction of the mean.
+
+38
+00:02:11,030 --> 00:02:15,640
+The model also has a rule that works in
+reverse, from a mean back to a score.
+
+39
+00:02:16,090 --> 00:02:18,950
+The rule from the mean to the
+score is called the link function.
+
+40
+00:02:19,400 --> 00:02:21,380
+The thing we want to
+predict is the outcome.
+
+41
+00:02:21,830 --> 00:02:25,440
+Here the outcome has only
+two answers, come or miss.
+
+42
+00:02:25,890 --> 00:02:30,510
+The reminder count is the predictor,
+the fact we use to make the prediction.
+
+43
+00:02:30,960 --> 00:02:33,470
+A model is a rule for making predictions.
+
+44
+00:02:33,920 --> 00:02:36,988
+A generalized linear model
+combines the outcome type,
+
+45
+00:02:36,988 --> 00:02:39,130
+the score line and the link function.
+
+46
+00:02:39,580 --> 00:02:42,670
+Linear here means the score
+follows a straight line.
+
+47
+00:02:43,120 --> 00:02:45,340
+Here is the rule for the score line.
+
+48
+00:02:45,790 --> 00:02:49,500
+Score equals intercept plus
+slope times the predictor.
+
+49
+00:02:49,950 --> 00:02:53,140
+The outcome type helps us choose
+which translation to use.
+
+50
+00:02:53,590 --> 00:02:57,980
+For a count like visits per year, a
+growth curve can keep the mean positive.
+
+51
+00:02:58,430 --> 00:03:00,713
+For a measurement like a change in weight,
+
+52
+00:03:00,713 --> 00:03:03,160
+the score itself can
+give the predicted mean.
+
+53
+00:03:03,610 --> 00:03:07,700
+That rule leaves the mean as it is,
+so we call it the identity link.
+
+54
+00:03:08,150 --> 00:03:11,760
+One trap is reading a score
+change as a change in the share.
+
+55
+00:03:12,210 --> 00:03:15,750
+The same score step gives a
+smaller rise near the top of the S.
+
+56
+00:03:16,200 --> 00:03:20,799
+A generalized linear model uses a straight
+score line and a translation suited to
+
+57
+00:03:20,799 --> 00:03:21,480
+the outcome.

@@ -1,0 +1,327 @@
+1
+00:00:00,800 --> 00:00:05,190
+Imagine you want to understand which
+vibration readings are common in the workshop.
+
+2
+00:00:05,640 --> 00:00:07,449
+You have collected six readings,
+
+3
+00:00:07,449 --> 00:00:11,010
+but you do not want to decide
+beforehand how many groups exist.
+
+4
+00:00:11,460 --> 00:00:14,880
+Let's place our six normal
+vibration readings on a line again.
+
+5
+00:00:15,330 --> 00:00:15,680
+Two.
+
+6
+00:00:16,130 --> 00:00:16,580
+Three.
+
+7
+00:00:17,030 --> 00:00:17,430
+Four.
+
+8
+00:00:17,880 --> 00:00:18,440
+Six.
+
+9
+00:00:18,890 --> 00:00:19,370
+Seven.
+
+10
+00:00:19,820 --> 00:00:20,380
+And eight.
+
+11
+00:00:20,830 --> 00:00:23,081
+Each dot tells us about one reading,
+
+12
+00:00:23,081 --> 00:00:26,270
+but says nothing about the
+spaces between readings.
+
+13
+00:00:26,720 --> 00:00:30,770
+Could we build a continuous picture that
+shows where readings tend to gather?
+
+14
+00:00:31,220 --> 00:00:34,790
+Imagine each dot comes with an
+equally sized portion of sand.
+
+15
+00:00:35,240 --> 00:00:39,740
+Let's spread each portion into a small
+triangular hill centered on its dot.
+
+16
+00:00:40,190 --> 00:00:43,440
+Together, the six hills
+contain all our sand.
+
+17
+00:00:43,890 --> 00:00:48,790
+We treat the whole amount of sand as one,
+with each hill containing one sixth.
+
+18
+00:00:49,240 --> 00:00:51,880
+Let's use our bandwidth of
+two from the earlier lesson.
+
+19
+00:00:52,330 --> 00:00:57,050
+Each hill reaches two units to the left
+and two units to the right of its dot.
+
+20
+00:00:57,500 --> 00:01:00,330
+The full width of each hill
+is therefore four units.
+
+21
+00:01:00,780 --> 00:01:05,330
+Each hill has an area of one sixth
+and a maximum height of one twelfth.
+
+22
+00:01:05,780 --> 00:01:07,580
+These little hills are called kernels.
+
+23
+00:01:08,030 --> 00:01:12,790
+Now imagine stacking the hills wherever they
+overlap, adding their heights together.
+
+24
+00:01:13,240 --> 00:01:17,110
+Where several hills overlap,
+their combined height increases.
+
+25
+00:01:17,560 --> 00:01:20,790
+Where few hills reach, their
+combined height stays low.
+
+26
+00:01:21,240 --> 00:01:25,620
+This way of building a density picture
+from individual readings is called kernel
+
+27
+00:01:25,620 --> 00:01:26,660
+density estimation.
+
+28
+00:01:27,110 --> 00:01:31,230
+Let's work out the height of our
+combined picture at vibration three.
+
+29
+00:01:31,680 --> 00:01:35,910
+Draw a vertical line at three,
+passing through the little hills.
+
+30
+00:01:36,360 --> 00:01:41,080
+The hill centered at two reaches this
+line at half its maximum height.
+
+31
+00:01:41,530 --> 00:01:44,180
+Its contribution is one twenty-fourth.
+
+32
+00:01:44,630 --> 00:01:49,080
+The hill centered at three reaches the
+line at its full height, one twelfth.
+
+33
+00:01:49,530 --> 00:01:53,240
+The hill centered at four also
+contributes one twenty-fourth.
+
+34
+00:01:53,690 --> 00:01:58,510
+The remaining three hills do not reach
+this line, so they contribute nothing.
+
+35
+00:01:58,960 --> 00:02:03,090
+Let's draw the three contributions as
+small blocks and stack them together.
+
+36
+00:02:03,540 --> 00:02:06,660
+One twelfth is the same
+as two twenty-fourths.
+
+37
+00:02:07,110 --> 00:02:11,520
+Our combined height is therefore four
+twenty-fourths, which is one sixth.
+
+38
+00:02:11,970 --> 00:02:15,050
+Now let's move our vertical
+line to vibration five.
+
+39
+00:02:15,500 --> 00:02:19,540
+Only the hills centered at four and
+six have a positive height here.
+
+40
+00:02:19,990 --> 00:02:22,290
+Each contributes one twenty-fourth.
+
+41
+00:02:22,740 --> 00:02:26,340
+Adding them gives two
+twenty-fourths, which is one twelfth.
+
+42
+00:02:26,790 --> 00:02:31,320
+Look: our combined curve is twice
+as high at three as it is at five.
+
+43
+00:02:31,770 --> 00:02:36,442
+We repeat this addition at every position
+along the line to build the complete
+
+44
+00:02:36,442 --> 00:02:37,280
+density curve.
+
+45
+00:02:37,730 --> 00:02:40,701
+The area under the combined
+curve is still one,
+
+46
+00:02:40,701 --> 00:02:43,420
+because we never added
+or removed any sand.
+
+47
+00:02:43,870 --> 00:02:46,640
+Now we can write our
+calculation as a short formula.
+
+48
+00:02:47,090 --> 00:02:52,340
+Estimated density equals the sum of the
+contributions from all the little hills at
+
+49
+00:02:52,340 --> 00:02:53,620
+the chosen position.
+
+50
+00:02:54,070 --> 00:02:58,572
+We call it an estimate because we are using
+collected readings to describe possible
+
+51
+00:02:58,572 --> 00:02:59,440
+future readings.
+
+52
+00:02:59,890 --> 00:03:01,472
+Unlike a Gaussian mixture,
+
+53
+00:03:01,472 --> 00:03:05,730
+this method does not ask us to choose
+the number of groups beforehand.
+
+54
+00:03:06,180 --> 00:03:09,063
+It is useful for discovering
+where readings gather,
+
+55
+00:03:09,063 --> 00:03:12,060
+where gaps appear and where
+readings are less common.
+
+56
+00:03:12,510 --> 00:03:16,518
+Be careful: changing the bandwidth
+can create or hide peaks,
+
+57
+00:03:16,518 --> 00:03:19,190
+even when the readings remain unchanged.
+
+58
+00:03:19,640 --> 00:03:23,640
+A low part of the curve does not
+necessarily mean the machine has a fault.
+
+59
+00:03:24,090 --> 00:03:24,695
+In Try it,
+
+60
+00:03:24,695 --> 00:03:29,780
+drag the vertical line and watch each hill's
+contribution appear in the formula box.
+
+61
+00:03:30,230 --> 00:03:35,170
+First, place the line where the
+combined density is exactly one sixth.
+
+62
+00:03:35,620 --> 00:03:40,790
+Next, find the low point between the two
+peaks, where the density is one twelfth.
+
+63
+00:03:41,240 --> 00:03:46,113
+Drag two readings closer together and
+predict how their overlapping hills will
+
+64
+00:03:46,113 --> 00:03:46,550
+change.
+
+65
+00:03:47,000 --> 00:03:48,242
+Test your prediction,
+
+66
+00:03:48,242 --> 00:03:51,970
+then use the bandwidth slider to
+explore different hill widths.
+
+67
+00:03:52,420 --> 00:03:57,450
+Press New data to build another density
+curve from a fresh collection of readings.
+
+68
+00:03:57,900 --> 00:03:58,482
+Remember:
+
+69
+00:03:58,482 --> 00:04:03,913
+kernel density estimation reveals where
+readings gather by placing a small hill over
+
+70
+00:04:03,913 --> 00:04:06,370
+each reading and adding their heights.

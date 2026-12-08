@@ -1,0 +1,363 @@
+1
+00:00:00,800 --> 00:00:05,775
+Imagine you want to understand why several
+flower smells in our teas often become
+
+2
+00:00:05,775 --> 00:00:06,880
+stronger together.
+
+3
+00:00:07,330 --> 00:00:11,900
+Could these different smells share
+something that we cannot measure directly?
+
+4
+00:00:12,350 --> 00:00:15,760
+Let's look at the floral and
+jasmine scores for our eight teas.
+
+5
+00:00:16,210 --> 00:00:18,320
+Tea A has scores of one and three.
+
+6
+00:00:18,770 --> 00:00:20,970
+Tea B has scores of three and one.
+
+7
+00:00:21,420 --> 00:00:24,650
+Teas C and D repeat these
+two pairs of scores.
+
+8
+00:00:25,100 --> 00:00:27,290
+Tea E has scores of seven and nine.
+
+9
+00:00:27,740 --> 00:00:30,160
+Tea F has scores of nine and seven.
+
+10
+00:00:30,610 --> 00:00:34,420
+Teas G and H repeat these
+last two pairs of scores.
+
+11
+00:00:34,870 --> 00:00:39,810
+Draw these pairs as dots, with floral
+scores across and jasmine scores up.
+
+12
+00:00:40,260 --> 00:00:44,230
+Notice that high floral scores
+usually come with high jasmine scores.
+
+13
+00:00:44,680 --> 00:00:46,940
+But the two scores are not always equal.
+
+14
+00:00:47,390 --> 00:00:51,690
+Imagine one hidden control that
+changes both smells together.
+
+15
+00:00:52,140 --> 00:00:56,840
+Now imagine two smaller controls
+that change each smell separately.
+
+16
+00:00:57,290 --> 00:01:01,530
+We can see the tasting scores, but we
+cannot see these controls directly.
+
+17
+00:01:01,980 --> 00:01:05,270
+We call the hidden shared control
+a factor, or a hidden trait.
+
+18
+00:01:05,720 --> 00:01:09,094
+We call the separate changes
+attribute-specific noise,
+
+19
+00:01:09,094 --> 00:01:12,530
+meaning variation that belongs
+to each attribute alone.
+
+20
+00:01:12,980 --> 00:01:17,296
+This way of explaining relationships
+between observed scores is called factor
+
+21
+00:01:17,296 --> 00:01:17,800
+analysis.
+
+22
+00:01:18,250 --> 00:01:21,730
+Let's find how much variation
+our two attributes share.
+
+23
+00:01:22,180 --> 00:01:25,490
+First, subtract the mean
+of five from every score.
+
+24
+00:01:25,940 --> 00:01:31,330
+The floral scores now contain equal numbers
+of minus four, minus two, two and four.
+
+25
+00:01:31,780 --> 00:01:35,180
+The jasmine scores contain the
+same numbers in a different order.
+
+26
+00:01:35,630 --> 00:01:39,670
+Remember that variance is the mean of
+the squared distances from the mean.
+
+27
+00:01:40,120 --> 00:01:45,830
+Squaring these four different centered scores
+gives sixteen, four, four and sixteen.
+
+28
+00:01:46,280 --> 00:01:50,680
+Their total is forty, and
+forty divided by four is ten.
+
+29
+00:01:51,130 --> 00:01:53,340
+So each attribute has a variance of ten.
+
+30
+00:01:53,790 --> 00:01:58,660
+Now multiply each tea's centered floral
+score by its centered jasmine score.
+
+31
+00:01:59,110 --> 00:02:02,490
+For tea A, minus four times
+minus two makes eight.
+
+32
+00:02:02,940 --> 00:02:06,990
+For tea B, minus two times
+minus four also makes eight.
+
+33
+00:02:07,440 --> 00:02:09,730
+The product is eight for every tea.
+
+34
+00:02:10,180 --> 00:02:12,864
+The mean of these products
+is called covariance,
+
+35
+00:02:12,864 --> 00:02:15,660
+which measures how two
+attributes change together.
+
+36
+00:02:16,110 --> 00:02:17,990
+Here, the covariance is eight.
+
+37
+00:02:18,440 --> 00:02:22,868
+Our model assumes that the shared
+trait affects both attributes equally,
+
+38
+00:02:22,868 --> 00:02:25,820
+while their separate noise
+varies independently.
+
+39
+00:02:26,270 --> 00:02:27,625
+Under these assumptions,
+
+40
+00:02:27,625 --> 00:02:32,030
+the shared trait needs a variance of
+eight to explain the observed covariance.
+
+41
+00:02:32,480 --> 00:02:37,570
+Each attribute has ten units of variance,
+leaving two units for its separate noise.
+
+42
+00:02:38,020 --> 00:02:43,150
+Draw each attribute as a bar containing
+eight shared blocks and two separate blocks.
+
+43
+00:02:43,600 --> 00:02:48,589
+Eight out of ten means the shared trait
+explains eighty percent of each attribute's
+
+44
+00:02:48,589 --> 00:02:49,130
+variance.
+
+45
+00:02:49,580 --> 00:02:53,430
+But how can a computer learn these
+amounts without knowing the answers first?
+
+46
+00:02:53,880 --> 00:02:58,320
+Start with a shared variance of four
+and a separate noise variance of four.
+
+47
+00:02:58,770 --> 00:03:03,570
+We measure how poorly our model describes
+the observed scores using a number called
+
+48
+00:03:03,570 --> 00:03:04,090
+the loss.
+
+49
+00:03:04,540 --> 00:03:07,820
+Our starting loss is
+approximately two point nine four.
+
+50
+00:03:08,270 --> 00:03:08,657
+First,
+
+51
+00:03:08,657 --> 00:03:13,685
+estimate each tea's hidden trait using
+its two observed scores and our current
+
+52
+00:03:13,685 --> 00:03:14,910
+variance estimates.
+
+53
+00:03:15,360 --> 00:03:19,641
+Then use these hidden trait estimates,
+including their uncertainty,
+
+54
+00:03:19,641 --> 00:03:21,430
+to update the two variances.
+
+55
+00:03:21,880 --> 00:03:26,330
+After the first round, shared variance
+rises to five point three three.
+
+56
+00:03:26,780 --> 00:03:30,419
+Separate noise variance falls
+to three point three three,
+
+57
+00:03:30,419 --> 00:03:33,100
+and the loss falls to two point eight six.
+
+58
+00:03:33,550 --> 00:03:37,532
+Repeat both steps: shared variance
+reaches six point four nine,
+
+59
+00:03:37,532 --> 00:03:40,630
+and separate noise reaches
+two point seven eight.
+
+60
+00:03:41,080 --> 00:03:44,510
+The loss falls again, to
+approximately two point eight two.
+
+61
+00:03:44,960 --> 00:03:49,129
+After the third round, shared variance
+reaches seven point two five,
+
+62
+00:03:49,129 --> 00:03:51,950
+and separate noise reaches
+two point four two.
+
+63
+00:03:52,400 --> 00:03:54,799
+The loss falls to two point eight zero,
+
+64
+00:03:54,799 --> 00:03:57,690
+and we continue until
+the changes become small.
+
+65
+00:03:58,140 --> 00:04:02,362
+Watch the shared variance approach eight
+and the separate noise variance approach
+
+66
+00:04:02,362 --> 00:04:02,570
+two.
+
+67
+00:04:03,020 --> 00:04:08,682
+This repeated method of estimating hidden
+traits and updating the model is called
+
+68
+00:04:08,682 --> 00:04:10,430
+expectation maximization.
+
+69
+00:04:10,880 --> 00:04:13,421
+Our model follows one short formula:
+
+70
+00:04:13,421 --> 00:04:18,150
+total variance equals shared variance
+plus separate noise variance.
+
+71
+00:04:18,600 --> 00:04:23,876
+Use factor analysis to study whether many
+observed attributes can be explained by a
+
+72
+00:04:23,876 --> 00:04:25,020
+few hidden traits.
+
+73
+00:04:25,470 --> 00:04:26,152
+Be careful:
+
+74
+00:04:26,152 --> 00:04:31,238
+a model that explains the scores well does
+not prove that its hidden traits really
+
+75
+00:04:31,238 --> 00:04:31,610
+exist.
+
+76
+00:04:32,060 --> 00:04:32,637
+Remember:
+
+77
+00:04:32,637 --> 00:04:37,831
+factor analysis explains shared changes
+through hidden traits while allowing each
+
+78
+00:04:37,831 --> 00:04:39,690
+attribute to vary separately.

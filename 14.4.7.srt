@@ -1,0 +1,297 @@
+1
+00:00:00,800 --> 00:00:05,220
+Imagine Ana visits your bookshop and
+asks you to suggest another book.
+
+2
+00:00:05,670 --> 00:00:08,720
+But this time, you know nothing
+about the topics of the books.
+
+3
+00:00:09,170 --> 00:00:12,370
+Can the opinions of other readers
+help you choose a book for Ana?
+
+4
+00:00:12,820 --> 00:00:17,350
+Here are our four readers:
+Ana, Ben, Cara and Dan.
+
+5
+00:00:17,800 --> 00:00:22,390
+And here are our five books: Trail,
+River, Clues, Castle and Island.
+
+6
+00:00:22,840 --> 00:00:27,420
+Draw a table with one row for each
+reader and one column for each book.
+
+7
+00:00:27,870 --> 00:00:30,690
+Each reader can give a book
+between one and five stars.
+
+8
+00:00:31,140 --> 00:00:35,000
+These stars are called ratings, and more
+stars mean the reader likes the book more.
+
+9
+00:00:35,450 --> 00:00:38,760
+Ana gives Trail four
+stars and Clues two stars.
+
+10
+00:00:39,210 --> 00:00:42,330
+She has not yet rated
+River, Castle or Island.
+
+11
+00:00:42,780 --> 00:00:47,070
+Leave these three boxes empty
+because we do not know Ana's ratings.
+
+12
+00:00:47,520 --> 00:00:50,350
+Now look at the ratings
+from Ben, Cara and Dan.
+
+13
+00:00:50,800 --> 00:00:55,810
+Ben gives Trail four stars, River
+five, Clues two and Castle one.
+
+14
+00:00:56,260 --> 00:01:01,300
+Cara gives Trail two stars, River
+one, Clues four and Castle five.
+
+15
+00:01:01,750 --> 00:01:06,720
+Dan gives Trail two stars, River
+two, Clues four and Castle four.
+
+16
+00:01:07,170 --> 00:01:08,740
+Nobody has rated Island yet.
+
+17
+00:01:09,190 --> 00:01:11,810
+Imagine asking a friend to suggest a book.
+
+18
+00:01:12,260 --> 00:01:15,490
+You may prefer advice from someone
+who enjoys the same books as you.
+
+19
+00:01:15,940 --> 00:01:19,770
+We can use this same idea to find a
+reader with similar tastes to Ana.
+
+20
+00:01:20,220 --> 00:01:23,390
+Then we can use that reader's
+ratings to suggest other books.
+
+21
+00:01:23,840 --> 00:01:28,697
+This method is called collaborative filtering
+because it uses information from other
+
+22
+00:01:28,697 --> 00:01:29,160
+readers.
+
+23
+00:01:29,610 --> 00:01:34,180
+First, highlight the two books
+Ana has rated: Trail and Clues.
+
+24
+00:01:34,630 --> 00:01:39,163
+We compare readers using only these two
+books because we know Ana's ratings for
+
+25
+00:01:39,163 --> 00:01:39,450
+them.
+
+26
+00:01:39,900 --> 00:01:40,830
+Let's begin with Ben.
+
+27
+00:01:41,280 --> 00:01:46,880
+Ana and Ben both give Trail four stars,
+so the gap between their ratings is zero.
+
+28
+00:01:47,330 --> 00:01:51,210
+They both give Clues two stars,
+so the gap is again zero.
+
+29
+00:01:51,660 --> 00:01:55,360
+Now find the mean gap, which is
+the average size of these two gaps.
+
+30
+00:01:55,810 --> 00:01:58,100
+Zero plus zero is zero.
+
+31
+00:01:58,550 --> 00:02:01,200
+Divide by two because
+we compare two books.
+
+32
+00:02:01,650 --> 00:02:03,330
+Ben's mean gap is zero.
+
+33
+00:02:03,780 --> 00:02:05,310
+Now compare Ana with Cara.
+
+34
+00:02:05,760 --> 00:02:09,650
+Ana gives Trail four stars,
+while Cara gives Trail two.
+
+35
+00:02:10,100 --> 00:02:12,900
+The gap between four and two is two stars.
+
+36
+00:02:13,350 --> 00:02:16,860
+Ana gives Clues two stars,
+while Cara gives Clues four.
+
+37
+00:02:17,310 --> 00:02:21,580
+The gap is again two stars, even though
+Cara gives more stars this time.
+
+38
+00:02:22,030 --> 00:02:23,580
+Two plus two makes four.
+
+39
+00:02:24,030 --> 00:02:28,130
+Four divided by two gives
+Cara a mean gap of two stars.
+
+40
+00:02:28,580 --> 00:02:31,940
+Dan has the same ratings as
+Cara for Trail and Clues.
+
+41
+00:02:32,390 --> 00:02:34,780
+So Dan also has a mean gap of two stars.
+
+42
+00:02:35,230 --> 00:02:37,820
+We call this measure the
+mean absolute difference.
+
+43
+00:02:38,270 --> 00:02:40,870
+Absolute difference
+means the size of a gap,
+
+44
+00:02:40,870 --> 00:02:43,410
+without considering
+which number is larger.
+
+45
+00:02:43,860 --> 00:02:46,600
+We can now write our
+calculation as a formula.
+
+46
+00:02:47,050 --> 00:02:50,292
+Mean absolute difference equals
+the sum of the rating gaps,
+
+47
+00:02:50,292 --> 00:02:52,380
+divided by the number of shared books.
+
+48
+00:02:52,830 --> 00:02:56,220
+The smaller this number, the
+more closely the ratings match.
+
+49
+00:02:56,670 --> 00:03:00,780
+Ben has the smallest mean gap, so
+Ben is our closest match for Ana.
+
+50
+00:03:01,230 --> 00:03:04,370
+Ben gives River five
+stars and Castle one star.
+
+51
+00:03:04,820 --> 00:03:06,986
+We use these ratings as our predictions,
+
+52
+00:03:06,986 --> 00:03:09,640
+which are our guesses
+about Ana's future ratings.
+
+53
+00:03:10,090 --> 00:03:13,820
+So we predict five stars for
+River and one star for Castle.
+
+54
+00:03:14,270 --> 00:03:18,290
+We recommend River first because it
+has the higher predicted rating.
+
+55
+00:03:18,740 --> 00:03:21,745
+Collaborative filtering
+helps us recommend books,
+
+56
+00:03:21,745 --> 00:03:25,670
+films or music using the opinions
+of people with similar tastes.
+
+57
+00:03:26,120 --> 00:03:27,842
+But Ben has not rated Island,
+
+58
+00:03:27,842 --> 00:03:31,760
+so we cannot use Ben's ratings to
+predict Ana's rating for Island.
+
+59
+00:03:32,210 --> 00:03:37,519
+And matching ratings on two books does
+not guarantee that Ana and Ben will enjoy
+
+60
+00:03:37,519 --> 00:03:38,780
+every book equally.
+
+61
+00:03:39,230 --> 00:03:39,744
+Remember:
+
+62
+00:03:39,744 --> 00:03:44,139
+collaborative filtering uses the
+preferences of people with similar tastes to
+
+63
+00:03:44,139 --> 00:03:45,680
+predict what you may enjoy.

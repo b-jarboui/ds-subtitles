@@ -1,0 +1,334 @@
+1
+00:00:00,800 --> 00:00:05,217
+Imagine your campus writing assistant
+learns to answer questions about university
+
+2
+00:00:05,217 --> 00:00:05,980
+announcements.
+
+3
+00:00:06,430 --> 00:00:09,690
+It now gives short, useful
+answers, just as you want.
+
+4
+00:00:10,140 --> 00:00:13,360
+But can it still do the things it
+learned during its earlier training?
+
+5
+00:00:13,810 --> 00:00:16,590
+Let's prepare two small
+tests for our assistant.
+
+6
+00:00:17,040 --> 00:00:20,920
+The first test contains ten questions
+about university announcements.
+
+7
+00:00:21,370 --> 00:00:24,670
+One question asks: when does
+the library close on Friday?
+
+8
+00:00:25,120 --> 00:00:27,830
+We want the assistant to answer: at six.
+
+9
+00:00:28,280 --> 00:00:32,770
+We call this our new-skills test because
+it measures the skills we want to teach.
+
+10
+00:00:33,220 --> 00:00:37,874
+Our second test contains ten questions
+about things the assistant already knows how
+
+11
+00:00:37,874 --> 00:00:38,210
+to do.
+
+12
+00:00:38,660 --> 00:00:41,910
+We ask the assistant to
+translate a short sentence,
+
+13
+00:00:41,910 --> 00:00:44,650
+add two numbers and
+write a line of a poem.
+
+14
+00:00:45,100 --> 00:00:46,800
+We call this our old-skills test.
+
+15
+00:00:47,250 --> 00:00:52,330
+Before any new training begins, ask
+the assistant to complete both tests.
+
+16
+00:00:52,780 --> 00:00:57,950
+On the new-skills test, the assistant
+answers three out of ten questions correctly.
+
+17
+00:00:58,400 --> 00:01:03,250
+On the old-skills test, the assistant
+answers nine out of ten questions correctly.
+
+18
+00:01:03,700 --> 00:01:05,704
+Draw two rows of ten squares,
+
+19
+00:01:05,704 --> 00:01:09,780
+using green for correct answers
+and pink for wrong answers.
+
+20
+00:01:10,230 --> 00:01:15,795
+Now imagine a musician who practises one
+song every day but stops practising all
+
+21
+00:01:15,795 --> 00:01:16,630
+other songs.
+
+22
+00:01:17,080 --> 00:01:21,540
+The musician may improve at that song
+while becoming worse at playing the others.
+
+23
+00:01:21,990 --> 00:01:26,290
+Something similar can happen when
+a language model learns a new task.
+
+24
+00:01:26,740 --> 00:01:31,280
+Draw our language model as columns
+of connected circles called neurons.
+
+25
+00:01:31,730 --> 00:01:34,231
+Remember: each connection has a weight,
+
+26
+00:01:34,231 --> 00:01:37,630
+a number that multiplies
+the number passing along it.
+
+27
+00:01:38,080 --> 00:01:42,724
+The model's earlier training gives these
+weights useful patterns for many different
+
+28
+00:01:42,724 --> 00:01:43,060
+tasks.
+
+29
+00:01:43,510 --> 00:01:47,680
+Now train the model using only examples
+about university announcements.
+
+30
+00:01:48,130 --> 00:01:52,219
+Watch an announcement enter the network
+on the left and an answer appear on the
+
+31
+00:01:52,219 --> 00:01:52,530
+right.
+
+32
+00:01:52,980 --> 00:01:56,580
+When the answer differs from our
+demonstrated answer, we measure the loss.
+
+33
+00:01:57,030 --> 00:02:01,780
+Gradients travel backwards through the
+network and guide changes to the weights.
+
+34
+00:02:02,230 --> 00:02:05,940
+After one hundred learning steps,
+stop and repeat both tests.
+
+35
+00:02:06,390 --> 00:02:10,450
+The new-skills test score rises from
+three to seven correct answers.
+
+36
+00:02:10,900 --> 00:02:14,940
+But the old-skills test score falls
+from nine to eight correct answers.
+
+37
+00:02:15,390 --> 00:02:19,550
+Continue training for another hundred
+steps, still using only announcements.
+
+38
+00:02:20,000 --> 00:02:24,410
+At step two hundred, the new-skills test
+score reaches nine correct answers.
+
+39
+00:02:24,860 --> 00:02:28,340
+But the old-skills test score
+falls to six correct answers.
+
+40
+00:02:28,790 --> 00:02:30,960
+Continue training for
+another hundred steps.
+
+41
+00:02:31,410 --> 00:02:36,050
+At step three hundred, the new-skills
+test score stays at nine correct answers.
+
+42
+00:02:36,500 --> 00:02:41,470
+Meanwhile, the old-skills test score
+falls again, to only four correct answers.
+
+43
+00:02:41,920 --> 00:02:45,780
+Draw two curves showing the test
+scores as training continues.
+
+44
+00:02:46,230 --> 00:02:49,250
+The new-skills curve rises
+and then stops rising.
+
+45
+00:02:49,700 --> 00:02:51,940
+The old-skills curve continues to fall.
+
+46
+00:02:52,390 --> 00:02:57,134
+We call this severe loss of earlier
+skills during new training catastrophic
+
+47
+00:02:57,134 --> 00:02:57,830
+forgetting.
+
+48
+00:02:58,280 --> 00:03:02,976
+The changes to the weights help the model
+perform its new task but damage some
+
+49
+00:03:02,976 --> 00:03:04,060
+earlier abilities.
+
+50
+00:03:04,510 --> 00:03:08,210
+Now we can write a short formula to
+measure the loss of earlier skills.
+
+51
+00:03:08,660 --> 00:03:13,519
+Old-skills accuracy equals the number of
+correct old-skills answers divided by the
+
+52
+00:03:13,519 --> 00:03:15,060
+total number of questions.
+
+53
+00:03:15,510 --> 00:03:19,570
+Our old-skills accuracy falls from
+ninety percent to forty percent.
+
+54
+00:03:20,020 --> 00:03:21,450
+How can we reduce this problem?
+
+55
+00:03:21,900 --> 00:03:25,290
+Return the model to its state
+before the new training began.
+
+56
+00:03:25,740 --> 00:03:26,327
+This time,
+
+57
+00:03:26,327 --> 00:03:31,260
+mix one general example from earlier training
+with every four announcement examples.
+
+58
+00:03:31,710 --> 00:03:34,950
+Train again and watch both test
+scores as the weights change.
+
+59
+00:03:35,400 --> 00:03:40,120
+After three hundred steps, the model
+answers nine new-skills questions correctly.
+
+60
+00:03:40,570 --> 00:03:44,490
+But this time, it also answers eight
+old-skills questions correctly.
+
+61
+00:03:44,940 --> 00:03:49,360
+We keep much more of the model's earlier
+ability while still learning the new task.
+
+62
+00:03:49,810 --> 00:03:54,477
+We can also stop training earlier or use
+low-rank adaptation to limit changes to the
+
+63
+00:03:54,477 --> 00:03:54,810
+model.
+
+64
+00:03:55,260 --> 00:03:59,290
+Testing both old and new skills helps
+us choose when to stop training.
+
+65
+00:03:59,740 --> 00:04:01,936
+But if we test only the new skills,
+
+66
+00:04:01,936 --> 00:04:05,010
+we may never notice the
+damage to earlier skills.
+
+67
+00:04:05,460 --> 00:04:07,413
+Without a test before training,
+
+68
+00:04:07,413 --> 00:04:11,130
+we cannot measure how much
+earlier ability the model loses.
+
+69
+00:04:11,580 --> 00:04:12,154
+Remember:
+
+70
+00:04:12,154 --> 00:04:17,381
+learning a new skill is useful only if we
+also protect the earlier skills we still
+
+71
+00:04:17,381 --> 00:04:17,700
+need.

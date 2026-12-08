@@ -1,0 +1,304 @@
+1
+00:00:00,800 --> 00:00:04,830
+Imagine you predict Central station's
+temperature every ten minutes.
+
+2
+00:00:05,280 --> 00:00:07,535
+One shared weight passes memory forward,
+
+3
+00:00:07,535 --> 00:00:10,410
+so how do you change it
+when a prediction is wrong?
+
+4
+00:00:10,860 --> 00:00:16,661
+Central's cyan cards at nine, nine ten, and
+nine twenty read twenty-one, twenty-two,
+
+5
+00:00:16,661 --> 00:00:18,250
+and twenty-one degrees.
+
+6
+00:00:18,700 --> 00:00:23,030
+Subtract twenty to keep numbers
+small, giving one, two, and one.
+
+7
+00:00:23,480 --> 00:00:28,048
+Below, a neural network makes
+predictions with circles called neurons,
+
+8
+00:00:28,048 --> 00:00:29,680
+one column per time step.
+
+9
+00:00:30,130 --> 00:00:32,980
+Showing one column per
+step is called unrolling.
+
+10
+00:00:33,430 --> 00:00:36,454
+Each column has an input
+neuron for its reading,
+
+11
+00:00:36,454 --> 00:00:39,730
+feeding a hidden neuron that
+holds the hidden state.
+
+12
+00:00:40,180 --> 00:00:43,480
+Start at hidden state zero,
+with no earlier memory.
+
+13
+00:00:43,930 --> 00:00:49,630
+Cyan lines link the hidden states with one
+shared weight, zero point five, or half.
+
+14
+00:00:50,080 --> 00:00:52,200
+Thicker lines show bigger weights.
+
+15
+00:00:52,650 --> 00:00:55,540
+Watch our first training step
+flow from left to right.
+
+16
+00:00:55,990 --> 00:00:59,370
+At nine, half of zero plus
+reading one gives one.
+
+17
+00:00:59,820 --> 00:01:04,170
+At nine ten, half of one plus
+reading two gives two point five.
+
+18
+00:01:04,620 --> 00:01:09,660
+At nine twenty, half of two point five
+plus reading one gives two point two five.
+
+19
+00:01:10,110 --> 00:01:13,913
+In this lesson, the prediction
+is the hidden state itself,
+
+20
+00:01:13,913 --> 00:01:16,930
+so the nine twenty state
+predicts nine thirty.
+
+21
+00:01:17,380 --> 00:01:21,150
+The target is twenty-three
+degrees, or three above twenty.
+
+22
+00:01:21,600 --> 00:01:26,800
+Two point two five minus three gives error
+negative zero point seven five, too low.
+
+23
+00:01:27,250 --> 00:01:31,720
+Every line shares one weight,
+so one change moves every step.
+
+24
+00:01:32,170 --> 00:01:36,690
+Tracing each step's effect backward in time
+is called backpropagation through time.
+
+25
+00:01:37,140 --> 00:01:42,500
+Square the error and take half for a
+positive loss, about zero point two eight.
+
+26
+00:01:42,950 --> 00:01:47,520
+How fast the loss changes when a
+number rises slightly is the gradient.
+
+27
+00:01:47,970 --> 00:01:52,400
+Squaring makes that rate twice the
+error, and taking half leaves the error.
+
+28
+00:01:52,850 --> 00:01:56,770
+So nine twenty's state gradient is
+negative zero point seven five.
+
+29
+00:01:57,220 --> 00:01:59,450
+Watch the yellow gradient move backward.
+
+30
+00:01:59,900 --> 00:02:04,810
+Forward, each line halves small changes,
+so backward, it halves the gradient.
+
+31
+00:02:05,260 --> 00:02:08,920
+Nine ten's gradient is about
+negative zero point three eight.
+
+32
+00:02:09,370 --> 00:02:12,560
+Nine o'clock's is about
+negative zero point one nine.
+
+33
+00:02:13,010 --> 00:02:16,220
+Now find each line's share of
+the shared weight gradient.
+
+34
+00:02:16,670 --> 00:02:20,650
+Each line's share is its previous
+state times the gradient on its right.
+
+35
+00:02:21,100 --> 00:02:21,739
+Third line:
+
+36
+00:02:21,739 --> 00:02:26,620
+two point five times nine twenty's gradient
+is about negative one point eight eight.
+
+37
+00:02:27,070 --> 00:02:32,340
+Second line: one times nine ten's gradient
+is about negative zero point three eight.
+
+38
+00:02:32,790 --> 00:02:36,570
+First line: zero times nine
+o'clock's gradient is zero.
+
+39
+00:02:37,020 --> 00:02:41,620
+Their exact sum is the shared weight
+gradient, negative two point two five.
+
+40
+00:02:42,070 --> 00:02:45,810
+A negative gradient means raising
+the weight lowers the loss.
+
+41
+00:02:46,260 --> 00:02:50,530
+Move against that sign with a small
+learning rate, zero point zero four.
+
+42
+00:02:50,980 --> 00:02:56,390
+That learning rate times two point
+two five adds zero point zero nine.
+
+43
+00:02:56,840 --> 00:03:02,060
+The shared weight rises to zero point
+five nine, thickening all cyan lines.
+
+44
+00:03:02,510 --> 00:03:03,849
+In training step two,
+
+45
+00:03:03,849 --> 00:03:07,930
+weight zero point five nine predicts
+about two point five three.
+
+46
+00:03:08,380 --> 00:03:11,510
+Error shrinks to about negative
+zero point four seven.
+
+47
+00:03:11,960 --> 00:03:14,660
+Loss falls to about zero point one one.
+
+48
+00:03:15,110 --> 00:03:18,510
+The shared weight gradient is
+near negative one point five.
+
+49
+00:03:18,960 --> 00:03:23,930
+Opposite that sign, the learning
+rate adds zero point zero six.
+
+50
+00:03:24,380 --> 00:03:26,980
+The shared weight reaches
+zero point six five.
+
+51
+00:03:27,430 --> 00:03:31,570
+Many more training steps follow, and
+the loss curve falls toward zero.
+
+52
+00:03:32,020 --> 00:03:35,684
+The shared weight settles
+near zero point seven three,
+
+53
+00:03:35,684 --> 00:03:38,670
+which predicts twenty-three
+degrees Celsius.
+
+54
+00:03:39,120 --> 00:03:41,550
+The formula box puts this in one line.
+
+55
+00:03:42,000 --> 00:03:46,720
+Multiply each previous state by that step's
+state gradient, then add across time.
+
+56
+00:03:47,170 --> 00:03:52,116
+Use backpropagation through time when
+earlier steps in a sequence affect later
+
+57
+00:03:52,116 --> 00:03:55,160
+predictions, like
+temperatures, speech, or text.
+
+58
+00:03:55,610 --> 00:04:00,350
+One trap: with a weight under one, each
+backward step shrinks the gradient.
+
+59
+00:04:00,800 --> 00:04:03,906
+Over many steps, the
+gradient fades near zero,
+
+60
+00:04:03,906 --> 00:04:06,810
+so early readings stop
+teaching the weight.
+
+61
+00:04:07,260 --> 00:04:10,250
+The next lesson adds gates that
+choose what memory to keep.
+
+62
+00:04:10,700 --> 00:04:15,963
+Backpropagation through time traces the
+gradient backward and combines every step to
+
+63
+00:04:15,963 --> 00:04:17,530
+update one shared weight.

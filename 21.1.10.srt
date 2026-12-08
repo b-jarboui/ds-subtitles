@@ -1,0 +1,243 @@
+1
+00:00:00,800 --> 00:00:03,870
+A visitor asks: is The Hobbit
+on the shelf right now?
+
+2
+00:00:04,320 --> 00:00:07,426
+The guide cannot answer this.
+The guide stays the same,
+
+3
+00:00:07,426 --> 00:00:09,290
+but books come and go every hour.
+
+4
+00:00:09,740 --> 00:00:12,056
+The answer lives in the library catalog,
+
+5
+00:00:12,056 --> 00:00:15,240
+the computer list of every
+book and where each copy is.
+
+6
+00:00:15,690 --> 00:00:19,610
+The model cannot open the catalog
+itself. It can only write text.
+
+7
+00:00:20,060 --> 00:00:23,320
+So we let it write a request,
+and the app does the rest.
+
+8
+00:00:23,770 --> 00:00:28,470
+The app is the program around the model: it
+shows the chat and talks to the catalog.
+
+9
+00:00:28,920 --> 00:00:33,087
+First, the app tells the model, in
+the prompt, which helpers exist,
+
+10
+00:00:33,087 --> 00:00:35,140
+with a short description of each.
+
+11
+00:00:35,590 --> 00:00:40,388
+There is one: check catalog. It
+finds a book and counts its copies.
+
+12
+00:00:40,388 --> 00:00:43,610
+It needs one thing: a
+title, written as text.
+
+13
+00:00:44,060 --> 00:00:48,440
+A helper like this, that the model may
+ask the app to use, is called a tool.
+
+14
+00:00:48,890 --> 00:00:51,290
+Now let's trace the
+question, step by step.
+
+15
+00:00:51,740 --> 00:00:55,240
+Step one: the model reads the
+question and the tool list.
+
+16
+00:00:55,690 --> 00:01:01,501
+Step two: instead of an answer, it writes
+a request: tool, check catalog. Title,
+
+17
+00:01:01,501 --> 00:01:02,300
+The Hobbit.
+
+18
+00:01:02,750 --> 00:01:06,980
+It is a small filled-in form, like
+the structured output of lesson two.
+
+19
+00:01:07,430 --> 00:01:11,130
+Step three: the app checks the
+request before running anything.
+
+20
+00:01:11,580 --> 00:01:16,600
+Is the tool on the list? Yes. Is
+there a title, and is it text? Yes.
+
+21
+00:01:17,050 --> 00:01:21,040
+Checking a request against the rules
+before using it is called validation.
+
+22
+00:01:21,490 --> 00:01:24,670
+Step four: the app runs
+the lookup in the catalog.
+
+23
+00:01:25,120 --> 00:01:30,750
+Step five: the catalog sends back its
+facts: copies, three. On the shelf, one.
+
+24
+00:01:31,200 --> 00:01:34,350
+Step six: the app hands these
+facts back to the model.
+
+25
+00:01:34,800 --> 00:01:37,696
+Step seven: the model
+writes the answer: yes,
+
+26
+00:01:37,696 --> 00:01:40,270
+one of the three copies is on the shelf.
+
+27
+00:01:40,720 --> 00:01:43,807
+The model asked. The app
+checked and did the work.
+
+28
+00:01:43,807 --> 00:01:46,030
+The model then explained the result.
+
+29
+00:01:46,480 --> 00:01:50,942
+Think of a waiter. The waiter writes your
+order on a slip. The kitchen checks it,
+
+30
+00:01:50,942 --> 00:01:53,090
+and cooks. The waiter brings the plate.
+
+31
+00:01:53,540 --> 00:01:54,790
+The waiter never cooks.
+
+32
+00:01:55,240 --> 00:01:57,560
+This whole pattern is called tool calling.
+
+33
+00:01:58,010 --> 00:02:00,360
+Now, what if a request fails validation?
+
+34
+00:02:00,810 --> 00:02:05,860
+Imagine the model writes: tool, cancel
+loan. That tool is not on the list.
+
+35
+00:02:06,310 --> 00:02:11,180
+The app refuses it and runs nothing. It
+tells the model the tool does not exist.
+
+36
+00:02:11,630 --> 00:02:15,840
+Or the model forgets the title. The
+app sends it back: title is missing.
+
+37
+00:02:16,290 --> 00:02:21,368
+For tools that change things, like a
+renewal, validation also checks permission:
+
+38
+00:02:21,368 --> 00:02:23,590
+is this visitor allowed to do this?
+
+39
+00:02:24,040 --> 00:02:27,160
+Nothing reaches the catalog
+unless it passes the checks.
+
+40
+00:02:27,610 --> 00:02:32,834
+In words: a tool call is a model request,
+then validation, then the app runs it,
+
+41
+00:02:32,834 --> 00:02:35,380
+then the result goes back to the model.
+
+42
+00:02:35,830 --> 00:02:37,877
+This is what tool calling is for:
+
+43
+00:02:37,877 --> 00:02:41,350
+live facts and real actions
+that text alone cannot give.
+
+44
+00:02:41,800 --> 00:02:45,810
+Here is a common trap. The model
+might skip the tool and just answer.
+
+45
+00:02:46,260 --> 00:02:51,240
+It could say: yes, The Hobbit is on
+the shelf, without asking the catalog.
+
+46
+00:02:51,690 --> 00:02:54,010
+That sounds the same, but it is invented.
+
+47
+00:02:54,460 --> 00:02:58,639
+So the app should check that an answer
+about availability really came from a tool
+
+48
+00:02:58,639 --> 00:02:59,000
+result.
+
+49
+00:02:59,450 --> 00:03:02,603
+Some questions need several
+lookups in a row. Next,
+
+50
+00:03:02,603 --> 00:03:05,200
+we will see when such a chain should stop.
+
+51
+00:03:05,650 --> 00:03:09,890
+In one sentence: in tool calling,
+the model writes a checked request,
+
+52
+00:03:09,890 --> 00:03:13,700
+the app runs it, and the model
+answers from the returned data.

@@ -1,0 +1,187 @@
+1
+00:00:00,800 --> 00:00:03,960
+The grocer wants to order
+water for South next week.
+
+2
+00:00:04,410 --> 00:00:07,690
+Could a busy week at the nearby
+North store help you make that order?
+
+3
+00:00:08,140 --> 00:00:12,340
+Draw two rows of weekly counts,
+cyan for North and pink for South.
+
+4
+00:00:12,790 --> 00:00:15,610
+A row of counts taken over
+time is called a series.
+
+5
+00:00:16,060 --> 00:00:20,020
+This week, North has forty
+cases and South has thirty.
+
+6
+00:00:20,470 --> 00:00:23,750
+Point an arrow from each dot
+into South's next-week box.
+
+7
+00:00:24,200 --> 00:00:27,850
+North's next-week box has just
+one arrow, from North's dot.
+
+8
+00:00:28,300 --> 00:00:30,920
+Start filling South's box with five cases.
+
+9
+00:00:31,370 --> 00:00:34,270
+Take half of South's current
+thirty, which is fifteen.
+
+10
+00:00:34,720 --> 00:00:37,740
+Take a quarter of North's
+current forty, which is ten.
+
+11
+00:00:38,190 --> 00:00:42,140
+Add five, fifteen and ten to
+get thirty for South next week.
+
+12
+00:00:42,590 --> 00:00:43,750
+Now look at North's box.
+
+13
+00:00:44,200 --> 00:00:45,870
+Start it with ten cases.
+
+14
+00:00:46,320 --> 00:00:49,440
+Three quarters of North's
+forty gives thirty more cases.
+
+15
+00:00:49,890 --> 00:00:53,110
+Ten plus thirty gives
+North a forecast of forty.
+
+16
+00:00:53,560 --> 00:00:57,170
+Both forecasts sit at the same
+height as their current dots.
+
+17
+00:00:57,620 --> 00:01:02,090
+Now imagine a promotion at North, with
+sixty cases wanted there this week.
+
+18
+00:01:02,540 --> 00:01:04,340
+Leave South's current dot at thirty.
+
+19
+00:01:04,790 --> 00:01:07,960
+In South's box, the starting
+five stays the same.
+
+20
+00:01:08,410 --> 00:01:10,520
+The half from South is still fifteen.
+
+21
+00:01:10,970 --> 00:01:13,020
+The quarter from North is now fifteen.
+
+22
+00:01:13,470 --> 00:01:18,010
+Five plus fifteen plus fifteen gives
+thirty-five for South next week.
+
+23
+00:01:18,460 --> 00:01:23,190
+South's forecast rose by five even
+though its own current count stayed put.
+
+24
+00:01:23,640 --> 00:01:27,030
+Look back from next week and
+the inputs are one week earlier.
+
+25
+00:01:27,480 --> 00:01:30,000
+An earlier count is called a lagged value.
+
+26
+00:01:30,450 --> 00:01:34,700
+Autoregression means making forecasts
+from past counts in these rows.
+
+27
+00:01:35,150 --> 00:01:39,090
+A vector is a list of numbers, here
+the counts for the two stores.
+
+28
+00:01:39,540 --> 00:01:43,551
+Forecasting the list together from
+its earlier counts is called vector
+
+29
+00:01:43,551 --> 00:01:44,410
+autoregression.
+
+30
+00:01:44,860 --> 00:01:45,474
+For South,
+
+31
+00:01:45,474 --> 00:01:50,140
+the rule is five plus half of South's
+count plus a quarter of North's count.
+
+32
+00:01:50,590 --> 00:01:54,600
+For North, the rule is ten plus
+three quarters of North's count.
+
+33
+00:01:55,050 --> 00:01:58,850
+Both rules take counts from the week
+just before the week being forecast.
+
+34
+00:01:59,300 --> 00:02:03,516
+Use the extra arrow when one store's
+record helps you predict the other store's
+
+35
+00:02:03,516 --> 00:02:03,890
+orders.
+
+36
+00:02:04,340 --> 00:02:09,200
+A trap is to read that arrow as proof that
+the promotion sent shoppers to South.
+
+37
+00:02:09,650 --> 00:02:13,070
+A town event could also make
+the stores busy in nearby weeks.
+
+38
+00:02:13,520 --> 00:02:13,931
+Recap:
+
+39
+00:02:13,931 --> 00:02:19,269
+vector autoregression lets earlier counts
+from one store help forecast another
+
+40
+00:02:19,269 --> 00:02:19,680
+store.

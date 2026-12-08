@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:05,430
+Imagine a town library recording how long
+twenty-four Saturday visitors stayed.
+
+2
+00:00:05,880 --> 00:00:09,080
+The librarian asks: which
+visit lengths are most common?
+
+3
+00:00:09,530 --> 00:00:12,470
+Here they are on a line marked
+in minutes, one dot per visit.
+
+4
+00:00:12,920 --> 00:00:16,330
+Scattered like this, the
+big picture is hard to see.
+
+5
+00:00:16,780 --> 00:00:20,913
+Let's try cutting the line into
+equal pieces of twenty minutes each,
+
+6
+00:00:20,913 --> 00:00:22,190
+as a starting choice.
+
+7
+00:00:22,640 --> 00:00:27,870
+Zero to twenty, twenty to forty, and
+so on, up to one hundred and eighty.
+
+8
+00:00:28,320 --> 00:00:31,760
+Each piece acts like a box that
+catches visits, called a bin.
+
+9
+00:00:32,210 --> 00:00:36,110
+In this chart, a visit on a border
+goes into the bin on the right.
+
+10
+00:00:36,560 --> 00:00:41,050
+So a twenty-minute visit goes into
+twenty to forty, not zero to twenty.
+
+11
+00:00:41,500 --> 00:00:43,360
+Now the dots drop into their bins.
+
+12
+00:00:43,810 --> 00:00:48,060
+Zero to twenty catches seven
+visits, all under twenty minutes.
+
+13
+00:00:48,510 --> 00:00:52,390
+Twenty to forty catches five,
+including that twenty-minute visit.
+
+14
+00:00:52,840 --> 00:00:56,960
+The other twelve drop into the remaining
+bins, so all twenty-four are sorted.
+
+15
+00:00:57,410 --> 00:00:58,570
+Each bin becomes a bar.
+
+16
+00:00:59,020 --> 00:01:03,550
+In this chart, bar height shows how
+many visits fell in that time range.
+
+17
+00:01:04,000 --> 00:01:06,790
+The bars touch because
+their bins sit side by side.
+
+18
+00:01:07,240 --> 00:01:09,310
+Gaps only appear where bins are empty.
+
+19
+00:01:09,760 --> 00:01:11,390
+This picture is called a histogram.
+
+20
+00:01:11,840 --> 00:01:15,950
+Look at the shape: zero to twenty
+is tallest, with seven visits.
+
+21
+00:01:16,400 --> 00:01:17,970
+So short visits are most common.
+
+22
+00:01:18,420 --> 00:01:23,270
+Next, the bars step down—five, four,
+then three—as visits get longer.
+
+23
+00:01:23,720 --> 00:01:28,170
+Then comes a small bump back up to four,
+between eighty and one hundred minutes.
+
+24
+00:01:28,620 --> 00:01:32,610
+Past one hundred minutes, three
+empty bins leave a wide gap.
+
+25
+00:01:33,060 --> 00:01:36,690
+A visit at one hundred and sixty
+minutes is alone in the last bin.
+
+26
+00:01:37,140 --> 00:01:39,712
+With twenty-four numbers or thousands,
+
+27
+00:01:39,712 --> 00:01:42,960
+a histogram shows the
+overall shape at a glance.
+
+28
+00:01:43,410 --> 00:01:46,450
+You see where numbers crowd
+together and where they thin out.
+
+29
+00:01:46,900 --> 00:01:51,940
+Now for a common trap: how many minutes
+each bin covers changes the shape.
+
+30
+00:01:52,390 --> 00:01:53,520
+We call that the bin width.
+
+31
+00:01:53,970 --> 00:01:57,720
+Remember, we only picked twenty
+minutes as a starting choice.
+
+32
+00:01:58,170 --> 00:02:00,500
+Let's double the bin
+width to forty minutes.
+
+33
+00:02:00,950 --> 00:02:06,150
+Zero to forty now holds twelve visits,
+and forty to eighty holds seven.
+
+34
+00:02:06,600 --> 00:02:10,350
+Eighty to one hundred and twenty still
+holds those four visits from the bump.
+
+35
+00:02:10,800 --> 00:02:14,720
+Next comes one empty bin, then
+our lone visit in one last bin.
+
+36
+00:02:15,170 --> 00:02:20,080
+That last bin reaches two hundred only
+so every bin stays forty minutes wide.
+
+37
+00:02:20,530 --> 00:02:25,460
+Look at the main bars now: twelve,
+seven, four—just a smooth step down.
+
+38
+00:02:25,910 --> 00:02:27,180
+That small bump is gone.
+
+39
+00:02:27,630 --> 00:02:31,780
+Before, the bump of four stood taller
+than the bar of three beside it.
+
+40
+00:02:32,230 --> 00:02:36,850
+Now wider bins folded that three into
+a taller bar of seven, hiding the bump.
+
+41
+00:02:37,300 --> 00:02:38,760
+The visits did not change.
+
+42
+00:02:39,210 --> 00:02:40,590
+Only the bin width changed.
+
+43
+00:02:41,040 --> 00:02:43,870
+Now try the opposite:
+narrow five-minute bins.
+
+44
+00:02:44,320 --> 00:02:49,910
+Most bins catch zero, one, or two visits,
+with empty gaps breaking up the bars.
+
+45
+00:02:50,360 --> 00:02:54,890
+The chart turns into choppy spikes, almost
+like the scattered dots we started with.
+
+46
+00:02:55,340 --> 00:02:57,550
+You lose sight of the overall shape.
+
+47
+00:02:58,000 --> 00:03:00,280
+Too wide, and you can hide real bumps.
+
+48
+00:03:00,730 --> 00:03:03,110
+Too narrow, and you get noisy spikes.
+
+49
+00:03:03,560 --> 00:03:04,910
+So try a few bin widths.
+
+50
+00:03:05,360 --> 00:03:09,782
+Bumps and gaps that keep showing up across
+reasonable widths are the ones you can
+
+51
+00:03:09,782 --> 00:03:10,110
+trust.
+
+52
+00:03:10,560 --> 00:03:14,670
+As long as every bin has the same
+width, bar height shows the count.
+
+53
+00:03:15,120 --> 00:03:16,173
+In the next lesson,
+
+54
+00:03:16,173 --> 00:03:19,940
+what if bins have different widths—and
+how does the chart stay fair?
+
+55
+00:03:20,390 --> 00:03:25,460
+Recap: a histogram groups numbers into
+ranges and shows where they are most common.

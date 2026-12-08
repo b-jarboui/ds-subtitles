@@ -1,0 +1,293 @@
+1
+00:00:00,800 --> 00:00:04,080
+On Monday, the inspector
+measured four bottles.
+
+2
+00:00:04,530 --> 00:00:08,474
+Four hundred and ninety-nine, five
+hundred, five hundred and two,
+
+3
+00:00:08,474 --> 00:00:10,840
+and five hundred and three millilitres.
+
+4
+00:00:11,290 --> 00:00:15,810
+These four dots are fixed now. They
+happened. They will not move in this lesson.
+
+5
+00:00:16,260 --> 00:00:17,890
+Now we turn the question around.
+
+6
+00:00:18,340 --> 00:00:23,280
+Until now we asked: if the machine works
+this way, what samples might we get?
+
+7
+00:00:23,730 --> 00:00:28,590
+Today we ask: given the sample we got,
+which machine setting explains it best?
+
+8
+00:00:29,040 --> 00:00:32,108
+We assume single fills
+spread in a bell shape,
+
+9
+00:00:32,108 --> 00:00:37,110
+with a standard deviation of two
+millilitres. This assumption is our model.
+
+10
+00:00:37,560 --> 00:00:40,943
+This bell shape is the normal
+law, from the last unit.
+
+11
+00:00:40,943 --> 00:00:43,700
+Its peak sits at the
+machine's true average.
+
+12
+00:00:44,150 --> 00:00:48,080
+But we do not know where the peak is.
+Let's try some candidate positions.
+
+13
+00:00:48,530 --> 00:00:51,600
+Candidate one: put the
+bell's peak at five hundred.
+
+14
+00:00:52,050 --> 00:00:57,146
+Above each dot, we read how tall the
+bell is there. The peak counts as one;
+
+15
+00:00:57,146 --> 00:00:59,660
+everywhere else is a fraction of one.
+
+16
+00:01:00,110 --> 00:01:03,470
+The dot at five hundred sits
+right under the peak: height one.
+
+17
+00:01:03,920 --> 00:01:07,433
+The dot at four hundred and
+ninety-nine is one millilitre away:
+
+18
+00:01:07,433 --> 00:01:09,440
+height about zero point eight eight.
+
+19
+00:01:09,890 --> 00:01:14,340
+The dot at five hundred and two is
+two away: about zero point six one.
+
+20
+00:01:14,790 --> 00:01:19,740
+The dot at five hundred and three is
+three away: about zero point three two.
+
+21
+00:01:20,190 --> 00:01:24,776
+A tall bell above a dot means: this
+fill is quite normal for that setting.
+
+22
+00:01:24,776 --> 00:01:27,750
+A low bell means: this
+fill would be a surprise.
+
+23
+00:01:28,200 --> 00:01:31,640
+To score the whole sample, we
+multiply the four heights.
+
+24
+00:01:32,090 --> 00:01:35,552
+Why multiply? Because the
+bottles are independent:
+
+25
+00:01:35,552 --> 00:01:38,530
+one bottle's fill does
+not affect the next.
+
+26
+00:01:38,980 --> 00:01:43,082
+In the unit on chance, chances of
+independent events multiplied.
+
+27
+00:01:43,082 --> 00:01:46,800
+Bell heights for independent
+bottles combine the same way.
+
+28
+00:01:47,250 --> 00:01:51,377
+Zero point eight eight, times
+one, times zero point six one,
+
+29
+00:01:51,377 --> 00:01:55,160
+times zero point three two:
+about zero point one seven.
+
+30
+00:01:55,610 --> 00:01:59,000
+Candidate two: slide the bell
+to five hundred and one.
+
+31
+00:01:59,450 --> 00:02:03,510
+Now the dots are two, one,
+one, and two millilitres away.
+
+32
+00:02:03,960 --> 00:02:09,128
+Heights: zero point six one, zero point
+eight eight, zero point eight eight,
+
+33
+00:02:09,128 --> 00:02:10,420
+zero point six one.
+
+34
+00:02:10,870 --> 00:02:14,650
+Multiplied: about zero point
+two nine. A better score.
+
+35
+00:02:15,100 --> 00:02:18,900
+Candidate three: slide the bell
+to four hundred and ninety-nine.
+
+36
+00:02:19,350 --> 00:02:25,107
+Distances zero, one, three and four.
+Heights one, zero point eight eight,
+
+37
+00:02:25,107 --> 00:02:28,420
+zero point three two, zero point one four.
+
+38
+00:02:28,870 --> 00:02:32,490
+Multiplied: about zero point
+zero four. A poor score.
+
+39
+00:02:32,490 --> 00:02:35,563
+The dot at five hundred
+and three is far out,
+
+40
+00:02:35,563 --> 00:02:38,500
+where the bell is almost
+flat on the floor.
+
+41
+00:02:38,950 --> 00:02:41,630
+This score is called the
+likelihood of the candidate.
+
+42
+00:02:42,080 --> 00:02:47,790
+Likelihood measures how well a candidate
+value explains the data we actually saw.
+
+43
+00:02:48,240 --> 00:02:53,050
+Notice what moved and what did not. The
+dots never moved. Only the bell slid.
+
+44
+00:02:53,500 --> 00:02:57,890
+That is the heart of the idea: data
+fixed, candidate value varying.
+
+45
+00:02:58,340 --> 00:03:01,520
+A product is the result of
+multiplying numbers together.
+
+46
+00:03:01,970 --> 00:03:02,847
+In a formula:
+
+47
+00:03:02,847 --> 00:03:08,308
+likelihood of a candidate equals the
+product of the bell heights at each observed
+
+48
+00:03:08,308 --> 00:03:11,680
+fill. Read it: multiply
+how well each bottle fits.
+
+49
+00:03:12,130 --> 00:03:16,720
+What is it for? It lets the data vote
+on candidate values of a hidden number.
+
+50
+00:03:17,170 --> 00:03:21,667
+It is the engine inside many tools:
+fitting a model, comparing models,
+
+51
+00:03:21,667 --> 00:03:23,530
+and much of machine learning.
+
+52
+00:03:23,980 --> 00:03:29,200
+Here is a common trap. A likelihood is
+not the chance that the candidate is true.
+
+53
+00:03:29,650 --> 00:03:34,331
+Zero point two nine does not mean a
+twenty-nine percent chance that the average is
+
+54
+00:03:34,331 --> 00:03:35,530
+five hundred and one.
+
+55
+00:03:35,980 --> 00:03:39,095
+Add the scores of all candidates,
+and they do not make one.
+
+56
+00:03:39,095 --> 00:03:41,470
+They only compare
+candidates with each other.
+
+57
+00:03:41,920 --> 00:03:47,380
+So which candidate wins? We tried only
+three. Somewhere, the score is highest.
+
+58
+00:03:47,830 --> 00:03:52,800
+In the next lesson, we slide the bell
+smoothly and find the very best value.
+
+59
+00:03:53,250 --> 00:03:54,309
+In one sentence:
+
+60
+00:03:54,309 --> 00:03:59,405
+the likelihood scores how well each
+candidate value explains the data we saw,
+
+61
+00:03:59,405 --> 00:04:01,060
+with the data held fixed.

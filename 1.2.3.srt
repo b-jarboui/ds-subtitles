@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:05,520
+Imagine your café makes a promise:
+every coffee within three minutes.
+
+2
+00:00:05,970 --> 00:00:07,910
+After the morning shift, did you keep it?
+
+3
+00:00:08,360 --> 00:00:11,290
+Eight customers each waited
+a whole number of minutes.
+
+4
+00:00:11,740 --> 00:00:15,270
+Put one dot per customer above
+their wait, one to six minutes.
+
+5
+00:00:15,720 --> 00:00:19,910
+One customer waited one minute, and
+two customers waited two minutes.
+
+6
+00:00:20,360 --> 00:00:22,540
+Three customers waited three minutes.
+
+7
+00:00:22,990 --> 00:00:27,320
+One waited four minutes, nobody
+waited five, and one waited six.
+
+8
+00:00:27,770 --> 00:00:31,470
+These eight dots are our data:
+this morning's wait times.
+
+9
+00:00:31,920 --> 00:00:35,250
+Three minutes is your limit:
+who got coffee within it?
+
+10
+00:00:35,700 --> 00:00:40,090
+Not just the three customers at
+three minutes; one and two count too.
+
+11
+00:00:40,540 --> 00:00:43,120
+Add dots from the left
+up to three minutes.
+
+12
+00:00:43,570 --> 00:00:47,580
+One plus two makes three,
+and three more make six.
+
+13
+00:00:48,030 --> 00:00:51,290
+Six customers got coffee in
+time, and two waited longer.
+
+14
+00:00:51,740 --> 00:00:55,010
+Each wait has its own count,
+like one dot at four minutes.
+
+15
+00:00:55,460 --> 00:00:59,300
+That single count is its frequency:
+how often that wait happens.
+
+16
+00:00:59,750 --> 00:01:04,030
+Adding counts from the start to a
+limit piles them into a running count.
+
+17
+00:01:04,480 --> 00:01:09,460
+Cumulative means piling up, so that running
+count is called cumulative frequency.
+
+18
+00:01:09,910 --> 00:01:14,210
+Six customers waited three minutes
+or less, not exactly three.
+
+19
+00:01:14,660 --> 00:01:16,940
+Now keep piling up past three minutes.
+
+20
+00:01:17,390 --> 00:01:20,160
+Up to four minutes, six
+plus one makes seven.
+
+21
+00:01:20,610 --> 00:01:24,250
+Nobody waited five minutes, so
+the running count stays at seven.
+
+22
+00:01:24,700 --> 00:01:29,430
+Cumulative frequency rises or
+stays flat; it never goes down.
+
+23
+00:01:29,880 --> 00:01:33,790
+Up to six minutes, seven plus
+one makes all eight customers.
+
+24
+00:01:34,240 --> 00:01:36,650
+What share of the eight
+customers got coffee in time?
+
+25
+00:01:37,100 --> 00:01:41,820
+Group them into four pairs: three
+pairs on time, one pair late.
+
+26
+00:01:42,270 --> 00:01:44,880
+Three out of four pairs is three quarters.
+
+27
+00:01:45,330 --> 00:01:47,110
+Percent means out of one hundred.
+
+28
+00:01:47,560 --> 00:01:51,230
+Split one hundred into four
+quarters: twenty-five each.
+
+29
+00:01:51,680 --> 00:01:54,290
+Three twenty-fives make
+seventy-five percent.
+
+30
+00:01:54,740 --> 00:01:57,540
+This share up to your limit
+is called cumulative share.
+
+31
+00:01:57,990 --> 00:02:00,700
+To find any share, divide
+the part by the whole.
+
+32
+00:02:01,150 --> 00:02:05,560
+Dividing six by eight may feel
+backwards, since six is smaller.
+
+33
+00:02:06,010 --> 00:02:10,710
+It just gives a piece of the whole: six
+out of eight, or seventy-five percent.
+
+34
+00:02:11,160 --> 00:02:15,030
+So cumulative share equals the
+running count divided by the total.
+
+35
+00:02:15,480 --> 00:02:19,760
+Use cumulative counts and shares to
+check targets or compare groups.
+
+36
+00:02:20,210 --> 00:02:23,140
+The evening shift also
+served eight customers.
+
+37
+00:02:23,590 --> 00:02:27,250
+Nobody waited one minute, and
+one customer waited two minutes.
+
+38
+00:02:27,700 --> 00:02:31,800
+Three customers waited three minutes,
+and the other four waited longer.
+
+39
+00:02:32,250 --> 00:02:37,310
+Within three minutes, zero plus one
+plus three makes four customers.
+
+40
+00:02:37,760 --> 00:02:43,610
+Four divided by eight is half, or fifty
+percent, down from seventy-five percent.
+
+41
+00:02:44,060 --> 00:02:48,140
+Suppose a Saturday shift serves
+twenty customers, with ten on time.
+
+42
+00:02:48,590 --> 00:02:54,090
+Ten beats the morning's six, yet ten out
+of twenty is only half: fifty percent.
+
+43
+00:02:54,540 --> 00:02:59,190
+When groups have different sizes, compare
+cumulative shares instead of counts.
+
+44
+00:02:59,640 --> 00:03:04,680
+One trap: cumulative frequency needs
+data with a natural order, like minutes.
+
+45
+00:03:05,130 --> 00:03:09,080
+Drinks like tea, latte, and
+espresso have no natural order.
+
+46
+00:03:09,530 --> 00:03:14,080
+You can list them in any order, so
+counting up to latte means nothing.
+
+47
+00:03:14,530 --> 00:03:18,376
+To recap: add counts up to a
+limit for cumulative frequency,
+
+48
+00:03:18,376 --> 00:03:21,260
+and divide by the total
+for cumulative share.

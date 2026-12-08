@@ -1,0 +1,303 @@
+1
+00:00:00,800 --> 00:00:03,920
+Imagine you are back with the team
+that looks after water pumps.
+
+2
+00:00:04,370 --> 00:00:07,680
+You have twelve pumps, and you want
+to know which ones might fail soon.
+
+3
+00:00:08,130 --> 00:00:12,744
+Your computer tool estimates how likely
+each pump is to fail within the next ten
+
+4
+00:00:12,744 --> 00:00:13,090
+hours.
+
+5
+00:00:13,540 --> 00:00:15,990
+Let's draw twelve cards,
+one for each pump.
+
+6
+00:00:16,440 --> 00:00:20,140
+On each card, we write the chance
+of failure that the tool predicted.
+
+7
+00:00:20,590 --> 00:00:23,160
+Pump one has a ninety
+percent chance of failure.
+
+8
+00:00:23,610 --> 00:00:27,771
+That means the tool expects about ninety
+failures out of a hundred similar
+
+9
+00:00:27,771 --> 00:00:28,390
+situations.
+
+10
+00:00:28,840 --> 00:00:32,390
+Pumps two and three each
+have a sixty percent chance.
+
+11
+00:00:32,840 --> 00:00:36,770
+Pumps four, five, and six each
+have a thirty percent chance.
+
+12
+00:00:37,220 --> 00:00:40,380
+The remaining six pumps each
+have a ten percent chance.
+
+13
+00:00:40,830 --> 00:00:43,870
+But the repair team needs
+more than a list of chances.
+
+14
+00:00:44,320 --> 00:00:47,040
+It needs to decide which
+pumps require attention.
+
+15
+00:00:47,490 --> 00:00:53,114
+Suppose the team raises an alert whenever
+the predicted chance reaches sixty percent
+
+16
+00:00:53,114 --> 00:00:53,650
+or more.
+
+17
+00:00:54,100 --> 00:00:57,360
+We draw a line at sixty percent
+to show where alerts begin.
+
+18
+00:00:57,810 --> 00:01:01,040
+This boundary for making a
+decision is called the threshold.
+
+19
+00:01:01,490 --> 00:01:06,850
+Pumps one, two, and three receive alerts,
+shown by small bells on their cards.
+
+20
+00:01:07,300 --> 00:01:09,670
+The other nine pumps receive no alerts.
+
+21
+00:01:10,120 --> 00:01:12,190
+Now imagine that ten hours have passed.
+
+22
+00:01:12,640 --> 00:01:15,630
+We discover which pumps actually
+failed during that time.
+
+23
+00:01:16,080 --> 00:01:19,810
+Pumps two and four failed, so
+we mark them with red diamonds.
+
+24
+00:01:20,260 --> 00:01:23,770
+The other ten did not fail, so
+we mark them with green circles.
+
+25
+00:01:24,220 --> 00:01:26,780
+How well did our alerts
+match what actually happened?
+
+26
+00:01:27,230 --> 00:01:30,620
+Let's draw four empty boxes and
+sort the pump cards into them.
+
+27
+00:01:31,070 --> 00:01:32,120
+Look first at pump two.
+
+28
+00:01:32,570 --> 00:01:34,760
+It received an alert,
+and it really failed.
+
+29
+00:01:35,210 --> 00:01:37,860
+We place it in the first
+box, for correct alerts.
+
+30
+00:01:38,310 --> 00:01:41,950
+Pumps one and three received
+alerts but did not fail.
+
+31
+00:01:42,400 --> 00:01:45,180
+We place them in the second
+box, for false alarms.
+
+32
+00:01:45,630 --> 00:01:48,240
+Pump four received no
+alert, but it failed.
+
+33
+00:01:48,690 --> 00:01:51,390
+We place it in the third
+box, for missed failures.
+
+34
+00:01:51,840 --> 00:01:55,300
+The remaining eight pumps received
+no alerts and did not fail.
+
+35
+00:01:55,750 --> 00:01:59,170
+We place them in the fourth box,
+for correctly leaving pumps alone.
+
+36
+00:01:59,620 --> 00:02:04,430
+All twelve cards are now in their boxes,
+with each card appearing exactly once.
+
+37
+00:02:04,880 --> 00:02:09,260
+Let's learn the names that statisticians
+give these four kinds of decisions.
+
+38
+00:02:09,710 --> 00:02:12,992
+In these names, positive
+means predicting a failure,
+
+39
+00:02:12,992 --> 00:02:15,580
+and negative means predicting no failure.
+
+40
+00:02:16,030 --> 00:02:19,800
+True means the prediction was correct,
+and false means it was wrong.
+
+41
+00:02:20,250 --> 00:02:23,150
+Our one correct alert is
+called a true positive.
+
+42
+00:02:23,600 --> 00:02:26,110
+Our two false alarms are
+called false positives.
+
+43
+00:02:26,560 --> 00:02:29,270
+Our one missed failure is
+called a false negative.
+
+44
+00:02:29,720 --> 00:02:33,880
+Our eight correct decisions not to
+raise alerts are called true negatives.
+
+45
+00:02:34,330 --> 00:02:38,890
+Let's arrange the four boxes into a
+table with two rows and two columns.
+
+46
+00:02:39,340 --> 00:02:43,560
+The rows show what actually happened, and
+the columns show what the tool predicted.
+
+47
+00:02:44,010 --> 00:02:47,170
+This table of four counts is
+called a confusion matrix.
+
+48
+00:02:47,620 --> 00:02:51,300
+It shows us not only how often a
+tool is wrong, but how it is wrong.
+
+49
+00:02:51,750 --> 00:02:55,810
+Adding our correct decisions gives
+one plus eight, which makes nine.
+
+50
+00:02:56,260 --> 00:02:58,570
+So nine of our twelve
+decisions were correct.
+
+51
+00:02:59,020 --> 00:03:02,040
+But imagine another tool
+that never raises an alert.
+
+52
+00:03:02,490 --> 00:03:05,160
+It would correctly leave ten pumps alone,
+
+53
+00:03:05,160 --> 00:03:07,960
+giving ten correct
+decisions out of twelve.
+
+54
+00:03:08,410 --> 00:03:12,240
+That sounds better than nine, until you
+look at the box for missed failures.
+
+55
+00:03:12,690 --> 00:03:14,750
+Both pumps that failed
+would be in that box.
+
+56
+00:03:15,200 --> 00:03:19,220
+This is why counting correct decisions
+alone can give you the wrong impression.
+
+57
+00:03:19,670 --> 00:03:23,612
+Use a confusion matrix whenever you want
+to understand the different mistakes a
+
+58
+00:03:23,612 --> 00:03:24,710
+prediction tool makes.
+
+59
+00:03:25,160 --> 00:03:29,546
+Remember: a confusion matrix separates
+correct alerts, false alarms,
+
+60
+00:03:29,546 --> 00:03:32,900
+missed failures, and correct
+decisions not to alert.
+
+61
+00:03:33,350 --> 00:03:33,659
+Next,
+
+62
+00:03:33,659 --> 00:03:38,727
+we will use these four counts to see how
+well our tool catches failures and avoids
+
+63
+00:03:38,727 --> 00:03:39,530
+false alarms.

@@ -1,0 +1,350 @@
+1
+00:00:00,800 --> 00:00:05,460
+Imagine your prediction tool tells you
+that a water pump has eight hours left.
+
+2
+00:00:05,910 --> 00:00:09,120
+But you know that predictions
+are not always exactly right.
+
+3
+00:00:09,570 --> 00:00:12,760
+Would it help to have a range of
+hours instead of just one number?
+
+4
+00:00:13,210 --> 00:00:15,820
+The question is: how wide
+should that range be?
+
+5
+00:00:16,270 --> 00:00:20,430
+Let's look at nine other pumps whose
+actual remaining hours we already know.
+
+6
+00:00:20,880 --> 00:00:23,860
+None of these nine pumps was used
+to train our prediction tool.
+
+7
+00:00:24,310 --> 00:00:28,970
+We draw nine cards, each showing the
+predicted hours and the actual hours.
+
+8
+00:00:29,420 --> 00:00:34,330
+For the first pump, the tool predicted
+ten hours, and the pump lasted ten hours.
+
+9
+00:00:34,780 --> 00:00:38,200
+The prediction was exactly
+right, so its error was zero.
+
+10
+00:00:38,650 --> 00:00:42,150
+For the second pump, the
+tool predicted eleven hours,
+
+11
+00:00:42,150 --> 00:00:44,330
+but the pump lasted twelve hours.
+
+12
+00:00:44,780 --> 00:00:48,990
+The absolute error, or distance
+between the two numbers, was one hour.
+
+13
+00:00:49,440 --> 00:00:52,783
+For the third pump, the
+prediction was sixteen hours,
+
+14
+00:00:52,783 --> 00:00:54,990
+but the pump lasted fourteen hours.
+
+15
+00:00:55,440 --> 00:00:57,600
+Its absolute error was two hours.
+
+16
+00:00:58,050 --> 00:01:02,340
+Let's measure the gaps for all nine
+pumps and draw each gap as a bar.
+
+17
+00:01:02,790 --> 00:01:09,660
+Our nine errors are zero, one, two, three,
+one, two, three, four, and six hours.
+
+18
+00:01:10,110 --> 00:01:14,515
+These past mistakes can help us decide
+how much room to leave around a new
+
+19
+00:01:14,515 --> 00:01:15,170
+prediction.
+
+20
+00:01:15,620 --> 00:01:20,380
+Imagine drawing a band that extends equally
+to both sides of the predicted number.
+
+21
+00:01:20,830 --> 00:01:26,030
+A narrow band gives us a more precise
+range, but it may miss the actual answer.
+
+22
+00:01:26,480 --> 00:01:30,680
+A wider band gives the actual
+answer more room to fall inside.
+
+23
+00:01:31,130 --> 00:01:33,410
+This range is called
+a prediction interval.
+
+24
+00:01:33,860 --> 00:01:38,973
+Using past prediction errors to build
+intervals with a chosen coverage is one form
+
+25
+00:01:38,973 --> 00:01:40,470
+of conformal prediction.
+
+26
+00:01:40,920 --> 00:01:44,858
+Coverage means the share of new outcomes
+that fall inside their prediction
+
+27
+00:01:44,858 --> 00:01:45,390
+intervals.
+
+28
+00:01:45,840 --> 00:01:50,602
+Suppose we want our intervals to contain
+the actual answers at least eighty percent
+
+29
+00:01:50,602 --> 00:01:51,290
+of the time.
+
+30
+00:01:51,740 --> 00:01:55,050
+Let's arrange our nine error
+bars from smallest to largest.
+
+31
+00:01:55,500 --> 00:02:02,150
+They now read zero, one, one, two,
+two, three, three, four, and six.
+
+32
+00:02:02,600 --> 00:02:05,593
+Imagine leaving an extra card
+for the error of our next pump,
+
+33
+00:02:05,593 --> 00:02:06,820
+which we do not know yet.
+
+34
+00:02:07,270 --> 00:02:11,880
+We now have ten cards: nine known
+errors and one unknown error.
+
+35
+00:02:12,330 --> 00:02:15,003
+Suppose these errors come
+from comparable pumps,
+
+36
+00:02:15,003 --> 00:02:17,620
+and their order carries
+no special information.
+
+37
+00:02:18,070 --> 00:02:21,160
+Statisticians call this
+condition exchangeability.
+
+38
+00:02:21,610 --> 00:02:22,963
+Without tied errors,
+
+39
+00:02:22,963 --> 00:02:27,970
+the new error is equally likely to
+occupy any of the ten sorted positions.
+
+40
+00:02:28,420 --> 00:02:32,990
+To cover eighty percent of these positions,
+we need to allow for the first eight.
+
+41
+00:02:33,440 --> 00:02:37,130
+So we choose the eighth smallest
+error from our nine known errors.
+
+42
+00:02:37,580 --> 00:02:40,770
+Count along the sorted bars
+until you reach position eight.
+
+43
+00:02:41,220 --> 00:02:43,140
+That bar measures four hours.
+
+44
+00:02:43,590 --> 00:02:47,110
+We will allow four hours on either
+side of each new prediction.
+
+45
+00:02:47,560 --> 00:02:50,930
+Let's bring back pump two from
+our twelve-pump evaluation group.
+
+46
+00:02:51,380 --> 00:02:54,320
+The tool predicts that this
+pump has eight hours left.
+
+47
+00:02:54,770 --> 00:02:58,650
+Subtracting four hours gives
+a lower end of four hours.
+
+48
+00:02:59,100 --> 00:03:02,560
+Adding four hours gives an
+upper end of twelve hours.
+
+49
+00:03:03,010 --> 00:03:05,580
+We draw a band from four to twelve hours.
+
+50
+00:03:06,030 --> 00:03:10,020
+The pump actually lasted eight
+hours, which falls inside our band.
+
+51
+00:03:10,470 --> 00:03:13,890
+Now look at pump one, whose
+prediction was eighteen hours.
+
+52
+00:03:14,340 --> 00:03:19,050
+Subtracting and adding four gives an
+interval from fourteen to twenty-two hours.
+
+53
+00:03:19,500 --> 00:03:23,460
+The pump actually lasted twelve
+hours, which falls outside our band.
+
+54
+00:03:23,910 --> 00:03:28,170
+Let's draw the intervals for all twelve
+pumps and reveal their actual outcomes.
+
+55
+00:03:28,620 --> 00:03:32,218
+Eleven of the twelve outcomes
+fall inside their intervals,
+
+56
+00:03:32,218 --> 00:03:35,320
+giving about ninety-two
+percent observed coverage.
+
+57
+00:03:35,770 --> 00:03:38,660
+Now let's write our method
+as two short formulas.
+
+58
+00:03:39,110 --> 00:03:43,136
+To find the error position, add
+one to the number of past errors,
+
+59
+00:03:43,136 --> 00:03:45,490
+then multiply by the desired coverage.
+
+60
+00:03:45,940 --> 00:03:50,590
+If the result falls between two whole
+numbers, round up to the next whole number.
+
+61
+00:03:51,040 --> 00:03:55,671
+The prediction interval runs from the
+prediction minus the error at that position to
+
+62
+00:03:55,671 --> 00:03:57,380
+the prediction plus that error.
+
+63
+00:03:57,830 --> 00:04:01,988
+Use conformal prediction when you need a
+range of possible outcomes rather than a
+
+64
+00:04:01,988 --> 00:04:03,220
+single predicted number.
+
+65
+00:04:03,670 --> 00:04:05,049
+Under exchangeability,
+
+66
+00:04:05,049 --> 00:04:09,626
+our method guarantees coverage of at
+least eighty percent across repeated
+
+67
+00:04:09,626 --> 00:04:11,820
+predictions, even with tied errors.
+
+68
+00:04:12,270 --> 00:04:16,648
+But it does not guarantee that any
+particular pump's remaining hours will fall
+
+69
+00:04:16,648 --> 00:04:17,770
+inside its interval.
+
+70
+00:04:18,220 --> 00:04:21,678
+If future pumps operate under
+very different conditions,
+
+71
+00:04:21,678 --> 00:04:24,950
+our past errors may no longer
+provide that guarantee.
+
+72
+00:04:25,400 --> 00:04:25,977
+Remember:
+
+73
+00:04:25,977 --> 00:04:31,296
+conformal prediction uses past mistakes to
+build prediction intervals with a chosen
+
+74
+00:04:31,296 --> 00:04:32,450
+level of coverage.

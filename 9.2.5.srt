@@ -1,0 +1,333 @@
+1
+00:00:00,800 --> 00:00:03,401
+Think of a row of gears.
+Turn the first gear,
+
+2
+00:00:03,401 --> 00:00:06,580
+and the turn travels through
+each gear to the last one.
+
+3
+00:00:07,030 --> 00:00:08,950
+Our rent line works the same way.
+
+4
+00:00:09,400 --> 00:00:13,201
+The step price changes the guess.
+The guess changes the miss.
+
+5
+00:00:13,201 --> 00:00:15,320
+The miss changes the squared miss.
+
+6
+00:00:15,770 --> 00:00:20,654
+Let's follow one apartment through this
+chain: the large one, at plus one size step,
+
+7
+00:00:20,654 --> 00:00:22,050
+with a rent of thirteen.
+
+8
+00:00:22,500 --> 00:00:26,580
+We start from the flat line again:
+step price zero, middle rent ten.
+
+9
+00:00:27,030 --> 00:00:30,290
+The guess is ten, plus
+zero times one: ten.
+
+10
+00:00:30,740 --> 00:00:35,290
+The miss is the guess minus the rent:
+ten minus thirteen, minus three.
+
+11
+00:00:35,740 --> 00:00:39,970
+The squared miss is minus
+three times minus three: nine.
+
+12
+00:00:40,420 --> 00:00:44,719
+Now, how fast does the squared miss
+change when we turn the step price?
+
+13
+00:00:44,719 --> 00:00:45,990
+Let's read each link.
+
+14
+00:00:46,440 --> 00:00:48,270
+Link one: step price to guess.
+
+15
+00:00:48,720 --> 00:00:52,265
+The line adds the step price
+once for every size step.
+
+16
+00:00:52,265 --> 00:00:55,810
+The large apartment is one
+size step above the middle.
+
+17
+00:00:56,260 --> 00:01:01,470
+So each extra unit of step price adds
+one to its guess. The rate is one.
+
+18
+00:01:01,920 --> 00:01:07,277
+Link two: guess to miss. Raise the
+guess by one, and the miss rises by one.
+
+19
+00:01:07,277 --> 00:01:08,420
+The rate is one.
+
+20
+00:01:08,870 --> 00:01:11,198
+Link three: miss to squared miss.
+
+21
+00:01:11,198 --> 00:01:15,430
+Picture the squared miss as a
+square whose side is the miss.
+
+22
+00:01:15,880 --> 00:01:19,680
+Our miss is three units
+long, pointing below zero.
+
+23
+00:01:20,130 --> 00:01:24,968
+If the side changes by a sliver,
+the area changes by two thin strips,
+
+24
+00:01:24,968 --> 00:01:26,090
+each three long.
+
+25
+00:01:26,540 --> 00:01:31,770
+So the area changes about two times
+three as fast as the side: six.
+
+26
+00:01:32,220 --> 00:01:37,023
+Here, raising the miss moves it
+toward zero, so the square shrinks.
+
+27
+00:01:37,023 --> 00:01:38,600
+The rate is minus six.
+
+28
+00:01:39,050 --> 00:01:44,888
+In short, the rate of a squared miss is
+two times the miss: two times minus three,
+
+29
+00:01:44,888 --> 00:01:45,600
+minus six.
+
+30
+00:01:46,050 --> 00:01:51,657
+Now chain the links. Multiply the
+rates: one, times one, times minus six.
+
+31
+00:01:51,657 --> 00:01:53,270
+That gives minus six.
+
+32
+00:01:53,720 --> 00:01:57,580
+Let's check with a nudge. Raise the
+step price from zero to one tenth.
+
+33
+00:01:58,030 --> 00:02:00,110
+The guess goes from ten to ten point one.
+
+34
+00:02:00,560 --> 00:02:03,600
+The miss goes from minus
+three to minus two point nine.
+
+35
+00:02:04,050 --> 00:02:08,760
+The squared miss goes from nine to eight
+point four one: a drop of about six tenths.
+
+36
+00:02:09,210 --> 00:02:14,450
+Six tenths for one tenth: a rate
+of about minus six. It matches.
+
+37
+00:02:14,900 --> 00:02:18,815
+This is called the chain rule:
+when changes pass through a chain,
+
+38
+00:02:18,815 --> 00:02:19,960
+the rates multiply.
+
+39
+00:02:20,410 --> 00:02:24,132
+Why multiply? If one gear turns
+twice as fast as the first,
+
+40
+00:02:24,132 --> 00:02:27,098
+and the next turns three
+times as fast as that,
+
+41
+00:02:27,098 --> 00:02:30,000
+the last turns six times
+as fast as the first.
+
+42
+00:02:30,450 --> 00:02:34,450
+Now the small apartment, at minus
+one size step, with a rent of nine.
+
+43
+00:02:34,900 --> 00:02:39,526
+Its guess is ten, so its miss is plus
+one, and its squared miss is one.
+
+44
+00:02:39,526 --> 00:02:40,960
+Its guess is too high.
+
+45
+00:02:41,410 --> 00:02:45,426
+Link one is always the apartment's
+size step, so here it is minus one:
+
+46
+00:02:45,426 --> 00:02:49,500
+a bigger step price lowers the guess
+for an apartment below the middle.
+
+47
+00:02:49,950 --> 00:02:54,010
+Link two is one. Link three
+is two times plus one: two.
+
+48
+00:02:54,460 --> 00:02:59,730
+Multiply: minus one, times one,
+times two. That gives minus two.
+
+49
+00:03:00,180 --> 00:03:02,924
+The middle apartment sits at zero steps,
+
+50
+00:03:02,924 --> 00:03:07,590
+so the step price does not touch
+its guess at all. Its rate is zero.
+
+51
+00:03:08,040 --> 00:03:12,980
+The loss is the total of all three
+squared misses. So add the three rates.
+
+52
+00:03:13,430 --> 00:03:17,540
+Minus six, minus two and
+zero add up to minus eight.
+
+53
+00:03:17,990 --> 00:03:22,510
+That is exactly the partial derivative for
+the step price we found two lessons ago.
+
+54
+00:03:22,960 --> 00:03:23,717
+In a formula:
+
+55
+00:03:23,717 --> 00:03:28,140
+the rate of the end with respect to the
+start equals the rates of the links,
+
+56
+00:03:28,140 --> 00:03:28,780
+multiplied.
+
+57
+00:03:29,230 --> 00:03:33,900
+In words: follow the chain, read
+each link's rate, and multiply.
+
+58
+00:03:34,350 --> 00:03:38,212
+This is what it is for: large
+models are long chains of links.
+
+59
+00:03:38,212 --> 00:03:42,260
+Computers use the chain rule to
+find the gradient for every knob.
+
+60
+00:03:42,710 --> 00:03:46,377
+Working through the chain backward,
+from the loss to each knob,
+
+61
+00:03:46,377 --> 00:03:47,890
+is called backpropagation.
+
+62
+00:03:48,340 --> 00:03:52,680
+Here is a trap: adding the link
+rates instead of multiplying them.
+
+63
+00:03:53,130 --> 00:03:58,872
+For the large apartment, adding would give
+one plus one plus minus six: minus four.
+
+64
+00:03:58,872 --> 00:04:00,740
+The nudge showed minus six.
+
+65
+00:04:01,190 --> 00:04:06,780
+Inside one chain, rates multiply. Across
+separate apartments, the effects add.
+
+66
+00:04:07,230 --> 00:04:10,116
+In Try it, pick an apartment,
+nudge the step price,
+
+67
+00:04:10,116 --> 00:04:12,550
+and watch each link
+light up with its rate.
+
+68
+00:04:13,000 --> 00:04:17,080
+Then predict the total rate for the
+middle rent before pressing check.
+
+69
+00:04:17,530 --> 00:04:17,908
+Recap:
+
+70
+00:04:17,908 --> 00:04:23,015
+the chain rule finds how a change travels
+through linked steps by multiplying the
+
+71
+00:04:23,015 --> 00:04:24,150
+rate of each link.

@@ -1,0 +1,282 @@
+1
+00:00:00,800 --> 00:00:05,160
+In the last lesson, the spoken question
+became one hundred and twenty frames.
+
+2
+00:00:05,610 --> 00:00:07,830
+Now we want the language
+model to understand it.
+
+3
+00:00:08,280 --> 00:00:13,320
+First, the frames go into an acoustic
+encoder. Acoustic means about sound.
+
+4
+00:00:13,770 --> 00:00:17,460
+This encoder is a model already
+trained on lots of speech.
+
+5
+00:00:17,910 --> 00:00:20,292
+It turns each frame into a sound vector:
+
+6
+00:00:20,292 --> 00:00:23,090
+a list of numbers that
+captures what was heard.
+
+7
+00:00:23,540 --> 00:00:25,880
+So we have one hundred
+and twenty sound vectors.
+
+8
+00:00:26,330 --> 00:00:29,280
+Now remember how a language
+model keeps its words.
+
+9
+00:00:29,730 --> 00:00:33,720
+Each word is a vector, like a
+point on a big board of meanings.
+
+10
+00:00:33,720 --> 00:00:36,570
+Words with close meanings
+sit close together.
+
+11
+00:00:37,020 --> 00:00:39,160
+This board is the model's word space.
+
+12
+00:00:39,610 --> 00:00:43,264
+Here is the problem. The sound vectors
+were made by a different model,
+
+13
+00:00:43,264 --> 00:00:44,360
+on a different board.
+
+14
+00:00:44,810 --> 00:00:49,050
+Their numbers do not mean anything to
+the language model. They do not fit.
+
+15
+00:00:49,500 --> 00:00:53,428
+Think of a travel plug. Your charger
+works. The wall socket works.
+
+16
+00:00:53,428 --> 00:00:55,630
+But the plug does not fit the socket.
+
+17
+00:00:56,080 --> 00:00:59,770
+You do not rebuild the charger or
+the wall. You add a small adapter.
+
+18
+00:01:00,220 --> 00:01:02,980
+We will build that adapter, in two steps.
+
+19
+00:01:03,430 --> 00:01:05,490
+Step one: make the row shorter.
+
+20
+00:01:05,940 --> 00:01:08,354
+Neighbouring sound vectors are very alike,
+
+21
+00:01:08,354 --> 00:01:10,940
+because they are only
+ten milliseconds apart.
+
+22
+00:01:11,390 --> 00:01:14,805
+So we join each group of four
+neighbours into one vector.
+
+23
+00:01:14,805 --> 00:01:18,100
+Fewer vectors means fewer
+tokens for the model to read.
+
+24
+00:01:18,550 --> 00:01:21,813
+One hundred and twenty
+divided by four is thirty.
+
+25
+00:01:21,813 --> 00:01:24,810
+Each joined vector covers
+forty milliseconds.
+
+26
+00:01:25,260 --> 00:01:28,870
+Step two: carry each vector
+into the word space.
+
+27
+00:01:29,320 --> 00:01:34,440
+Let's watch one, in a tiny toy. Our sound
+vector has two numbers: two and four.
+
+28
+00:01:34,890 --> 00:01:39,710
+The word space in our toy has three
+numbers. So we must make three new numbers.
+
+29
+00:01:40,160 --> 00:01:43,740
+Each new number is a mix of the
+old ones, with its own recipe.
+
+30
+00:01:44,190 --> 00:01:49,620
+New number one takes half of two, plus
+half of four. One plus two is three.
+
+31
+00:01:50,070 --> 00:01:54,130
+New number two takes all of two,
+and none of four. That is two.
+
+32
+00:01:54,580 --> 00:01:58,930
+New number three takes none of two,
+and a quarter of four. That is one.
+
+33
+00:01:59,380 --> 00:02:02,820
+So the sound vector two, four
+becomes three, two, one.
+
+34
+00:02:03,270 --> 00:02:09,120
+And three, two, one is exactly where the
+language model keeps the word library.
+
+35
+00:02:09,570 --> 00:02:13,200
+The sound of library has landed
+on the meaning of library.
+
+36
+00:02:13,650 --> 00:02:17,054
+In real models it lands near
+the word, not exactly on it,
+
+37
+00:02:17,054 --> 00:02:19,920
+and the word space has
+about a thousand numbers.
+
+38
+00:02:20,370 --> 00:02:22,780
+This adapter is called
+a modality connector.
+
+39
+00:02:23,230 --> 00:02:27,540
+A modality is a kind of input:
+text, pictures or sound.
+
+40
+00:02:27,990 --> 00:02:33,040
+Here is the short version. Each new number
+equals a weighted mix of the old numbers.
+
+41
+00:02:33,490 --> 00:02:38,730
+The weights are the amounts in each
+recipe: a half, a quarter, all, or none.
+
+42
+00:02:39,180 --> 00:02:41,410
+How does the connector learn its weights?
+
+43
+00:02:41,410 --> 00:02:44,020
+From recordings paired
+with their written words.
+
+44
+00:02:44,470 --> 00:02:48,750
+We play a recording. The language model
+should write: where is the library.
+
+45
+00:02:49,200 --> 00:02:53,348
+When it writes something else, only the
+connector's weights are nudged a little,
+
+46
+00:02:53,348 --> 00:02:54,800
+so it does better next time.
+
+47
+00:02:55,250 --> 00:02:59,256
+In the usual set-up, the encoder
+and the language model stay frozen.
+
+48
+00:02:59,256 --> 00:03:01,790
+Frozen means their
+numbers are not changed.
+
+49
+00:03:02,240 --> 00:03:06,366
+What is this for? It joins a good
+ear and a good language model,
+
+50
+00:03:06,366 --> 00:03:08,300
+without retraining either one.
+
+51
+00:03:08,750 --> 00:03:12,890
+Training only the small adapter is
+much cheaper than training everything.
+
+52
+00:03:13,340 --> 00:03:17,090
+The same idea joins a picture
+encoder to a language model.
+
+53
+00:03:17,540 --> 00:03:21,640
+Here is a common trap. Speech
+costs many more tokens than text.
+
+54
+00:03:22,090 --> 00:03:27,760
+Typed, the question is five tokens: where,
+is, the, library, and the question mark.
+
+55
+00:03:28,210 --> 00:03:34,080
+Spoken, it is thirty tokens. Thirty
+divided by five is six: six times as many.
+
+56
+00:03:34,530 --> 00:03:39,820
+A model can only hold so many tokens at
+once. Long recordings fill that space fast.
+
+57
+00:03:40,270 --> 00:03:41,257
+In one sentence:
+
+58
+00:03:41,257 --> 00:03:46,194
+a modality connector carries an encoder's
+vectors into the language model's word
+
+59
+00:03:46,194 --> 00:03:47,860
+space, like a plug adapter.

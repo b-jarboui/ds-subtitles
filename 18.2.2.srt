@@ -1,0 +1,337 @@
+1
+00:00:00,800 --> 00:00:06,120
+Imagine that our pottery studio now has a
+generator that produces bowls and vases.
+
+2
+00:00:06,570 --> 00:00:10,130
+The studio wants both kinds of
+pottery to appear equally often.
+
+3
+00:00:10,580 --> 00:00:14,380
+Look at the original collection:
+two bowls and two vases.
+
+4
+00:00:14,830 --> 00:00:17,950
+We can represent this balance
+using eight small cards.
+
+5
+00:00:18,400 --> 00:00:21,530
+Four cards show bowls,
+and four cards show vases.
+
+6
+00:00:21,980 --> 00:00:25,650
+Imagine mixing these cards and
+choosing one without looking.
+
+7
+00:00:26,100 --> 00:00:28,690
+The chance of choosing a
+bowl is four out of eight.
+
+8
+00:00:29,140 --> 00:00:32,250
+The chance of choosing a vase
+is also four out of eight.
+
+9
+00:00:32,700 --> 00:00:34,590
+We call these chances probabilities.
+
+10
+00:00:35,040 --> 00:00:38,200
+A probability of zero means
+something cannot happen.
+
+11
+00:00:38,650 --> 00:00:41,980
+A probability of one means
+something always happens.
+
+12
+00:00:42,430 --> 00:00:46,600
+Here, both probabilities are zero
+point five, or fifty percent.
+
+13
+00:00:47,050 --> 00:00:52,010
+Now look at the probabilities our generator
+uses to choose between bowls and vases.
+
+14
+00:00:52,460 --> 00:00:56,310
+Six cards show bowls, and
+only two cards show vases.
+
+15
+00:00:56,760 --> 00:01:00,130
+The probability of a bowl
+is zero point seven five.
+
+16
+00:01:00,580 --> 00:01:04,070
+The probability of a vase
+is zero point two five.
+
+17
+00:01:04,520 --> 00:01:08,600
+Our generator produces bowls more
+often than the studio wants.
+
+18
+00:01:09,050 --> 00:01:13,536
+How can we describe the difference between
+these two sets of probabilities using one
+
+19
+00:01:13,536 --> 00:01:13,910
+number?
+
+20
+00:01:14,360 --> 00:01:17,670
+First, imagine looking at the
+difference from the generator's side.
+
+21
+00:01:18,120 --> 00:01:21,850
+Bowls appear more often, so the
+difference for bowls should count more.
+
+22
+00:01:22,300 --> 00:01:25,251
+So each difference gets a
+share of the final number,
+
+23
+00:01:25,251 --> 00:01:27,350
+equal to the generator's probability.
+
+24
+00:01:27,800 --> 00:01:31,700
+We call a complete set of probabilities
+a probability distribution.
+
+25
+00:01:32,150 --> 00:01:37,580
+We name the studio's desired distribution
+P, and the generator's distribution Q.
+
+26
+00:01:38,030 --> 00:01:43,072
+Our tool for comparing these distributions
+is called Kullback-Leibler divergence,
+
+27
+00:01:43,072 --> 00:01:44,130
+or KL divergence.
+
+28
+00:01:44,580 --> 00:01:47,710
+We begin by comparing the
+two probabilities for bowls.
+
+29
+00:01:48,160 --> 00:01:52,320
+Divide the generator's probability
+by the studio's desired probability.
+
+30
+00:01:52,770 --> 00:01:57,570
+Zero point seven five divided by zero
+point five gives one point five.
+
+31
+00:01:58,020 --> 00:01:59,630
+We call this comparison a ratio.
+
+32
+00:02:00,080 --> 00:02:04,711
+The generator's probability of producing
+a bowl is one and a half times the desired
+
+33
+00:02:04,711 --> 00:02:05,380
+probability.
+
+34
+00:02:05,830 --> 00:02:11,840
+For vases, zero point two five divided by
+zero point five gives zero point five.
+
+35
+00:02:12,290 --> 00:02:17,700
+Next, we take the logarithm of each ratio,
+as you learned earlier in this course.
+
+36
+00:02:18,150 --> 00:02:22,580
+A logarithm turns multiplying ratios
+into adding their logarithms.
+
+37
+00:02:23,030 --> 00:02:28,090
+A ratio of one has a logarithm of zero,
+because the two probabilities are equal.
+
+38
+00:02:28,540 --> 00:02:31,746
+Ratios above one give positive logarithms,
+
+39
+00:02:31,746 --> 00:02:35,410
+while ratios below one
+give negative logarithms.
+
+40
+00:02:35,860 --> 00:02:37,698
+We use the natural logarithm,
+
+41
+00:02:37,698 --> 00:02:41,880
+where a ratio of about two point
+seven two has a logarithm of one.
+
+42
+00:02:42,330 --> 00:02:46,500
+A calculator gives the other values
+using its natural logarithm function.
+
+43
+00:02:46,950 --> 00:02:52,483
+The natural logarithm of one point five is
+approximately zero point four zero five
+
+44
+00:02:52,483 --> 00:02:52,820
+five.
+
+45
+00:02:53,270 --> 00:02:58,476
+The natural logarithm of zero point five
+is approximately negative zero point six
+
+46
+00:02:58,476 --> 00:02:59,440
+nine three one.
+
+47
+00:02:59,890 --> 00:03:01,968
+Now we give each logarithm a share,
+
+48
+00:03:01,968 --> 00:03:05,470
+using the generator's probability
+for that kind of pottery.
+
+49
+00:03:05,920 --> 00:03:10,510
+For bowls, multiply the positive
+logarithm by zero point seven five.
+
+50
+00:03:10,960 --> 00:03:15,080
+The result is approximately
+zero point three zero four one.
+
+51
+00:03:15,530 --> 00:03:20,030
+For vases, multiply the negative
+logarithm by zero point two five.
+
+52
+00:03:20,480 --> 00:03:25,460
+The result is approximately negative
+zero point one seven three three.
+
+53
+00:03:25,910 --> 00:03:28,990
+Add these two results to
+find the KL divergence.
+
+54
+00:03:29,440 --> 00:03:33,260
+The answer is approximately zero
+point one three zero eight.
+
+55
+00:03:33,710 --> 00:03:36,220
+Now we can write everything
+we did in one formula.
+
+56
+00:03:36,670 --> 00:03:42,195
+The KL divergence of Q compared with P
+equals the sum of Q times the natural
+
+57
+00:03:42,195 --> 00:03:44,230
+logarithm of Q divided by P.
+
+58
+00:03:44,680 --> 00:03:49,240
+We perform this calculation for every
+possible outcome and add the results.
+
+59
+00:03:49,690 --> 00:03:54,750
+Watch what happens when both distributions
+contain four bowl cards and four vase
+
+60
+00:03:54,750 --> 00:03:55,130
+cards.
+
+61
+00:03:55,580 --> 00:03:59,531
+Both ratios become one, both
+logarithms become zero,
+
+62
+00:03:59,531 --> 00:04:02,190
+and the KL divergence becomes zero.
+
+63
+00:04:02,640 --> 00:04:08,223
+KL divergence is useful when teaching a
+generator to match a desired probability
+
+64
+00:04:08,223 --> 00:04:09,130
+distribution.
+
+65
+00:04:09,580 --> 00:04:13,820
+A larger KL divergence means a larger
+difference according to this tool.
+
+66
+00:04:14,270 --> 00:04:19,230
+But exchanging P and Q changes which
+probabilities we use as shares.
+
+67
+00:04:19,680 --> 00:04:25,463
+Here, exchanging P and Q gives approximately
+zero point one four three eight,
+
+68
+00:04:25,463 --> 00:04:26,890
+a different answer.
+
+69
+00:04:27,340 --> 00:04:27,929
+Remember:
+
+70
+00:04:27,929 --> 00:04:32,970
+KL divergence measures how one probability
+distribution differs from another,
+
+71
+00:04:32,970 --> 00:04:36,570
+using the first distribution's
+probabilities as shares.

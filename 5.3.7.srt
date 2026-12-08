@@ -1,0 +1,290 @@
+1
+00:00:00,800 --> 00:00:02,940
+Look again at the bars for single parcels.
+
+2
+00:00:03,390 --> 00:00:07,740
+The tallest bar is at zero minutes.
+The bars get shorter towards thirty.
+
+3
+00:00:08,190 --> 00:00:11,797
+This shape is lopsided. It
+has a long tail on one side.
+
+4
+00:00:11,797 --> 00:00:13,830
+Statisticians call this skewed.
+
+5
+00:00:14,280 --> 00:00:18,166
+Now the depot asks: if we take
+a batch of twenty-five parcels,
+
+6
+00:00:18,166 --> 00:00:21,300
+how likely is a batch mean
+above fourteen minutes?
+
+7
+00:00:21,750 --> 00:00:25,104
+To answer, we need the shape
+of the pile of batch means.
+
+8
+00:00:25,104 --> 00:00:27,620
+Let's watch it change as the batches grow.
+
+9
+00:00:28,070 --> 00:00:31,400
+Batch size one: the pile
+is just the lopsided bars.
+
+10
+00:00:31,850 --> 00:00:35,437
+Batch size four: the pile is
+fuller in the middle, near ten.
+
+11
+00:00:35,437 --> 00:00:37,230
+It is still a little lopsided.
+
+12
+00:00:37,680 --> 00:00:42,232
+Batch size twenty-five: the pile
+is smooth and even on both sides,
+
+13
+00:00:42,232 --> 00:00:43,680
+with one peak at ten.
+
+14
+00:00:44,130 --> 00:00:46,577
+It looks like a bell. It
+looks like the normal curve,
+
+15
+00:00:46,577 --> 00:00:48,700
+which you met in the
+lesson on the normal law.
+
+16
+00:00:49,150 --> 00:00:52,700
+We started with lopsided bars.
+Yet the means formed a bell.
+
+17
+00:00:53,150 --> 00:00:57,960
+Why? Each batch mean mixes many
+delays. Some are high, some are low.
+
+18
+00:00:58,410 --> 00:01:02,520
+A very high batch mean needs
+many very late parcels at once.
+
+19
+00:01:02,520 --> 00:01:06,356
+A very low one needs many
+on-time parcels. That is rare,
+
+20
+00:01:06,356 --> 00:01:08,890
+so the tails stay thin on both sides.
+
+21
+00:01:09,340 --> 00:01:12,347
+This pattern has a name:
+the central limit theorem.
+
+22
+00:01:12,347 --> 00:01:15,060
+A theorem is a statement
+that has been proven.
+
+23
+00:01:15,510 --> 00:01:16,002
+It says:
+
+24
+00:01:16,002 --> 00:01:20,800
+means of many independent values from
+the same model form a shape close to the
+
+25
+00:01:20,800 --> 00:01:21,600
+normal curve.
+
+26
+00:01:22,050 --> 00:01:24,996
+This holds whatever the
+shape of the single values,
+
+27
+00:01:24,996 --> 00:01:26,960
+as long as their spread is finite.
+
+28
+00:01:27,410 --> 00:01:32,225
+Finite means it has a limit. Here,
+the standard deviation is ten minutes,
+
+29
+00:01:32,225 --> 00:01:33,280
+so it is finite.
+
+30
+00:01:33,730 --> 00:01:36,850
+And the more values in each
+mean, the closer the bell.
+
+31
+00:01:37,300 --> 00:01:41,600
+Now we can use the bell. First we
+standardize, as you did with fill weights.
+
+32
+00:01:42,050 --> 00:01:47,130
+Standardize means: measure the distance from
+the centre, counted in standard errors.
+
+33
+00:01:47,580 --> 00:01:52,667
+For batches of twenty-five, the centre
+is ten, and the standard error is two,
+
+34
+00:01:52,667 --> 00:01:54,120
+as we found last time.
+
+35
+00:01:54,570 --> 00:01:58,630
+Take a batch mean of fourteen.
+Fourteen minus ten is four.
+
+36
+00:01:59,080 --> 00:02:04,680
+Four divided by two is two. So fourteen
+is two standard errors above the centre.
+
+37
+00:02:05,130 --> 00:02:09,125
+Take a batch mean of six.
+Six minus ten is minus four.
+
+38
+00:02:09,125 --> 00:02:12,010
+Minus four divided by two is minus two.
+
+39
+00:02:12,460 --> 00:02:16,010
+A batch mean of ten gives zero.
+It is right on the centre.
+
+40
+00:02:16,460 --> 00:02:19,450
+The short version. We call
+the standardized value z.
+
+41
+00:02:19,900 --> 00:02:24,500
+Z equals the batch mean minus the true
+mean, divided by the standard error.
+
+42
+00:02:24,950 --> 00:02:28,880
+Read it: how many standard errors
+the batch mean is from the centre.
+
+43
+00:02:29,330 --> 00:02:30,711
+The normal curve says:
+
+44
+00:02:30,711 --> 00:02:35,920
+about ninety-five values in a hundred lie
+within two standard errors of the centre.
+
+45
+00:02:36,370 --> 00:02:40,820
+So about ninety-five batch means in a
+hundred should land between six and fourteen.
+
+46
+00:02:41,270 --> 00:02:44,232
+Let's check with the exact
+chance for our depot:
+
+47
+00:02:44,232 --> 00:02:47,070
+about ninety-six or
+ninety-seven in a hundred.
+
+48
+00:02:47,520 --> 00:02:50,130
+Very close to the bell's
+answer of ninety-five.
+
+49
+00:02:50,580 --> 00:02:51,943
+Back to the question.
+
+50
+00:02:51,943 --> 00:02:56,810
+A batch mean above fourteen happens in
+only about two batches in a hundred.
+
+51
+00:02:57,260 --> 00:03:01,139
+What is it for? It lets you use
+one well-known curve for means,
+
+52
+00:03:01,139 --> 00:03:03,540
+even when the data are not bell-shaped.
+
+53
+00:03:03,990 --> 00:03:07,091
+Delays, incomes and waiting
+times are all lopsided.
+
+54
+00:03:07,091 --> 00:03:09,340
+Their means still behave like a bell.
+
+55
+00:03:09,790 --> 00:03:13,880
+The next unit uses this idea to judge
+how sure we can be about a mean.
+
+56
+00:03:14,330 --> 00:03:19,250
+Here is a common trap. The theorem is
+about means, not about single values.
+
+57
+00:03:19,700 --> 00:03:23,404
+Single parcels stay lopsided,
+however many you collect.
+
+58
+00:03:23,404 --> 00:03:26,030
+On time is still the most common delay.
+
+59
+00:03:26,480 --> 00:03:30,872
+Only the pile of batch means becomes a
+bell. And with small batches, like four,
+
+60
+00:03:30,872 --> 00:03:32,540
+it is still a little lopsided.
+
+61
+00:03:32,990 --> 00:03:36,923
+In one sentence: means of many
+independent values form a bell,
+
+62
+00:03:36,923 --> 00:03:39,460
+whatever the shape of the single values.

@@ -1,0 +1,226 @@
+1
+00:00:00,800 --> 00:00:04,210
+You need hotel staffing guesses
+for Christmas and New Year.
+
+2
+00:00:04,660 --> 00:00:08,140
+A flat forecast can't show the
+rise in our recent room counts.
+
+3
+00:00:08,590 --> 00:00:10,500
+Show the first four cyan dots.
+
+4
+00:00:10,950 --> 00:00:14,890
+Keep the later dots covered while
+you replay each earlier guess.
+
+5
+00:00:15,340 --> 00:00:17,610
+Imagine a marker on a short staircase.
+
+6
+00:00:18,060 --> 00:00:21,140
+The marker's height tells you
+where the hotel stands now.
+
+7
+00:00:21,590 --> 00:00:24,060
+That running estimate
+of rooms is the level.
+
+8
+00:00:24,510 --> 00:00:27,960
+Each stair shows how much the
+estimate changes in one week.
+
+9
+00:00:28,410 --> 00:00:31,160
+That estimated weekly change is the trend.
+
+10
+00:00:31,610 --> 00:00:34,580
+Keeping both a level and a
+trend is called Holt’s method.
+
+11
+00:00:35,030 --> 00:00:37,350
+Let's build the staircase
+from the first four weeks.
+
+12
+00:00:37,800 --> 00:00:39,690
+Week one had twenty rooms.
+
+13
+00:00:40,140 --> 00:00:41,690
+Week four had twenty-three.
+
+14
+00:00:42,140 --> 00:00:45,600
+Point to the three spaces
+between week one and week four.
+
+15
+00:00:46,050 --> 00:00:49,840
+Across those three spaces,
+the room count rose by three.
+
+16
+00:00:50,290 --> 00:00:54,320
+Share that rise evenly and
+each step adds one room.
+
+17
+00:00:54,770 --> 00:00:58,580
+At week four, start the level at
+twenty-three and the trend at one.
+
+18
+00:00:59,030 --> 00:01:02,630
+Step up once to reach an expected
+twenty-four for week five.
+
+19
+00:01:03,080 --> 00:01:06,100
+The week five dot lands right
+there at twenty-four rooms.
+
+20
+00:01:06,550 --> 00:01:09,750
+The error is zero because the
+guess matches the real count.
+
+21
+00:01:10,200 --> 00:01:12,250
+Keep the expected level of twenty-four.
+
+22
+00:01:12,700 --> 00:01:16,180
+The level rose by one room
+from week four to week five.
+
+23
+00:01:16,630 --> 00:01:20,620
+An old step of one and a new rise
+of one leave the trend at one.
+
+24
+00:01:21,070 --> 00:01:24,420
+Step up once more and we expect
+twenty-five for week six.
+
+25
+00:01:24,870 --> 00:01:27,020
+The week six dot lands at twenty-nine.
+
+26
+00:01:27,470 --> 00:01:28,970
+The guess is four rooms low.
+
+27
+00:01:29,420 --> 00:01:32,750
+Put the new level halfway between
+twenty-five and twenty-nine.
+
+28
+00:01:33,200 --> 00:01:34,870
+The new level is twenty-seven.
+
+29
+00:01:35,320 --> 00:01:38,400
+Now the level stands two
+rooms below the new dot.
+
+30
+00:01:38,850 --> 00:01:41,760
+Compare it with the last
+level of twenty-four.
+
+31
+00:01:42,210 --> 00:01:44,270
+The level rose by three rooms.
+
+32
+00:01:44,720 --> 00:01:49,060
+Place the old trend of one and the
+latest rise of three on a small line.
+
+33
+00:01:49,510 --> 00:01:51,240
+Mark the point halfway between them.
+
+34
+00:01:51,690 --> 00:01:53,710
+The new step is two rooms per week.
+
+35
+00:01:54,160 --> 00:01:59,310
+In words, new level equals expected count
+plus half the gap to the real count.
+
+36
+00:01:59,760 --> 00:02:04,940
+New trend equals the old trend plus half
+the gap to the latest rise in level.
+
+37
+00:02:05,390 --> 00:02:08,780
+The two halves let the level and
+the trend each adjust partway.
+
+38
+00:02:09,230 --> 00:02:13,460
+Now draw one amber step from twenty-seven
+to twenty-nine for Christmas.
+
+39
+00:02:13,910 --> 00:02:16,280
+Draw a second step to
+thirty-one for New Year.
+
+40
+00:02:16,730 --> 00:02:17,276
+In words,
+
+41
+00:02:17,276 --> 00:02:21,950
+the forecast equals the level plus the
+trend times the number of weeks ahead.
+
+42
+00:02:22,400 --> 00:02:24,960
+Reveal the Christmas dot at thirty-five.
+
+43
+00:02:25,410 --> 00:02:28,230
+The Christmas forecast is six rooms low.
+
+44
+00:02:28,680 --> 00:02:31,160
+Reveal the New Year dot at thirty-three.
+
+45
+00:02:31,610 --> 00:02:34,290
+The New Year forecast is two rooms low.
+
+46
+00:02:34,740 --> 00:02:39,670
+Use Holt’s method to plan ahead when room
+counts tend to rise or fall steadily.
+
+47
+00:02:40,120 --> 00:02:45,152
+The trap is that the staircase keeps the
+same step even when a holiday brings a
+
+48
+00:02:45,152 --> 00:02:45,470
+jump.
+
+49
+00:02:45,920 --> 00:02:49,560
+Holt’s method takes one trend step
+per week from the latest level.

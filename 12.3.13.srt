@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:03,170
+Imagine you want to predict
+the price of a used bike.
+
+2
+00:00:03,620 --> 00:00:05,210
+Here are the six bikes from our shop.
+
+3
+00:00:05,660 --> 00:00:09,750
+We know each bike's age, mileage,
+sticker count and sale price.
+
+4
+00:00:10,200 --> 00:00:12,590
+Mileage tells us how far
+a bike has travelled.
+
+5
+00:00:13,040 --> 00:00:16,960
+Look at the relationship between
+age and mileage in our data.
+
+6
+00:00:17,410 --> 00:00:20,500
+The one-year-old bike has
+travelled two thousand kilometres.
+
+7
+00:00:20,950 --> 00:00:24,360
+The two-year-old bike has
+travelled four thousand kilometres.
+
+8
+00:00:24,810 --> 00:00:27,490
+The same pattern continues
+for all six bikes.
+
+9
+00:00:27,940 --> 00:00:32,810
+Age and mileage increase together, so they
+give us similar information about wear.
+
+10
+00:00:33,260 --> 00:00:37,220
+A feature is a piece of information
+the model uses to make predictions.
+
+11
+00:00:37,670 --> 00:00:41,000
+Age, mileage and sticker
+count are our three features.
+
+12
+00:00:41,450 --> 00:00:45,950
+We put the features on a common scale so
+we can compare their coefficients fairly.
+
+13
+00:00:46,400 --> 00:00:51,500
+Remember, a coefficient controls how much
+a feature changes the predicted price.
+
+14
+00:00:51,950 --> 00:00:55,670
+We draw each coefficient as a
+bar, with zero in the centre.
+
+15
+00:00:56,120 --> 00:01:00,610
+In this example, sticker count adds
+little useful information about price.
+
+16
+00:01:01,060 --> 00:01:05,430
+We want our model to remove weak
+features without losing useful features.
+
+17
+00:01:05,880 --> 00:01:08,290
+Imagine two workers who
+can do the same job.
+
+18
+00:01:08,740 --> 00:01:12,560
+We can give all the work to one
+worker, or share the work between both.
+
+19
+00:01:13,010 --> 00:01:16,730
+Our model faces a similar
+choice with age and mileage.
+
+20
+00:01:17,180 --> 00:01:20,350
+Let's compare two possible
+sets of coefficients.
+
+21
+00:01:20,800 --> 00:01:25,710
+The first gives age minus two,
+mileage zero and sticker count zero.
+
+22
+00:01:26,160 --> 00:01:31,460
+The second gives age minus one, mileage
+minus one and sticker count zero.
+
+23
+00:01:31,910 --> 00:01:37,140
+Both models have the same combined
+coefficient for age and mileage: minus two.
+
+24
+00:01:37,590 --> 00:01:41,352
+Because age and mileage follow the
+same pattern on our common scale,
+
+25
+00:01:41,352 --> 00:01:43,510
+both models make identical predictions.
+
+26
+00:01:43,960 --> 00:01:48,480
+Both models also ignore sticker count
+because its coefficient is zero.
+
+27
+00:01:48,930 --> 00:01:50,780
+How can we choose
+between these two models?
+
+28
+00:01:51,230 --> 00:01:56,000
+Remember, lasso adds an extra cost
+based on the size of each coefficient.
+
+29
+00:01:56,450 --> 00:01:58,520
+This extra cost is called a penalty.
+
+30
+00:01:58,970 --> 00:02:03,500
+Lasso measures each coefficient's
+distance from zero, ignoring its sign.
+
+31
+00:02:03,950 --> 00:02:08,160
+The first model gives two plus
+zero plus zero, which equals two.
+
+32
+00:02:08,610 --> 00:02:12,780
+The second gives one plus one
+plus zero, which also equals two.
+
+33
+00:02:13,230 --> 00:02:15,760
+Lasso gives both models the same penalty.
+
+34
+00:02:16,210 --> 00:02:17,431
+Now remember ridge,
+
+35
+00:02:17,431 --> 00:02:21,930
+which multiplies each coefficient by
+itself before adding the results.
+
+36
+00:02:22,380 --> 00:02:26,350
+For the first model, minus two
+times minus two gives four.
+
+37
+00:02:26,800 --> 00:02:30,220
+The other coefficients are
+zero, so the total is four.
+
+38
+00:02:30,670 --> 00:02:35,040
+For the second model, minus one
+times minus one gives one for age.
+
+39
+00:02:35,490 --> 00:02:39,990
+The mileage coefficient also gives
+one, and sticker count gives zero.
+
+40
+00:02:40,440 --> 00:02:42,850
+One plus one plus zero gives two.
+
+41
+00:02:43,300 --> 00:02:47,020
+Ridge gives a smaller penalty when
+the two features share the work.
+
+42
+00:02:47,470 --> 00:02:49,910
+Can we combine these two kinds of penalty?
+
+43
+00:02:50,360 --> 00:02:52,650
+This combination is called elastic net.
+
+44
+00:02:53,100 --> 00:02:56,300
+Let's give half the penalty
+to lasso and half to ridge.
+
+45
+00:02:56,750 --> 00:02:59,050
+For the first model, half of two is one.
+
+46
+00:02:59,500 --> 00:03:00,630
+Half of four is two.
+
+47
+00:03:01,080 --> 00:03:03,940
+One plus two gives a
+combined penalty of three.
+
+48
+00:03:04,390 --> 00:03:08,590
+For the second model, half of two
+is one for each kind of penalty.
+
+49
+00:03:09,040 --> 00:03:11,610
+One plus one gives a
+combined penalty of two.
+
+50
+00:03:12,060 --> 00:03:16,920
+With equal prediction errors, the second
+model wins because its penalty is smaller.
+
+51
+00:03:17,370 --> 00:03:19,920
+We can write this calculation
+as a short formula.
+
+52
+00:03:20,370 --> 00:03:25,070
+Combined penalty equals penalty weight times
+the sum of the weighted lasso and ridge
+
+53
+00:03:25,070 --> 00:03:25,630
+penalties.
+
+54
+00:03:26,080 --> 00:03:30,760
+Here, the penalty weight is one, and
+both parts have a weight of one half.
+
+55
+00:03:31,210 --> 00:03:32,234
+During learning,
+
+56
+00:03:32,234 --> 00:03:37,228
+the model tries to minimise its training
+mean squared error plus this combined
+
+57
+00:03:37,228 --> 00:03:37,740
+penalty.
+
+58
+00:03:38,190 --> 00:03:42,940
+Elastic net is useful when you have related
+features and want to remove features
+
+59
+00:03:42,940 --> 00:03:43,890
+that add little.
+
+60
+00:03:44,340 --> 00:03:47,779
+But a penalty that is too large
+can remove useful information,
+
+61
+00:03:47,779 --> 00:03:50,330
+so choose the settings
+using cross-validation.
+
+62
+00:03:50,780 --> 00:03:56,218
+Elastic net combines lasso and ridge to
+help remove weak features while keeping
+
+63
+00:03:56,218 --> 00:03:58,490
+useful related features together.

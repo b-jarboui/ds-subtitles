@@ -1,0 +1,267 @@
+1
+00:00:00,800 --> 00:00:04,370
+Suppose we chose our students well,
+and every one of them answered.
+
+2
+00:00:04,820 --> 00:00:08,810
+Can the result still be wrong? Yes,
+if the answers themselves are off.
+
+3
+00:00:09,260 --> 00:00:10,600
+Let's look at five students.
+
+4
+00:00:11,050 --> 00:00:14,710
+Their phones measured their real
+trips this morning, to the minute.
+
+5
+00:00:15,160 --> 00:00:16,690
+Twenty-three. Twenty-eight.
+
+6
+00:00:17,140 --> 00:00:18,870
+Thirty-four. Thirty-seven.
+
+7
+00:00:19,320 --> 00:00:19,920
+And twenty-eight.
+
+8
+00:00:20,370 --> 00:00:24,256
+The total is one hundred and
+fifty minutes. Divided by five,
+
+9
+00:00:24,256 --> 00:00:25,810
+the true mean is thirty.
+
+10
+00:00:26,260 --> 00:00:29,020
+Now we ask each student:
+how long was your trip?
+
+11
+00:00:29,470 --> 00:00:33,100
+People answer from memory,
+and memory is not a stopwatch.
+
+12
+00:00:33,550 --> 00:00:37,500
+In the first story, each student
+guesses a little high or a little low.
+
+13
+00:00:37,950 --> 00:00:39,870
+They say twenty-five and twenty-six.
+
+14
+00:00:40,320 --> 00:00:43,360
+Then thirty-five, thirty-six
+and twenty-eight.
+
+15
+00:00:43,810 --> 00:00:47,990
+Let's draw each error as an arrow,
+from the true trip to the answer.
+
+16
+00:00:48,440 --> 00:00:52,660
+The first student is two minutes
+too high. The second is two too low.
+
+17
+00:00:53,110 --> 00:00:58,680
+The third is one too high. The fourth is
+one too low. The last is exactly right.
+
+18
+00:00:59,130 --> 00:01:05,703
+The arrows point both ways. Add them:
+plus two, minus two, plus one, minus one,
+
+19
+00:01:05,703 --> 00:01:07,450
+zero. They make zero.
+
+20
+00:01:07,900 --> 00:01:10,210
+So the mean of the
+answers is still thirty.
+
+21
+00:01:10,660 --> 00:01:15,130
+The gap between a true value and the value
+we record is called measurement error.
+
+22
+00:01:15,580 --> 00:01:19,630
+Errors that go up and down by chance
+are called random errors, or noise.
+
+23
+00:01:20,080 --> 00:01:25,510
+Here they cancel exactly. With many
+people, the ups and downs nearly cancel.
+
+24
+00:01:25,960 --> 00:01:30,490
+Noise still makes each single answer less
+exact, but it does not move the mean.
+
+25
+00:01:30,940 --> 00:01:33,129
+Now a second story. This time,
+
+26
+00:01:33,129 --> 00:01:37,215
+every student rounds down to
+the tidy number just below:
+
+27
+00:01:37,215 --> 00:01:39,550
+a number ending in zero or five.
+
+28
+00:01:40,000 --> 00:01:43,930
+Twenty-three becomes twenty.
+Twenty-eight becomes twenty-five.
+
+29
+00:01:44,380 --> 00:01:48,313
+Thirty-four becomes thirty.
+Thirty-seven becomes thirty-five.
+
+30
+00:01:48,313 --> 00:01:50,440
+Twenty-eight becomes twenty-five.
+
+31
+00:01:50,890 --> 00:01:54,060
+Look at the arrows now. Every
+single arrow points down.
+
+32
+00:01:54,510 --> 00:02:00,299
+Minus three, minus three, minus four,
+minus two, minus three. Together,
+
+33
+00:02:00,299 --> 00:02:01,440
+minus fifteen.
+
+34
+00:02:01,890 --> 00:02:05,857
+The answers add up to one hundred
+and thirty-five. Divided by five,
+
+35
+00:02:05,857 --> 00:02:07,100
+that is twenty-seven.
+
+36
+00:02:07,550 --> 00:02:10,040
+The mean drops three
+minutes below the truth.
+
+37
+00:02:10,490 --> 00:02:14,800
+Errors that push the same way every
+time are called systematic errors.
+
+38
+00:02:15,250 --> 00:02:19,446
+A systematic error is a kind of bias,
+like the parking list two lessons back,
+
+39
+00:02:19,446 --> 00:02:20,700
+but inside the answers.
+
+40
+00:02:21,150 --> 00:02:25,170
+Let's add more students to both
+stories, a hundred, then a thousand.
+
+41
+00:02:25,620 --> 00:02:30,460
+In the first story, the noise keeps
+cancelling. The mean stays near thirty.
+
+42
+00:02:30,910 --> 00:02:34,435
+In the second story, every
+new student also rounds down.
+
+43
+00:02:34,435 --> 00:02:36,890
+The mean stays stuck near twenty-seven.
+
+44
+00:02:37,340 --> 00:02:41,450
+More people fix noise. More people
+never fix a push in one direction.
+
+45
+00:02:41,900 --> 00:02:44,000
+Here is the idea in one line.
+
+46
+00:02:44,450 --> 00:02:47,780
+Recorded value equals
+true value, plus error.
+
+47
+00:02:48,230 --> 00:02:52,605
+In everyday words: every answer is
+the truth plus a little mistake.
+
+48
+00:02:52,605 --> 00:02:54,760
+Ask which way the mistakes point.
+
+49
+00:02:55,210 --> 00:02:57,933
+This is what thinking about
+measurement error is for:
+
+50
+00:02:57,933 --> 00:03:00,040
+it tells you whether more data will help.
+
+51
+00:03:00,490 --> 00:03:03,440
+How do we fight a systematic
+error? Measure better.
+
+52
+00:03:03,890 --> 00:03:08,080
+For example, ask for the exact time on
+the phone, not a guess from memory.
+
+53
+00:03:08,530 --> 00:03:12,940
+Here is a common trap. Thinking
+a huge survey must be accurate.
+
+54
+00:03:13,390 --> 00:03:17,240
+A million rounded-down answers
+still give a mean that is too low.
+
+55
+00:03:17,690 --> 00:03:21,850
+In the next lesson, we will ask what our
+numbers can prove, and what they cannot.
+
+56
+00:03:22,300 --> 00:03:25,985
+In one sentence: random errors
+cancel out with more people,
+
+57
+00:03:25,985 --> 00:03:29,420
+but systematic errors push
+the answer one way and stay.

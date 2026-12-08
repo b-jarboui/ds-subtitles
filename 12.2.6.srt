@@ -1,0 +1,292 @@
+1
+00:00:00,800 --> 00:00:02,110
+Imagine you want to sell your bike.
+
+2
+00:00:02,560 --> 00:00:06,230
+You wonder whether bikes sell for different
+prices at different times of the year.
+
+3
+00:00:06,680 --> 00:00:09,710
+Let's look at the months when our
+training bikes appeared on the website.
+
+4
+00:00:10,160 --> 00:00:11,370
+Bike one appeared in March.
+
+5
+00:00:11,820 --> 00:00:13,090
+Bike two appeared in June.
+
+6
+00:00:13,540 --> 00:00:15,270
+Bike three appeared in December.
+
+7
+00:00:15,720 --> 00:00:17,870
+And bike four appeared in January.
+
+8
+00:00:18,320 --> 00:00:20,660
+We want to give our model
+the month as a number.
+
+9
+00:00:21,110 --> 00:00:24,850
+Let's draw a line with twelve
+places, one for each month.
+
+10
+00:00:25,300 --> 00:00:29,840
+January gets the number one, February
+gets two, and March gets three.
+
+11
+00:00:30,290 --> 00:00:33,260
+We continue until December
+gets the number twelve.
+
+12
+00:00:33,710 --> 00:00:36,450
+Now look at December
+and January on our line.
+
+13
+00:00:36,900 --> 00:00:38,790
+Twelve minus one is eleven.
+
+14
+00:00:39,240 --> 00:00:42,440
+Our numbers place these two
+months eleven steps apart.
+
+15
+00:00:42,890 --> 00:00:46,880
+June gets the number six, so June
+and December are six steps apart.
+
+16
+00:00:47,330 --> 00:00:50,840
+Our numbers make December look
+closer to June than to January.
+
+17
+00:00:51,290 --> 00:00:54,420
+But December ends just
+before January begins.
+
+18
+00:00:54,870 --> 00:00:56,370
+How can we show this with numbers?
+
+19
+00:00:56,820 --> 00:00:59,640
+Imagine a clock with twelve
+places around its edge.
+
+20
+00:01:00,090 --> 00:01:02,560
+Let's replace the twelve
+hours with our twelve months.
+
+21
+00:01:03,010 --> 00:01:06,050
+January sits where one
+o'clock normally sits.
+
+22
+00:01:06,500 --> 00:01:09,830
+We continue around the clock
+until December sits at the top.
+
+23
+00:01:10,280 --> 00:01:14,250
+Look at December and January now:
+they sit next to each other.
+
+24
+00:01:14,700 --> 00:01:17,980
+December and June sit on
+opposite sides of the circle.
+
+25
+00:01:18,430 --> 00:01:21,970
+The circle shows how the months
+repeat from one year to the next.
+
+26
+00:01:22,420 --> 00:01:25,590
+Something that repeats in
+this way is called cyclic.
+
+27
+00:01:26,040 --> 00:01:29,030
+A piece of information we give
+our model is called a feature.
+
+28
+00:01:29,480 --> 00:01:32,910
+We can use this circle to create
+cyclic features from the month.
+
+29
+00:01:33,360 --> 00:01:36,770
+Let's draw two number lines that
+cross at the centre of our circle.
+
+30
+00:01:37,220 --> 00:01:40,220
+The distance from the centre
+to the edge is one unit.
+
+31
+00:01:40,670 --> 00:01:44,850
+The first line measures how far
+a point is to the right or left.
+
+32
+00:01:45,300 --> 00:01:46,636
+We call this number across,
+
+33
+00:01:46,636 --> 00:01:50,000
+with positive numbers on the right
+and negative numbers on the left.
+
+34
+00:01:50,450 --> 00:01:54,460
+The second line measures how far a
+point is above or below the centre.
+
+35
+00:01:54,910 --> 00:01:59,160
+We call this number up, with positive
+numbers above and negative numbers below.
+
+36
+00:01:59,610 --> 00:02:04,770
+December sits directly above the
+centre, so across is zero and up is one.
+
+37
+00:02:05,220 --> 00:02:08,040
+January has an across
+number of zero point five.
+
+38
+00:02:08,490 --> 00:02:10,930
+Its up number is about
+zero point eight seven.
+
+39
+00:02:11,380 --> 00:02:16,040
+March sits directly to the right,
+so across is one and up is zero.
+
+40
+00:02:16,490 --> 00:02:21,020
+June sits at the bottom, so across
+is zero and up is minus one.
+
+41
+00:02:21,470 --> 00:02:24,340
+We now have two numbers for
+each month instead of one.
+
+42
+00:02:24,790 --> 00:02:27,970
+Look at the straight line
+connecting December and January.
+
+43
+00:02:28,420 --> 00:02:31,720
+Its length is about zero
+point five two units.
+
+44
+00:02:32,170 --> 00:02:35,770
+The line connecting December
+and June is two units long.
+
+45
+00:02:36,220 --> 00:02:40,670
+Our new numbers correctly place
+January closer to December than June.
+
+46
+00:02:41,120 --> 00:02:44,950
+How can we find these two numbers
+without drawing the circle every time?
+
+47
+00:02:45,400 --> 00:02:47,476
+We measure a turn using degrees,
+
+48
+00:02:47,476 --> 00:02:50,980
+with three hundred and sixty
+degrees in a full circle.
+
+49
+00:02:51,430 --> 00:02:56,240
+Divide three hundred and sixty by twelve,
+and each month gets thirty degrees.
+
+50
+00:02:56,690 --> 00:02:59,730
+The amount we turn clockwise from
+the top is called the angle.
+
+51
+00:03:00,180 --> 00:03:04,930
+Our first formula is: angle equals
+the month number times thirty degrees.
+
+52
+00:03:05,380 --> 00:03:10,560
+Two mathematical rules give us the across
+and up numbers, called sine and cosine.
+
+53
+00:03:11,010 --> 00:03:15,570
+Across equals the sine of the angle,
+and up equals the cosine of the angle.
+
+54
+00:03:16,020 --> 00:03:20,591
+But keep both numbers: January and
+November have the same up number,
+
+55
+00:03:20,591 --> 00:03:22,540
+about zero point eight seven.
+
+56
+00:03:22,990 --> 00:03:24,533
+Without the across number,
+
+57
+00:03:24,533 --> 00:03:28,510
+our model cannot tell these two
+months apart using the month alone.
+
+58
+00:03:28,960 --> 00:03:33,944
+Cyclic features help a model learn
+patterns that repeat, such as months,
+
+59
+00:03:33,944 --> 00:03:35,190
+weekdays or hours.
+
+60
+00:03:35,640 --> 00:03:38,615
+Remember: when something
+repeats in a circle,
+
+61
+00:03:38,615 --> 00:03:41,590
+use two numbers to keep
+its neighbours close.

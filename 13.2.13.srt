@@ -1,0 +1,384 @@
+1
+00:00:00,800 --> 00:00:05,569
+Imagine our small lender has three decision
+trees that predict whether borrowers
+
+2
+00:00:05,569 --> 00:00:06,880
+will repay everything.
+
+3
+00:00:07,330 --> 00:00:09,980
+Let's bring back our eight
+past loan applications.
+
+4
+00:00:10,430 --> 00:00:15,970
+The first four borrowers repaid everything,
+while the other four repaid only part.
+
+5
+00:00:16,420 --> 00:00:20,518
+Our first tree asks about steady
+income, our second about savings,
+
+6
+00:00:20,518 --> 00:00:22,940
+and our third about previous repayment.
+
+7
+00:00:23,390 --> 00:00:28,210
+Sometimes these trees agree, and
+sometimes they give different predictions.
+
+8
+00:00:28,660 --> 00:00:33,460
+In bagging, we combined their predictions
+by giving every tree an equal vote.
+
+9
+00:00:33,910 --> 00:00:38,435
+But could we learn how best to combine
+their predictions instead of choosing a rule
+
+10
+00:00:38,435 --> 00:00:38,980
+ourselves?
+
+11
+00:00:39,430 --> 00:00:41,673
+Imagine three people giving advice,
+
+12
+00:00:41,673 --> 00:00:45,070
+while a fourth person learns
+how to use their advice.
+
+13
+00:00:45,520 --> 00:00:50,123
+That fourth person could learn which
+combinations of opinions usually lead to
+
+14
+00:00:50,123 --> 00:00:51,080
+correct answers.
+
+15
+00:00:51,530 --> 00:00:56,210
+We can teach another model to combine
+our trees' predictions in the same way.
+
+16
+00:00:56,660 --> 00:00:58,456
+This method is called stacking,
+
+17
+00:00:58,456 --> 00:01:01,990
+because we place another model
+on top of our existing models.
+
+18
+00:01:02,440 --> 00:01:04,854
+The original trees are called base models,
+
+19
+00:01:04,854 --> 00:01:08,590
+and the model combining their
+predictions is called the combiner.
+
+20
+00:01:09,040 --> 00:01:13,500
+But we must be careful about which predictions
+we give our combiner during learning.
+
+21
+00:01:13,950 --> 00:01:18,790
+Predictions on examples that our trees
+already studied might look better than
+
+22
+00:01:18,790 --> 00:01:20,990
+predictions on unfamiliar examples.
+
+23
+00:01:21,440 --> 00:01:25,540
+Let's divide our eight application
+cards into two separate groups.
+
+24
+00:01:25,990 --> 00:01:30,280
+The first group contains applications
+one, two, seven and eight.
+
+25
+00:01:30,730 --> 00:01:35,340
+The second group contains applications
+three, four, five and six.
+
+26
+00:01:35,790 --> 00:01:37,540
+These separate groups are called folds.
+
+27
+00:01:37,990 --> 00:01:42,170
+Begin by building our three
+trees using only the second fold.
+
+28
+00:01:42,620 --> 00:01:46,950
+Each tree learns which repayment outcome
+is more common on each side of its
+
+29
+00:01:46,950 --> 00:01:47,470
+question.
+
+30
+00:01:47,920 --> 00:01:53,402
+Now ask these trees to predict the outcomes
+of the four applications in the first
+
+31
+00:01:53,402 --> 00:01:53,740
+fold.
+
+32
+00:01:54,190 --> 00:01:57,000
+Represent a full-repayment
+prediction with one,
+
+33
+00:01:57,000 --> 00:01:59,690
+and a partial-repayment
+prediction with zero.
+
+34
+00:02:00,140 --> 00:02:05,370
+Application one receives three
+predictions: zero, one and one.
+
+35
+00:02:05,820 --> 00:02:09,400
+Application two receives
+one, zero and one.
+
+36
+00:02:09,850 --> 00:02:14,350
+Application seven receives
+zero, zero and one.
+
+37
+00:02:14,800 --> 00:02:19,070
+Application eight receives
+zero, zero and zero.
+
+38
+00:02:19,520 --> 00:02:22,820
+Save these predictions beside
+their actual repayment outcomes.
+
+39
+00:02:23,270 --> 00:02:25,860
+Now exchange the roles of our two folds.
+
+40
+00:02:26,310 --> 00:02:29,780
+Build three fresh trees
+using only the first fold.
+
+41
+00:02:30,230 --> 00:02:35,574
+Ask these new trees to predict the outcomes
+of the four applications in the second
+
+42
+00:02:35,574 --> 00:02:35,900
+fold.
+
+43
+00:02:36,350 --> 00:02:41,120
+Application three receives
+predictions of one, one and zero.
+
+44
+00:02:41,570 --> 00:02:44,640
+Application four receives
+one, one and one.
+
+45
+00:02:45,090 --> 00:02:48,820
+Application five receives
+one, zero and zero.
+
+46
+00:02:49,270 --> 00:02:53,690
+Application six receives
+zero, one and zero.
+
+47
+00:02:54,140 --> 00:02:59,005
+We now have predictions for all eight
+applications from trees that never studied
+
+48
+00:02:59,005 --> 00:03:00,830
+those particular applications.
+
+49
+00:03:01,280 --> 00:03:03,390
+These are called out-of-fold predictions.
+
+50
+00:03:03,840 --> 00:03:08,804
+Let's restore our original application
+order and give these predictions to our
+
+51
+00:03:08,804 --> 00:03:11,350
+combiner, alongside the actual outcomes.
+
+52
+00:03:11,800 --> 00:03:16,280
+Our small combiner begins by adding
+the three votes for each application.
+
+53
+00:03:16,730 --> 00:03:21,690
+The vote totals are two, two, two,
+three, one, one, one and zero.
+
+54
+00:03:22,140 --> 00:03:27,457
+Now our combiner must learn how many
+full-repayment votes are needed to predict full
+
+55
+00:03:27,457 --> 00:03:28,090
+repayment.
+
+56
+00:03:28,540 --> 00:03:32,570
+First, try requiring at least
+one full-repayment vote.
+
+57
+00:03:33,020 --> 00:03:35,307
+This rule makes three mistakes,
+
+58
+00:03:35,307 --> 00:03:40,840
+incorrectly predicting full repayment
+for applications five, six and seven.
+
+59
+00:03:41,290 --> 00:03:46,370
+Next, try requiring at least two
+full-repayment votes, which gives no mistakes.
+
+60
+00:03:46,820 --> 00:03:50,833
+Finally, require all three
+votes to support full repayment,
+
+61
+00:03:50,833 --> 00:03:55,050
+which gives three mistakes on
+applications one, two and three.
+
+62
+00:03:55,500 --> 00:03:58,995
+Comparing the mistake counts
+of three, zero and three,
+
+63
+00:03:58,995 --> 00:04:01,390
+our combiner selects the second rule.
+
+64
+00:04:01,840 --> 00:04:04,508
+We can write its learned
+rule in one short line:
+
+65
+00:04:04,508 --> 00:04:08,120
+predict full repayment when the
+sum of the votes is at least two.
+
+66
+00:04:08,570 --> 00:04:13,502
+Now rebuild our three base trees
+using all eight original applications,
+
+67
+00:04:13,502 --> 00:04:16,350
+while keeping our learned combining rule.
+
+68
+00:04:16,800 --> 00:04:21,600
+Imagine a new borrower with steady income,
+no savings and a previous loan repaid.
+
+69
+00:04:22,050 --> 00:04:26,390
+Our three trees give predictions
+of one, zero and one.
+
+70
+00:04:26,840 --> 00:04:31,000
+Their sum is two, so our trained
+combiner predicts full repayment.
+
+71
+00:04:31,450 --> 00:04:35,027
+Stacking is useful when different
+models capture different details,
+
+72
+00:04:35,027 --> 00:04:37,910
+and we want to learn how to
+combine their predictions.
+
+73
+00:04:38,360 --> 00:04:40,331
+Our combiner learned a majority vote,
+
+74
+00:04:40,331 --> 00:04:44,327
+but other combiners can learn to give
+different models different amounts of
+
+75
+00:04:44,327 --> 00:04:44,860
+influence.
+
+76
+00:04:45,310 --> 00:04:48,929
+Even though our combiner made
+no mistakes during learning,
+
+77
+00:04:48,929 --> 00:04:52,860
+we still need separate examples
+to evaluate the complete model.
+
+78
+00:04:53,310 --> 00:04:57,830
+And remember to keep each application's
+outcome hidden from the base models
+
+79
+00:04:57,830 --> 00:05:00,120
+producing its out-of-fold predictions.
+
+80
+00:05:00,570 --> 00:05:01,144
+Remember:
+
+81
+00:05:01,144 --> 00:05:06,120
+stacking learns how to combine models
+using predictions made on examples those
+
+82
+00:05:06,120 --> 00:05:07,460
+models did not study.

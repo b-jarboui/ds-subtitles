@@ -1,0 +1,316 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:08,900
+How can the model connect red
+with cup, and cup with fell?
+
+3
+00:00:09,350 --> 00:00:11,235
+Each token carries information,
+
+4
+00:00:11,235 --> 00:00:15,310
+but understanding the sentence
+requires connections between tokens.
+
+5
+00:00:15,760 --> 00:00:17,950
+Let us place our four
+tokens on the screen.
+
+6
+00:00:18,400 --> 00:00:24,010
+Below each token, draw its original
+vector as four connected input circles.
+
+7
+00:00:24,460 --> 00:00:29,010
+Now show the three small networks that
+produce its query, key and value.
+
+8
+00:00:29,460 --> 00:00:32,300
+Each query helps find information
+from the other tokens.
+
+9
+00:00:32,750 --> 00:00:36,430
+Each key helps determine how much
+attention its token receives.
+
+10
+00:00:36,880 --> 00:00:40,420
+Each value carries information
+that its token can share.
+
+11
+00:00:40,870 --> 00:00:45,381
+Imagine four students sitting together
+and sharing information about the same
+
+12
+00:00:45,381 --> 00:00:45,850
+subject.
+
+13
+00:00:46,300 --> 00:00:50,390
+Each student asks a different question but
+receives information from the same group.
+
+14
+00:00:50,840 --> 00:00:53,920
+A student can also use
+information they already have.
+
+15
+00:00:54,370 --> 00:00:57,520
+Our model does something
+similar with its four tokens.
+
+16
+00:00:57,970 --> 00:01:03,350
+Every token uses its own query to receive
+information from the entire sequence.
+
+17
+00:01:03,800 --> 00:01:07,310
+A sequence is an ordered
+group, like our four tokens.
+
+18
+00:01:07,760 --> 00:01:12,100
+This way of sharing information within the
+same sequence is called self-attention.
+
+19
+00:01:12,550 --> 00:01:16,150
+Let us watch each token receive
+information, one token at a time.
+
+20
+00:01:16,600 --> 00:01:18,210
+Start with the first token, the.
+
+21
+00:01:18,660 --> 00:01:20,840
+Its query contains four zeros.
+
+22
+00:01:21,290 --> 00:01:25,260
+Comparing this query with all four
+keys gives four scores of zero.
+
+23
+00:01:25,710 --> 00:01:30,640
+Softmax turns these equal scores
+into four equal attention weights.
+
+24
+00:01:31,090 --> 00:01:34,840
+Each token receives twenty-five
+percent of the attention.
+
+25
+00:01:35,290 --> 00:01:39,920
+Draw four equally thick lines carrying
+information from the four value vectors.
+
+26
+00:01:40,370 --> 00:01:45,160
+Remember that cup carries two,
+zero, and red carries zero, two.
+
+27
+00:01:45,610 --> 00:01:48,840
+The other two value
+vectors contain only zeros.
+
+28
+00:01:49,290 --> 00:01:52,130
+Twenty-five percent of
+two is zero point five.
+
+29
+00:01:52,580 --> 00:01:57,105
+Adding the received information gives
+the output vector zero point five,
+
+30
+00:01:57,105 --> 00:01:58,110
+zero point five.
+
+31
+00:01:58,560 --> 00:02:03,520
+Now move to the token red, whose
+query is two, zero, zero, zero.
+
+32
+00:02:03,970 --> 00:02:07,290
+Its scaled scores are
+zero, zero, one, zero.
+
+33
+00:02:07,740 --> 00:02:12,660
+Cup receives approximately forty-seven
+point five percent of the attention.
+
+34
+00:02:13,110 --> 00:02:17,290
+Each other token receives approximately
+seventeen point five percent.
+
+35
+00:02:17,740 --> 00:02:21,900
+Watch the connection from cup become
+thicker than the other connections.
+
+36
+00:02:22,350 --> 00:02:24,042
+After mixing the values,
+
+37
+00:02:24,042 --> 00:02:29,260
+red receives approximately zero point
+nine five and zero point three five.
+
+38
+00:02:29,710 --> 00:02:34,990
+Next, move to cup, whose query
+is zero, two, zero, zero.
+
+39
+00:02:35,440 --> 00:02:39,150
+Its scaled scores are
+zero, one, zero, zero.
+
+40
+00:02:39,600 --> 00:02:40,285
+This time,
+
+41
+00:02:40,285 --> 00:02:45,420
+red receives approximately forty-seven
+point five percent of the attention.
+
+42
+00:02:45,870 --> 00:02:50,050
+Each other token receives approximately
+seventeen point five percent.
+
+43
+00:02:50,500 --> 00:02:53,480
+Watch the connection from red
+become the thickest connection.
+
+44
+00:02:53,930 --> 00:02:55,485
+After mixing the values,
+
+45
+00:02:55,485 --> 00:03:00,280
+cup receives approximately zero point
+three five and zero point nine five.
+
+46
+00:03:00,730 --> 00:03:06,100
+Finally, move to fell, whose
+query is two, zero, zero, zero.
+
+47
+00:03:06,550 --> 00:03:09,870
+Its scaled scores are
+zero, zero, one, zero.
+
+48
+00:03:10,320 --> 00:03:12,190
+These are the same
+scores we found for red.
+
+49
+00:03:12,640 --> 00:03:15,345
+Fell therefore receives the same mixture:
+
+50
+00:03:15,345 --> 00:03:19,370
+approximately zero point nine
+five and zero point three five.
+
+51
+00:03:19,820 --> 00:03:23,640
+Now place all four output vectors
+below their original tokens.
+
+52
+00:03:24,090 --> 00:03:28,420
+Each output vector contains information
+collected from the same sequence.
+
+53
+00:03:28,870 --> 00:03:32,440
+But different queries can produce
+different mixtures of information.
+
+54
+00:03:32,890 --> 00:03:36,480
+In a real model, these calculations
+can happen at the same time.
+
+55
+00:03:36,930 --> 00:03:42,810
+Every calculation uses the original keys
+and values, not another token's new output.
+
+56
+00:03:43,260 --> 00:03:47,300
+We can describe the calculation for
+each token in one short formula.
+
+57
+00:03:47,750 --> 00:03:52,533
+Each output number equals the sum of the
+matching value numbers multiplied by their
+
+58
+00:03:52,533 --> 00:03:53,570
+attention weights.
+
+59
+00:03:54,020 --> 00:03:59,070
+Self-attention helps the model represent
+each token using information from the
+
+60
+00:03:59,070 --> 00:04:00,300
+surrounding tokens.
+
+61
+00:04:00,750 --> 00:04:05,020
+But notice that red can receive information
+from cup, even though cup comes later.
+
+62
+00:04:05,470 --> 00:04:09,020
+That is a problem when the model must
+predict tokens it has not seen yet.
+
+63
+00:04:09,470 --> 00:04:13,580
+In the next lesson, we will learn how
+to block information from later tokens.
+
+64
+00:04:14,030 --> 00:04:14,633
+Remember:
+
+65
+00:04:14,633 --> 00:04:20,257
+self-attention lets every token collect its
+own mixture of information from the same
+
+66
+00:04:20,257 --> 00:04:20,860
+sequence.

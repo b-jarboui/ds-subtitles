@@ -1,0 +1,223 @@
+1
+00:00:00,800 --> 00:00:04,866
+So far, our tests compared means.
+Soon we will compare spreads,
+
+2
+00:00:04,866 --> 00:00:06,350
+and many means at once.
+
+3
+00:00:06,800 --> 00:00:11,810
+For that, we need two new reference
+curves. This lesson builds the first one.
+
+4
+00:00:12,260 --> 00:00:15,520
+Imagine the factory knows
+its healthy batteries well.
+
+5
+00:00:15,970 --> 00:00:20,930
+A healthy battery lasts twenty hours on
+average, with a typical spread of two hours.
+
+6
+00:00:21,380 --> 00:00:25,550
+We also assume healthy battery hours
+follow the bell-shaped normal curve.
+
+7
+00:00:26,000 --> 00:00:30,730
+The lab tests three batteries:
+twenty-two, sixteen and twenty-one hours.
+
+8
+00:00:31,180 --> 00:00:35,524
+Let's measure each one's distance from
+twenty, counted in steps of two hours.
+
+9
+00:00:35,524 --> 00:00:37,330
+This is called a standard score.
+
+10
+00:00:37,780 --> 00:00:42,400
+Twenty-two is two hours above.
+Two divided by two: plus one.
+
+11
+00:00:42,850 --> 00:00:47,950
+Sixteen is four hours below. Minus
+four divided by two: minus two.
+
+12
+00:00:48,400 --> 00:00:51,310
+Twenty-one is one hour
+above: plus one half.
+
+13
+00:00:51,760 --> 00:00:56,200
+Now we want one number for how far off
+the three batteries are, all together.
+
+14
+00:00:56,650 --> 00:01:01,710
+If we just add the scores, plus and minus
+cancel out. That hides the distances.
+
+15
+00:01:02,160 --> 00:01:06,790
+So we square each score. Squaring
+means multiplying a number by itself,
+
+16
+00:01:06,790 --> 00:01:08,420
+and it is never negative.
+
+17
+00:01:08,870 --> 00:01:10,040
+One squared is one.
+
+18
+00:01:10,490 --> 00:01:12,170
+Minus two squared is four.
+
+19
+00:01:12,620 --> 00:01:14,590
+One half squared is one quarter.
+
+20
+00:01:15,040 --> 00:01:18,510
+Let's draw each square as a little
+block, and stack the blocks.
+
+21
+00:01:18,960 --> 00:01:23,530
+One, plus four, plus one quarter,
+makes five and a quarter.
+
+22
+00:01:23,980 --> 00:01:26,730
+Is five and a quarter a
+lot? Let's ask chance.
+
+23
+00:01:27,180 --> 00:01:32,717
+Imagine a computer pretends to test three
+healthy batteries, squares their scores,
+
+24
+00:01:32,717 --> 00:01:34,810
+and adds them, again and again.
+
+25
+00:01:35,260 --> 00:01:37,550
+Each total drops into a growing bar chart.
+
+26
+00:01:38,000 --> 00:01:43,620
+Look at its shape. Every total is zero
+or more, so nothing falls left of zero.
+
+27
+00:01:44,070 --> 00:01:47,660
+Most totals are small, and a long
+tail stretches to the right.
+
+28
+00:01:48,110 --> 00:01:53,310
+On average, the totals land near
+three: one for each squared piece.
+
+29
+00:01:53,760 --> 00:01:57,826
+This shape is called the chi-square
+distribution. Chi is a Greek letter,
+
+30
+00:01:57,826 --> 00:01:58,730
+said like "kai".
+
+31
+00:01:59,180 --> 00:02:03,860
+The number of squared pieces, here
+three, is called its degrees of freedom.
+
+32
+00:02:04,310 --> 00:02:08,880
+With more pieces, the hump moves right
+and becomes more even on both sides.
+
+33
+00:02:09,330 --> 00:02:11,136
+Back to our five and a quarter.
+
+34
+00:02:11,136 --> 00:02:15,040
+Totals this big or bigger happen
+about fifteen percent of the time.
+
+35
+00:02:15,490 --> 00:02:19,090
+Only five percent of totals go
+beyond about seven point eight.
+
+36
+00:02:19,540 --> 00:02:22,310
+So our three batteries look
+normal for a healthy batch.
+
+37
+00:02:22,760 --> 00:02:26,800
+The formula: chi-square equals the
+sum of the squared standard scores.
+
+38
+00:02:27,250 --> 00:02:31,390
+In words: square each distance
+in spreads, then add them up.
+
+39
+00:02:31,840 --> 00:02:36,580
+What is it for? It is the reference
+curve for any total of squared distances.
+
+40
+00:02:37,030 --> 00:02:40,735
+A sample's variance is also
+built from squared distances,
+
+41
+00:02:40,735 --> 00:02:44,570
+so chi-square describes how
+much a spread estimate wobbles.
+
+42
+00:02:45,020 --> 00:02:48,136
+Here is the trap. The
+pieces must be independent,
+
+43
+00:02:48,136 --> 00:02:51,760
+meaning one battery does not
+affect another, bell-shaped,
+
+44
+00:02:51,760 --> 00:02:54,240
+and each must be a true standard score.
+
+45
+00:02:54,690 --> 00:02:59,600
+If the true mean or spread is wrong,
+the total is not chi-square any more.
+
+46
+00:03:00,050 --> 00:03:04,423
+In one sentence: square some
+independent standard scores, add them,
+
+47
+00:03:04,423 --> 00:03:07,230
+and their total follows
+a chi-square curve.

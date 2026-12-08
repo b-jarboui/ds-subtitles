@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:05,240
+It is a cold winter night. The gardener
+worries about frost on the tomato plants.
+
+2
+00:00:05,690 --> 00:00:09,520
+Frost is ice that forms on plants
+when the air reaches zero degrees.
+
+3
+00:00:09,970 --> 00:00:14,110
+Sensor A sends a reading every hour,
+from one to five in the morning.
+
+4
+00:00:14,560 --> 00:00:16,330
+One o'clock: two degrees.
+
+5
+00:00:16,780 --> 00:00:18,740
+Two o'clock: zero degrees.
+
+6
+00:00:19,190 --> 00:00:20,950
+Three o'clock: four degrees.
+
+7
+00:00:21,400 --> 00:00:25,090
+Four o'clock: nothing. The
+cell in the log is empty.
+
+8
+00:00:25,540 --> 00:00:27,400
+Five o'clock: six degrees.
+
+9
+00:00:27,850 --> 00:00:32,696
+Let's draw them as dots on a time line.
+At four o'clock, there is a hollow,
+
+10
+00:00:32,696 --> 00:00:33,600
+dashed circle.
+
+11
+00:00:34,050 --> 00:00:38,440
+The zero and the empty cell can look
+alike. Both seem to say "nothing".
+
+12
+00:00:38,890 --> 00:00:40,460
+But they mean very different things.
+
+13
+00:00:40,910 --> 00:00:45,140
+Zero degrees is a real reading.
+The sensor measured the air,
+
+14
+00:00:45,140 --> 00:00:47,960
+and the air was at zero. Close to frost.
+
+15
+00:00:48,410 --> 00:00:50,405
+The empty cell means no value arrived.
+
+16
+00:00:50,405 --> 00:00:52,820
+We don't know the
+temperature at four o'clock.
+
+17
+00:00:53,270 --> 00:00:56,684
+An empty cell like this is
+called a missing value.
+
+18
+00:00:56,684 --> 00:01:00,850
+In data tables it is often
+written as N A, for not available.
+
+19
+00:01:01,300 --> 00:01:04,593
+Now let's find the average
+temperature of the night. Remember:
+
+20
+00:01:04,593 --> 00:01:06,930
+the mean is the total,
+divided by the count.
+
+21
+00:01:07,380 --> 00:01:11,550
+The right way: use the four real
+readings, and leave the missing one out.
+
+22
+00:01:12,000 --> 00:01:15,210
+Two plus zero plus four
+plus six is twelve.
+
+23
+00:01:15,660 --> 00:01:18,930
+Twelve divided by four
+readings is three degrees.
+
+24
+00:01:19,380 --> 00:01:23,250
+Now a common mistake: someone
+fills the empty cell with a zero.
+
+25
+00:01:23,700 --> 00:01:26,560
+The total is still twelve,
+but now we divide by five.
+
+26
+00:01:27,010 --> 00:01:30,100
+Twelve divided by five is
+two point four degrees.
+
+27
+00:01:30,550 --> 00:01:34,190
+The night looks colder than it was,
+because we invented a frozen hour.
+
+28
+00:01:34,640 --> 00:01:39,880
+Now the opposite mistake: someone treats
+the real zero as missing, and drops it.
+
+29
+00:01:40,330 --> 00:01:44,470
+Two plus four plus six is still
+twelve, but now we divide by three.
+
+30
+00:01:44,920 --> 00:01:47,620
+Twelve divided by three is four degrees.
+
+31
+00:01:48,070 --> 00:01:51,462
+The night looks warmer than it
+was. We threw away the coldest,
+
+32
+00:01:51,462 --> 00:01:52,720
+most important reading.
+
+33
+00:01:53,170 --> 00:01:59,320
+So we have three answers: two point four,
+three, and four. Only three is right.
+
+34
+00:01:59,770 --> 00:02:03,231
+In short: a zero counts in
+the total and in the count.
+
+35
+00:02:03,231 --> 00:02:05,410
+A missing value counts in neither.
+
+36
+00:02:05,860 --> 00:02:09,249
+As a formula: mean equals
+the sum of the real readings,
+
+37
+00:02:09,249 --> 00:02:11,590
+divided by the count of real readings.
+
+38
+00:02:12,040 --> 00:02:14,790
+Here: twelve divided by
+four, which is three.
+
+39
+00:02:15,240 --> 00:02:19,870
+What is it for? Keeping zero and missing
+apart keeps your averages honest.
+
+40
+00:02:20,320 --> 00:02:23,060
+It also tells you how many
+readings you really have.
+
+41
+00:02:23,510 --> 00:02:27,900
+Here is a common trap: some systems
+save a missing reading as zero,
+
+42
+00:02:27,900 --> 00:02:30,980
+or as a strange code like
+minus nine nine nine.
+
+43
+00:02:31,430 --> 00:02:34,444
+Always check how missing values
+are written in your data,
+
+44
+00:02:34,444 --> 00:02:36,030
+before you calculate anything.
+
+45
+00:02:36,480 --> 00:02:39,733
+Most software leaves missing
+values out of an average for you,
+
+46
+00:02:39,733 --> 00:02:41,780
+but only if they are stored as missing.
+
+47
+00:02:42,230 --> 00:02:47,185
+And leaving the missing one out is only
+safe if the gap has nothing to do with the
+
+48
+00:02:47,185 --> 00:02:47,910
+temperature.
+
+49
+00:02:48,360 --> 00:02:50,950
+Why a value went missing
+is our next question.
+
+50
+00:02:51,400 --> 00:02:57,049
+In one sentence: a zero is a measurement,
+a missing value is the absence of one,
+
+51
+00:02:57,049 --> 00:02:58,320
+so never mix them.

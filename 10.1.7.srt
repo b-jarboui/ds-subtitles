@@ -1,0 +1,174 @@
+1
+00:00:00,800 --> 00:00:04,030
+R-squared gave us a share.
+But a renter wants dollars.
+
+2
+00:00:04,480 --> 00:00:06,870
+How far from the line
+is a typical apartment?
+
+3
+00:00:07,320 --> 00:00:09,560
+Look at the twelve residual sticks again.
+
+4
+00:00:10,010 --> 00:00:11,740
+We want one typical stick length.
+
+5
+00:00:12,190 --> 00:00:15,468
+Chapter one had a tool like
+this: the standard deviation,
+
+6
+00:00:15,468 --> 00:00:18,170
+the typical distance of
+values from their mean.
+
+7
+00:00:18,620 --> 00:00:22,290
+Start from the sum of squared
+residuals: twenty-five thousand.
+
+8
+00:00:22,740 --> 00:00:25,840
+A first guess is to share it
+among the twelve apartments.
+
+9
+00:00:26,290 --> 00:00:29,470
+That gives about two thousand
+and eighty-three per apartment.
+
+10
+00:00:29,920 --> 00:00:35,200
+The square root brings it back to dollars:
+about forty-five dollars and sixty cents.
+
+11
+00:00:35,650 --> 00:00:40,380
+A square root is the number that,
+times itself, gives back the number.
+
+12
+00:00:40,830 --> 00:00:43,640
+But this guess is a little
+too small. Here is why.
+
+13
+00:00:44,090 --> 00:00:46,550
+The line was chosen to
+hug these very dots.
+
+14
+00:00:47,000 --> 00:00:51,790
+Picture only two apartments. A line
+through two dots fits them perfectly.
+
+15
+00:00:52,240 --> 00:00:55,510
+Both residuals are zero,
+even though rents are noisy.
+
+16
+00:00:55,960 --> 00:00:59,340
+With two apartments, nothing
+is left to measure the noise.
+
+17
+00:00:59,790 --> 00:01:03,820
+Each number the line fits uses
+up one piece of information.
+
+18
+00:01:04,270 --> 00:01:07,990
+Our line fitted two numbers:
+the slope and the intercept.
+
+19
+00:01:08,440 --> 00:01:12,610
+So, out of twelve apartments, ten
+pieces of information are left.
+
+20
+00:01:13,060 --> 00:01:18,280
+These leftover pieces are called degrees of
+freedom: twelve minus two, which is ten.
+
+21
+00:01:18,730 --> 00:01:22,300
+So we share the twenty-five
+thousand among ten, not twelve.
+
+22
+00:01:22,750 --> 00:01:26,480
+Twenty-five thousand divided by
+ten is two thousand five hundred.
+
+23
+00:01:26,930 --> 00:01:29,980
+The square root of two thousand
+five hundred is fifty.
+
+24
+00:01:30,430 --> 00:01:33,390
+So a typical apartment sits about
+fifty dollars from the line.
+
+25
+00:01:33,840 --> 00:01:38,820
+Some sit closer and some farther.
+Fifty is the usual size of the gap.
+
+26
+00:01:39,270 --> 00:01:41,750
+This number is called the
+residual standard error.
+
+27
+00:01:42,200 --> 00:01:45,160
+In words: take the sum
+of squared residuals.
+
+28
+00:01:45,610 --> 00:01:48,080
+Divide it by the number
+of apartments minus two.
+
+29
+00:01:48,530 --> 00:01:49,780
+Then take the square root.
+
+30
+00:01:50,230 --> 00:01:53,840
+What is it for? It gives the
+noise around the line, in dollars.
+
+31
+00:01:54,290 --> 00:01:58,060
+We will use it in the next lessons,
+for the slope and for predictions.
+
+32
+00:01:58,510 --> 00:02:03,540
+Here is the trap. Dividing by twelve makes
+the noise look smaller than it really is.
+
+33
+00:02:03,990 --> 00:02:06,240
+About forty-six dollars instead of fifty.
+
+34
+00:02:06,690 --> 00:02:09,940
+The line would look better than it
+will really be on new apartments.
+
+35
+00:02:10,390 --> 00:02:15,150
+In one sentence: the residual standard
+error is the typical gap from the line,
+
+36
+00:02:15,150 --> 00:02:16,920
+using ten degrees of freedom.

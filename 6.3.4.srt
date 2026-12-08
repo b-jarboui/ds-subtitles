@@ -1,0 +1,294 @@
+1
+00:00:00,800 --> 00:00:04,147
+The repair shop's posterior
+is now beta five, fifteen.
+
+2
+00:00:04,147 --> 00:00:06,130
+Its mean is twenty five percent.
+
+3
+00:00:06,580 --> 00:00:10,550
+The owner asks: so is the
+failure rate twenty five percent?
+
+4
+00:00:11,000 --> 00:00:15,390
+Not exactly. After only ten parts,
+many rates are still believable.
+
+5
+00:00:15,840 --> 00:00:20,040
+The owner wants a range: from where,
+to where, is the rate probably?
+
+6
+00:00:20,490 --> 00:00:22,350
+Let's look at the green
+posterior hill again.
+
+7
+00:00:22,800 --> 00:00:27,044
+Under the hill, the total area is
+one. That is all of our belief,
+
+8
+00:00:27,044 --> 00:00:28,350
+one hundred percent.
+
+9
+00:00:28,800 --> 00:00:34,251
+The area above any stretch of the line is
+the probability that the rate lies in that
+
+10
+00:00:34,251 --> 00:00:34,770
+stretch.
+
+11
+00:00:35,220 --> 00:00:39,730
+You met this in unit five:
+probability as area under a curve.
+
+12
+00:00:40,180 --> 00:00:43,270
+Now we will cut off the two
+thin tails and keep the middle.
+
+13
+00:00:43,720 --> 00:00:45,532
+Let's shade the hill from the left,
+
+14
+00:00:45,532 --> 00:00:48,430
+until we have shaded two and
+a half percent of the area.
+
+15
+00:00:48,880 --> 00:00:51,030
+That stops at about nine
+percent on the line.
+
+16
+00:00:51,480 --> 00:00:55,760
+Now shade from the right, until we have
+shaded another two and a half percent.
+
+17
+00:00:56,210 --> 00:00:58,230
+That stops at about forty six percent.
+
+18
+00:00:58,680 --> 00:01:03,742
+What is left in the middle? One hundred,
+minus two and a half, minus two and a half:
+
+19
+00:01:03,742 --> 00:01:05,670
+ninety five percent of the area.
+
+20
+00:01:06,120 --> 00:01:08,165
+So, given our prior and our batch,
+
+21
+00:01:08,165 --> 00:01:13,217
+there is a ninety five percent probability
+that the failure rate is between nine and
+
+22
+00:01:13,217 --> 00:01:14,300
+forty six percent.
+
+23
+00:01:14,750 --> 00:01:17,694
+This range is called a
+credible interval. Here,
+
+24
+00:01:17,694 --> 00:01:20,200
+a ninety five percent credible interval.
+
+25
+00:01:20,650 --> 00:01:23,992
+Credible means believable.
+It is the range you believe,
+
+26
+00:01:23,992 --> 00:01:26,240
+with ninety five percent probability.
+
+27
+00:01:26,690 --> 00:01:29,820
+Let's try a narrower one. Keep
+only the middle ninety percent.
+
+28
+00:01:30,270 --> 00:01:33,742
+It runs from about eleven
+to about forty two percent.
+
+29
+00:01:33,742 --> 00:01:36,100
+Less certainty buys a shorter range.
+
+30
+00:01:36,550 --> 00:01:39,026
+We can also ask one-sided questions, like:
+
+31
+00:01:39,026 --> 00:01:41,560
+how likely is the rate
+below forty percent?
+
+32
+00:01:42,010 --> 00:01:46,760
+Shade everything left of forty. That
+area is about ninety three percent.
+
+33
+00:01:47,210 --> 00:01:49,640
+Here is the short version, in words.
+
+34
+00:01:50,090 --> 00:01:53,390
+A ninety five percent credible
+interval has two ends.
+
+35
+00:01:53,840 --> 00:01:57,980
+The left end has two and a half
+percent of the posterior area below it.
+
+36
+00:01:58,430 --> 00:02:02,300
+The right end has two and a half
+percent of the posterior area above it.
+
+37
+00:02:02,750 --> 00:02:08,176
+In everyday words: cut equal small tails
+off the posterior, and keep the middle.
+
+38
+00:02:08,176 --> 00:02:11,500
+This equal-tails range is
+the most common choice.
+
+39
+00:02:11,950 --> 00:02:15,400
+Why is the range so wide,
+from nine to forty six?
+
+40
+00:02:15,850 --> 00:02:19,433
+Because ten parts are few. More
+parts would make the hill narrower,
+
+41
+00:02:19,433 --> 00:02:20,770
+and the interval shorter.
+
+42
+00:02:21,220 --> 00:02:23,591
+Compare with the prior, before the batch.
+
+43
+00:02:23,591 --> 00:02:27,870
+Its ninety five percent range ran from
+about three to forty eight percent.
+
+44
+00:02:28,320 --> 00:02:30,190
+The batch has already
+tightened our belief.
+
+45
+00:02:30,640 --> 00:02:35,300
+What is it for? It tells the owner both
+a likely range and how sure to be.
+
+46
+00:02:35,750 --> 00:02:40,327
+For example: if a customer contract
+needs a rate below fifty percent,
+
+47
+00:02:40,327 --> 00:02:42,450
+the owner is already quite safe.
+
+48
+00:02:42,900 --> 00:02:47,170
+But if it needs a rate below twenty
+percent, the owner cannot promise that yet.
+
+49
+00:02:47,620 --> 00:02:51,991
+You may remember confidence intervals from
+chapter six point two. They look alike,
+
+50
+00:02:51,991 --> 00:02:53,590
+but they say different things.
+
+51
+00:02:54,040 --> 00:02:56,680
+A confidence interval is a
+promise about the method.
+
+52
+00:02:57,130 --> 00:02:58,808
+Over many repeated samples,
+
+53
+00:02:58,808 --> 00:03:02,660
+ninety five percent of such ranges
+would catch the true value.
+
+54
+00:03:03,110 --> 00:03:06,297
+A credible interval is
+about this rate, right now:
+
+55
+00:03:06,297 --> 00:03:09,420
+ninety five percent of
+our belief lies inside it.
+
+56
+00:03:09,870 --> 00:03:11,283
+Here is a common trap.
+
+57
+00:03:11,283 --> 00:03:15,970
+A credible interval is only as good
+as the prior and the model behind it.
+
+58
+00:03:16,420 --> 00:03:21,320
+Change the prior, and the interval
+moves. We will test that in lesson six.
+
+59
+00:03:21,770 --> 00:03:26,090
+Another trap: the interval is about
+the rate, not about single parts.
+
+60
+00:03:26,540 --> 00:03:31,263
+It does not say that between nine and
+forty six percent of tomorrow's parts will
+
+61
+00:03:31,263 --> 00:03:33,330
+fail. Single batches can vary more.
+
+62
+00:03:33,780 --> 00:03:38,624
+In one sentence: a credible interval
+keeps the middle share of the posterior,
+
+63
+00:03:38,624 --> 00:03:41,580
+and says where the unknown
+value probably lies.

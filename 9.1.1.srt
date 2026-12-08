@@ -1,0 +1,220 @@
+1
+00:00:00,800 --> 00:00:03,080
+Imagine you are comparing
+three apartments.
+
+2
+00:00:03,530 --> 00:00:07,330
+Can you see which listings are
+alike without rereading every card?
+
+3
+00:00:07,780 --> 00:00:12,700
+Lay the cards for apartment A, apartment
+B, and apartment C side by side.
+
+4
+00:00:13,150 --> 00:00:17,370
+Each card has a floor area, a
+building age, and a monthly rent.
+
+5
+00:00:17,820 --> 00:00:20,920
+We count floor area in
+chunks of ten square metres.
+
+6
+00:00:21,370 --> 00:00:24,630
+Building age counts years
+since the building was built.
+
+7
+00:00:25,080 --> 00:00:28,170
+Monthly rent is what the listing
+asks you to pay each month.
+
+8
+00:00:28,620 --> 00:00:31,310
+Let’s put floor area and
+building age on a map.
+
+9
+00:00:31,760 --> 00:00:34,140
+Leave the monthly rent
+visible on each card.
+
+10
+00:00:34,590 --> 00:00:37,410
+The line across the bottom
+counts area chunks.
+
+11
+00:00:37,860 --> 00:00:40,080
+The line up the side counts years of age.
+
+12
+00:00:40,530 --> 00:00:43,400
+The little marks on each
+line are one step apart.
+
+13
+00:00:43,850 --> 00:00:46,860
+Start at the corner where
+both lines read zero.
+
+14
+00:00:47,310 --> 00:00:48,680
+Find apartment B's card.
+
+15
+00:00:49,130 --> 00:00:50,580
+It has six area chunks.
+
+16
+00:00:51,030 --> 00:00:52,420
+Move six steps to the right.
+
+17
+00:00:52,870 --> 00:00:54,350
+The building is two years old.
+
+18
+00:00:54,800 --> 00:00:56,090
+Move two steps up from there.
+
+19
+00:00:56,540 --> 00:00:58,890
+Put a dot where you land and label it B.
+
+20
+00:00:59,340 --> 00:01:02,650
+Each measurement we record for an
+apartment is called a feature.
+
+21
+00:01:03,100 --> 00:01:05,980
+The numbers that tell us where to
+place a point are its coordinates.
+
+22
+00:01:06,430 --> 00:01:09,080
+An ordered list of those
+numbers is called a vector.
+
+23
+00:01:09,530 --> 00:01:13,010
+Our two-number feature vector
+for B reads six, then two.
+
+24
+00:01:13,460 --> 00:01:17,190
+The position in the list tells you
+which feature a number belongs to.
+
+25
+00:01:17,640 --> 00:01:20,060
+Now follow the same directions
+for the other cards.
+
+26
+00:01:20,510 --> 00:01:23,000
+For A, go three steps
+right from the corner.
+
+27
+00:01:23,450 --> 00:01:25,710
+Then go fourteen steps
+up and place its dot.
+
+28
+00:01:26,160 --> 00:01:28,740
+For C, go nine steps
+right from the corner.
+
+29
+00:01:29,190 --> 00:01:31,460
+Then go fourteen steps
+up and place its dot.
+
+30
+00:01:31,910 --> 00:01:34,530
+The A and C dots sit at the same height.
+
+31
+00:01:34,980 --> 00:01:36,510
+Their buildings are the same age.
+
+32
+00:01:36,960 --> 00:01:39,780
+C sits six area steps
+farther right than A.
+
+33
+00:01:40,230 --> 00:01:42,420
+That tells you C has more floor space.
+
+34
+00:01:42,870 --> 00:01:45,931
+Together the grid lines
+give us a feature space,
+
+35
+00:01:45,931 --> 00:01:48,290
+a map with one direction per feature.
+
+36
+00:01:48,740 --> 00:01:53,360
+Imagine adding a third measuring line
+for rent that comes out of the page.
+
+37
+00:01:53,810 --> 00:01:55,840
+Use one step per dollar in that direction.
+
+38
+00:01:56,290 --> 00:02:01,760
+B's full list reads six for area, two
+for age, and eleven hundred for rent.
+
+39
+00:02:02,210 --> 00:02:07,050
+On the flat screen, the dots compare area
+and age while the cards show the rents.
+
+40
+00:02:07,500 --> 00:02:11,280
+A feature vector lets you compare the
+same measurements across listings.
+
+41
+00:02:11,730 --> 00:02:14,060
+Watch out for changing
+the order partway through.
+
+42
+00:02:14,510 --> 00:02:18,200
+If you read B's list as age first,
+you put it in the wrong place.
+
+43
+00:02:18,650 --> 00:02:20,870
+In Try it, drag B to match its card.
+
+44
+00:02:21,320 --> 00:02:23,610
+Then find the pair of dots
+on the same age line.
+
+45
+00:02:24,060 --> 00:02:27,600
+Tap New data to try placing
+a fresh set of listings.
+
+46
+00:02:28,050 --> 00:02:32,074
+A feature vector puts one apartment's
+measurements in a fixed order so you can
+
+47
+00:02:32,074 --> 00:02:33,260
+compare it with others.

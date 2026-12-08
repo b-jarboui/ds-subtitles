@@ -1,0 +1,316 @@
+1
+00:00:00,800 --> 00:00:04,950
+Back at the bottling plant, the
+inspector measures four bottles each day.
+
+2
+00:00:05,400 --> 00:00:10,430
+The true average fill, our hidden parameter,
+is five hundred and one millilitres.
+
+3
+00:00:10,880 --> 00:00:15,180
+Two people turn the same four bottles
+into a guess, in two different ways.
+
+4
+00:00:15,630 --> 00:00:20,880
+The inspector uses the plain average of
+the four fills. Let's call this recipe A.
+
+5
+00:00:21,330 --> 00:00:24,677
+The manager is more cautious.
+The machine has a dial,
+
+6
+00:00:24,677 --> 00:00:26,950
+and the dial is set to five hundred.
+
+7
+00:00:27,400 --> 00:00:29,175
+She trusts the dial a little.
+
+8
+00:00:29,175 --> 00:00:33,399
+She takes the point halfway between
+the sample mean and five hundred.
+
+9
+00:00:33,399 --> 00:00:34,440
+This is recipe B.
+
+10
+00:00:34,890 --> 00:00:39,483
+The dial is the setting the machine
+aims for. It is not the true average,
+
+11
+00:00:39,483 --> 00:00:40,490
+which is hidden.
+
+12
+00:00:40,940 --> 00:00:45,540
+A rule that turns a sample into a guess
+is called an estimator. It is a recipe.
+
+13
+00:00:45,990 --> 00:00:48,880
+The number it gives for one
+sample is called an estimate.
+
+14
+00:00:49,330 --> 00:00:52,350
+Let's try both recipes on the four
+samples from the last lesson.
+
+15
+00:00:52,800 --> 00:00:58,240
+Sample one has mean five hundred and
+two. Recipe A says five hundred and two.
+
+16
+00:00:58,690 --> 00:01:02,372
+Recipe B goes halfway from five
+hundred and two to five hundred:
+
+17
+00:01:02,372 --> 00:01:04,040
+it says five hundred and one.
+
+18
+00:01:04,490 --> 00:01:09,310
+Sample two has mean five hundred.
+Both recipes say five hundred.
+
+19
+00:01:09,760 --> 00:01:13,247
+Sample three has mean five
+hundred and one and a half.
+
+20
+00:01:13,247 --> 00:01:15,700
+That is one and a half above the dial.
+
+21
+00:01:16,150 --> 00:01:20,388
+Halfway means half of that gap:
+three quarters of a millilitre.
+
+22
+00:01:20,388 --> 00:01:23,550
+So recipe B says five
+hundred point seven five.
+
+23
+00:01:24,000 --> 00:01:29,034
+Sample four has mean five hundred and
+a half. Half of that half is a quarter.
+
+24
+00:01:29,034 --> 00:01:31,780
+Recipe B says five hundred point two five.
+
+25
+00:01:32,230 --> 00:01:37,310
+Now let's put the cyan dots of recipe A on
+the line, and the pink dots of recipe B.
+
+26
+00:01:37,760 --> 00:01:39,780
+Where is the middle of each group of dots?
+
+27
+00:01:40,230 --> 00:01:44,370
+The four cyan dots add up to two
+thousand and four. Shared over four,
+
+28
+00:01:44,370 --> 00:01:46,110
+that is five hundred and one.
+
+29
+00:01:46,560 --> 00:01:48,160
+Their middle sits right on the gold line.
+
+30
+00:01:48,610 --> 00:01:52,425
+The four pink dots add up to two
+thousand and two. Shared over four,
+
+31
+00:01:52,425 --> 00:01:54,220
+that is five hundred and a half.
+
+32
+00:01:54,670 --> 00:01:57,890
+Their middle sits half a
+millilitre below the gold line.
+
+33
+00:01:58,340 --> 00:02:00,535
+Four samples are only a small test.
+
+34
+00:02:00,535 --> 00:02:04,550
+So let's imagine the inspector
+repeats this every day for years.
+
+35
+00:02:05,000 --> 00:02:09,540
+Thousands of cyan dots pile up. Their
+middle stays at five hundred and one.
+
+36
+00:02:09,990 --> 00:02:14,910
+Thousands of pink dots pile up too. Their
+middle stays at five hundred and a half.
+
+37
+00:02:15,360 --> 00:02:19,874
+That middle of many, many estimates
+is the long-run mean of the recipe.
+
+38
+00:02:19,874 --> 00:02:23,370
+In the unit on chance, we
+called it the expected value.
+
+39
+00:02:23,820 --> 00:02:26,360
+Why five hundred and a
+half? In the long run,
+
+40
+00:02:26,360 --> 00:02:29,070
+the sample means centre
+on five hundred and one.
+
+41
+00:02:29,520 --> 00:02:33,055
+Recipe B goes halfway from there
+to five hundred, every time.
+
+42
+00:02:33,055 --> 00:02:37,750
+Halfway between five hundred and one and
+five hundred is five hundred and a half.
+
+43
+00:02:38,200 --> 00:02:42,647
+So recipe B always leans toward
+the dial. In the long run,
+
+44
+00:02:42,647 --> 00:02:45,330
+it lands half a millilitre too low.
+
+45
+00:02:45,780 --> 00:02:48,070
+This long-run lean is called bias.
+
+46
+00:02:48,520 --> 00:02:53,110
+Bias equals the long-run mean of
+the estimates, minus the true value.
+
+47
+00:02:53,560 --> 00:02:59,920
+For recipe A: five hundred and one, minus
+five hundred and one, is zero. No lean.
+
+48
+00:03:00,370 --> 00:03:03,290
+A recipe with zero bias
+is called unbiased.
+
+49
+00:03:03,740 --> 00:03:09,420
+For recipe B: five hundred and a half,
+minus five hundred and one, is minus a half.
+
+50
+00:03:09,870 --> 00:03:14,110
+The minus sign tells the
+direction: recipe B leans low.
+
+51
+00:03:14,560 --> 00:03:18,749
+Think of two archers. One spreads
+arrows all around the centre.
+
+52
+00:03:18,749 --> 00:03:23,270
+The other's arrows always gather a
+little to the left of the centre.
+
+53
+00:03:23,720 --> 00:03:26,990
+The first archer has no
+bias. The second one has.
+
+54
+00:03:27,440 --> 00:03:31,559
+What is it for? Bias tells you if
+a recipe, used again and again,
+
+55
+00:03:31,559 --> 00:03:33,080
+misses in one direction.
+
+56
+00:03:33,530 --> 00:03:36,491
+When you choose a method for
+a survey or a quality check,
+
+57
+00:03:36,491 --> 00:03:38,880
+you want to know its lean
+before you trust it.
+
+58
+00:03:39,330 --> 00:03:44,160
+Here is a common trap. Bias is about
+the recipe, not about one guess.
+
+59
+00:03:44,610 --> 00:03:49,280
+On sample one, recipe B said five
+hundred and one: a perfect hit.
+
+60
+00:03:49,730 --> 00:03:55,290
+Yet recipe B is still biased. One lucky
+hit does not change its long-run lean.
+
+61
+00:03:55,740 --> 00:04:00,254
+And a single estimate from recipe
+A can miss by a whole millilitre.
+
+62
+00:04:00,254 --> 00:04:02,680
+Unbiased does not mean always right.
+
+63
+00:04:03,130 --> 00:04:08,214
+So is recipe B simply worse? Not so
+fast. Look again at the pink dots:
+
+64
+00:04:08,214 --> 00:04:10,030
+they sit closer together.
+
+65
+00:04:10,480 --> 00:04:14,950
+In the next lesson, we measure how
+widely each recipe's guesses spread.
+
+66
+00:04:15,400 --> 00:04:16,465
+In one sentence:
+
+67
+00:04:16,465 --> 00:04:21,460
+bias is how far a recipe's long-run
+average guess sits from the true value.

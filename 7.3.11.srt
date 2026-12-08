@@ -1,0 +1,275 @@
+1
+00:00:00,800 --> 00:00:02,910
+Let's go back to our ten customer ratings.
+
+2
+00:00:03,360 --> 00:00:09,977
+Old script: one, two, three, four and
+seven. New script: five, six, eight,
+
+3
+00:00:09,977 --> 00:00:11,140
+nine and ten.
+
+4
+00:00:11,590 --> 00:00:14,070
+This time, let's compare plain averages.
+
+5
+00:00:14,520 --> 00:00:20,600
+Old: the ratings add up to seventeen. Divided
+by five, the mean is three point four.
+
+6
+00:00:21,050 --> 00:00:24,950
+New: they add up to thirty-eight.
+The mean is seven point six.
+
+7
+00:00:25,400 --> 00:00:29,610
+The gap is seven point six minus
+three point four: four point two.
+
+8
+00:00:30,060 --> 00:00:32,956
+Your question: could a gap
+this big appear by luck,
+
+9
+00:00:32,956 --> 00:00:34,830
+if the script made no difference?
+
+10
+00:00:35,280 --> 00:00:37,150
+Here is a very natural idea.
+
+11
+00:00:37,600 --> 00:00:41,976
+If the script made no difference, each
+customer would have given the same rating,
+
+12
+00:00:41,976 --> 00:00:43,380
+whichever script they got.
+
+13
+00:00:43,830 --> 00:00:46,801
+Then the labels "old" and
+"new" are just stickers.
+
+14
+00:00:46,801 --> 00:00:49,950
+Any five customers could
+have worn the "old" sticker.
+
+15
+00:00:50,400 --> 00:00:52,580
+So let's peel off the
+stickers and shuffle them.
+
+16
+00:00:53,030 --> 00:00:54,965
+Picture ten cards with ratings.
+
+17
+00:00:54,965 --> 00:00:59,520
+Five amber stickers and five cyan
+stickers are mixed and dealt at random.
+
+18
+00:00:59,970 --> 00:01:02,738
+After a shuffle, we compute the gap again:
+
+19
+00:01:02,738 --> 00:01:06,230
+mean of the cyan cards minus
+mean of the amber cards.
+
+20
+00:01:06,680 --> 00:01:12,808
+Shuffle one: the gap is zero point six.
+Shuffle two: minus one point four.
+
+21
+00:01:12,808 --> 00:01:15,210
+Shuffle three: two point two.
+
+22
+00:01:15,660 --> 00:01:21,550
+Each gap becomes one dot on a line. The
+dots pile up into a hill centred on zero.
+
+23
+00:01:22,000 --> 00:01:26,890
+This hill is the null distribution. It
+shows the gaps that luck alone produces.
+
+24
+00:01:27,340 --> 00:01:31,863
+How many shuffles are there in total?
+Ten cards split into two groups of five:
+
+25
+00:01:31,863 --> 00:01:33,660
+two hundred and fifty-two ways.
+
+26
+00:01:34,110 --> 00:01:35,720
+A computer can try every one.
+
+27
+00:01:36,170 --> 00:01:38,980
+Now we mark our real gap,
+four point two, on the line.
+
+28
+00:01:39,430 --> 00:01:44,212
+Only four of the two hundred and fifty-two
+shuffles give a gap of four point two or
+
+29
+00:01:44,212 --> 00:01:44,500
+more.
+
+30
+00:01:44,950 --> 00:01:48,150
+And four give a gap that big
+the other way, with old ahead.
+
+31
+00:01:48,600 --> 00:01:51,821
+Together: eight out of
+two hundred and fifty-two.
+
+32
+00:01:51,821 --> 00:01:54,910
+The p-value is about zero
+point zero three two.
+
+33
+00:01:55,360 --> 00:01:59,910
+So we reject the null. Our real labelling
+is one of the most extreme there is.
+
+34
+00:02:00,360 --> 00:02:04,632
+This is called a permutation test.
+A permutation is a reordering,
+
+35
+00:02:04,632 --> 00:02:06,670
+here a reshuffle of the labels.
+
+36
+00:02:07,120 --> 00:02:10,460
+With bigger data, there are far
+too many shuffles to try them all.
+
+37
+00:02:10,910 --> 00:02:14,364
+Then the computer draws, say,
+one thousand random shuffles.
+
+38
+00:02:14,364 --> 00:02:17,760
+The share as extreme as ours
+is close to the exact answer.
+
+39
+00:02:18,210 --> 00:02:19,810
+The formula is the recipe.
+
+40
+00:02:20,260 --> 00:02:24,371
+p equals the number of shuffles with
+a gap at least as extreme as ours,
+
+41
+00:02:24,371 --> 00:02:26,340
+divided by the number of shuffles.
+
+42
+00:02:26,790 --> 00:02:31,460
+Read it: what share of luck-only worlds
+look as extreme as the real one.
+
+43
+00:02:31,910 --> 00:02:38,038
+What is it for? Almost any comparison.
+You choose the measure: a mean, a median,
+
+44
+00:02:38,038 --> 00:02:39,570
+a share, a rank sum.
+
+45
+00:02:40,020 --> 00:02:44,270
+It needs no bell curve. The data
+build their own null distribution.
+
+46
+00:02:44,720 --> 00:02:49,310
+In fact, the Mann–Whitney test
+is a permutation test on ranks.
+
+47
+00:02:49,760 --> 00:02:52,797
+Here the ratings and their
+ranks are the same numbers,
+
+48
+00:02:52,797 --> 00:02:56,060
+so both tests gave eight out
+of two hundred and fifty-two.
+
+49
+00:02:56,510 --> 00:02:59,650
+Here is the trap: the labels
+must be exchangeable.
+
+50
+00:03:00,100 --> 00:03:04,090
+Exchangeable means swapping labels
+makes no difference under the null.
+
+51
+00:03:04,540 --> 00:03:07,370
+That holds when customers were
+assigned to scripts at random.
+
+52
+00:03:07,820 --> 00:03:11,178
+It fails for paired data.
+With before-and-after times,
+
+53
+00:03:11,178 --> 00:03:13,540
+you cannot swap people between groups.
+
+54
+00:03:13,540 --> 00:03:16,960
+Instead you swap the before
+and after inside each pair.
+
+55
+00:03:17,410 --> 00:03:20,586
+It also fails when the
+groups differ in other ways,
+
+56
+00:03:20,586 --> 00:03:23,450
+like experienced agents
+using one script only.
+
+57
+00:03:23,900 --> 00:03:24,996
+In one sentence:
+
+58
+00:03:24,996 --> 00:03:30,680
+a permutation test shuffles group labels
+to see how often luck alone gives a result
+
+59
+00:03:30,680 --> 00:03:32,050
+as extreme as yours.

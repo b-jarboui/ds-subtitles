@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:03,651
+Imagine you ask the library's
+chat assistant a question,
+
+2
+00:00:03,651 --> 00:00:05,280
+and it gives you a wrong answer.
+
+3
+00:00:05,730 --> 00:00:09,560
+Would you rather it had said: I'm
+not sure, please ask the front desk?
+
+4
+00:00:10,010 --> 00:00:12,188
+The assistant is a language model:
+
+5
+00:00:12,188 --> 00:00:15,520
+a computer program that
+writes answers in sentences.
+
+6
+00:00:15,970 --> 00:00:19,710
+Saying "I'm not sure" instead of
+answering is called abstaining.
+
+7
+00:00:20,160 --> 00:00:24,050
+When should the assistant abstain, and
+how do we measure whether it chooses well?
+
+8
+00:00:24,500 --> 00:00:27,370
+We use the library's ten
+held-out question cards.
+
+9
+00:00:27,820 --> 00:00:32,880
+Those are ten real questions set aside, and
+never used while building the assistant.
+
+10
+00:00:33,330 --> 00:00:36,880
+On these ten, the assistant got
+seven right and three wrong.
+
+11
+00:00:37,330 --> 00:00:42,190
+With each answer, it also gives a
+confidence: a number saying how sure it is.
+
+12
+00:00:42,640 --> 00:00:47,430
+Confidence goes from zero to one hundred
+percent. Percent means out of one hundred.
+
+13
+00:00:47,880 --> 00:00:50,656
+A high number means the
+assistant feels sure.
+
+14
+00:00:50,656 --> 00:00:53,370
+A low number means it
+is closer to guessing.
+
+15
+00:00:53,820 --> 00:00:56,933
+Let's stack the ten cards in a
+column: most sure at the top,
+
+16
+00:00:56,933 --> 00:00:58,230
+least sure at the bottom.
+
+17
+00:00:58,680 --> 00:01:00,680
+Ninety-five, right. Ninety, right.
+
+18
+00:01:01,130 --> 00:01:03,290
+Ninety again, right. Eighty-five, right.
+
+19
+00:01:03,740 --> 00:01:05,200
+Eighty, right. Seventy, right.
+
+20
+00:01:05,650 --> 00:01:08,010
+Sixty-five, wrong. That is card one.
+
+21
+00:01:08,460 --> 00:01:09,120
+Sixty, right.
+
+22
+00:01:09,570 --> 00:01:11,580
+Fifty, wrong. That is card five.
+
+23
+00:01:12,030 --> 00:01:14,970
+Forty, wrong. That is card
+nine, at the very bottom.
+
+24
+00:01:15,420 --> 00:01:18,702
+Notice that the wrong answers
+sit mostly near the bottom,
+
+25
+00:01:18,702 --> 00:01:20,660
+where the assistant was less sure.
+
+26
+00:01:21,110 --> 00:01:26,042
+Now we draw a line across the column.
+Above the line, the assistant answers.
+
+27
+00:01:26,042 --> 00:01:27,470
+Below it, it abstains.
+
+28
+00:01:27,920 --> 00:01:30,110
+This cut-off line is called a threshold.
+
+29
+00:01:30,560 --> 00:01:33,850
+To judge each threshold,
+we ask two questions.
+
+30
+00:01:34,300 --> 00:01:38,760
+First: how many questions did it answer
+at all? This share is called coverage.
+
+31
+00:01:39,210 --> 00:01:42,312
+Second: of the answers it
+gave, how many were wrong?
+
+32
+00:01:42,312 --> 00:01:44,460
+This share is called the error rate.
+
+33
+00:01:44,910 --> 00:01:48,458
+Careful: the error rate counts
+only the answers given.
+
+34
+00:01:48,458 --> 00:01:51,480
+Saying "not sure" is not
+counted as a mistake.
+
+35
+00:01:51,930 --> 00:01:55,230
+Start with the line at the very
+bottom: answer everything.
+
+36
+00:01:55,680 --> 00:01:59,210
+Ten answered out of ten.
+Coverage is one hundred percent.
+
+37
+00:01:59,660 --> 00:02:03,920
+Three of those ten are wrong. Three out
+of ten is thirty out of one hundred.
+
+38
+00:02:04,370 --> 00:02:06,550
+So the error rate is thirty percent.
+
+39
+00:02:07,000 --> 00:02:10,100
+Now move the line up to
+fifty-five percent confidence.
+
+40
+00:02:10,550 --> 00:02:12,757
+Fifty and forty are below the line.
+
+41
+00:02:12,757 --> 00:02:15,910
+The assistant now abstains
+on cards five and nine.
+
+42
+00:02:16,360 --> 00:02:21,740
+Eight cards are still above. Eight answered
+out of ten: coverage is eighty percent.
+
+43
+00:02:22,190 --> 00:02:27,160
+Of those eight answers, only card one is
+wrong. The error rate is one out of eight.
+
+44
+00:02:27,610 --> 00:02:31,087
+One out of eight: share one
+hundred into eight equal parts,
+
+45
+00:02:31,087 --> 00:02:33,150
+and each part is twelve and a half.
+
+46
+00:02:33,600 --> 00:02:36,650
+So the error rate is
+twelve and a half percent.
+
+47
+00:02:37,100 --> 00:02:39,970
+Now move the line up to
+seventy-five percent.
+
+48
+00:02:40,420 --> 00:02:46,960
+Only five cards stay above it: ninety-five,
+ninety, ninety, eighty-five and eighty.
+
+49
+00:02:47,410 --> 00:02:50,880
+Five answered out of ten:
+coverage is fifty percent.
+
+50
+00:02:51,330 --> 00:02:54,320
+All five are right, so
+the error rate is zero.
+
+51
+00:02:54,770 --> 00:02:59,318
+Side by side: with the line at the
+bottom, coverage is one hundred percent,
+
+52
+00:02:59,318 --> 00:03:00,410
+error rate thirty.
+
+53
+00:03:00,860 --> 00:03:05,940
+At fifty-five: coverage eighty
+percent, error rate twelve and a half.
+
+54
+00:03:06,390 --> 00:03:10,820
+At seventy-five: coverage
+fifty percent, error rate zero.
+
+55
+00:03:11,270 --> 00:03:15,250
+As the line goes up, coverage drops,
+and here the error rate drops too.
+
+56
+00:03:15,700 --> 00:03:18,590
+This give and take between
+the two is called a tradeoff.
+
+57
+00:03:19,040 --> 00:03:21,440
+Here is the short version
+of the two measures.
+
+58
+00:03:21,890 --> 00:03:25,800
+Coverage equals the number answered,
+divided by the number of questions.
+
+59
+00:03:26,250 --> 00:03:30,900
+Error rate equals the number of wrong answers
+given, divided by the number answered.
+
+60
+00:03:31,350 --> 00:03:35,304
+What is this for? It shows the
+price of safety: fewer mistakes,
+
+61
+00:03:35,304 --> 00:03:36,810
+but fewer people helped.
+
+62
+00:03:37,260 --> 00:03:42,799
+If a wrong answer is costly, the library
+picks a high line. If the desk is busy,
+
+63
+00:03:42,799 --> 00:03:43,630
+a lower one.
+
+64
+00:03:44,080 --> 00:03:48,512
+Now a trap. An assistant that never
+answers never gives a wrong answer,
+
+65
+00:03:48,512 --> 00:03:50,510
+so its error rate looks perfect.
+
+66
+00:03:50,960 --> 00:03:53,780
+But its coverage is zero. It helps nobody.
+
+67
+00:03:54,230 --> 00:03:57,260
+So always report coverage
+and error rate together.
+
+68
+00:03:57,710 --> 00:03:58,096
+Recap:
+
+69
+00:03:58,096 --> 00:04:03,500
+abstention evaluation shows how a higher
+threshold trades coverage for fewer errors.

@@ -1,0 +1,242 @@
+1
+00:00:00,800 --> 00:00:05,500
+Can our clinic's count model explain how
+much visit counts differ between patients?
+
+2
+00:00:05,950 --> 00:00:10,460
+Put the ten patients with one long-term
+condition on a line marked in visits.
+
+3
+00:00:10,910 --> 00:00:13,350
+Stack dots at the same number of visits.
+
+4
+00:00:13,800 --> 00:00:17,680
+Three dots are at zero, and one
+dot is all the way out at six.
+
+5
+00:00:18,130 --> 00:00:20,100
+Mark the average at two visits.
+
+6
+00:00:20,550 --> 00:00:24,170
+Draw a line from each dot to the
+average to show its distance.
+
+7
+00:00:24,620 --> 00:00:28,870
+Turn each distance into a square
+whose sides are that long.
+
+8
+00:00:29,320 --> 00:00:33,310
+Multiplying a distance by itself
+gives the area of its square.
+
+9
+00:00:33,760 --> 00:00:38,460
+Each zero-visit dot is two steps
+away, so its square has area four.
+
+10
+00:00:38,910 --> 00:00:43,540
+Each one-visit dot is one step
+away, so its square has area one.
+
+11
+00:00:43,990 --> 00:00:48,820
+The two-visit dot is at the average,
+so its square has area zero.
+
+12
+00:00:49,270 --> 00:00:53,800
+Each three-visit dot is one step
+away, so its square has area one.
+
+13
+00:00:54,250 --> 00:00:58,780
+The four-visit dot is two steps
+away, so its square has area four.
+
+14
+00:00:59,230 --> 00:01:03,940
+The six-visit dot is four steps
+away, so its square has area sixteen.
+
+15
+00:01:04,390 --> 00:01:06,630
+Bigger gaps make much bigger squares.
+
+16
+00:01:07,080 --> 00:01:09,790
+Add all the square
+areas to get thirty-six.
+
+17
+00:01:10,240 --> 00:01:12,550
+Take one away from the
+ten patients to get nine.
+
+18
+00:01:13,000 --> 00:01:15,370
+Divide thirty-six by nine to get four.
+
+19
+00:01:15,820 --> 00:01:20,890
+This measure is the sample variance, a
+measure of spread from the patients we watch.
+
+20
+00:01:21,340 --> 00:01:26,908
+The Poisson model from before treats the
+mean and variance as two numbers that must
+
+21
+00:01:26,908 --> 00:01:27,310
+match.
+
+22
+00:01:27,760 --> 00:01:31,080
+At a mean of two visits, it
+expects a variance of two.
+
+23
+00:01:31,530 --> 00:01:35,610
+The measured variance is four, double
+the variance the model expects.
+
+24
+00:01:36,060 --> 00:01:40,100
+Spread beyond what the Poisson model
+expects is called overdispersion.
+
+25
+00:01:40,550 --> 00:01:44,150
+Compare the expected visit dots
+with the observed ones again.
+
+26
+00:01:44,600 --> 00:01:45,687
+At a mean of two,
+
+27
+00:01:45,687 --> 00:01:49,970
+Poisson expects about one or two
+of ten patients to make no visits.
+
+28
+00:01:50,420 --> 00:01:52,840
+We see three patients with no visits.
+
+29
+00:01:53,290 --> 00:01:57,960
+One small group can differ by chance,
+so treat the extra spread as a clue.
+
+30
+00:01:58,410 --> 00:02:01,870
+Can another rule keep the average
+and let the dots spread farther?
+
+31
+00:02:02,320 --> 00:02:06,670
+The negative binomial is a rule for
+counts that allows extra variance.
+
+32
+00:02:07,120 --> 00:02:11,140
+It adds extra variance to the
+mean, using a setting called kay.
+
+33
+00:02:11,590 --> 00:02:14,410
+A smaller kay gives more extra variance.
+
+34
+00:02:14,860 --> 00:02:19,740
+With no extra variance, we start at two,
+which is two below the measured variance.
+
+35
+00:02:20,190 --> 00:02:23,930
+Try kay equal to four, so
+the variance rises to three.
+
+36
+00:02:24,380 --> 00:02:28,050
+Now the gap is one, so try
+cutting kay in half to two.
+
+37
+00:02:28,500 --> 00:02:30,600
+Square the mean of two to get four.
+
+38
+00:02:31,050 --> 00:02:34,930
+Divide that four by kay, which
+is two here, to get two extra.
+
+39
+00:02:35,380 --> 00:02:39,270
+Add this extra two to the mean of
+two to get a variance of four.
+
+40
+00:02:39,720 --> 00:02:43,260
+The gap reaches zero, and the
+graph of the gap stops falling.
+
+41
+00:02:43,710 --> 00:02:48,690
+Now the model expects about two or
+three patients in ten to make no visits.
+
+42
+00:02:49,140 --> 00:02:53,280
+Its mean is still two visits, and more
+of the dots can lie far from the mean.
+
+43
+00:02:53,730 --> 00:02:55,180
+Here is the short rule.
+
+44
+00:02:55,630 --> 00:02:59,520
+Variance equals mean plus
+mean squared divided by kay.
+
+45
+00:02:59,970 --> 00:03:04,591
+Use this model when counts like these
+show more spread than a Poisson rule can
+
+46
+00:03:04,591 --> 00:03:05,420
+describe well.
+
+47
+00:03:05,870 --> 00:03:10,690
+One trap is ignoring the extra spread when
+reporting how certain your results are.
+
+48
+00:03:11,140 --> 00:03:16,370
+A standard error measures how much an estimate
+may change if we collect new records.
+
+49
+00:03:16,820 --> 00:03:20,540
+If we miss the extra spread, our
+standard errors can be too small.
+
+50
+00:03:20,990 --> 00:03:25,038
+A negative binomial model lets you predict
+the mean count while allowing extra
+
+51
+00:03:25,038 --> 00:03:25,920
+spread around it.

@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:05,220
+Imagine our language model needs to read
+thousands of short campus newsletters.
+
+2
+00:00:05,670 --> 00:00:08,930
+We want the model to spend
+its time learning from words,
+
+3
+00:00:08,930 --> 00:00:10,560
+not processing empty spaces.
+
+4
+00:00:11,010 --> 00:00:14,440
+How can we prepare the newsletters
+to make better use of its time?
+
+5
+00:00:14,890 --> 00:00:17,300
+Let's place three short
+newsletters on the screen.
+
+6
+00:00:17,750 --> 00:00:20,920
+Newsletter A says: Library opens at nine.
+
+7
+00:00:21,370 --> 00:00:23,900
+Newsletter B says: Pool closed today.
+
+8
+00:00:24,350 --> 00:00:26,870
+Newsletter C says: Exams start.
+
+9
+00:00:27,320 --> 00:00:29,660
+Draw each word on a separate glowing card.
+
+10
+00:00:30,110 --> 00:00:33,640
+Each card contains one small
+piece of text, called a token.
+
+11
+00:00:34,090 --> 00:00:37,170
+In our example, each word is one token.
+
+12
+00:00:37,620 --> 00:00:41,860
+Real language models sometimes
+divide a word into several tokens.
+
+13
+00:00:42,310 --> 00:00:45,780
+Now place a special orange card
+at the end of each newsletter.
+
+14
+00:00:46,230 --> 00:00:50,700
+This card holds an end token, which tells
+the model that the newsletter has ended.
+
+15
+00:00:51,150 --> 00:00:54,560
+The end token also
+occupies one token space.
+
+16
+00:00:55,010 --> 00:00:59,630
+Newsletter A now contains five
+tokens, including its end token.
+
+17
+00:01:00,080 --> 00:01:02,800
+Newsletter B contains four tokens.
+
+18
+00:01:03,250 --> 00:01:06,280
+Newsletter C contains three tokens.
+
+19
+00:01:06,730 --> 00:01:11,330
+Our small language model receives text
+in groups of twelve token spaces.
+
+20
+00:01:11,780 --> 00:01:14,200
+Each group of spaces is
+called a training block.
+
+21
+00:01:14,650 --> 00:01:18,845
+Draw our language model as a
+neural network: neurons in layers,
+
+22
+00:01:18,845 --> 00:01:20,510
+joined by weighted lines.
+
+23
+00:01:20,960 --> 00:01:23,980
+Each training block enters
+the network as numbers.
+
+24
+00:01:24,430 --> 00:01:28,680
+Imagine each training block as a
+tray with twelve spaces for cards.
+
+25
+00:01:29,130 --> 00:01:32,100
+Place newsletter A inside the first tray.
+
+26
+00:01:32,550 --> 00:01:37,460
+Five spaces contain tokens,
+while seven spaces remain empty.
+
+27
+00:01:37,910 --> 00:01:42,020
+Fill these seven spaces with special
+cards that contain no useful text.
+
+28
+00:01:42,470 --> 00:01:46,630
+These filler cards are called padding
+tokens, a different use of the word padding.
+
+29
+00:01:47,080 --> 00:01:49,960
+Place newsletter B inside a second tray.
+
+30
+00:01:50,410 --> 00:01:54,210
+Four spaces contain useful
+tokens, and eight contain padding.
+
+31
+00:01:54,660 --> 00:01:57,660
+Place newsletter C inside a third tray.
+
+32
+00:01:58,110 --> 00:02:02,200
+Three spaces contain useful
+tokens, and nine contain padding.
+
+33
+00:02:02,650 --> 00:02:06,450
+Our three training blocks contain
+thirty-six spaces in total.
+
+34
+00:02:06,900 --> 00:02:10,360
+Five plus four plus three
+gives twelve useful tokens.
+
+35
+00:02:10,810 --> 00:02:14,620
+Seven plus eight plus nine gives
+twenty-four padding tokens.
+
+36
+00:02:15,070 --> 00:02:17,930
+Two thirds of our available
+spaces contain padding.
+
+37
+00:02:18,380 --> 00:02:20,440
+Can we use these spaces more wisely?
+
+38
+00:02:20,890 --> 00:02:25,560
+Take a new training block and place
+newsletter A in its first five spaces.
+
+39
+00:02:26,010 --> 00:02:29,790
+Place newsletter B directly
+after newsletter A's end token.
+
+40
+00:02:30,240 --> 00:02:33,240
+We now occupy nine of the twelve spaces.
+
+41
+00:02:33,690 --> 00:02:37,570
+Place newsletter C directly
+after newsletter B's end token.
+
+42
+00:02:38,020 --> 00:02:42,440
+All twelve spaces now contain
+useful tokens, with no padding.
+
+43
+00:02:42,890 --> 00:02:47,660
+Combining short documents inside one
+training block is called sequence packing.
+
+44
+00:02:48,110 --> 00:02:53,076
+Send this single training block into our
+network instead of the three partly empty
+
+45
+00:02:53,076 --> 00:02:53,500
+blocks.
+
+46
+00:02:53,950 --> 00:02:58,640
+We can measure how well we use our
+available spaces with one short formula.
+
+47
+00:02:59,090 --> 00:03:04,278
+Percentage of useful spaces equals useful
+tokens divided by available spaces,
+
+48
+00:03:04,278 --> 00:03:06,030
+multiplied by one hundred.
+
+49
+00:03:06,480 --> 00:03:11,110
+Before packing, twelve divided by thirty-six
+gives about thirty-three percent.
+
+50
+00:03:11,560 --> 00:03:15,540
+After packing, twelve divided by
+twelve gives one hundred percent.
+
+51
+00:03:15,990 --> 00:03:19,810
+Use sequence packing to reduce padding
+and make training more efficient.
+
+52
+00:03:20,260 --> 00:03:24,170
+But notice the orange end tokens
+separating our newsletters.
+
+53
+00:03:24,620 --> 00:03:27,920
+Remove the first end token
+and read across the gap.
+
+54
+00:03:28,370 --> 00:03:33,050
+The model now sees the words: Library
+opens at nine Pool closed today.
+
+55
+00:03:33,500 --> 00:03:37,830
+The model may learn that Pool follows
+nine within the same document.
+
+56
+00:03:38,280 --> 00:03:42,760
+Keep the end tokens so the model can
+recognize where each document ends.
+
+57
+00:03:43,210 --> 00:03:47,564
+Many training systems also prevent the
+network from using words across these
+
+58
+00:03:47,564 --> 00:03:48,710
+document boundaries.
+
+59
+00:03:49,160 --> 00:03:49,709
+Remember:
+
+60
+00:03:49,709 --> 00:03:54,530
+sequence packing fills training blocks
+with useful text while keeping different
+
+61
+00:03:54,530 --> 00:03:55,690
+documents separate.

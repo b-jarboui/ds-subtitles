@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:05,327
+When gradient descent stops on a flat spot,
+how do you know it is the lowest point,
+
+2
+00:00:05,327 --> 00:00:06,690
+and not just a small dip?
+
+3
+00:00:07,140 --> 00:00:09,050
+Let's look closely at the shape of our U.
+
+4
+00:00:09,500 --> 00:00:14,519
+The middle rent stays at ten, and the
+loss over the step price is eleven, five,
+
+5
+00:00:14,519 --> 00:00:15,790
+three, five, eleven.
+
+6
+00:00:16,240 --> 00:00:20,320
+Now read the slope of the U at each
+step price, with our derivative rule.
+
+7
+00:00:20,770 --> 00:00:27,293
+At zero, minus eight. At one, minus
+four. At two, zero. At three, plus four.
+
+8
+00:00:27,293 --> 00:00:29,010
+At four, plus eight.
+
+9
+00:00:29,460 --> 00:00:31,660
+Look at how the slope
+changes as we move right.
+
+10
+00:00:32,110 --> 00:00:37,570
+Minus eight, minus four, zero, four,
+eight: it grows by four every time.
+
+11
+00:00:38,020 --> 00:00:41,880
+The U starts steep downhill,
+flattens, then turns steep uphill.
+
+12
+00:00:42,330 --> 00:00:45,700
+How fast the slope itself
+changes is called the curvature.
+
+13
+00:00:46,150 --> 00:00:51,150
+Here the slope grows by four for
+each one added to the step price.
+
+14
+00:00:51,150 --> 00:00:56,150
+So the curvature is four, the same
+everywhere, and it is positive.
+
+15
+00:00:56,600 --> 00:01:01,170
+Positive curvature means the curve
+bends upward, like the inside of a bowl.
+
+16
+00:01:01,620 --> 00:01:04,625
+Now a simple test. Pick any
+two points on the curve,
+
+17
+00:01:04,625 --> 00:01:07,110
+and stretch a straight
+string between them.
+
+18
+00:01:07,560 --> 00:01:11,047
+Take step prices zero and four.
+Both have a loss of eleven,
+
+19
+00:01:11,047 --> 00:01:13,470
+so the string lies flat at height eleven.
+
+20
+00:01:13,920 --> 00:01:17,690
+Under the string, the curve dips
+down to three, at step price two.
+
+21
+00:01:18,140 --> 00:01:22,480
+Try any other pair: the string
+always lies on or above the curve.
+
+22
+00:01:22,930 --> 00:01:27,030
+A curve that passes this string
+test everywhere is called convex.
+
+23
+00:01:27,480 --> 00:01:31,750
+A convex curve has a wonderful
+property: it has only one bottom.
+
+24
+00:01:32,200 --> 00:01:37,048
+The slope rises steadily, so it
+passes from minus to plus only once,
+
+25
+00:01:37,048 --> 00:01:39,330
+touching zero at step price two.
+
+26
+00:01:39,780 --> 00:01:43,047
+That single flat spot is the
+lowest point of the whole curve,
+
+27
+00:01:43,047 --> 00:01:44,440
+called the global minimum.
+
+28
+00:01:44,890 --> 00:01:49,030
+Global means: lowest anywhere,
+not just lowest nearby.
+
+29
+00:01:49,480 --> 00:01:53,950
+So on a convex curve, gradient descent
+cannot stop in the wrong place.
+
+30
+00:01:54,400 --> 00:01:58,540
+Now free both knobs again. Our
+full loss map is a bowl too.
+
+31
+00:01:58,990 --> 00:02:04,040
+Its only bottom is at step price two,
+middle rent eleven, with a loss of zero.
+
+32
+00:02:04,490 --> 00:02:09,177
+The walls are not equally steep. Moving
+the middle rent changes all three guesses,
+
+33
+00:02:09,177 --> 00:02:12,606
+but the step price never moves
+the middle apartment's guess.
+
+34
+00:02:12,606 --> 00:02:15,350
+So the loss climbs faster
+along the middle rent.
+
+35
+00:02:15,800 --> 00:02:21,050
+Along the middle rent, the curvature is
+six. Along the step price, it is four.
+
+36
+00:02:21,500 --> 00:02:25,276
+So the bowl is stretched: the
+rings are ovals, not circles.
+
+37
+00:02:25,276 --> 00:02:27,900
+But it is still one bowl with one bottom.
+
+38
+00:02:28,350 --> 00:02:32,177
+In a formula: the curvature is
+the derivative of the derivative,
+
+39
+00:02:32,177 --> 00:02:34,210
+also called the second derivative.
+
+40
+00:02:34,660 --> 00:02:37,564
+In words: the slope tells
+you which way is down;
+
+41
+00:02:37,564 --> 00:02:40,590
+the curvature tells you
+how the slope is changing.
+
+42
+00:02:41,040 --> 00:02:46,160
+A loss is convex when its curvature is
+never negative, in every direction.
+
+43
+00:02:46,610 --> 00:02:49,430
+This is what it is for:
+when a loss is convex,
+
+44
+00:02:49,430 --> 00:02:53,660
+any downhill walk that reaches flat
+ground has found the best answer.
+
+45
+00:02:54,110 --> 00:02:58,560
+A straight-line model scored by squared
+misses always has a convex loss.
+
+46
+00:02:58,560 --> 00:03:00,970
+That is why fitting a line is reliable.
+
+47
+00:03:01,420 --> 00:03:06,935
+Here is the trap: many large modern
+models, built as long chains of many knobs,
+
+48
+00:03:06,935 --> 00:03:08,750
+do not have convex losses.
+
+49
+00:03:09,200 --> 00:03:12,890
+Picture a curve with two dips,
+one shallow and one deep.
+
+50
+00:03:13,340 --> 00:03:16,800
+Each dip has a flat bottom,
+where the slope is zero.
+
+51
+00:03:17,250 --> 00:03:22,090
+Gradient descent can stop in the shallow
+dip and never find the deeper one.
+
+52
+00:03:22,540 --> 00:03:27,840
+Such a dip is called a local minimum:
+lowest nearby, but not lowest overall.
+
+53
+00:03:28,290 --> 00:03:31,414
+A slope of zero only
+says the ground is flat.
+
+54
+00:03:31,414 --> 00:03:34,260
+Only convexity promises it is the bottom.
+
+55
+00:03:34,710 --> 00:03:35,294
+In Try it,
+
+56
+00:03:35,294 --> 00:03:39,730
+drag two points along the curve and
+check whether the string stays above it.
+
+57
+00:03:40,180 --> 00:03:44,622
+Then switch to the two-dip curve and find
+a starting point where descent stops in
+
+58
+00:03:44,622 --> 00:03:45,390
+the wrong dip.
+
+59
+00:03:45,840 --> 00:03:50,589
+Recap: curvature measures how the
+slope changes, and a convex loss,
+
+60
+00:03:50,589 --> 00:03:53,850
+curving up everywhere,
+has exactly one bottom.

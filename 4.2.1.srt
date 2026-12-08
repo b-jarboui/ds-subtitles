@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:03,450
+Imagine a small factory
+that makes metal parts.
+
+2
+00:00:03,900 --> 00:00:05,846
+Sometimes a part comes out faulty.
+
+3
+00:00:05,846 --> 00:00:09,280
+Faulty means it has a hidden
+problem and should not be sold.
+
+4
+00:00:09,730 --> 00:00:12,770
+At the end of the line, a
+scanner checks every part.
+
+5
+00:00:13,220 --> 00:00:16,160
+When the scanner thinks a
+part is faulty, it beeps.
+
+6
+00:00:16,610 --> 00:00:21,480
+Today the factory made one hundred parts.
+Let's draw each part as a small square.
+
+7
+00:00:21,930 --> 00:00:26,050
+Later, an expert checked every
+part by hand and found the truth.
+
+8
+00:00:26,500 --> 00:00:29,000
+Ten parts were faulty.
+We color them orange.
+
+9
+00:00:29,450 --> 00:00:34,300
+The other ninety were sound. Sound means
+the part has no fault. We color them teal.
+
+10
+00:00:34,750 --> 00:00:38,408
+Pick one part at random. At
+random means without looking,
+
+11
+00:00:38,408 --> 00:00:40,590
+so every part has the same chance.
+
+12
+00:00:41,040 --> 00:00:42,620
+What is the chance it is faulty?
+
+13
+00:00:43,070 --> 00:00:47,595
+In the last chapter, a chance, also
+called a probability, came from counting:
+
+14
+00:00:47,595 --> 00:00:50,180
+the parts we want,
+divided by all the parts.
+
+15
+00:00:50,630 --> 00:00:55,510
+Ten faulty parts out of one hundred. That
+is ten percent: ten out of every hundred.
+
+16
+00:00:55,960 --> 00:00:59,590
+Now a new fact arrives. The part
+you picked made the scanner beep.
+
+17
+00:01:00,040 --> 00:01:02,390
+Does this change the chance? Let's look.
+
+18
+00:01:02,840 --> 00:01:05,590
+We put a white ring around
+every part that beeped.
+
+19
+00:01:06,040 --> 00:01:07,160
+Eighteen parts beeped.
+
+20
+00:01:07,610 --> 00:01:10,810
+Nine of the ringed parts
+are orange. Nine are teal.
+
+21
+00:01:11,260 --> 00:01:14,416
+So the scanner beeped for
+nine of the ten faulty parts.
+
+22
+00:01:14,416 --> 00:01:17,400
+But it also beeped for nine
+sound parts, by mistake.
+
+23
+00:01:17,850 --> 00:01:20,570
+Here is the key step. We
+know our part beeped.
+
+24
+00:01:21,020 --> 00:01:24,423
+So every part that did not
+beep is no longer possible.
+
+25
+00:01:24,423 --> 00:01:26,880
+Let's fade those eighty-two parts away.
+
+26
+00:01:27,330 --> 00:01:30,990
+Only the eighteen ringed parts
+are left. Our part is one of them.
+
+27
+00:01:31,440 --> 00:01:34,880
+Now count again, but only
+inside this smaller group.
+
+28
+00:01:35,330 --> 00:01:37,220
+Nine faulty parts out of eighteen.
+
+29
+00:01:37,670 --> 00:01:42,160
+Nine is half of eighteen. So the
+chance is one half, or fifty percent.
+
+30
+00:01:42,610 --> 00:01:46,740
+The chance jumped from ten percent to
+fifty percent, because of one beep.
+
+31
+00:01:47,190 --> 00:01:49,203
+What we just did is called conditioning.
+
+32
+00:01:49,203 --> 00:01:51,820
+We use a known fact to shrink
+the group we count in.
+
+33
+00:01:52,270 --> 00:01:55,844
+The result is called a conditional
+probability. It is a chance,
+
+34
+00:01:55,844 --> 00:01:58,000
+given that something is already known.
+
+35
+00:01:58,450 --> 00:02:02,110
+We say it like this: the
+probability of faulty, given a beep.
+
+36
+00:02:02,560 --> 00:02:05,540
+The word given means: we
+already know this part beeped.
+
+37
+00:02:05,990 --> 00:02:11,139
+Here is an everyday comparison. Guess
+whether a stranger is taller than two meters.
+
+38
+00:02:11,139 --> 00:02:12,380
+The chance is small.
+
+39
+00:02:12,830 --> 00:02:16,040
+Then you learn the stranger
+plays professional basketball.
+
+40
+00:02:16,490 --> 00:02:20,270
+Now you only think about basketball
+players, and the chance is much bigger.
+
+41
+00:02:20,720 --> 00:02:22,760
+Now the short version, in one line.
+
+42
+00:02:23,210 --> 00:02:27,702
+Probability of faulty, given a beep,
+equals faulty parts that beeped,
+
+43
+00:02:27,702 --> 00:02:29,850
+divided by all parts that beeped.
+
+44
+00:02:30,300 --> 00:02:35,290
+In everyday words: keep only the group
+you know you are in, then count inside it.
+
+45
+00:02:35,740 --> 00:02:39,850
+The bottom number, the one we divide
+by, is called the denominator.
+
+46
+00:02:40,300 --> 00:02:42,487
+Conditioning changes the denominator.
+
+47
+00:02:42,487 --> 00:02:45,680
+Here it went from one hundred
+parts to eighteen parts.
+
+48
+00:02:46,130 --> 00:02:49,450
+This tool is for updating a chance
+when you learn something new.
+
+49
+00:02:49,900 --> 00:02:54,971
+Doctors, banks and factories use it
+every day: given this test, this payment,
+
+50
+00:02:54,971 --> 00:02:57,210
+this beep, what is the chance now?
+
+51
+00:02:57,660 --> 00:03:02,080
+Here is a common trap. People often
+keep the old denominator by mistake.
+
+52
+00:03:02,530 --> 00:03:05,851
+Nine faulty beeping parts out
+of one hundred is nine percent.
+
+53
+00:03:05,851 --> 00:03:07,430
+That is a different question.
+
+54
+00:03:07,880 --> 00:03:13,667
+It answers: out of all parts, what share
+are faulty and beeped? Not: given a beep,
+
+55
+00:03:13,667 --> 00:03:15,220
+how likely is a fault?
+
+56
+00:03:15,670 --> 00:03:17,940
+So always ask: out of which group?
+
+57
+00:03:18,390 --> 00:03:23,050
+In the next lesson, we will see how to
+build these chances step by step on a tree.
+
+58
+00:03:23,500 --> 00:03:27,978
+In one sentence: conditioning means
+shrinking the group to what you know,
+
+59
+00:03:27,978 --> 00:03:29,450
+then counting inside it.

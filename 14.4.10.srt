@@ -1,0 +1,311 @@
+1
+00:00:00,800 --> 00:00:03,540
+Imagine a new book arrives
+at your bookshop today.
+
+2
+00:00:03,990 --> 00:00:07,380
+The book is called Island, and you
+want to help readers discover it.
+
+3
+00:00:07,830 --> 00:00:10,050
+But how do you know which
+readers may enjoy Island?
+
+4
+00:00:10,500 --> 00:00:13,690
+Let's look at our five books and
+the ratings from our four readers.
+
+5
+00:00:14,140 --> 00:00:18,420
+Ana, Ben, Cara and Dan have already
+rated some of our older books.
+
+6
+00:00:18,870 --> 00:00:21,340
+But the entire column for Island is empty.
+
+7
+00:00:21,790 --> 00:00:25,540
+Nobody has rated Island, and
+nobody has bought Island yet.
+
+8
+00:00:25,990 --> 00:00:30,190
+Remember how we recommend books using the
+ratings of readers with similar tastes.
+
+9
+00:00:30,640 --> 00:00:32,860
+We call this method
+collaborative filtering.
+
+10
+00:00:33,310 --> 00:00:36,380
+Ben often helps us predict
+which books Ana may enjoy.
+
+11
+00:00:36,830 --> 00:00:41,280
+But Ben has not rated Island, so we cannot
+use his rating to make a prediction.
+
+12
+00:00:41,730 --> 00:00:44,029
+Our other method, matrix factorization,
+
+13
+00:00:44,029 --> 00:00:46,740
+also learns hidden numbers
+from known ratings.
+
+14
+00:00:47,190 --> 00:00:48,869
+Without any ratings for Island,
+
+15
+00:00:48,869 --> 00:00:52,120
+we cannot learn those numbers
+for Island from ratings alone.
+
+16
+00:00:52,570 --> 00:00:55,910
+Both methods need information
+that we do not have yet.
+
+17
+00:00:56,360 --> 00:01:00,920
+Imagine a new shop assistant who knows
+nothing about the books or the readers.
+
+18
+00:01:01,370 --> 00:01:05,150
+The assistant needs some information
+before making a useful suggestion.
+
+19
+00:01:05,600 --> 00:01:10,120
+Recommendation systems face the same
+difficulty when something is new.
+
+20
+00:01:10,570 --> 00:01:12,240
+We call this the cold start problem.
+
+21
+00:01:12,690 --> 00:01:16,802
+Cold start means we need to make
+recommendations before we have enough past
+
+22
+00:01:16,802 --> 00:01:17,460
+information.
+
+23
+00:01:17,910 --> 00:01:21,490
+But although Island has no ratings,
+we know what Island is about.
+
+24
+00:01:21,940 --> 00:01:24,450
+Look at the topic label
+on Island: Adventure.
+
+25
+00:01:24,900 --> 00:01:28,470
+Perhaps we can find readers who
+already enjoy books about Adventure.
+
+26
+00:01:28,920 --> 00:01:33,260
+Start with Ana, who gives Trail
+four stars and Clues two stars.
+
+27
+00:01:33,710 --> 00:01:37,570
+Trail has the most stars from Ana,
+so use Trail as her favourite book.
+
+28
+00:01:38,020 --> 00:01:40,710
+Trail has two topics:
+Adventure and Nature.
+
+29
+00:01:41,160 --> 00:01:44,180
+Place the topics of Trail
+beside the topic of Island.
+
+30
+00:01:44,630 --> 00:01:49,340
+Adventure appears in both books,
+while Nature appears only in Trail.
+
+31
+00:01:49,790 --> 00:01:52,740
+We have one shared topic
+out of two different topics.
+
+32
+00:01:53,190 --> 00:01:56,830
+One divided by two gives a
+similarity of zero point five.
+
+33
+00:01:57,280 --> 00:02:01,870
+Remember, similarity measures
+how closely two books match.
+
+34
+00:02:02,320 --> 00:02:06,720
+Now look at Ben, whose favourite
+book is River, with five stars.
+
+35
+00:02:07,170 --> 00:02:09,530
+River also has the topics
+Adventure and Nature.
+
+36
+00:02:09,980 --> 00:02:13,640
+River and Island share one topic
+out of two different topics.
+
+37
+00:02:14,090 --> 00:02:18,000
+So Ben also receives a similarity
+score of zero point five.
+
+38
+00:02:18,450 --> 00:02:21,660
+Cara's favourite book is
+Castle, with five stars.
+
+39
+00:02:22,110 --> 00:02:26,760
+Castle has the topics Mystery and History,
+which do not match Island's topic.
+
+40
+00:02:27,210 --> 00:02:31,830
+With no shared topics, Cara receives
+a similarity score of zero.
+
+41
+00:02:32,280 --> 00:02:36,600
+Dan gives his highest rating of four
+stars to both Clues and Castle.
+
+42
+00:02:37,050 --> 00:02:39,330
+Neither book has Adventure as a topic,
+
+43
+00:02:39,330 --> 00:02:42,090
+so both comparisons give
+a similarity of zero.
+
+44
+00:02:42,540 --> 00:02:45,720
+We can now write our familiar
+formula for comparing topics.
+
+45
+00:02:46,170 --> 00:02:50,952
+Jaccard similarity equals the number of
+shared topics divided by the total number of
+
+46
+00:02:50,952 --> 00:02:51,920
+different topics.
+
+47
+00:02:52,370 --> 00:02:57,530
+Our scores are zero point five for Ana
+and Ben, and zero for Cara and Dan.
+
+48
+00:02:57,980 --> 00:03:02,701
+So we choose Ana and Ben as the first
+readers to receive a recommendation for
+
+49
+00:03:02,701 --> 00:03:03,130
+Island.
+
+50
+00:03:03,580 --> 00:03:05,621
+This is content-based recommendation,
+
+51
+00:03:05,621 --> 00:03:08,710
+which uses what a book contains
+rather than its ratings.
+
+52
+00:03:09,160 --> 00:03:12,800
+Now imagine Ana reads Island
+and gives Island five stars.
+
+53
+00:03:13,250 --> 00:03:15,870
+Place five stars in Ana's
+empty box for Island.
+
+54
+00:03:16,320 --> 00:03:18,970
+The bookshop now has its
+first rating for the new book.
+
+55
+00:03:19,420 --> 00:03:23,510
+As more readers give ratings, we can
+begin to learn who enjoys Island.
+
+56
+00:03:23,960 --> 00:03:24,574
+Eventually,
+
+57
+00:03:24,574 --> 00:03:28,760
+we can combine information about topics
+with information from past ratings.
+
+58
+00:03:29,210 --> 00:03:33,770
+We can also face a cold start when a new
+reader arrives without any past ratings.
+
+59
+00:03:34,220 --> 00:03:37,460
+In that case, we can ask the
+reader which topics they enjoy.
+
+60
+00:03:37,910 --> 00:03:41,922
+But sharing a favourite topic does not
+guarantee that someone will enjoy a
+
+61
+00:03:41,922 --> 00:03:42,790
+particular book.
+
+62
+00:03:43,240 --> 00:03:47,160
+And one five-star rating does not
+mean everyone will enjoy Island.
+
+63
+00:03:47,610 --> 00:03:50,035
+Remember: when past ratings are missing,
+
+64
+00:03:50,035 --> 00:03:54,885
+use the information you have and improve
+your recommendations as new information
+
+65
+00:03:54,885 --> 00:03:55,370
+arrives.

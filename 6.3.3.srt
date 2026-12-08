@@ -1,0 +1,278 @@
+1
+00:00:00,800 --> 00:00:05,580
+Last lesson, we updated belief over five
+candidate rates, one bar at a time.
+
+2
+00:00:06,030 --> 00:00:08,892
+But the true failure
+rate could be any value,
+
+3
+00:00:08,892 --> 00:00:12,390
+like twenty two or twenty
+seven percent, not only five.
+
+4
+00:00:12,840 --> 00:00:16,860
+With every value allowed, the
+bars melt into one smooth hill.
+
+5
+00:00:17,310 --> 00:00:22,300
+A hill like this, on the line from zero to
+one hundred percent, is a distribution.
+
+6
+00:00:22,750 --> 00:00:27,340
+You met one family of such hills in
+unit five: the beta distribution.
+
+7
+00:00:27,790 --> 00:00:31,650
+A beta hill is set by two
+numbers, called shape numbers.
+
+8
+00:00:32,100 --> 00:00:33,999
+Here is a friendly way to read them.
+
+9
+00:00:33,999 --> 00:00:37,640
+Think of them as counts of failures
+and passes you have already seen.
+
+10
+00:00:38,090 --> 00:00:40,610
+The repair shop's prior
+is beta two, eight.
+
+11
+00:00:41,060 --> 00:00:46,030
+Read it as: it is as if we had already
+seen two failures and eight passes.
+
+12
+00:00:46,480 --> 00:00:51,862
+These are not real parts. It is only a
+handy way to say how strong, and where,
+
+13
+00:00:51,862 --> 00:00:53,380
+the owner's belief is.
+
+14
+00:00:53,830 --> 00:00:57,303
+Let's draw that hill. It peaks
+low, near twelve percent,
+
+15
+00:00:57,303 --> 00:00:59,040
+and fades out towards fifty.
+
+16
+00:00:59,490 --> 00:01:04,575
+Its centre, the mean, is the failures
+divided by all the parts: two out of ten,
+
+17
+00:01:04,575 --> 00:01:05,540
+twenty percent.
+
+18
+00:01:05,990 --> 00:01:10,870
+Now the new batch arrives: ten
+parts, three failures, seven passes.
+
+19
+00:01:11,320 --> 00:01:15,399
+Last lesson, we multiplied the prior
+by the likelihood, then rescaled.
+
+20
+00:01:15,399 --> 00:01:18,370
+We could do that again, at
+every point of the hill.
+
+21
+00:01:18,820 --> 00:01:23,990
+But with a beta prior and pass or fail
+data, the answer is wonderfully easy.
+
+22
+00:01:24,440 --> 00:01:27,510
+The posterior is again a
+beta hill. We just add.
+
+23
+00:01:27,960 --> 00:01:32,270
+Add the new failures to the first
+number. Two plus three makes five.
+
+24
+00:01:32,720 --> 00:01:36,870
+Add the new passes to the second
+number. Eight plus seven makes fifteen.
+
+25
+00:01:37,320 --> 00:01:40,050
+So the posterior is beta five, fifteen.
+
+26
+00:01:40,500 --> 00:01:44,600
+As if we had now seen five failures
+and fifteen passes in total.
+
+27
+00:01:45,050 --> 00:01:48,270
+Let's draw the new hill in
+green, next to the blue prior.
+
+28
+00:01:48,720 --> 00:01:53,560
+It is taller and narrower. We are surer
+than before, because we have more evidence.
+
+29
+00:01:54,010 --> 00:01:57,050
+And it has slid a little to the
+right, towards more failures.
+
+30
+00:01:57,500 --> 00:02:00,720
+Its mean is five out of twenty.
+That is twenty five percent.
+
+31
+00:02:01,170 --> 00:02:03,310
+Let's compare three numbers on the line.
+
+32
+00:02:03,760 --> 00:02:06,170
+The prior alone said twenty percent.
+
+33
+00:02:06,620 --> 00:02:10,030
+The batch alone said three
+out of ten, thirty percent.
+
+34
+00:02:10,480 --> 00:02:13,810
+The posterior says twenty
+five percent: in between.
+
+35
+00:02:14,260 --> 00:02:18,737
+It is like mixing two jugs of juice.
+The mix tastes somewhere between them,
+
+36
+00:02:18,737 --> 00:02:20,230
+closer to the bigger jug.
+
+37
+00:02:20,680 --> 00:02:24,198
+Here the prior counts as ten
+parts and the batch as ten parts,
+
+38
+00:02:24,198 --> 00:02:25,730
+so they meet in the middle.
+
+39
+00:02:26,180 --> 00:02:30,251
+A pair like this, a beta prior
+with pass or fail counts,
+
+40
+00:02:30,251 --> 00:02:32,650
+is called beta–binomial updating.
+
+41
+00:02:33,100 --> 00:02:35,785
+Binomial is the name, from unit five,
+
+42
+00:02:35,785 --> 00:02:40,791
+for counting yes answers in a fixed
+number of yes or no trials. Here,
+
+43
+00:02:40,791 --> 00:02:42,460
+a yes is a failed part.
+
+44
+00:02:42,910 --> 00:02:45,420
+Here is the short version, in one line.
+
+45
+00:02:45,870 --> 00:02:52,850
+Beta of a and b, plus f failures and
+p passes, becomes beta of a plus f,
+
+46
+00:02:52,850 --> 00:02:54,110
+and b plus p.
+
+47
+00:02:54,560 --> 00:02:59,870
+In everyday words: add failures to the
+first number, and passes to the second.
+
+48
+00:03:00,320 --> 00:03:04,710
+The posterior mean is the new first
+number, divided by the sum of both numbers.
+
+49
+00:03:05,160 --> 00:03:08,891
+What is it for? It turns
+updating into simple adding.
+
+50
+00:03:08,891 --> 00:03:12,200
+You can update after
+every batch, even by hand.
+
+51
+00:03:12,650 --> 00:03:17,860
+Today's posterior, beta five, fifteen,
+becomes the prior for the next batch.
+
+52
+00:03:18,310 --> 00:03:22,930
+Here is a common trap. The peak of the
+hill and its mean are not the same.
+
+53
+00:03:23,380 --> 00:03:27,380
+The peak of beta five, fifteen
+sits at about twenty two percent.
+
+54
+00:03:27,380 --> 00:03:28,880
+The mean is twenty five.
+
+55
+00:03:29,330 --> 00:03:32,497
+A lopsided hill, with a
+long thin tail on one side,
+
+56
+00:03:32,497 --> 00:03:37,030
+pulls its mean towards that tail. So
+always say which summary you report.
+
+57
+00:03:37,480 --> 00:03:42,590
+And a single summary still hides the doubt.
+Next lesson, we put a range around it.
+
+58
+00:03:43,040 --> 00:03:48,235
+In one sentence: with a beta prior, add
+failures and passes to its two numbers,
+
+59
+00:03:48,235 --> 00:03:50,010
+and you have the posterior.

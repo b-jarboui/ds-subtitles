@@ -1,0 +1,373 @@
+1
+00:00:00,800 --> 00:00:05,049
+Imagine our small lender wants to make
+predictions that depend less on which past
+
+2
+00:00:05,049 --> 00:00:06,150
+borrowers it studied.
+
+3
+00:00:06,600 --> 00:00:09,170
+Let's bring back our
+eight application cards.
+
+4
+00:00:09,620 --> 00:00:14,470
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+5
+00:00:14,920 --> 00:00:20,200
+Imagine two lenders who collected slightly
+different examples of past borrowers.
+
+6
+00:00:20,650 --> 00:00:24,820
+Their decision trees might ask different
+questions and make different mistakes.
+
+7
+00:00:25,270 --> 00:00:30,613
+Could we make our predictions more stable
+by combining several trees instead of
+
+8
+00:00:30,613 --> 00:00:31,830
+trusting just one?
+
+9
+00:00:32,280 --> 00:00:35,940
+Imagine placing our eight
+application cards inside a bag.
+
+10
+00:00:36,390 --> 00:00:38,690
+Mix the cards, then draw
+one without looking.
+
+11
+00:00:39,140 --> 00:00:42,460
+Copy the card you drew, and
+return the original to the bag.
+
+12
+00:00:42,910 --> 00:00:44,970
+Mix the cards again, and draw another one.
+
+13
+00:00:45,420 --> 00:00:49,250
+Because we returned the first card, we
+might draw the same application again.
+
+14
+00:00:49,700 --> 00:00:52,590
+Continue until we have eight
+copied cards on the screen.
+
+15
+00:00:53,040 --> 00:00:58,380
+Some original applications appear several
+times, while others do not appear at all.
+
+16
+00:00:58,830 --> 00:01:03,523
+A group of examples collected through
+such random draws is called a bootstrap
+
+17
+00:01:03,523 --> 00:01:03,950
+sample.
+
+18
+00:01:04,400 --> 00:01:09,017
+Imagine making several of these groups
+and building a separate decision tree from
+
+19
+00:01:09,017 --> 00:01:09,530
+each one.
+
+20
+00:01:09,980 --> 00:01:13,380
+Each tree gets its own collection
+of examples from which to learn.
+
+21
+00:01:13,830 --> 00:01:18,350
+We then combine their predictions, like
+asking several people for their opinions.
+
+22
+00:01:18,800 --> 00:01:22,930
+This method is called bagging, a
+short name for bootstrap aggregation.
+
+23
+00:01:23,380 --> 00:01:27,870
+Aggregation means bringing separate
+results together into one combined result.
+
+24
+00:01:28,320 --> 00:01:33,200
+Let's build three small trees, allowing
+each tree to ask just one question.
+
+25
+00:01:33,650 --> 00:01:39,700
+Our first draw gives applications
+six, four, three, five, eight, four,
+
+26
+00:01:39,700 --> 00:01:40,910
+three and six.
+
+27
+00:01:41,360 --> 00:01:42,740
+Remember Gini impurity,
+
+28
+00:01:42,740 --> 00:01:46,760
+our measure of how mixed the
+repayment outcomes are within a group.
+
+29
+00:01:47,210 --> 00:01:52,106
+We compare the available questions and
+choose the one leaving the lowest weighted
+
+30
+00:01:52,106 --> 00:01:52,650
+impurity.
+
+31
+00:01:53,100 --> 00:01:55,319
+Following our agreed question order,
+
+32
+00:01:55,319 --> 00:01:58,400
+the first tree chooses to
+ask about steady income.
+
+33
+00:01:58,850 --> 00:02:03,810
+Its steady-income group contains four full
+repayments and one partial repayment.
+
+34
+00:02:04,260 --> 00:02:07,480
+Its other group contains
+three partial repayments.
+
+35
+00:02:07,930 --> 00:02:12,065
+So this tree predicts full repayment
+for borrowers with steady income,
+
+36
+00:02:12,065 --> 00:02:14,250
+and partial repayment for the others.
+
+37
+00:02:14,700 --> 00:02:18,850
+Let's test its prediction for application
+one, which has no steady income.
+
+38
+00:02:19,300 --> 00:02:21,900
+The first tree predicts partial repayment,
+
+39
+00:02:21,900 --> 00:02:24,810
+but application one
+actually repaid everything.
+
+40
+00:02:25,260 --> 00:02:27,600
+Now make a second draw
+from the original bag.
+
+41
+00:02:28,050 --> 00:02:34,780
+We draw applications one, seven, one,
+two, three, three, seven and three.
+
+42
+00:02:35,230 --> 00:02:39,660
+This time, asking about savings
+leaves the lowest weighted impurity.
+
+43
+00:02:40,110 --> 00:02:43,340
+All five cards with savings
+show full repayment.
+
+44
+00:02:43,790 --> 00:02:47,950
+Of the three cards without savings,
+two show partial repayment.
+
+45
+00:02:48,400 --> 00:02:52,950
+Our second tree therefore predicts
+full repayment for application one,
+
+46
+00:02:52,950 --> 00:02:54,120
+which has savings.
+
+47
+00:02:54,570 --> 00:02:57,117
+We now have two different predictions:
+
+48
+00:02:57,117 --> 00:03:00,670
+one for partial repayment
+and one for full repayment.
+
+49
+00:03:01,120 --> 00:03:03,420
+Let's make a third draw
+from the original bag.
+
+50
+00:03:03,870 --> 00:03:09,350
+We draw applications four, five,
+five, one, one, two, five and four.
+
+51
+00:03:09,800 --> 00:03:13,620
+Asking about previous repayment
+separates these cards perfectly.
+
+52
+00:03:14,070 --> 00:03:17,536
+All five cards answering
+yes show full repayment,
+
+53
+00:03:17,536 --> 00:03:20,720
+while the other three
+show partial repayment.
+
+54
+00:03:21,170 --> 00:03:25,106
+Our third tree predicts full
+repayment for application one,
+
+55
+00:03:25,106 --> 00:03:27,040
+which repaid a previous loan.
+
+56
+00:03:27,490 --> 00:03:32,140
+Now we have two votes for full repayment
+and one vote for partial repayment.
+
+57
+00:03:32,590 --> 00:03:37,409
+Let's represent a full-repayment vote with
+one and a partial-repayment vote with
+
+58
+00:03:37,409 --> 00:03:37,710
+zero.
+
+59
+00:03:38,160 --> 00:03:41,160
+After our first tree,
+the mean vote was zero.
+
+60
+00:03:41,610 --> 00:03:45,770
+After our second tree, it was
+one divided by two, or one half.
+
+61
+00:03:46,220 --> 00:03:49,519
+After our third tree, it
+becomes two divided by three,
+
+62
+00:03:49,519 --> 00:03:51,840
+or approximately zero point six seven.
+
+63
+00:03:52,290 --> 00:03:55,101
+We can write this calculation
+as a short formula:
+
+64
+00:03:55,101 --> 00:03:59,060
+mean vote equals the sum of the
+votes divided by the number of trees.
+
+65
+00:03:59,510 --> 00:04:02,641
+More than half our votes
+now support full repayment,
+
+66
+00:04:02,641 --> 00:04:05,050
+so that becomes our combined prediction.
+
+67
+00:04:05,500 --> 00:04:11,431
+Across our original eight applications,
+the combined predictions make two mistakes,
+
+68
+00:04:11,431 --> 00:04:13,360
+then two, and finally zero.
+
+69
+00:04:13,810 --> 00:04:18,840
+Watch as we build more trees from fresh
+random draws and update the combined votes.
+
+70
+00:04:19,290 --> 00:04:22,064
+Although individual
+predictions may differ,
+
+71
+00:04:22,064 --> 00:04:27,096
+averaging many trees can make the combined
+predictions less sensitive to those
+
+72
+00:04:27,096 --> 00:04:27,870
+differences.
+
+73
+00:04:28,320 --> 00:04:29,886
+This is what bagging is for:
+
+74
+00:04:29,886 --> 00:04:34,360
+reducing how much predictions change when
+the examples used for learning change.
+
+75
+00:04:34,810 --> 00:04:39,590
+But if every tree makes the same mistake,
+combining their votes will not correct it.
+
+76
+00:04:40,040 --> 00:04:45,255
+Our perfect result on these eight past
+applications also does not guarantee perfect
+
+77
+00:04:45,255 --> 00:04:47,140
+predictions for new borrowers.
+
+78
+00:04:47,590 --> 00:04:51,934
+Remember: bagging builds trees from
+random samples drawn with replacement,
+
+79
+00:04:51,934 --> 00:04:55,280
+then combines their predictions
+to make them more stable.

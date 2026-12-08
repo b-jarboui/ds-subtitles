@@ -1,0 +1,292 @@
+1
+00:00:00,800 --> 00:00:05,130
+Imagine you run our café after a
+quiet morning and a busy lunch.
+
+2
+00:00:05,580 --> 00:00:08,310
+You want one typical wait
+time across both shifts.
+
+3
+00:00:08,760 --> 00:00:11,780
+Look at each customer's wait
+as a stack of minute-blocks.
+
+4
+00:00:12,230 --> 00:00:15,940
+Morning's eight stacks are
+uneven, from one minute to six.
+
+5
+00:00:16,390 --> 00:00:20,250
+Lunch's sixteen stacks are
+uneven too, mostly shorter.
+
+6
+00:00:20,700 --> 00:00:24,080
+Level each shift by
+sharing its blocks equally.
+
+7
+00:00:24,530 --> 00:00:28,070
+No blocks are added or lost,
+so totals stay the same.
+
+8
+00:00:28,520 --> 00:00:31,430
+Morning's eight stacks
+level to three minutes each.
+
+9
+00:00:31,880 --> 00:00:35,880
+Lunch's sixteen stacks level to
+one and a half minutes each.
+
+10
+00:00:36,330 --> 00:00:39,910
+That leveled height is each
+shift's mean, or average.
+
+11
+00:00:40,360 --> 00:00:44,220
+Pause and see morning's eight
+stacks beside lunch's sixteen.
+
+12
+00:00:44,670 --> 00:00:48,450
+Lunch served twice as many
+people, with shorter stacks.
+
+13
+00:00:48,900 --> 00:00:52,870
+Every customer counts equally, so
+let's level all stacks together.
+
+14
+00:00:53,320 --> 00:00:56,690
+Morning's stacks are taller, so
+take one block off each of them.
+
+15
+00:00:57,140 --> 00:01:02,110
+That lowers morning's eight stacks from
+three to two, leaving eight spare blocks.
+
+16
+00:01:02,560 --> 00:01:06,260
+Cut each spare block in half
+to make sixteen half-blocks.
+
+17
+00:01:06,710 --> 00:01:10,260
+Place one half-block on each
+of lunch's sixteen stacks.
+
+18
+00:01:10,710 --> 00:01:14,820
+One and a half plus a half brings
+every lunch stack up to two.
+
+19
+00:01:15,270 --> 00:01:18,810
+Now every stack across both
+shifts matches at two minutes.
+
+20
+00:01:19,260 --> 00:01:22,900
+Two is closer to lunch's one and
+a half than to morning's three.
+
+21
+00:01:23,350 --> 00:01:26,780
+Lunch pulled the result closer
+because it served more customers.
+
+22
+00:01:27,230 --> 00:01:29,640
+Each shift's customer
+count is called its weight.
+
+23
+00:01:30,090 --> 00:01:34,410
+Here, weight is not heaviness;
+it is how much a group counts.
+
+24
+00:01:34,860 --> 00:01:38,800
+When bigger groups count more, the
+combined average is a weighted mean.
+
+25
+00:01:39,250 --> 00:01:43,090
+Moving blocks shows why;
+working with numbers is faster.
+
+26
+00:01:43,540 --> 00:01:45,950
+Total minutes never changed,
+so let's add them up.
+
+27
+00:01:46,400 --> 00:01:49,570
+Morning's eight leveled stacks
+hold three minutes each.
+
+28
+00:01:50,020 --> 00:01:53,070
+Eight groups of three make
+twenty-four morning minutes.
+
+29
+00:01:53,520 --> 00:01:57,510
+Lunch's sixteen leveled stacks
+hold one and a half minutes each.
+
+30
+00:01:57,960 --> 00:02:01,760
+Split each lunch stack into one
+whole minute and one half-minute.
+
+31
+00:02:02,210 --> 00:02:04,570
+The sixteen whole parts
+make sixteen minutes.
+
+32
+00:02:05,020 --> 00:02:07,910
+Those sixteen halves pair
+up into eight more minutes.
+
+33
+00:02:08,360 --> 00:02:11,470
+Sixteen plus eight gives
+lunch twenty-four minutes too.
+
+34
+00:02:11,920 --> 00:02:16,743
+Twenty-four morning minutes plus twenty-four
+lunch minutes make forty-eight minutes
+
+35
+00:02:16,743 --> 00:02:17,150
+in all.
+
+36
+00:02:17,600 --> 00:02:20,170
+Now count the customers, not the minutes.
+
+37
+00:02:20,620 --> 00:02:24,320
+Eight in the morning plus sixteen at
+lunch makes twenty-four customers.
+
+38
+00:02:24,770 --> 00:02:29,340
+Share those forty-eight minutes equally
+across all twenty-four customers.
+
+39
+00:02:29,790 --> 00:02:33,580
+Forty-eight is twice twenty-four,
+so everyone gets two minutes.
+
+40
+00:02:34,030 --> 00:02:35,810
+Look at the three steps you just followed.
+
+41
+00:02:36,260 --> 00:02:39,256
+First, take each group's
+weight times its mean,
+
+42
+00:02:39,256 --> 00:02:41,870
+like eight customers times three minutes.
+
+43
+00:02:42,320 --> 00:02:45,020
+Second, add those group totals together.
+
+44
+00:02:45,470 --> 00:02:49,363
+Third, share that grand total
+across all the weights added up,
+
+45
+00:02:49,363 --> 00:02:51,310
+like our twenty-four customers.
+
+46
+00:02:51,760 --> 00:02:56,040
+On screen, that short formula
+reads: total of weight times mean,
+
+47
+00:02:56,040 --> 00:02:58,180
+shared across all weights added.
+
+48
+00:02:58,630 --> 00:03:03,938
+Use a weighted mean whenever you combine
+groups of different sizes into one overall
+
+49
+00:03:03,938 --> 00:03:04,450
+average.
+
+50
+00:03:04,900 --> 00:03:08,850
+Think of quiet and busy shifts,
+or small and large stores.
+
+51
+00:03:09,300 --> 00:03:14,040
+Watch out for a common trap: picking the
+halfway point between the two shift means.
+
+52
+00:03:14,490 --> 00:03:17,870
+Start with morning's three
+and lunch's one and a half.
+
+53
+00:03:18,320 --> 00:03:20,450
+Add them together to get four and a half.
+
+54
+00:03:20,900 --> 00:03:24,740
+Split that in two for the halfway
+point: half of four is two.
+
+55
+00:03:25,190 --> 00:03:27,300
+And half of the extra half is a quarter.
+
+56
+00:03:27,750 --> 00:03:31,170
+So the halfway point lands at two
+and a quarter minutes, not two.
+
+57
+00:03:31,620 --> 00:03:35,750
+That gives the quiet shift as
+much say as the busy shift.
+
+58
+00:03:36,200 --> 00:03:38,407
+When two groups have different means,
+
+59
+00:03:38,407 --> 00:03:41,390
+the halfway point works
+only if their sizes match.
+
+60
+00:03:41,840 --> 00:03:45,239
+A weighted mean lets larger
+groups pull the result more,
+
+61
+00:03:45,239 --> 00:03:47,120
+giving everyone's true average.

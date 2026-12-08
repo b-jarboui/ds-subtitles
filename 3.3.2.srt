@@ -1,0 +1,228 @@
+1
+00:00:00,800 --> 00:00:04,110
+Back to our university with
+one thousand students.
+
+2
+00:00:04,560 --> 00:00:09,353
+We want the mean trip to campus. In real
+life we would not know it, but we peek:
+
+3
+00:00:09,353 --> 00:00:11,270
+the true mean is thirty minutes.
+
+4
+00:00:11,720 --> 00:00:14,600
+To pick a sample, you need a
+list of names to pick from.
+
+5
+00:00:15,050 --> 00:00:18,950
+A helper says: I have a list ready.
+It is the parking-permit list.
+
+6
+00:00:19,400 --> 00:00:23,250
+A parking permit is a card that lets
+a student park a car on campus.
+
+7
+00:00:23,700 --> 00:00:25,420
+Let's light up the students on that list.
+
+8
+00:00:25,870 --> 00:00:30,300
+Two hundred and fifty dots light up.
+Seven hundred and fifty stay grey.
+
+9
+00:00:30,750 --> 00:00:34,890
+The grey students come by bus,
+by train, by bike, or on foot.
+
+10
+00:00:35,340 --> 00:00:38,450
+The list you draw your sample from
+is called the sampling frame.
+
+11
+00:00:38,900 --> 00:00:40,738
+Think of it as a picture frame.
+
+12
+00:00:40,738 --> 00:00:43,940
+Only what is inside the frame
+can appear in the photo.
+
+13
+00:00:44,390 --> 00:00:47,850
+Here, the frame holds two
+hundred and fifty students.
+
+14
+00:00:47,850 --> 00:00:50,070
+The population holds one thousand.
+
+15
+00:00:50,520 --> 00:00:53,727
+So seven hundred and fifty
+students can never be chosen.
+
+16
+00:00:53,727 --> 00:00:55,560
+That is three out of every four.
+
+17
+00:00:56,010 --> 00:01:00,900
+Leaving people out of the frame is called
+undercoverage: the list covers too little.
+
+18
+00:01:01,350 --> 00:01:03,880
+Does it matter? Let's look
+at the trips of each group.
+
+19
+00:01:04,330 --> 00:01:08,170
+The students on the permit list take
+twenty-four minutes, on average.
+
+20
+00:01:08,620 --> 00:01:12,070
+The students off the list take
+thirty-two minutes, on average.
+
+21
+00:01:12,520 --> 00:01:14,080
+Let's check that these fit the truth.
+
+22
+00:01:14,530 --> 00:01:18,660
+Two hundred and fifty students times
+twenty-four minutes is six thousand minutes.
+
+23
+00:01:19,110 --> 00:01:23,733
+Seven hundred and fifty students times
+thirty-two minutes is twenty-four thousand
+
+24
+00:01:23,733 --> 00:01:24,190
+minutes.
+
+25
+00:01:24,640 --> 00:01:29,020
+Together, thirty thousand minutes,
+shared by one thousand students.
+
+26
+00:01:29,020 --> 00:01:30,850
+That is thirty minutes each.
+
+27
+00:01:31,300 --> 00:01:34,280
+So the whole university
+really does average thirty.
+
+28
+00:01:34,730 --> 00:01:38,670
+Now picture choosing students fairly,
+but only from the permit list.
+
+29
+00:01:39,120 --> 00:01:42,270
+Every sample from this list
+is made of drivers only.
+
+30
+00:01:42,720 --> 00:01:46,060
+So the samples land around
+twenty-four minutes, not thirty.
+
+31
+00:01:46,510 --> 00:01:49,030
+They miss by about six
+minutes, again and again.
+
+32
+00:01:49,480 --> 00:01:54,270
+When a method misses in the same direction
+again and again, that is called bias.
+
+33
+00:01:54,720 --> 00:01:58,096
+What if we ask more drivers?
+Fifty, then one hundred,
+
+34
+00:01:58,096 --> 00:02:00,070
+then all two hundred and fifty?
+
+35
+00:02:00,520 --> 00:02:04,540
+The answer gets steadier, but it
+settles at twenty-four. Never at thirty.
+
+36
+00:02:04,990 --> 00:02:08,550
+A bigger sample cannot reach
+students who are not on the list.
+
+37
+00:02:09,000 --> 00:02:11,110
+Here is the idea in one line.
+
+38
+00:02:11,560 --> 00:02:17,130
+Population, then frame, then sample. The
+frame should cover the whole population.
+
+39
+00:02:17,580 --> 00:02:21,620
+In everyday words: before you choose
+anyone, check who is on your list.
+
+40
+00:02:22,070 --> 00:02:24,502
+This is what thinking
+about the frame is for:
+
+41
+00:02:24,502 --> 00:02:26,610
+it shows who your answer can speak for.
+
+42
+00:02:27,060 --> 00:02:29,807
+A permit-list survey can
+tell you about drivers.
+
+43
+00:02:29,807 --> 00:02:32,440
+It cannot tell you about
+the whole university.
+
+44
+00:02:32,890 --> 00:02:38,100
+Here is a common trap. A list feels complete
+just because it is long and official.
+
+45
+00:02:38,550 --> 00:02:42,750
+Always ask: who is not on this
+list, and could they be different?
+
+46
+00:02:43,200 --> 00:02:48,270
+A better frame here is the full enrolment
+roster, with all one thousand students.
+
+47
+00:02:48,720 --> 00:02:52,850
+In the next lesson, we will learn a fair
+way to pick students from that roster.
+
+48
+00:02:53,300 --> 00:02:57,690
+In one sentence: your sample can only
+speak for the people your list includes.

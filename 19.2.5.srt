@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:10,420
+During training, the model practises
+predicting the next token at each position.
+
+3
+00:00:10,870 --> 00:00:13,090
+After the, it tries to predict red.
+
+4
+00:00:13,540 --> 00:00:15,570
+After red, it tries to predict cup.
+
+5
+00:00:16,020 --> 00:00:18,300
+After cup, it tries to predict fell.
+
+6
+00:00:18,750 --> 00:00:22,320
+But what happens if the model can
+already see the token it must predict?
+
+7
+00:00:22,770 --> 00:00:27,810
+Imagine answering a question in a classroom
+while the answer is visible beside it.
+
+8
+00:00:28,260 --> 00:00:30,960
+You could copy the answer instead
+of learning how to find it.
+
+9
+00:00:31,410 --> 00:00:34,340
+Our language model
+faces a similar problem.
+
+10
+00:00:34,790 --> 00:00:38,490
+Let us draw our four tokens and their
+attention networks on the screen.
+
+11
+00:00:38,940 --> 00:00:42,370
+Focus on red, the second
+token in our sequence.
+
+12
+00:00:42,820 --> 00:00:46,610
+Its query contains two, zero, zero, zero.
+
+13
+00:00:47,060 --> 00:00:51,010
+Comparing this query with the four
+keys gives four scaled scores.
+
+14
+00:00:51,450 --> 00:00:54,570
+The scores are zero, zero, one, zero.
+
+15
+00:00:55,020 --> 00:00:58,880
+Softmax turns these scores
+into four shares of attention.
+
+16
+00:00:59,330 --> 00:01:04,260
+Cup receives approximately forty-seven
+point five percent of the attention.
+
+17
+00:01:04,710 --> 00:01:08,370
+Watch the thick connection carrying
+information from cup to red.
+
+18
+00:01:08,820 --> 00:01:12,400
+But cup is exactly the token
+that red must help predict.
+
+19
+00:01:12,850 --> 00:01:15,250
+We need to stop information
+from cup reaching red.
+
+20
+00:01:15,700 --> 00:01:18,490
+We also need to stop information
+from fell reaching red.
+
+21
+00:01:18,940 --> 00:01:23,000
+Imagine placing a cover over
+every token that comes after red.
+
+22
+00:01:23,450 --> 00:01:26,730
+Red can now receive information
+from the and from itself.
+
+23
+00:01:27,180 --> 00:01:30,860
+This rule for blocking future
+information is called causal masking.
+
+24
+00:01:31,310 --> 00:01:36,070
+The word causal here means that later
+tokens cannot influence earlier tokens.
+
+25
+00:01:36,520 --> 00:01:39,340
+Let us calculate the attention
+weights for red again.
+
+26
+00:01:39,790 --> 00:01:44,480
+Start with the original
+scores: zero, zero, one, zero.
+
+27
+00:01:44,930 --> 00:01:48,800
+Before applying softmax, mark
+the last two scores as blocked.
+
+28
+00:01:49,250 --> 00:01:51,500
+The two remaining scores are both zero.
+
+29
+00:01:51,950 --> 00:01:56,010
+The exponential function changes
+each remaining zero into one.
+
+30
+00:01:56,460 --> 00:01:59,660
+Blocked scores contribute
+nothing to the calculation.
+
+31
+00:02:00,110 --> 00:02:03,910
+Our four numbers are now
+one, one, zero, zero.
+
+32
+00:02:04,360 --> 00:02:05,560
+Their total is two.
+
+33
+00:02:06,010 --> 00:02:09,000
+Divide each number by two to
+find its share of attention.
+
+34
+00:02:09,450 --> 00:02:12,920
+The and red each receive fifty
+percent of the attention.
+
+35
+00:02:13,370 --> 00:02:15,780
+Cup and fell receive zero percent.
+
+36
+00:02:16,230 --> 00:02:19,900
+Watch the connections from cup
+and fell disappear completely.
+
+37
+00:02:20,350 --> 00:02:22,770
+The carries the value zero, zero.
+
+38
+00:02:23,220 --> 00:02:25,780
+Red carries the value zero, two.
+
+39
+00:02:26,230 --> 00:02:30,550
+Taking half of each value and
+adding them gives zero, one.
+
+40
+00:02:31,000 --> 00:02:35,610
+Red now receives information without
+seeing the token it must help predict.
+
+41
+00:02:36,060 --> 00:02:38,850
+Let us apply the same
+rule to every position.
+
+42
+00:02:39,300 --> 00:02:42,630
+The first token can receive
+information only from itself.
+
+43
+00:02:43,080 --> 00:02:46,770
+The second token can receive
+information from the first two tokens.
+
+44
+00:02:47,220 --> 00:02:50,890
+The third token can receive information
+from the first three tokens.
+
+45
+00:02:51,340 --> 00:02:54,920
+The fourth token can receive
+information from all four tokens.
+
+46
+00:02:55,370 --> 00:02:59,910
+Draw the allowed connections in each
+network to reveal a staircase pattern.
+
+47
+00:03:00,360 --> 00:03:04,330
+This pattern of allowed and blocked
+connections is called a causal mask.
+
+48
+00:03:04,780 --> 00:03:06,522
+In the mathematical calculation,
+
+49
+00:03:06,522 --> 00:03:10,440
+we replace blocked scores with a
+special value called negative infinity.
+
+50
+00:03:10,890 --> 00:03:14,530
+This represents a score below
+every possible finite score.
+
+51
+00:03:14,980 --> 00:03:17,405
+Its exponential is treated as zero,
+
+52
+00:03:17,405 --> 00:03:20,800
+so blocked tokens receive
+exactly zero attention.
+
+53
+00:03:21,250 --> 00:03:26,407
+Our formula is now: attention weight equals
+the exponential of the masked score,
+
+54
+00:03:26,407 --> 00:03:27,890
+divided by their total.
+
+55
+00:03:28,340 --> 00:03:33,543
+Causal masking lets the model practise many
+next-token predictions without revealing
+
+56
+00:03:33,543 --> 00:03:34,410
+their answers.
+
+57
+00:03:34,860 --> 00:03:35,521
+Be careful:
+
+58
+00:03:35,521 --> 00:03:39,910
+replacing a blocked score with an
+ordinary zero does not block attention.
+
+59
+00:03:40,360 --> 00:03:45,740
+Softmax changes an ordinary zero score
+into a positive share of attention.
+
+60
+00:03:46,190 --> 00:03:50,308
+Remember: causal masking blocks
+future tokens before softmax,
+
+61
+00:03:50,308 --> 00:03:53,750
+so each prediction uses
+only available information.

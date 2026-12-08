@@ -1,0 +1,224 @@
+1
+00:00:00,800 --> 00:00:04,550
+Imagine a small bakery that writes down
+how many loaves it sells each day.
+
+2
+00:00:05,000 --> 00:00:07,960
+Its notebook covers two
+whole years of days.
+
+3
+00:00:08,410 --> 00:00:13,670
+Data that is collected day after day,
+in time order, is called a time series.
+
+4
+00:00:14,120 --> 00:00:16,320
+Let's open the notebook
+at one winter week.
+
+5
+00:00:16,770 --> 00:00:18,160
+Monday: forty loaves.
+
+6
+00:00:18,610 --> 00:00:20,230
+Tuesday: forty again.
+
+7
+00:00:20,680 --> 00:00:22,040
+Thursday: zero.
+
+8
+00:00:22,490 --> 00:00:23,920
+Friday: fifty-five.
+
+9
+00:00:24,370 --> 00:00:25,900
+Saturday: seventy.
+
+10
+00:00:26,350 --> 00:00:27,670
+Sunday: fifty-five.
+
+11
+00:00:28,120 --> 00:00:31,990
+Count the rows. There are only
+six, but a week has seven days.
+
+12
+00:00:32,440 --> 00:00:35,710
+Wednesday has no row at all. The
+cashier forgot to write it down.
+
+13
+00:00:36,160 --> 00:00:40,710
+And Thursday shows zero. That day the
+bakery was closed for a public holiday.
+
+14
+00:00:41,160 --> 00:00:44,840
+So these two days look similar, but
+they mean very different things.
+
+15
+00:00:45,290 --> 00:00:48,820
+Thursday's zero is known. We are
+sure the bakery sold nothing.
+
+16
+00:00:49,270 --> 00:00:52,858
+Wednesday is unknown. The bakery
+was open and sold loaves,
+
+17
+00:00:52,858 --> 00:00:54,590
+but we do not know how many.
+
+18
+00:00:55,040 --> 00:00:59,469
+Now let's draw the rows as dots, one
+after the other. The higher the dot,
+
+19
+00:00:59,469 --> 00:01:00,440
+the more loaves.
+
+20
+00:01:00,890 --> 00:01:03,210
+The Tuesday dot sits right
+next to the Thursday dot.
+
+21
+00:01:03,660 --> 00:01:06,144
+Wednesday has vanished. The picture lies:
+
+22
+00:01:06,144 --> 00:01:08,930
+it shows six days as if
+they were a full week.
+
+23
+00:01:09,380 --> 00:01:13,663
+Let's fix this. First, we lay out
+every date of the week as a slot,
+
+24
+00:01:13,663 --> 00:01:15,070
+from Monday to Sunday.
+
+25
+00:01:15,520 --> 00:01:19,010
+Then we put each recorded number
+into the slot of its own date.
+
+26
+00:01:19,460 --> 00:01:23,470
+Now Wednesday is an empty slot:
+a visible gap in the line.
+
+27
+00:01:23,920 --> 00:01:26,960
+And Thursday is a real dot, down at zero.
+
+28
+00:01:27,410 --> 00:01:31,690
+This full list of dates, one slot
+for each day, is called a time index.
+
+29
+00:01:32,140 --> 00:01:36,498
+The index is like a calendar on
+the wall. Every day has its square,
+
+30
+00:01:36,498 --> 00:01:38,970
+even a day with nothing written in it.
+
+31
+00:01:39,420 --> 00:01:41,400
+Why does this matter?
+Let's add up the week.
+
+32
+00:01:41,850 --> 00:01:45,380
+The six recorded rows add up to
+two hundred and sixty loaves.
+
+33
+00:01:45,830 --> 00:01:50,610
+The true total for the week is two hundred
+and sixty, plus whatever Wednesday sold.
+
+34
+00:01:51,060 --> 00:01:56,020
+We cannot say the week sold exactly two
+hundred and sixty. One day is unknown.
+
+35
+00:01:56,470 --> 00:02:00,537
+With a time index, each number
+is tied to its own date,
+
+36
+00:02:00,537 --> 00:02:04,900
+and the slots are evenly spaced:
+one per day, none skipped.
+
+37
+00:02:05,350 --> 00:02:09,950
+This is what a time index is for: it shows
+which days we have, which are missing,
+
+38
+00:02:09,950 --> 00:02:11,370
+and which are true zeros.
+
+39
+00:02:11,820 --> 00:02:15,904
+Everything in this chapter, like
+comparing a day with the week before,
+
+40
+00:02:15,904 --> 00:02:17,830
+needs that order and those dates.
+
+41
+00:02:18,280 --> 00:02:22,920
+Here is a common trap. It is tempting to
+fill the empty Wednesday with a zero.
+
+42
+00:02:23,370 --> 00:02:26,550
+That would invent a terrible
+day that never happened.
+
+43
+00:02:27,000 --> 00:02:28,770
+The week would look worse than it was.
+
+44
+00:02:29,220 --> 00:02:34,240
+Any average, or fair share, of the
+week would drop for no real reason.
+
+45
+00:02:34,690 --> 00:02:41,100
+So keep two different marks: empty for
+unknown, zero for a real day with no sales.
+
+46
+00:02:41,550 --> 00:02:46,240
+In the next lesson, we zoom out and
+ask: are sales slowly going up or down?
+
+47
+00:02:46,690 --> 00:02:50,383
+In one sentence: give
+every date its own slot,
+
+48
+00:02:50,383 --> 00:02:55,200
+so a missing day stays unknown
+and a zero stays a real zero.

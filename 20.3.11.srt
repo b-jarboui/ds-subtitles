@@ -1,0 +1,256 @@
+1
+00:00:00,800 --> 00:00:05,640
+The campus assistant is a large model.
+Each step takes twenty milliseconds.
+
+2
+00:00:06,090 --> 00:00:10,850
+Writing three tokens, one after
+another, takes sixty milliseconds.
+
+3
+00:00:11,300 --> 00:00:15,830
+A much smaller model could write faster,
+but its answers are less reliable.
+
+4
+00:00:16,280 --> 00:00:19,960
+Can we get the speed of the small
+model and the answers of the large one?
+
+5
+00:00:20,410 --> 00:00:23,703
+Here is the idea: let the
+small model guess ahead,
+
+6
+00:00:23,703 --> 00:00:26,470
+and let the large model check the guesses.
+
+7
+00:00:26,920 --> 00:00:32,020
+The small model takes only two milliseconds
+per step. We call it the draft model.
+
+8
+00:00:32,470 --> 00:00:35,060
+We start again from:
+The library will open.
+
+9
+00:00:35,510 --> 00:00:40,320
+The draft model quickly writes
+three tokens: at, nine, tomorrow.
+
+10
+00:00:40,770 --> 00:00:44,300
+That took three times
+two, so six milliseconds.
+
+11
+00:00:44,750 --> 00:00:49,080
+Now the large model checks all three
+guessed tokens in one single pass.
+
+12
+00:00:49,530 --> 00:00:51,970
+It can, because the guesses
+are already written down.
+
+13
+00:00:52,420 --> 00:00:56,760
+It is like checking a finished page, which
+is faster than writing it word by word.
+
+14
+00:00:57,210 --> 00:01:02,190
+One checking pass costs about the same
+as one normal step: twenty milliseconds.
+
+15
+00:01:02,640 --> 00:01:06,820
+At each guessed token, the large
+model asks: what would I pick here?
+
+16
+00:01:07,270 --> 00:01:11,960
+In this simple version, it picks its most
+likely token, as in greedy decoding.
+
+17
+00:01:12,410 --> 00:01:18,351
+After "open", the large model's top token
+is "at". The draft said "at". Agree.
+
+18
+00:01:18,351 --> 00:01:18,960
+Keep it.
+
+19
+00:01:19,410 --> 00:01:25,480
+After "at", its top token is "nine".
+The draft said "nine". Agree. Keep it.
+
+20
+00:01:25,930 --> 00:01:31,028
+After "at nine", its top token is
+the full stop, with seventy percent.
+
+21
+00:01:31,028 --> 00:01:33,650
+The draft said "tomorrow". Disagree.
+
+22
+00:01:34,100 --> 00:01:38,890
+At the first disagreement, throw away the
+draft's token and everything after it.
+
+23
+00:01:39,340 --> 00:01:42,990
+Put the large model's own choice
+there instead: the full stop.
+
+24
+00:01:43,440 --> 00:01:47,200
+Result: at, nine, full stop. Three tokens.
+
+25
+00:01:47,650 --> 00:01:53,460
+Time: six milliseconds of drafting plus
+twenty of checking. Twenty-six milliseconds.
+
+26
+00:01:53,910 --> 00:01:57,410
+Without the draft, three tokens
+took sixty milliseconds.
+
+27
+00:01:57,860 --> 00:02:00,810
+And the answer is: The
+library will open at nine.
+
+28
+00:02:01,260 --> 00:02:05,990
+That is exactly what the large model wrote
+alone, in the lesson on greedy decoding.
+
+29
+00:02:06,440 --> 00:02:09,480
+The draft only changed the
+speed, never the answer.
+
+30
+00:02:09,930 --> 00:02:12,610
+This method is called
+speculative decoding.
+
+31
+00:02:13,060 --> 00:02:16,240
+Speculative means guessing
+ahead, before you are sure.
+
+32
+00:02:16,690 --> 00:02:20,135
+In words: the draft model
+proposes a few tokens,
+
+33
+00:02:20,135 --> 00:02:23,580
+and the large model checks
+them all in one pass.
+
+34
+00:02:24,030 --> 00:02:27,750
+It keeps them up to the first
+disagreement, and puts its own token there.
+
+35
+00:02:28,200 --> 00:02:30,640
+Then the loop starts again
+from the longer prefix.
+
+36
+00:02:31,090 --> 00:02:33,919
+When the large model
+draws at random instead,
+
+37
+00:02:33,919 --> 00:02:38,320
+a more careful checking rule keeps
+its probabilities exactly the same.
+
+38
+00:02:38,770 --> 00:02:39,500
+What is it for?
+
+39
+00:02:39,950 --> 00:02:43,890
+It makes a large model answer faster,
+without changing what it writes.
+
+40
+00:02:44,340 --> 00:02:47,106
+It works well because
+many tokens are easy,
+
+41
+00:02:47,106 --> 00:02:50,130
+like a full stop or the
+end of a common phrase.
+
+42
+00:02:50,580 --> 00:02:53,398
+The small model gets
+those easy tokens right,
+
+43
+00:02:53,398 --> 00:02:56,780
+and the large model only has
+to correct the hard ones.
+
+44
+00:02:57,230 --> 00:02:57,850
+Now the trap.
+
+45
+00:02:58,300 --> 00:03:00,770
+The speed-up depends on how
+often the draft is right.
+
+46
+00:03:01,220 --> 00:03:03,840
+Imagine the draft's very
+first token were wrong.
+
+47
+00:03:04,290 --> 00:03:08,157
+We would spend six milliseconds
+drafting and twenty checking,
+
+48
+00:03:08,157 --> 00:03:11,580
+and keep only one token, the
+large model's correction.
+
+49
+00:03:12,030 --> 00:03:16,100
+Twenty-six milliseconds for one token
+is slower than the plain twenty.
+
+50
+00:03:16,550 --> 00:03:18,220
+A poor draft model wastes time.
+
+51
+00:03:18,670 --> 00:03:19,067
+Recap:
+
+52
+00:03:19,067 --> 00:03:24,554
+in speculative decoding a small model drafts
+tokens and the large model checks them
+
+53
+00:03:24,554 --> 00:03:29,910
+in one pass, giving the same answer in
+less time when the drafts are often right.

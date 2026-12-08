@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:05,340
+Imagine you manage our six bicycle stations
+and want to discover stations with
+
+2
+00:00:05,340 --> 00:00:06,330
+similar activity.
+
+3
+00:00:06,780 --> 00:00:11,040
+But what if some stations are so different
+that they do not really belong to any
+
+4
+00:00:11,040 --> 00:00:11,360
+group?
+
+5
+00:00:11,810 --> 00:00:16,240
+Let's bring back our six station dots,
+with departures across and returns up.
+
+6
+00:00:16,690 --> 00:00:21,570
+Look at A, B and C, which form a
+small gathering of nearby dots.
+
+7
+00:00:22,020 --> 00:00:26,280
+D and E form another gathering,
+while F sits farther away.
+
+8
+00:00:26,730 --> 00:00:31,250
+Instead of choosing group centres, imagine
+searching for crowded areas on our grid.
+
+9
+00:00:31,700 --> 00:00:35,040
+We want groups to grow wherever
+enough dots are close together.
+
+10
+00:00:35,490 --> 00:00:40,180
+How crowded an area is depends on how
+many dots we find within a given space.
+
+11
+00:00:40,630 --> 00:00:42,680
+This idea is called density.
+
+12
+00:00:43,130 --> 00:00:47,800
+A method that discovers groups by looking
+for these crowded areas is called DBSCAN.
+
+13
+00:00:48,250 --> 00:00:50,616
+Let's draw a circle around station A,
+
+14
+00:00:50,616 --> 00:00:53,750
+reaching one point five
+units in every direction.
+
+15
+00:00:54,200 --> 00:00:58,130
+The distance from the centre to the edge
+of this circle is called its radius.
+
+16
+00:00:58,580 --> 00:01:03,200
+Every station inside or on the
+circle belongs to A's neighbourhood,
+
+17
+00:01:03,200 --> 00:01:04,510
+including A itself.
+
+18
+00:01:04,960 --> 00:01:05,422
+For now,
+
+19
+00:01:05,422 --> 00:01:10,100
+require at least two stations in a
+neighbourhood before a group can grow from it.
+
+20
+00:01:10,550 --> 00:01:13,800
+A's circle contains two stations: A and B.
+
+21
+00:01:14,250 --> 00:01:17,940
+That is enough, so A becomes the
+first member of our blue group.
+
+22
+00:01:18,390 --> 00:01:22,290
+A station with enough neighbours to
+grow a group is called a core station.
+
+23
+00:01:22,740 --> 00:01:25,990
+In our first step, A brings its
+neighbour B into the blue group.
+
+24
+00:01:26,440 --> 00:01:29,830
+In step two, move our circle
+to B and look inside it.
+
+25
+00:01:30,280 --> 00:01:34,910
+B's neighbourhood contains
+three stations: A, B and C.
+
+26
+00:01:35,360 --> 00:01:38,650
+B is also a core station, so
+it brings C into the group.
+
+27
+00:01:39,100 --> 00:01:42,390
+In step three, explore the
+neighbourhood around C.
+
+28
+00:01:42,840 --> 00:01:47,000
+Its circle contains B and C,
+which already belong to blue.
+
+29
+00:01:47,450 --> 00:01:51,580
+There are no new stations to add, so
+our blue group has finished growing.
+
+30
+00:01:52,030 --> 00:01:56,320
+Notice that A and C are farther
+apart than our circle's radius.
+
+31
+00:01:56,770 --> 00:02:01,190
+They still belong together because B
+connects them through two short distances.
+
+32
+00:02:01,640 --> 00:02:06,000
+Now move to station D, whose
+neighbourhood contains D and E.
+
+33
+00:02:06,450 --> 00:02:09,210
+That is enough to start a
+second group, coloured orange.
+
+34
+00:02:09,660 --> 00:02:15,330
+Exploring E reveals only D and E again,
+so the orange group stops growing.
+
+35
+00:02:15,780 --> 00:02:18,160
+Finally, draw our circle around F.
+
+36
+00:02:18,610 --> 00:02:22,800
+Its neighbourhood contains
+only one station, F itself.
+
+37
+00:02:23,250 --> 00:02:26,560
+F cannot start a group, and no
+growing group has reached it.
+
+38
+00:02:27,010 --> 00:02:29,330
+Leave F grey, outside both groups.
+
+39
+00:02:29,780 --> 00:02:33,340
+DBSCAN calls stations left
+outside every group noise.
+
+40
+00:02:33,790 --> 00:02:36,630
+That does not mean F's
+recorded numbers are wrong;
+
+41
+00:02:36,630 --> 00:02:39,300
+its activity is just
+different from the others.
+
+42
+00:02:39,750 --> 00:02:42,930
+Now let's see what happens when we
+change our two neighbourhood rules.
+
+43
+00:02:43,380 --> 00:02:48,802
+Increase the circle's radius to four
+point two units and require at least three
+
+44
+00:02:48,802 --> 00:02:49,420
+stations.
+
+45
+00:02:49,870 --> 00:02:54,030
+Clear the group colours and examine
+every station's new neighbourhood.
+
+46
+00:02:54,480 --> 00:02:59,720
+A, B and C each have three stations in their
+circles, so they are all core stations.
+
+47
+00:03:00,170 --> 00:03:06,060
+D's circle contains only D and E, which
+is not enough to make D a core station.
+
+48
+00:03:06,510 --> 00:03:11,850
+E's circle contains D, E and
+F, so E is a core station.
+
+49
+00:03:12,300 --> 00:03:16,620
+F's circle contains only E and
+F, which is not enough either.
+
+50
+00:03:17,070 --> 00:03:20,662
+But E can bring both D and F into
+its group because they are within its
+
+51
+00:03:20,662 --> 00:03:21,370
+neighbourhood.
+
+52
+00:03:21,820 --> 00:03:26,401
+Stations reached by a core station,
+without enough neighbours of their own,
+
+53
+00:03:26,401 --> 00:03:28,050
+are called border stations.
+
+54
+00:03:28,500 --> 00:03:33,590
+D and F are now border stations in the orange
+group, and no stations remain outside.
+
+55
+00:03:34,040 --> 00:03:40,280
+Our two groups have finished growing: A,
+B and C together, and D, E and F together.
+
+56
+00:03:40,730 --> 00:03:43,710
+We can write our core station
+rule in one short line.
+
+57
+00:03:44,160 --> 00:03:49,233
+A station is a core station when its
+neighbourhood count is greater than or equal to
+
+58
+00:03:49,233 --> 00:03:50,380
+the required count.
+
+59
+00:03:50,830 --> 00:03:53,567
+Grow groups through
+neighbouring core stations,
+
+60
+00:03:53,567 --> 00:03:55,780
+adding any border stations they reach.
+
+61
+00:03:56,230 --> 00:04:00,590
+DBSCAN helps you discover connected groups
+without choosing how many groups there
+
+62
+00:04:00,590 --> 00:04:01,720
+should be beforehand.
+
+63
+00:04:02,170 --> 00:04:06,340
+It can also help you identify unusual
+stations that deserve a closer look.
+
+64
+00:04:06,790 --> 00:04:11,940
+Be careful: a circle that is too small
+may leave useful groups undiscovered.
+
+65
+00:04:12,390 --> 00:04:16,360
+A circle that is too large may join
+groups you wanted to keep separate.
+
+66
+00:04:16,810 --> 00:04:17,377
+Remember:
+
+67
+00:04:17,377 --> 00:04:22,540
+DBSCAN finds groups by growing through
+crowded neighbourhoods and leaves unreached
+
+68
+00:04:22,540 --> 00:04:23,610
+stations outside.

@@ -1,0 +1,275 @@
+1
+00:00:00,800 --> 00:00:05,004
+In the last lesson, one sealing
+head lasted on average ten weeks,
+
+2
+00:00:05,004 --> 00:00:06,880
+with a constant failure rate.
+
+3
+00:00:07,330 --> 00:00:10,490
+Now the factory buys a box
+of three sealing heads.
+
+4
+00:00:10,940 --> 00:00:15,140
+When one fails, the next one goes
+in, until all three are used.
+
+5
+00:00:15,590 --> 00:00:18,427
+The manager asks: how
+long will the box last?
+
+6
+00:00:18,427 --> 00:00:22,020
+And what is the chance it is
+used up within thirty weeks?
+
+7
+00:00:22,470 --> 00:00:25,140
+Let's look first. Draw
+a time line in weeks.
+
+8
+00:00:25,590 --> 00:00:29,622
+The first head's life is one gap on
+the line. Then the second head's gap.
+
+9
+00:00:29,622 --> 00:00:30,450
+Then the third.
+
+10
+00:00:30,900 --> 00:00:35,030
+Each gap follows the exponential
+law, with an average of ten weeks.
+
+11
+00:00:35,480 --> 00:00:39,970
+The box's life is the three gaps
+laid end to end: their sum.
+
+12
+00:00:40,420 --> 00:00:44,100
+Let a computer play out many boxes.
+This is called a simulation.
+
+13
+00:00:44,550 --> 00:00:50,320
+For each box, it draws three random gaps,
+adds them, and drops one dot at the total.
+
+14
+00:00:50,770 --> 00:00:52,660
+The dots pile up into a histogram.
+
+15
+00:00:53,110 --> 00:00:56,920
+Look at the shape. Hardly any
+boxes end near zero weeks.
+
+16
+00:00:57,370 --> 00:01:03,200
+Why? For that, all three heads would have
+to fail almost at once. That is rare.
+
+17
+00:01:03,650 --> 00:01:08,980
+The pile rises, reaches its peak around
+twenty weeks, then falls away slowly.
+
+18
+00:01:09,430 --> 00:01:11,553
+On the right, there is a long tail.
+
+19
+00:01:11,553 --> 00:01:15,070
+About six boxes in one hundred
+last more than sixty weeks.
+
+20
+00:01:15,520 --> 00:01:18,480
+This sum of exponential gaps
+is called the gamma law.
+
+21
+00:01:18,930 --> 00:01:23,560
+It has two numbers. The shape is
+how many gaps we add: here, three.
+
+22
+00:01:24,010 --> 00:01:28,180
+The scale is the average length
+of one gap: here, ten weeks.
+
+23
+00:01:28,630 --> 00:01:31,830
+Now let's compute what the
+manager wants, step by step.
+
+24
+00:01:32,280 --> 00:01:36,600
+The average box life is three gaps
+times ten weeks: thirty weeks.
+
+25
+00:01:37,050 --> 00:01:40,260
+Averages add up, as you
+learned with expected values.
+
+26
+00:01:40,710 --> 00:01:45,763
+The spread: a computer gives a standard
+deviation of about seventeen weeks.
+
+27
+00:01:45,763 --> 00:01:47,110
+So boxes vary a lot.
+
+28
+00:01:47,560 --> 00:01:51,990
+The most likely value, the peak, is
+at twenty weeks, before the average.
+
+29
+00:01:52,440 --> 00:01:55,690
+The long right tail pulls the
+average to the right of the peak.
+
+30
+00:01:56,140 --> 00:02:01,540
+The chance the box is used up within thirty
+weeks is the area to the left of thirty.
+
+31
+00:02:01,990 --> 00:02:06,540
+That area is about zero point five
+eight: about fifty-eight percent.
+
+32
+00:02:06,990 --> 00:02:09,940
+Here is a way to check it,
+with counts instead of times.
+
+33
+00:02:10,390 --> 00:02:15,392
+The box is used up within thirty weeks
+exactly when at least three heads fail in
+
+34
+00:02:15,392 --> 00:02:16,580
+those thirty weeks.
+
+35
+00:02:17,030 --> 00:02:20,673
+In the last chapter, you counted
+events with the Poisson law.
+
+36
+00:02:20,673 --> 00:02:23,360
+Thirty weeks holds three
+failures on average.
+
+37
+00:02:23,810 --> 00:02:28,341
+The chance of two failures or
+fewer is about forty-two percent.
+
+38
+00:02:28,341 --> 00:02:32,080
+So three or more is fifty-eight
+percent. It matches.
+
+39
+00:02:32,530 --> 00:02:34,580
+Now the short version, in one line.
+
+40
+00:02:35,030 --> 00:02:38,320
+Let the letter T stand for
+the life of the whole box.
+
+41
+00:02:38,770 --> 00:02:43,792
+On screen: T equals the first gap plus
+the second gap plus the third gap,
+
+42
+00:02:43,792 --> 00:02:47,370
+and T follows gamma, with
+shape three and scale ten.
+
+43
+00:02:47,820 --> 00:02:48,882
+In everyday words:
+
+44
+00:02:48,882 --> 00:02:53,010
+the waiting time for the third event
+is the sum of three waiting gaps.
+
+45
+00:02:53,460 --> 00:02:55,871
+With shape one, there is just one gap:
+
+46
+00:02:55,871 --> 00:02:58,980
+the gamma law is then the
+exponential law itself.
+
+47
+00:02:59,430 --> 00:03:03,870
+With more gaps, the hump moves right,
+and the shape becomes more balanced.
+
+48
+00:03:04,320 --> 00:03:08,860
+What is it for? Use it for the total
+time until several events have happened.
+
+49
+00:03:09,310 --> 00:03:12,681
+Spare-part stocks, the time
+to serve several customers,
+
+50
+00:03:12,681 --> 00:03:15,930
+or the wait for the third
+urgent ticket are examples.
+
+51
+00:03:16,380 --> 00:03:20,200
+Here is a common trap. Do not
+multiply one gap by three.
+
+52
+00:03:20,650 --> 00:03:25,930
+Three times one random gap has the same
+average, thirty weeks, but swings much more.
+
+53
+00:03:26,380 --> 00:03:29,940
+Its standard deviation is
+thirty weeks, not seventeen.
+
+54
+00:03:30,390 --> 00:03:35,720
+Separate gaps partly cancel: a short
+one is often balanced by a longer one.
+
+55
+00:03:36,170 --> 00:03:40,470
+In the next lesson, we leave times and
+look at shares between zero and one.
+
+56
+00:03:40,920 --> 00:03:45,559
+In one sentence: adding several exponential
+waiting gaps gives the gamma law,
+
+57
+00:03:45,559 --> 00:03:48,150
+set by the number of
+gaps and the mean gap.

@@ -1,0 +1,342 @@
+1
+00:00:00,800 --> 00:00:05,720
+Imagine a town library with a new helper
+on its website: a library assistant.
+
+2
+00:00:06,170 --> 00:00:10,900
+The assistant is a computer program that
+answers questions in plain sentences.
+
+3
+00:00:11,350 --> 00:00:16,670
+Inside it is a language model: a program
+that has read huge amounts of text.
+
+4
+00:00:17,120 --> 00:00:21,290
+From all that reading, it has learned
+to write replies, word by word.
+
+5
+00:00:21,740 --> 00:00:24,059
+Our assistant answers from one document:
+
+6
+00:00:24,059 --> 00:00:26,900
+the library's guide to
+opening hours and lending.
+
+7
+00:00:27,350 --> 00:00:31,510
+You ask it, "How long can I keep a book?",
+and it answers in a friendly sentence.
+
+8
+00:00:31,960 --> 00:00:35,500
+But how do we know its answers are good?
+That is the question of this whole chapter.
+
+9
+00:00:35,950 --> 00:00:40,303
+Trying a few questions of our own
+is not enough. Without meaning to,
+
+10
+00:00:40,303 --> 00:00:41,840
+we might pick easy ones.
+
+11
+00:00:42,290 --> 00:00:45,310
+A fair test starts with the
+questions people really ask.
+
+12
+00:00:45,760 --> 00:00:49,660
+Last month, the library wrote
+down two hundred real questions.
+
+13
+00:00:50,110 --> 00:00:52,350
+Let's sort them into three piles by topic.
+
+14
+00:00:52,800 --> 00:00:56,960
+The first pile is about opening hours.
+It holds one hundred questions.
+
+15
+00:00:57,410 --> 00:01:03,650
+The second pile is about loans: borrowing
+books, DVDs and laptops. It holds sixty.
+
+16
+00:01:04,100 --> 00:01:08,410
+The third pile is about rooms, like
+booking a study room. It holds forty.
+
+17
+00:01:08,860 --> 00:01:12,930
+One hundred, plus sixty, plus
+forty, makes two hundred.
+
+18
+00:01:13,380 --> 00:01:15,610
+Now compare each pile with the whole.
+
+19
+00:01:16,060 --> 00:01:20,020
+Hours is one hundred out of two
+hundred. That is half of all questions.
+
+20
+00:01:20,470 --> 00:01:24,471
+Half is fifty out of every
+hundred. We say fifty percent,
+
+21
+00:01:24,471 --> 00:01:27,630
+because percent means
+"out of every hundred".
+
+22
+00:01:28,080 --> 00:01:33,325
+Loans is sixty out of two hundred. Halve
+both numbers: thirty out of a hundred,
+
+23
+00:01:33,325 --> 00:01:34,520
+so thirty percent.
+
+24
+00:01:34,970 --> 00:01:39,804
+Rooms is forty out of two hundred.
+Halve both: twenty out of a hundred,
+
+25
+00:01:39,804 --> 00:01:41,030
+so twenty percent.
+
+26
+00:01:41,480 --> 00:01:43,895
+Each of these shares is
+called a proportion:
+
+27
+00:01:43,895 --> 00:01:46,200
+the part of the whole that one pile takes.
+
+28
+00:01:46,650 --> 00:01:51,310
+Now we want a small test of just ten
+questions, small enough to check by hand.
+
+29
+00:01:51,760 --> 00:01:57,410
+Think of a layered cake. A thin slice still
+has every layer, in the same thickness.
+
+30
+00:01:57,860 --> 00:02:02,290
+Our ten questions should be a slice
+like that: the same mix, only smaller.
+
+31
+00:02:02,740 --> 00:02:05,540
+Hours takes half of ten: five questions.
+
+32
+00:02:05,990 --> 00:02:10,674
+Loans takes thirty out of a hundred.
+Shrink both numbers ten times:
+
+33
+00:02:10,674 --> 00:02:13,330
+three out of ten. So, three questions.
+
+34
+00:02:13,780 --> 00:02:19,420
+Rooms takes twenty out of a hundred.
+Shrink both ten times: two out of ten. So,
+
+35
+00:02:19,420 --> 00:02:20,420
+two questions.
+
+36
+00:02:20,870 --> 00:02:23,560
+Five, plus three, plus two, makes ten.
+
+37
+00:02:24,010 --> 00:02:28,509
+Inside each pile, we draw the questions
+at random, like names from a hat,
+
+38
+00:02:28,509 --> 00:02:30,420
+so nobody picks only easy ones.
+
+39
+00:02:30,870 --> 00:02:34,000
+Each test question goes on its
+own card, called a question card.
+
+40
+00:02:34,450 --> 00:02:37,460
+A card holds four things.
+First, the question.
+
+41
+00:02:37,910 --> 00:02:42,080
+Second, the date it was asked, because
+library rules can change over time.
+
+42
+00:02:42,530 --> 00:02:45,020
+Third, the passage of the
+guide that answers it.
+
+43
+00:02:45,470 --> 00:02:49,098
+A passage is a short piece of
+text, a few sentences long.
+
+44
+00:02:49,098 --> 00:02:51,390
+We call this one the source passage.
+
+45
+00:02:51,840 --> 00:02:55,740
+Fourth, the right answer,
+agreed on by two librarians.
+
+46
+00:02:56,190 --> 00:02:58,540
+Now one rule protects the whole test.
+
+47
+00:02:58,990 --> 00:03:02,850
+The people building the assistant
+must never see these ten cards.
+
+48
+00:03:03,300 --> 00:03:05,303
+Not while writing its instructions,
+
+49
+00:03:05,303 --> 00:03:08,280
+and not while choosing
+example questions to show it.
+
+50
+00:03:08,730 --> 00:03:12,112
+Otherwise they could adjust it
+to fit these ten questions,
+
+51
+00:03:12,112 --> 00:03:14,620
+like a student who saw
+the exam in advance.
+
+52
+00:03:15,070 --> 00:03:17,490
+Questions kept aside like
+this are called held out.
+
+53
+00:03:17,940 --> 00:03:21,578
+A set of held-out questions,
+chosen to match real use,
+
+54
+00:03:21,578 --> 00:03:24,340
+is called a task-specific evaluation set.
+
+55
+00:03:24,790 --> 00:03:28,086
+Evaluation means checking
+how good something is.
+
+56
+00:03:28,086 --> 00:03:30,970
+Task-specific means made for this one job.
+
+57
+00:03:31,420 --> 00:03:33,680
+Here is the rule in one line.
+
+58
+00:03:34,130 --> 00:03:38,450
+Questions on a topic equal the size of
+the test, times that topic's proportion.
+
+59
+00:03:38,900 --> 00:03:42,153
+For loans: ten times thirty
+percent gives three,
+
+60
+00:03:42,153 --> 00:03:44,660
+just as we found with the cake slice.
+
+61
+00:03:45,110 --> 00:03:48,600
+Now we run the test on the assistant.
+Let's call it assistant A.
+
+62
+00:03:49,050 --> 00:03:52,910
+Assistant A gets seven of the
+ten cards right: seventy percent.
+
+63
+00:03:53,360 --> 00:03:59,003
+It misses three cards: Sunday opening hours,
+the late-night study hall during exams,
+
+64
+00:03:59,003 --> 00:04:00,750
+and booking room R twelve.
+
+65
+00:04:01,200 --> 00:04:02,162
+What is this for?
+
+66
+00:04:02,162 --> 00:04:06,350
+The score gives a fair picture of how
+the assistant serves its real users.
+
+67
+00:04:06,800 --> 00:04:10,470
+With only ten cards the picture is
+rough, but every topic is in it.
+
+68
+00:04:10,920 --> 00:04:14,438
+Here is a common trap. Suppose
+you wrote ten hours questions,
+
+69
+00:04:14,438 --> 00:04:16,630
+because they are the easiest to write.
+
+70
+00:04:17,080 --> 00:04:19,410
+Then the room R twelve
+question would never be asked.
+
+71
+00:04:19,860 --> 00:04:24,200
+The test would say nothing about rooms:
+the very topic where the assistant failed.
+
+72
+00:04:24,650 --> 00:04:27,589
+In one sentence: test
+with held-out questions,
+
+73
+00:04:27,589 --> 00:04:30,720
+in the same mix of topics
+that people really ask.

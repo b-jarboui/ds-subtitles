@@ -1,0 +1,296 @@
+1
+00:00:00,800 --> 00:00:05,770
+Imagine a cookie bakery that runs three
+shifts: morning, afternoon and night.
+
+2
+00:00:06,220 --> 00:00:09,000
+Every cookie should weigh thirty grams.
+
+3
+00:00:09,450 --> 00:00:13,860
+The quality team asks: does one shift
+make heavier or lighter cookies?
+
+4
+00:00:14,310 --> 00:00:17,870
+The team weighs three cookies
+from each shift, once each.
+
+5
+00:00:18,320 --> 00:00:22,360
+Each glowing dot is one cookie,
+on a line marked in grams.
+
+6
+00:00:22,810 --> 00:00:27,470
+Morning, in amber: twenty-nine,
+thirty and thirty-one grams.
+
+7
+00:00:27,920 --> 00:00:32,490
+Afternoon, in green: twenty-eight,
+thirty and thirty-two grams.
+
+8
+00:00:32,940 --> 00:00:37,380
+Night, in violet: twenty-six,
+thirty and thirty-four grams.
+
+9
+00:00:37,830 --> 00:00:41,060
+Add morning's three weights,
+and you get ninety grams.
+
+10
+00:00:41,510 --> 00:00:45,020
+Split ninety three ways,
+and each cookie gets thirty.
+
+11
+00:00:45,470 --> 00:00:49,550
+That fair share is called the mean,
+or average. A thin line marks it.
+
+12
+00:00:50,000 --> 00:00:52,810
+Afternoon and night also average thirty.
+
+13
+00:00:53,260 --> 00:00:56,530
+But look how far apart the dots
+sit. That is called the spread.
+
+14
+00:00:56,980 --> 00:00:59,890
+Morning's dots sit tight.
+Night's dots spread wide.
+
+15
+00:01:00,340 --> 00:01:05,240
+Here the averages match exactly. In
+real data, they would differ a little.
+
+16
+00:01:05,690 --> 00:01:09,000
+A test weighs whether such a
+gap is bigger than plain luck.
+
+17
+00:01:09,450 --> 00:01:12,430
+Choosing a test is like
+choosing a key for a lock.
+
+18
+00:01:12,880 --> 00:01:17,120
+The lock is your question, plus how the
+data was collected, called the design.
+
+19
+00:01:17,570 --> 00:01:20,590
+To read the design, ask
+three short questions.
+
+20
+00:01:21,040 --> 00:01:25,190
+One: what kind of answer does each
+cookie give? A number: its weight.
+
+21
+00:01:25,640 --> 00:01:29,470
+Two: how many groups are we
+comparing? Three: the shifts.
+
+22
+00:01:29,920 --> 00:01:31,650
+Three: are the readings paired?
+
+23
+00:01:32,100 --> 00:01:36,460
+Paired means two readings are linked,
+like the same cookie weighed twice.
+
+24
+00:01:36,910 --> 00:01:42,025
+Here, each cookie is weighed once, so
+the groups are independent: separate,
+
+25
+00:01:42,025 --> 00:01:42,980
+with no pairs.
+
+26
+00:01:43,430 --> 00:01:47,010
+Together: a number, three
+groups, independent.
+
+27
+00:01:47,460 --> 00:01:52,490
+The key is the one-way ANOVA, said "a
+nova", short for "analysis of variance".
+
+28
+00:01:52,940 --> 00:01:56,840
+It compares the group averages
+against the spread inside each group.
+
+29
+00:01:57,290 --> 00:02:01,070
+"One-way" means one thing
+splits the groups: the shift.
+
+30
+00:02:01,520 --> 00:02:05,387
+Classic ANOVA expects similar
+spreads. Night looks wider,
+
+31
+00:02:05,387 --> 00:02:07,490
+so the next lesson checks that.
+
+32
+00:02:07,940 --> 00:02:10,420
+Now change the design,
+one answer at a time.
+
+33
+00:02:10,870 --> 00:02:15,720
+First change: only morning and
+night remain on screen. Two shifts.
+
+34
+00:02:16,170 --> 00:02:21,800
+A number, two groups, independent: a
+t-test, which compares two averages.
+
+35
+00:02:22,250 --> 00:02:24,830
+The "t" is just the letter
+that names its score.
+
+36
+00:02:25,280 --> 00:02:28,890
+We use Welch's version: it
+does not need similar spreads.
+
+37
+00:02:29,340 --> 00:02:34,020
+Second change: weigh the three morning
+cookies hot, then again once cool.
+
+38
+00:02:34,470 --> 00:02:39,090
+Now the two groups are not shifts.
+They are two conditions: hot and cool.
+
+39
+00:02:39,540 --> 00:02:42,610
+Each cookie appears in both,
+so the readings are paired.
+
+40
+00:02:43,060 --> 00:02:46,820
+A number, two conditions,
+paired: the paired t-test.
+
+41
+00:02:47,270 --> 00:02:51,530
+It looks at each cookie's own
+change: hot weight minus cool weight.
+
+42
+00:02:51,980 --> 00:02:56,210
+Third change: record whether each
+cookie is cracked, yes or no.
+
+43
+00:02:56,660 --> 00:02:58,911
+A yes or no tells less than a weight,
+
+44
+00:02:58,911 --> 00:03:01,770
+so the team checks a
+hundred cookies per shift.
+
+45
+00:03:02,220 --> 00:03:04,843
+Each answer is now a category, a label.
+
+46
+00:03:04,843 --> 00:03:07,870
+We count cracked and
+whole cookies per shift.
+
+47
+00:03:08,320 --> 00:03:14,060
+A category, three groups, independent:
+the chi-square test, said "kai square".
+
+48
+00:03:14,510 --> 00:03:17,170
+It asks: does cracking
+depend on the shift?
+
+49
+00:03:17,620 --> 00:03:22,700
+On screen, the questions form a small
+map. It covers only today's cases.
+
+50
+00:03:23,150 --> 00:03:24,990
+A category? Chi-square.
+
+51
+00:03:25,440 --> 00:03:29,380
+A number, three or more
+separate groups? One-way ANOVA.
+
+52
+00:03:29,830 --> 00:03:33,270
+A number, two separate
+groups? Welch's t-test.
+
+53
+00:03:33,720 --> 00:03:37,890
+A number, the same cookie measured
+twice? The paired t-test.
+
+54
+00:03:38,340 --> 00:03:42,080
+Now a common trap: treating
+paired readings as separate.
+
+55
+00:03:42,530 --> 00:03:45,590
+A big cookie cools from
+forty grams to thirty-nine.
+
+56
+00:03:46,040 --> 00:03:48,900
+A small cookie cools from
+twenty grams to nineteen.
+
+57
+00:03:49,350 --> 00:03:53,610
+Compare each cookie with itself:
+both lose one gram. Clear.
+
+58
+00:03:54,060 --> 00:03:59,710
+Now mix them up as strangers. Hot: forty
+and twenty. Cool: thirty-nine and nineteen.
+
+59
+00:04:00,160 --> 00:04:05,240
+Each group spans twenty grams, and that
+wide spread hides the one-gram loss.
+
+60
+00:04:05,690 --> 00:04:10,185
+In one sentence: your question, the
+kind of answer, the number of groups,
+
+61
+00:04:10,185 --> 00:04:13,140
+and whether readings are
+paired decide the test.

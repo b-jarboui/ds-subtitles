@@ -1,0 +1,264 @@
+1
+00:00:00,800 --> 00:00:05,010
+On the same packaging line, a blade
+cuts the plastic film for each bag.
+
+2
+00:00:05,460 --> 00:00:08,370
+Each bag has a printed mark.
+The blade should cut near it.
+
+3
+00:00:08,820 --> 00:00:12,580
+The cut lands somewhere from zero to
+twenty millimetres after the mark.
+
+4
+00:00:13,030 --> 00:00:15,410
+A millimetre is about
+the thickness of a coin.
+
+5
+00:00:15,860 --> 00:00:17,044
+Your manager asks:
+
+6
+00:00:17,044 --> 00:00:21,650
+what is the chance the cut lands
+between five and fifteen millimetres?
+
+7
+00:00:22,100 --> 00:00:26,070
+Let's look first. Draw a line
+from zero to twenty millimetres.
+
+8
+00:00:26,520 --> 00:00:30,270
+We record many cuts, and drop
+one glowing dot for each cut.
+
+9
+00:00:30,720 --> 00:00:35,160
+The dots spread evenly. No part of
+the line gets more dots than another.
+
+10
+00:00:35,610 --> 00:00:40,420
+In plain words: every position from
+zero to twenty is equally likely.
+
+11
+00:00:40,870 --> 00:00:43,992
+Remember from the last
+lesson: for a measurement,
+
+12
+00:00:43,992 --> 00:00:46,350
+chance is area under a density curve.
+
+13
+00:00:46,800 --> 00:00:52,130
+If every position is equally likely, the
+curve has the same height everywhere.
+
+14
+00:00:52,580 --> 00:00:57,150
+So the density is a flat rectangle,
+standing on the line from zero to twenty.
+
+15
+00:00:57,600 --> 00:01:00,210
+How tall is it? The
+total area must be one,
+
+16
+00:01:00,210 --> 00:01:02,880
+because all the cuts
+together are the whole.
+
+17
+00:01:03,330 --> 00:01:06,110
+Area of a rectangle is width times height.
+
+18
+00:01:06,560 --> 00:01:10,337
+The width is twenty. So the
+height must be one twentieth,
+
+19
+00:01:10,337 --> 00:01:13,120
+because twenty times one twentieth is one.
+
+20
+00:01:13,570 --> 00:01:17,340
+This flat density is called
+the continuous uniform law.
+
+21
+00:01:17,340 --> 00:01:19,670
+Uniform means the same everywhere.
+
+22
+00:01:20,120 --> 00:01:24,620
+A law, here, means a rule that
+gives the chance of every range.
+
+23
+00:01:25,070 --> 00:01:27,460
+Now let's answer the
+question, step by step.
+
+24
+00:01:27,910 --> 00:01:31,650
+Shade the rectangle from
+five to fifteen millimetres.
+
+25
+00:01:32,100 --> 00:01:34,550
+The shaded piece is ten millimetres wide.
+
+26
+00:01:35,000 --> 00:01:36,770
+Its height is one twentieth.
+
+27
+00:01:37,220 --> 00:01:41,130
+Ten times one twentieth is ten
+twentieths, which is one half.
+
+28
+00:01:41,580 --> 00:01:45,920
+So half of all cuts land between
+five and fifteen millimetres.
+
+29
+00:01:46,370 --> 00:01:47,807
+Here is a second question.
+
+30
+00:01:47,807 --> 00:01:51,400
+A cut more than fifteen millimetres
+from the mark spoils the bag.
+
+31
+00:01:51,850 --> 00:01:55,850
+Shade from fifteen to twenty. That
+piece is five millimetres wide.
+
+32
+00:01:56,300 --> 00:02:01,120
+Five times one twentieth is one
+quarter. So one bag in four is spoiled.
+
+33
+00:02:01,570 --> 00:02:04,020
+Notice the pattern. We
+only compare widths.
+
+34
+00:02:04,470 --> 00:02:08,250
+The shaded width, divided by the
+whole width, gives the chance.
+
+35
+00:02:08,700 --> 00:02:13,120
+Ten out of twenty is one half.
+Five out of twenty is one quarter.
+
+36
+00:02:13,570 --> 00:02:15,620
+Now the short version, in one line.
+
+37
+00:02:16,070 --> 00:02:20,230
+Chance of a range equals the range's
+width, divided by the total width.
+
+38
+00:02:20,680 --> 00:02:26,092
+On screen we use letters. The
+whole line runs from a to b: here,
+
+39
+00:02:26,092 --> 00:02:28,290
+a is zero and b is twenty.
+
+40
+00:02:28,740 --> 00:02:34,590
+The range we ask about runs from c to
+d: here, c is five and d is fifteen.
+
+41
+00:02:35,040 --> 00:02:41,910
+Chance equals d minus c, divided by b
+minus a: ten divided by twenty, one half.
+
+42
+00:02:42,360 --> 00:02:45,489
+And the middle of the line,
+ten millimetres, is the mean:
+
+43
+00:02:45,489 --> 00:02:47,410
+the balance point of the rectangle.
+
+44
+00:02:47,860 --> 00:02:48,816
+What is it for?
+
+45
+00:02:48,816 --> 00:02:53,211
+Use the uniform law when you know
+only the lowest and highest values,
+
+46
+00:02:53,211 --> 00:02:54,740
+and no spot is favoured.
+
+47
+00:02:55,190 --> 00:03:00,160
+A random arrival within one hour, or a
+cut along a strip, are common examples.
+
+48
+00:03:00,610 --> 00:03:02,039
+Here is a common trap.
+
+49
+00:03:02,039 --> 00:03:06,520
+Uniform does not mean the dots look
+perfectly even in a small sample.
+
+50
+00:03:06,970 --> 00:03:10,100
+Ten real cuts will cluster here
+and there, just by chance.
+
+51
+00:03:10,550 --> 00:03:14,270
+The law describes the long
+run, after many, many cuts.
+
+52
+00:03:14,720 --> 00:03:18,605
+Also check before you use it: if
+the blade drifts toward one end,
+
+53
+00:03:18,605 --> 00:03:20,040
+the flat shape is wrong.
+
+54
+00:03:20,490 --> 00:03:24,620
+In the next lesson, we meet the
+most famous curve of all: the bell.
+
+55
+00:03:25,070 --> 00:03:28,501
+In one sentence: when every
+position is equally likely,
+
+56
+00:03:28,501 --> 00:03:31,870
+chance is the shaded width
+divided by the whole width.

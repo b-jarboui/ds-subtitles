@@ -1,0 +1,243 @@
+1
+00:00:00,800 --> 00:00:06,050
+Our university has a detail we have
+not used yet. It has two campuses.
+
+2
+00:00:06,500 --> 00:00:10,320
+City campus, in the centre of
+town, has six hundred students.
+
+3
+00:00:10,770 --> 00:00:14,560
+Hill campus, far outside town,
+has four hundred students.
+
+4
+00:00:15,010 --> 00:00:19,270
+Let's colour the dots. City students
+are cyan. Hill students are orange.
+
+5
+00:00:19,720 --> 00:00:23,060
+City students live close.
+Their trips are short.
+
+6
+00:00:23,510 --> 00:00:26,180
+Hill students travel far.
+Their trips are long.
+
+7
+00:00:26,630 --> 00:00:31,900
+A simple random sample of ten could, by
+bad luck, pick mostly City students.
+
+8
+00:00:32,350 --> 00:00:36,119
+Then the estimate would land too
+low. Or mostly Hill students,
+
+9
+00:00:36,119 --> 00:00:37,760
+and it would land too high.
+
+10
+00:00:38,210 --> 00:00:40,400
+We can stop that bad
+luck before it happens.
+
+11
+00:00:40,850 --> 00:00:43,910
+Split the students into
+the two campuses first.
+
+12
+00:00:44,360 --> 00:00:49,940
+Then draw a random sample inside each
+campus: ten from City, and ten from Hill.
+
+13
+00:00:50,390 --> 00:00:54,857
+Each group we split into is called
+a stratum. The plural is strata,
+
+14
+00:00:54,857 --> 00:00:57,190
+like the layers you see in a cliff.
+
+15
+00:00:57,640 --> 00:01:01,920
+Sampling at random inside each
+stratum is called stratified sampling.
+
+16
+00:01:02,370 --> 00:01:03,730
+Now let's hear the results.
+
+17
+00:01:04,180 --> 00:01:07,410
+The ten City students take
+twenty-two minutes, on average.
+
+18
+00:01:07,860 --> 00:01:11,320
+The ten Hill students take
+forty-two minutes, on average.
+
+19
+00:01:11,770 --> 00:01:15,290
+How do we combine them into one
+number for the whole university?
+
+20
+00:01:15,740 --> 00:01:21,066
+A first idea: take the middle of the two.
+Twenty-two plus forty-two is sixty-four.
+
+21
+00:01:21,066 --> 00:01:22,820
+Half of that is thirty-two.
+
+22
+00:01:23,270 --> 00:01:26,460
+But wait. The campuses
+are not the same size.
+
+23
+00:01:26,910 --> 00:01:30,740
+Out of every ten students, six
+are at City and four are at Hill.
+
+24
+00:01:31,190 --> 00:01:34,550
+So City should count six
+times, and Hill four times.
+
+25
+00:01:35,000 --> 00:01:37,740
+This is the weighted mean you
+met earlier in the course.
+
+26
+00:01:38,190 --> 00:01:41,880
+Step one: six times twenty-two
+is one hundred and thirty-two.
+
+27
+00:01:42,330 --> 00:01:46,230
+Step two: four times forty-two
+is one hundred and sixty-eight.
+
+28
+00:01:46,680 --> 00:01:47,949
+Step three: add them.
+
+29
+00:01:47,949 --> 00:01:52,600
+One hundred and thirty-two plus one
+hundred and sixty-eight is three hundred.
+
+30
+00:01:53,050 --> 00:01:57,978
+Step four: divide by ten, because our
+weights were out of every ten students.
+
+31
+00:01:57,978 --> 00:01:59,130
+That gives thirty.
+
+32
+00:01:59,580 --> 00:02:04,250
+Our weighted estimate is thirty minutes.
+The dashed truth line is thirty too.
+
+33
+00:02:04,700 --> 00:02:09,335
+Here it lands exactly on thirty. Other
+samples would land close to thirty,
+
+34
+00:02:09,335 --> 00:02:10,400
+not always on it.
+
+35
+00:02:10,850 --> 00:02:15,530
+The plain middle, thirty-two, was too
+high, because it gave Hill too much say.
+
+36
+00:02:15,980 --> 00:02:20,790
+The number each group is multiplied by is
+called its weight. Here, six and four.
+
+37
+00:02:21,240 --> 00:02:23,350
+Here is the idea in one line.
+
+38
+00:02:23,800 --> 00:02:28,359
+Estimate equals City weight times City
+mean, plus Hill weight times Hill mean,
+
+39
+00:02:28,359 --> 00:02:30,230
+all divided by the total weight.
+
+40
+00:02:30,680 --> 00:02:33,944
+In everyday words:
+average inside each group,
+
+41
+00:02:33,944 --> 00:02:37,280
+then let each group count
+as much as its size.
+
+42
+00:02:37,730 --> 00:02:43,050
+This is what stratified sampling is for:
+every group is sure to be in the sample.
+
+43
+00:02:43,500 --> 00:02:47,450
+It gives steadier answers when groups
+differ a lot, like our two campuses.
+
+44
+00:02:47,900 --> 00:02:52,740
+It also gives a separate answer for each
+group, which a planner may need anyway.
+
+45
+00:02:53,190 --> 00:02:55,700
+Here is a common trap.
+Forgetting the weights.
+
+46
+00:02:56,150 --> 00:02:58,772
+If you sample the same
+number from each campus,
+
+47
+00:02:58,772 --> 00:03:01,060
+you must weight by size when you combine.
+
+48
+00:03:01,510 --> 00:03:04,540
+Otherwise the small
+campus speaks too loudly.
+
+49
+00:03:04,990 --> 00:03:09,990
+In the next lesson, we will see a cheaper
+way to sample, and the price it pays.
+
+50
+00:03:10,440 --> 00:03:13,331
+In one sentence: sample inside each group,
+
+51
+00:03:13,331 --> 00:03:16,910
+then combine the group means
+weighted by group size.

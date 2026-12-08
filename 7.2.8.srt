@@ -1,0 +1,223 @@
+1
+00:00:00,800 --> 00:00:03,738
+ANOVA told the lab: at
+least one batch differs.
+
+2
+00:00:03,738 --> 00:00:06,550
+But the lab had a sharper
+question all along.
+
+3
+00:00:07,000 --> 00:00:11,540
+Batches A and B come from the old supplier.
+Batch C comes from a new supplier.
+
+4
+00:00:11,990 --> 00:00:15,660
+Before any battery was tested,
+the lab wrote down one question.
+
+5
+00:00:16,110 --> 00:00:19,320
+Does the new supplier beat the
+average of the old supplier?
+
+6
+00:00:19,770 --> 00:00:21,901
+Writing the question first matters.
+
+7
+00:00:21,901 --> 00:00:25,310
+It stops us from hunting for
+whatever gap looks biggest.
+
+8
+00:00:25,760 --> 00:00:31,140
+The batch means are seventeen for A,
+twenty for B, and twenty-three for C.
+
+9
+00:00:31,590 --> 00:00:37,399
+Step one: the old supplier's average.
+Seventeen plus twenty is thirty-seven.
+
+10
+00:00:37,399 --> 00:00:40,150
+Half of that is eighteen and a half.
+
+11
+00:00:40,600 --> 00:00:43,654
+Step two: the new supplier minus the old.
+
+12
+00:00:43,654 --> 00:00:48,420
+Twenty-three minus eighteen and
+a half is four and a half hours.
+
+13
+00:00:48,870 --> 00:00:53,983
+We can write this as a recipe of weights.
+A weight says how much each batch counts,
+
+14
+00:00:53,983 --> 00:00:55,400
+and in which direction.
+
+15
+00:00:55,850 --> 00:01:01,250
+Batch A gets minus one half. Batch B gets
+minus one half. Batch C gets plus one.
+
+16
+00:01:01,700 --> 00:01:07,000
+Multiply each mean by its weight, and
+add. The result is four and a half.
+
+17
+00:01:07,450 --> 00:01:12,841
+Look at the weights: minus a half, minus
+a half, plus one. They add up to zero.
+
+18
+00:01:12,841 --> 00:01:18,300
+That is the rule: if all batches were
+equal, such weights give a result of zero.
+
+19
+00:01:18,750 --> 00:01:21,970
+A recipe of weights like
+this is called a contrast.
+
+20
+00:01:22,420 --> 00:01:26,110
+Because we chose it before seeing
+the data, it is a planned contrast.
+
+21
+00:01:26,560 --> 00:01:30,390
+Is four and a half hours more than
+chance? We need its standard error.
+
+22
+00:01:30,840 --> 00:01:34,867
+From ANOVA, the within-batch
+variance is four. We borrow it,
+
+23
+00:01:34,867 --> 00:01:37,350
+because it uses all twelve batteries.
+
+24
+00:01:37,800 --> 00:01:42,410
+First, square each weight: a
+quarter, a quarter, and one.
+
+25
+00:01:42,860 --> 00:01:48,793
+Divide each by four batteries, and add:
+one sixteenth, plus one sixteenth,
+
+26
+00:01:48,793 --> 00:01:51,840
+plus one quarter, makes three eighths.
+
+27
+00:01:52,290 --> 00:01:55,540
+Three eighths times the variance,
+four, gives one and a half.
+
+28
+00:01:55,990 --> 00:01:59,268
+The square root of one and a
+half is about one point two.
+
+29
+00:01:59,268 --> 00:02:00,820
+That is the standard error.
+
+30
+00:02:01,270 --> 00:02:06,200
+t equals four and a half divided by
+one point two: about three point seven.
+
+31
+00:02:06,650 --> 00:02:10,560
+It uses the nine within-batch
+degrees of freedom from ANOVA.
+
+32
+00:02:11,010 --> 00:02:14,650
+Because it is one planned question,
+no extra correction is needed.
+
+33
+00:02:15,100 --> 00:02:18,594
+The p-value is about half a
+percent. We reject the null:
+
+34
+00:02:18,594 --> 00:02:21,900
+the new supplier's batteries
+very likely last longer.
+
+35
+00:02:22,350 --> 00:02:26,830
+The formula: the contrast equals the
+sum of each weight times its group mean.
+
+36
+00:02:27,280 --> 00:02:30,560
+Its t equals the contrast
+divided by its standard error.
+
+37
+00:02:31,010 --> 00:02:35,320
+In words: one planned comparison,
+measured in its own wobble.
+
+38
+00:02:35,770 --> 00:02:40,178
+What is it for? Testing the exact question
+you cared about, with more power,
+
+39
+00:02:40,178 --> 00:02:42,730
+meaning a better chance
+to catch a real gap.
+
+40
+00:02:43,180 --> 00:02:47,220
+Here is the trap. The contrast
+must be planned before looking.
+
+41
+00:02:47,670 --> 00:02:51,257
+If you look at the data first
+and then pick the biggest gap,
+
+42
+00:02:51,257 --> 00:02:53,050
+the p-value is too optimistic.
+
+43
+00:02:53,500 --> 00:02:56,765
+For questions you think of after
+looking, you need a correction.
+
+44
+00:02:56,765 --> 00:02:57,990
+That is our next lesson.
+
+45
+00:02:58,440 --> 00:02:59,517
+In one sentence:
+
+46
+00:02:59,517 --> 00:03:04,631
+a planned contrast tests one pre-written
+weighted comparison of group means,
+
+47
+00:03:04,631 --> 00:03:06,650
+with weights that add to zero.

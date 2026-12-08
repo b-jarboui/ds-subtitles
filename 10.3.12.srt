@@ -1,0 +1,235 @@
+1
+00:00:00,800 --> 00:00:04,640
+What waiting-room time will cover
+most morning patients at our clinic?
+
+2
+00:00:05,090 --> 00:00:09,400
+The clinic wants a time that at least
+eighty percent of patients do not exceed.
+
+3
+00:00:09,850 --> 00:00:15,370
+Draw the nine morning waits as dots, shortest
+on the left and longest on the right.
+
+4
+00:00:15,820 --> 00:00:17,810
+Place a marker at twenty minutes.
+
+5
+00:00:18,260 --> 00:00:21,140
+Eight of the nine dots are at
+or to the left of the marker.
+
+6
+00:00:21,590 --> 00:00:23,800
+Only the forty-minute wait is longer.
+
+7
+00:00:24,250 --> 00:00:27,320
+This kind of cutoff for a chosen
+share is called a quantile.
+
+8
+00:00:27,770 --> 00:00:31,610
+How can we find a cutoff when waits
+differ between morning and afternoon?
+
+9
+00:00:32,060 --> 00:00:36,150
+Imagine paying tokens whenever your
+guess differs from someone's wait.
+
+10
+00:00:36,600 --> 00:00:40,530
+A guess too low costs four tokens
+for every minute you are short.
+
+11
+00:00:40,980 --> 00:00:44,810
+A guess too high costs one token
+for every minute you go over.
+
+12
+00:00:45,260 --> 00:00:47,940
+A guess right on a dot costs
+nothing for that patient.
+
+13
+00:00:48,390 --> 00:00:49,920
+Try fifteen minutes for the morning.
+
+14
+00:00:50,370 --> 00:00:53,970
+For the forty-minute wait, the guess
+is twenty-five minutes too low.
+
+15
+00:00:54,420 --> 00:00:58,370
+Twenty-five times four costs one
+hundred tokens for that patient.
+
+16
+00:00:58,820 --> 00:01:03,412
+Add the costs for all the morning dots
+and you pay one hundred and fifty-five
+
+17
+00:01:03,412 --> 00:01:03,830
+tokens.
+
+18
+00:01:04,280 --> 00:01:07,080
+We call that total the
+loss, the cost of a guess.
+
+19
+00:01:07,530 --> 00:01:10,360
+Move the marker five minutes
+to the right, to twenty.
+
+20
+00:01:10,810 --> 00:01:15,700
+Now the forty-minute wait is twenty minutes
+above the guess and costs eighty tokens.
+
+21
+00:01:16,150 --> 00:01:18,580
+Look at the shorter waits
+to the left of the marker.
+
+22
+00:01:19,030 --> 00:01:23,070
+Their gaps add to seventy minutes,
+so they cost seventy tokens.
+
+23
+00:01:23,520 --> 00:01:25,420
+The loss falls to one hundred and fifty.
+
+24
+00:01:25,870 --> 00:01:28,610
+Try another five minutes to
+the right, at twenty-five.
+
+25
+00:01:29,060 --> 00:01:31,560
+Now the loss rises to
+one hundred and seventy.
+
+26
+00:01:32,010 --> 00:01:34,780
+The lowest loss for the
+morning is at twenty minutes.
+
+27
+00:01:35,230 --> 00:01:38,970
+At that point, moving either way
+adds more cost than it saves.
+
+28
+00:01:39,420 --> 00:01:43,390
+Watch the loss line dip at twenty
+and rise as the guess moves away.
+
+29
+00:01:43,840 --> 00:01:46,530
+Replace the morning dots with
+the nine afternoon dots.
+
+30
+00:01:46,980 --> 00:01:49,990
+At thirty minutes, the loss
+is two hundred and forty.
+
+31
+00:01:50,440 --> 00:01:53,340
+Move five minutes right, so
+the guess is thirty-five.
+
+32
+00:01:53,790 --> 00:01:55,910
+The loss falls to two
+hundred and thirty-five.
+
+33
+00:01:56,360 --> 00:01:59,790
+At forty, the loss falls again,
+to two hundred and thirty.
+
+34
+00:02:00,240 --> 00:02:03,450
+At forty-five the loss rises
+to two hundred and fifty.
+
+35
+00:02:03,900 --> 00:02:06,890
+Forty minutes has the lowest
+loss for the afternoon.
+
+36
+00:02:07,340 --> 00:02:11,750
+Finding a cutoff from facts such as the
+session is called quantile regression.
+
+37
+00:02:12,200 --> 00:02:15,690
+Why do we use four tokens for guessing
+low and one for guessing high?
+
+38
+00:02:16,140 --> 00:02:18,870
+There are five parts to
+those two prices together.
+
+39
+00:02:19,320 --> 00:02:22,040
+Four of the five parts is eighty percent.
+
+40
+00:02:22,490 --> 00:02:26,470
+The extra cost for low guesses
+pushes the cutoff toward that share.
+
+41
+00:02:26,920 --> 00:02:28,460
+Here is the rule in words.
+
+42
+00:02:28,910 --> 00:02:32,201
+Loss equals four times the
+total minutes guessed too low,
+
+43
+00:02:32,201 --> 00:02:34,510
+plus the total minutes guessed too high.
+
+44
+00:02:34,960 --> 00:02:40,660
+Our fitted rule starts at twenty minutes
+and adds twenty for an afternoon patient.
+
+45
+00:02:41,110 --> 00:02:45,540
+Use it when you need a planning time that
+covers a chosen share in each group.
+
+46
+00:02:45,990 --> 00:02:49,790
+One trap is trusting a high
+cutoff based on very few waits.
+
+47
+00:02:50,240 --> 00:02:54,450
+With only nine dots, moving one of the
+longest waits can change the answer.
+
+48
+00:02:54,900 --> 00:03:00,032
+Quantile regression finds a cutoff for a
+chosen share by charging different prices
+
+49
+00:03:00,032 --> 00:03:02,410
+for guesses above and below each wait.

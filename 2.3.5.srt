@@ -1,0 +1,176 @@
+1
+00:00:00,800 --> 00:00:03,620
+You help people read a chart
+on the city transit dashboard.
+
+2
+00:00:04,070 --> 00:00:05,580
+Can everyone tell the bus routes apart?
+
+3
+00:00:06,030 --> 00:00:09,110
+Draw a line for each route
+as it changes over time.
+
+4
+00:00:09,560 --> 00:00:12,340
+Print the route letters
+beside the lines for now.
+
+5
+00:00:12,790 --> 00:00:13,700
+Make route A blue.
+
+6
+00:00:14,150 --> 00:00:15,620
+Make route B orange.
+
+7
+00:00:16,070 --> 00:00:17,320
+Make route C purple.
+
+8
+00:00:17,770 --> 00:00:20,100
+Now imagine the same
+chart in black and white.
+
+9
+00:00:20,550 --> 00:00:23,100
+Now follow one line
+where it crosses another.
+
+10
+00:00:23,550 --> 00:00:26,740
+The lines may look so alike that
+you switch routes by mistake.
+
+11
+00:00:27,190 --> 00:00:30,230
+Think of three bus signs that
+each use a different shape.
+
+12
+00:00:30,680 --> 00:00:34,070
+You could tell those signs apart
+even in a black and white photo.
+
+13
+00:00:34,520 --> 00:00:36,910
+Let's give our routes marks
+that work the same way.
+
+14
+00:00:37,360 --> 00:00:39,300
+Draw A as a line with no breaks.
+
+15
+00:00:39,750 --> 00:00:40,800
+That is a solid line.
+
+16
+00:00:41,250 --> 00:00:42,690
+Put circles along route A.
+
+17
+00:00:43,140 --> 00:00:46,290
+Draw B with short strokes
+and spaces between them.
+
+18
+00:00:46,740 --> 00:00:47,860
+That is a dashed line.
+
+19
+00:00:48,310 --> 00:00:49,950
+Put squares along route B.
+
+20
+00:00:50,400 --> 00:00:52,430
+Draw C with a row of small dots.
+
+21
+00:00:52,880 --> 00:00:53,910
+That is a dotted line.
+
+22
+00:00:54,360 --> 00:00:56,010
+Put triangles along route C.
+
+23
+00:00:56,460 --> 00:00:58,370
+Show all three lines in gray again.
+
+24
+00:00:58,820 --> 00:01:01,610
+Find a triangle and
+follow its dotted line.
+
+25
+00:01:02,060 --> 00:01:04,190
+You can stay with C when the lines meet.
+
+26
+00:01:04,640 --> 00:01:07,820
+When a chart works for more
+people, we call it accessible.
+
+27
+00:01:08,270 --> 00:01:12,660
+Here, a reader can identify each route
+without telling the colors apart.
+
+28
+00:01:13,110 --> 00:01:14,120
+Put the colors back.
+
+29
+00:01:14,570 --> 00:01:18,430
+Draw each line style and its shape
+beside the route letter in the key.
+
+30
+00:01:18,880 --> 00:01:21,160
+The key tells you which
+marks stand for each route.
+
+31
+00:01:21,610 --> 00:01:25,010
+A uses blue, a solid line, and circles.
+
+32
+00:01:25,460 --> 00:01:28,940
+B uses orange, a dashed line, and squares.
+
+33
+00:01:29,390 --> 00:01:33,270
+C uses purple, a dotted
+line, and triangles.
+
+34
+00:01:33,720 --> 00:01:38,080
+Use this design when readers need to
+follow different groups in one chart.
+
+35
+00:01:38,530 --> 00:01:42,480
+Check that each line and shape stands
+out against the chart background.
+
+36
+00:01:42,930 --> 00:01:47,560
+A common trap is to give the key colors
+alone while the chart uses shapes as well.
+
+37
+00:01:48,010 --> 00:01:50,910
+Readers need the same marks
+in the key as in the chart.
+
+38
+00:01:51,360 --> 00:01:56,143
+Give each group its own line style and
+shape so people can tell the routes apart
+
+39
+00:01:56,143 --> 00:01:56,980
+without color.

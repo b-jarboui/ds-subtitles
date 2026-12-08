@@ -1,0 +1,236 @@
+1
+00:00:00,800 --> 00:00:03,570
+Many lines could be drawn
+through our twelve dots.
+
+2
+00:00:04,020 --> 00:00:07,600
+Why did we pick rent equals four
+hundred plus ten times the area?
+
+3
+00:00:08,050 --> 00:00:10,940
+We need a score that says
+how badly a line fits.
+
+4
+00:00:11,390 --> 00:00:13,750
+First idea: add up the residuals.
+
+5
+00:00:14,200 --> 00:00:16,510
+But plus and minus cancel each other out.
+
+6
+00:00:16,960 --> 00:00:21,380
+Look at a flat line at one thousand one
+hundred dollars, the overall mean rent.
+
+7
+00:00:21,830 --> 00:00:24,340
+Its residuals also add up to zero.
+
+8
+00:00:24,790 --> 00:00:30,500
+Yet that flat line ignores area completely.
+So the plain total is not a good score.
+
+9
+00:00:30,950 --> 00:00:34,480
+Better idea: square each residual first.
+
+10
+00:00:34,930 --> 00:00:40,110
+Squaring means multiplying a number by
+itself. A minus times a minus gives a plus.
+
+11
+00:00:40,560 --> 00:00:44,840
+So every squared residual is
+positive, and nothing cancels.
+
+12
+00:00:45,290 --> 00:00:50,640
+Picture each vertical stick turned into a
+small square, with the stick as its side.
+
+13
+00:00:51,090 --> 00:00:53,760
+Let's start with the column
+at forty square metres.
+
+14
+00:00:54,210 --> 00:01:00,010
+Building X has a residual of sixty. Sixty
+times sixty is three thousand six hundred.
+
+15
+00:01:00,460 --> 00:01:05,490
+Buildings Y and Z each have minus
+thirty. Each squares to nine hundred.
+
+16
+00:01:05,940 --> 00:01:08,430
+That column adds up to five
+thousand four hundred.
+
+17
+00:01:08,880 --> 00:01:13,804
+The other three columns give five thousand
+six hundred, six thousand two hundred,
+
+18
+00:01:13,804 --> 00:01:15,810
+and seven thousand eight hundred.
+
+19
+00:01:16,260 --> 00:01:18,920
+All four together make
+twenty-five thousand.
+
+20
+00:01:19,370 --> 00:01:21,760
+This is called the sum
+of squared residuals.
+
+21
+00:01:22,210 --> 00:01:25,230
+Now try other lines,
+and compare their sums.
+
+22
+00:01:25,680 --> 00:01:29,510
+Keep the centre of the data fixed,
+and tilt the line a little.
+
+23
+00:01:29,960 --> 00:01:34,800
+A steeper line, adding twelve dollars per
+square metre, gives forty-nine thousand.
+
+24
+00:01:35,250 --> 00:01:38,814
+A flatter line, adding eight
+dollars per square metre,
+
+25
+00:01:38,814 --> 00:01:40,860
+also gives forty-nine thousand.
+
+26
+00:01:41,310 --> 00:01:45,006
+The flat line at one thousand one
+hundred gives six hundred and twenty-five
+
+27
+00:01:45,006 --> 00:01:45,450
+thousand.
+
+28
+00:01:45,900 --> 00:01:49,320
+Our line, at twenty-five thousand,
+has the smallest sum of all.
+
+29
+00:01:49,770 --> 00:01:53,100
+No other straight line does better
+on these twelve apartments.
+
+30
+00:01:53,550 --> 00:01:58,180
+Choosing the line with the smallest sum
+of squared residuals is called ordinary
+
+31
+00:01:58,180 --> 00:01:59,000
+least squares.
+
+32
+00:01:59,450 --> 00:02:02,810
+Least squares means: the
+least total of squares.
+
+33
+00:02:02,810 --> 00:02:05,540
+Ordinary marks it as the basic version.
+
+34
+00:02:05,990 --> 00:02:10,790
+In words: for each apartment, take
+actual minus fitted, and square it.
+
+35
+00:02:11,240 --> 00:02:16,150
+Then choose the intercept and the slope
+that make the total as small as possible.
+
+36
+00:02:16,600 --> 00:02:21,250
+In chapter nine, you met a loss: a number
+that measures how wrong a model is.
+
+37
+00:02:21,700 --> 00:02:23,100
+This sum is that kind of loss.
+
+38
+00:02:23,550 --> 00:02:29,313
+Picture the sum for every possible slope
+and intercept as a landscape shaped like a
+
+39
+00:02:29,313 --> 00:02:29,660
+bowl.
+
+40
+00:02:30,110 --> 00:02:32,480
+Least squares finds the
+lowest point of that bowl.
+
+41
+00:02:32,930 --> 00:02:37,970
+One more fact: the least squares line always
+passes through the centre of the data.
+
+42
+00:02:38,420 --> 00:02:41,140
+That is why we tilted our
+test lines around that point.
+
+43
+00:02:41,590 --> 00:02:46,469
+Here, that centre is the mean area,
+seventy square metres, and the mean rent,
+
+44
+00:02:46,469 --> 00:02:48,560
+one thousand one hundred dollars.
+
+45
+00:02:49,010 --> 00:02:53,280
+What is it for? It gives everyone
+the same best line, by a clear rule.
+
+46
+00:02:53,730 --> 00:02:58,520
+Here is the trap. Squaring makes big
+misses count much more than small ones.
+
+47
+00:02:58,970 --> 00:03:02,400
+A miss of sixty costs four times
+as much as a miss of thirty.
+
+48
+00:03:02,850 --> 00:03:07,780
+So one strange apartment, far from the
+others, can pull the whole line toward it.
+
+49
+00:03:08,230 --> 00:03:09,274
+In one sentence:
+
+50
+00:03:09,274 --> 00:03:14,560
+ordinary least squares picks the line with
+the smallest sum of squared residuals.

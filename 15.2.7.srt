@@ -1,0 +1,305 @@
+1
+00:00:00,800 --> 00:00:05,620
+Imagine our delivery cart enters a
+warehouse it has never visited before.
+
+2
+00:00:06,070 --> 00:00:10,390
+The cart does not know where each move
+will take it or what reward it will earn.
+
+3
+00:00:10,840 --> 00:00:14,610
+Can the cart learn the value of
+each cell through experience?
+
+4
+00:00:15,060 --> 00:00:18,720
+Let's draw our four cells and
+place a zero inside each one.
+
+5
+00:00:19,170 --> 00:00:22,360
+These zeros are the cart's first
+guesses for the state values.
+
+6
+00:00:22,810 --> 00:00:27,630
+The cart follows our original policy, with
+the same chances of choosing each move.
+
+7
+00:00:28,080 --> 00:00:29,750
+Let's start a delivery from cell B.
+
+8
+00:00:30,200 --> 00:00:34,110
+The cart chooses down, reaches
+the dock and earns ten points.
+
+9
+00:00:34,560 --> 00:00:37,770
+The cart expected zero,
+but the move gives it ten.
+
+10
+00:00:38,220 --> 00:00:40,530
+Clearly, its old guess needs to change.
+
+11
+00:00:40,980 --> 00:00:44,450
+Imagine you think your daily bus
+journey takes twenty minutes.
+
+12
+00:00:44,900 --> 00:00:47,230
+Today, the journey takes thirty minutes.
+
+13
+00:00:47,680 --> 00:00:49,876
+Instead of replacing
+your guess completely,
+
+14
+00:00:49,876 --> 00:00:52,480
+you might change your guess
+to twenty-five minutes.
+
+15
+00:00:52,930 --> 00:00:56,210
+You learn from the new experience
+without forgetting your earlier guess.
+
+16
+00:00:56,660 --> 00:00:59,910
+Our cart can learn in a
+similar way, after every move.
+
+17
+00:01:00,360 --> 00:01:03,930
+This method is called temporal-difference
+learning, or TD learning.
+
+18
+00:01:04,380 --> 00:01:08,410
+The name describes learning from the
+difference between estimates at different
+
+19
+00:01:08,410 --> 00:01:08,720
+times.
+
+20
+00:01:09,170 --> 00:01:12,140
+Let's return to our first
+move, from cell B to the dock.
+
+21
+00:01:12,590 --> 00:01:14,990
+The old estimate for cell B is zero.
+
+22
+00:01:15,440 --> 00:01:19,780
+The reward is ten, and no future
+rewards remain after reaching the dock.
+
+23
+00:01:20,230 --> 00:01:24,190
+The new information suggests a value
+of ten, which we call the target.
+
+24
+00:01:24,640 --> 00:01:26,800
+Ten minus zero gives an error of ten.
+
+25
+00:01:27,250 --> 00:01:29,500
+We decide to correct half of this error.
+
+26
+00:01:29,950 --> 00:01:33,010
+The share of the error we correct
+is called the learning rate.
+
+27
+00:01:33,460 --> 00:01:37,110
+Our learning rate is one
+half, or zero point five.
+
+28
+00:01:37,560 --> 00:01:41,520
+Half of ten is five, so we
+add five to the old estimate.
+
+29
+00:01:41,970 --> 00:01:44,560
+Cell B now has an estimated value of five.
+
+30
+00:01:45,010 --> 00:01:47,000
+Let's start a new delivery from cell A.
+
+31
+00:01:47,450 --> 00:01:50,580
+The cart moves right to cell
+B and earns zero points.
+
+32
+00:01:51,030 --> 00:01:54,590
+But the cart now estimates that
+cell B has a value of five.
+
+33
+00:01:55,040 --> 00:01:59,170
+We discount this future value
+by half, giving two point five.
+
+34
+00:01:59,620 --> 00:02:02,970
+Zero plus two point five
+makes our new target.
+
+35
+00:02:03,420 --> 00:02:07,810
+The old estimate for cell A is zero,
+so the error is two point five.
+
+36
+00:02:08,260 --> 00:02:10,630
+Half of this error is one point two five.
+
+37
+00:02:11,080 --> 00:02:13,960
+We add this amount to
+the old estimate of zero.
+
+38
+00:02:14,410 --> 00:02:17,960
+Cell A now has an estimated
+value of one point two five.
+
+39
+00:02:18,410 --> 00:02:22,060
+Notice that cell A learns something
+before the cart reaches the dock.
+
+40
+00:02:22,510 --> 00:02:27,180
+Using an existing estimate to help improve
+another estimate is called bootstrapping.
+
+41
+00:02:27,630 --> 00:02:31,120
+Now the cart moves from cell B to
+the dock and earns ten points again.
+
+42
+00:02:31,570 --> 00:02:35,940
+Our target is ten, but the old
+estimate for cell B is now five.
+
+43
+00:02:36,390 --> 00:02:38,790
+Ten minus five gives an error of five.
+
+44
+00:02:39,240 --> 00:02:41,390
+Half of five is two point five.
+
+45
+00:02:41,840 --> 00:02:46,670
+We add two point five to five, giving
+a new estimate of seven point five.
+
+46
+00:02:47,120 --> 00:02:52,070
+Let's draw the errors from our three
+updates: ten, two point five, and five.
+
+47
+00:02:52,520 --> 00:02:57,465
+The error does not decrease after every
+move because the cart experiences different
+
+48
+00:02:57,465 --> 00:02:58,120
+situations.
+
+49
+00:02:58,570 --> 00:03:00,446
+Let's run many more deliveries,
+
+50
+00:03:00,446 --> 00:03:04,440
+gradually reducing the learning
+rate as the cart gains experience.
+
+51
+00:03:04,890 --> 00:03:09,614
+With enough visits and a suitable learning
+rate, the estimates approach four,
+
+52
+00:03:09,614 --> 00:03:10,350
+six and ten.
+
+53
+00:03:10,800 --> 00:03:15,590
+These are the values of cells A,
+B and C under our original policy.
+
+54
+00:03:16,040 --> 00:03:19,710
+We can now write our three
+learning steps as short formulas.
+
+55
+00:03:20,160 --> 00:03:25,173
+Target equals the reward plus the discount
+factor times the next state's estimated
+
+56
+00:03:25,173 --> 00:03:25,540
+value.
+
+57
+00:03:25,990 --> 00:03:28,870
+Error equals the target
+minus the old estimate.
+
+58
+00:03:29,320 --> 00:03:33,780
+New estimate equals the old estimate
+plus the learning rate times the error.
+
+59
+00:03:34,230 --> 00:03:37,926
+We use TD learning to estimate
+state values through experience,
+
+60
+00:03:37,926 --> 00:03:40,860
+without knowing all the
+movement rules beforehand.
+
+61
+00:03:41,310 --> 00:03:46,369
+But a learning rate that stays large
+can make estimates continue to change,
+
+62
+00:03:46,369 --> 00:03:48,190
+even after many deliveries.
+
+63
+00:03:48,640 --> 00:03:49,188
+Remember:
+
+64
+00:03:49,188 --> 00:03:54,301
+temporal-difference learning improves a
+state's estimated value using the reward and
+
+65
+00:03:54,301 --> 00:03:56,310
+the next state's estimated value.

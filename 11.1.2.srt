@@ -1,0 +1,241 @@
+1
+00:00:00,800 --> 00:00:04,390
+Let's go back to our bakery and
+its notebook of daily loaf sales.
+
+2
+00:00:04,840 --> 00:00:08,660
+This time we look at four weeks in spring.
+All twenty-eight days are written down.
+
+3
+00:00:09,110 --> 00:00:13,413
+The owner asks you one question:
+is my bakery selling more, less,
+
+4
+00:00:13,413 --> 00:00:14,870
+or the same as before?
+
+5
+00:00:15,320 --> 00:00:18,910
+Let's draw the days as dots on
+the time index, left to right,
+
+6
+00:00:18,910 --> 00:00:20,440
+and join them with a line.
+
+7
+00:00:20,890 --> 00:00:23,420
+The higher a dot, the more
+loaves were sold that day.
+
+8
+00:00:23,870 --> 00:00:26,530
+Week one starts with
+thirty-seven loaves on Monday.
+
+9
+00:00:26,980 --> 00:00:31,960
+By Saturday it reaches sixty-seven.
+Then Sunday drops to fifty-eight.
+
+10
+00:00:32,410 --> 00:00:34,330
+The next Monday falls to forty-four.
+
+11
+00:00:34,780 --> 00:00:37,720
+The line goes up and down,
+up and down, every week.
+
+12
+00:00:38,170 --> 00:00:42,190
+With all this jumping, it is hard to
+see if the bakery is really growing.
+
+13
+00:00:42,640 --> 00:00:47,420
+So let's calm the picture down. We replace
+each week by one number: its average.
+
+14
+00:00:47,870 --> 00:00:52,739
+Remember, the average, or mean, is
+the fair share: add everything,
+
+15
+00:00:52,739 --> 00:00:54,510
+then divide by how many.
+
+16
+00:00:54,960 --> 00:00:58,882
+Week one sells three hundred
+and fifty loaves in seven days.
+
+17
+00:00:58,882 --> 00:01:02,150
+Three hundred and fifty
+divided by seven is fifty.
+
+18
+00:01:02,600 --> 00:01:05,270
+So week one averages fifty loaves a day.
+
+19
+00:01:05,720 --> 00:01:08,040
+Week two averages fifty-seven.
+
+20
+00:01:08,490 --> 00:01:10,820
+Week three averages sixty-four.
+
+21
+00:01:11,270 --> 00:01:13,650
+Week four averages seventy-one.
+
+22
+00:01:14,100 --> 00:01:18,030
+Let's put these four averages as
+big dots on top of the jumpy line.
+
+23
+00:01:18,480 --> 00:01:22,930
+Now the picture is clear. The big dots
+climb, step by step, like stairs.
+
+24
+00:01:23,380 --> 00:01:26,500
+Each week is seven loaves
+higher than the week before.
+
+25
+00:01:26,950 --> 00:01:30,210
+Seven more a week is about
+one more loaf each day.
+
+26
+00:01:30,660 --> 00:01:35,030
+The small jumps inside each week did
+not go away. They are still there.
+
+27
+00:01:35,480 --> 00:01:39,220
+But underneath them, the whole
+line is slowly moving upward.
+
+28
+00:01:39,670 --> 00:01:44,078
+Level means where the line sits,
+roughly, at a moment in time,
+
+29
+00:01:44,078 --> 00:01:46,140
+if we ignore the daily jumps.
+
+30
+00:01:46,590 --> 00:01:49,810
+This slow, steady change in
+the level is called the trend.
+
+31
+00:01:50,260 --> 00:01:54,220
+Think of the tide on a beach.
+Waves go up and down all the time,
+
+32
+00:01:54,220 --> 00:01:56,510
+but the tide slowly rises under them.
+
+33
+00:01:56,960 --> 00:02:00,300
+The daily jumps are the
+waves. The trend is the tide.
+
+34
+00:02:00,750 --> 00:02:04,740
+We can draw the trend as a calm straight
+line through the four big dots.
+
+35
+00:02:05,190 --> 00:02:08,670
+In words: the trend rises
+by about one loaf per day.
+
+36
+00:02:09,120 --> 00:02:12,761
+You saw a line like this in the
+lesson on fitting a line. Here,
+
+37
+00:02:12,761 --> 00:02:14,900
+the thing on the across axis is time.
+
+38
+00:02:15,350 --> 00:02:20,137
+This is what the trend is for: it answers
+whether the business is really growing,
+
+39
+00:02:20,137 --> 00:02:21,260
+shrinking, or flat.
+
+40
+00:02:21,710 --> 00:02:24,621
+It also helps planning.
+If the trend keeps going,
+
+41
+00:02:24,621 --> 00:02:28,720
+next week should average seventy-one
+plus seven: about seventy-eight.
+
+42
+00:02:29,170 --> 00:02:33,150
+Here is a common trap. Do not judge
+the trend from two single days.
+
+43
+00:02:33,600 --> 00:02:39,770
+Monday of week two sold forty-four.
+Saturday of week one sold sixty-seven.
+
+44
+00:02:40,220 --> 00:02:44,070
+Comparing those two days, sales seem
+to fall by twenty-three loaves.
+
+45
+00:02:44,520 --> 00:02:47,461
+But that is just a Monday
+against a Saturday.
+
+46
+00:02:47,461 --> 00:02:50,140
+The weekly averages say sales are rising.
+
+47
+00:02:50,590 --> 00:02:54,475
+Another trap: a trend only
+describes the days we have.
+
+48
+00:02:54,475 --> 00:02:58,000
+Four weeks of rise do not
+promise a rise forever.
+
+49
+00:02:58,450 --> 00:03:03,110
+Why were Saturdays always so high? That
+repeating pattern is our next lesson.
+
+50
+00:03:03,560 --> 00:03:07,410
+In one sentence: the trend
+is the slow change in level,
+
+51
+00:03:07,410 --> 00:03:10,700
+seen best after smoothing
+away the daily jumps.

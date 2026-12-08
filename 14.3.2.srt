@@ -1,0 +1,316 @@
+1
+00:00:00,800 --> 00:00:05,070
+Imagine you want to make a small guide to
+help people choose between our eight teas.
+
+2
+00:00:05,520 --> 00:00:09,500
+Each tea has twelve scores,
+one for each taste or smell.
+
+3
+00:00:09,950 --> 00:00:13,750
+Twelve numbers for every tea make
+the guide difficult to read.
+
+4
+00:00:14,200 --> 00:00:18,921
+Can we use fewer numbers without losing
+too much information about the differences
+
+5
+00:00:18,921 --> 00:00:19,670
+between teas?
+
+6
+00:00:20,120 --> 00:00:23,260
+Here are our eight teas,
+with their twelve scores.
+
+7
+00:00:23,710 --> 00:00:27,880
+In the previous lesson, we found
+three separate patterns of change.
+
+8
+00:00:28,330 --> 00:00:32,850
+The first pattern describes the first
+six scores rising and falling together.
+
+9
+00:00:33,300 --> 00:00:37,790
+The second pattern describes the last
+six scores rising and falling together.
+
+10
+00:00:38,240 --> 00:00:42,830
+The third pattern describes the small
+difference between floral and jasmine scores.
+
+11
+00:00:43,280 --> 00:00:47,360
+We call these separate directions
+of change principal components.
+
+12
+00:00:47,810 --> 00:00:50,096
+Each principal component has a variance,
+
+13
+00:00:50,096 --> 00:00:53,640
+which measures how much the scores
+spread along its direction.
+
+14
+00:00:54,090 --> 00:00:57,720
+The first principal component
+has a variance of fifty-four.
+
+15
+00:00:58,170 --> 00:01:00,170
+The second has a variance of twenty-four.
+
+16
+00:01:00,620 --> 00:01:02,270
+The third has a variance of two.
+
+17
+00:01:02,720 --> 00:01:05,930
+Let's draw one glowing block
+for each unit of variance.
+
+18
+00:01:06,380 --> 00:01:09,150
+Place fifty-four cyan
+blocks in the first group.
+
+19
+00:01:09,600 --> 00:01:12,110
+Place twenty-four amber
+blocks in the second group.
+
+20
+00:01:12,560 --> 00:01:14,640
+Place two pink blocks in the third group.
+
+21
+00:01:15,090 --> 00:01:17,800
+Now join the three groups
+into one long bar.
+
+22
+00:01:18,250 --> 00:01:21,060
+Fifty-four plus twenty-four
+makes seventy-eight.
+
+23
+00:01:21,510 --> 00:01:24,820
+Add two more, and we have
+eighty units of variance.
+
+24
+00:01:25,270 --> 00:01:26,940
+We call this the total variance.
+
+25
+00:01:27,390 --> 00:01:31,080
+Look at the bar, and notice how
+much space each group occupies.
+
+26
+00:01:31,530 --> 00:01:33,620
+The first group takes more
+than half of the bar.
+
+27
+00:01:34,070 --> 00:01:36,290
+The second group takes less than a third.
+
+28
+00:01:36,740 --> 00:01:38,680
+The third group takes only a small part.
+
+29
+00:01:39,130 --> 00:01:41,728
+We can describe these
+shares using percentages,
+
+30
+00:01:41,728 --> 00:01:44,270
+where one hundred percent
+means the whole bar.
+
+31
+00:01:44,720 --> 00:01:48,882
+The share of total variance captured
+by a principal component is called its
+
+32
+00:01:48,882 --> 00:01:50,270
+explained variance ratio.
+
+33
+00:01:50,720 --> 00:01:54,020
+Let's find that share for each of
+our three principal components.
+
+34
+00:01:54,470 --> 00:01:57,170
+For the first, divide
+fifty-four by eighty.
+
+35
+00:01:57,620 --> 00:02:02,540
+Multiply the result by one hundred to
+express the share as a percentage.
+
+36
+00:02:02,990 --> 00:02:08,424
+The first principal component explains
+sixty-seven point five percent of the total
+
+37
+00:02:08,424 --> 00:02:09,020
+variance.
+
+38
+00:02:09,470 --> 00:02:14,450
+For the second, divide twenty-four by
+eighty, then multiply by one hundred.
+
+39
+00:02:14,900 --> 00:02:17,230
+The second explains thirty percent.
+
+40
+00:02:17,680 --> 00:02:22,470
+For the third, divide two by eighty,
+then multiply by one hundred.
+
+41
+00:02:22,920 --> 00:02:25,350
+The third explains two point five percent.
+
+42
+00:02:25,800 --> 00:02:26,351
+Together,
+
+43
+00:02:26,351 --> 00:02:31,310
+the three principal components explain
+one hundred percent of the total variance.
+
+44
+00:02:31,760 --> 00:02:36,460
+Now imagine you decide to keep at least
+ninety-five percent of the total variance.
+
+45
+00:02:36,910 --> 00:02:39,890
+Start by keeping only the
+first principal component.
+
+46
+00:02:40,340 --> 00:02:44,240
+You keep sixty-seven point five
+percent, which is below your target.
+
+47
+00:02:44,690 --> 00:02:47,710
+Now keep the second
+principal component as well.
+
+48
+00:02:48,160 --> 00:02:53,380
+Sixty-seven point five plus thirty
+makes ninety-seven point five percent.
+
+49
+00:02:53,830 --> 00:02:57,260
+You have reached your target with
+only two principal components.
+
+50
+00:02:57,710 --> 00:03:01,450
+Draw each tea as a dot on a
+map with these two directions.
+
+51
+00:03:01,900 --> 00:03:06,380
+You can now describe each tea's position
+using two numbers instead of twelve.
+
+52
+00:03:06,830 --> 00:03:11,990
+However, the small difference between floral
+and jasmine disappears from this map.
+
+53
+00:03:12,440 --> 00:03:15,360
+Let's write our calculation
+in one short formula.
+
+54
+00:03:15,810 --> 00:03:20,398
+Explained variance ratio equals the
+variance of one principal component,
+
+55
+00:03:20,398 --> 00:03:22,310
+divided by the total variance.
+
+56
+00:03:22,760 --> 00:03:27,060
+Multiply by one hundred to
+express the ratio as a percentage.
+
+57
+00:03:27,510 --> 00:03:32,092
+Add the percentages of the principal
+components you keep to find their combined
+
+58
+00:03:32,092 --> 00:03:32,440
+share.
+
+59
+00:03:32,890 --> 00:03:37,265
+Use explained variance to decide how
+many principal components you need for a
+
+60
+00:03:37,265 --> 00:03:39,140
+smaller description of your data.
+
+61
+00:03:39,590 --> 00:03:44,575
+But keeping ninety-seven point five percent
+of the variance does not mean keeping
+
+62
+00:03:44,575 --> 00:03:45,990
+every important detail.
+
+63
+00:03:46,440 --> 00:03:50,200
+Imagine a customer who prefers
+jasmine to floral smells.
+
+64
+00:03:50,650 --> 00:03:55,339
+The small pattern we removed may contain
+exactly the information that customer
+
+65
+00:03:55,339 --> 00:03:55,700
+needs.
+
+66
+00:03:56,150 --> 00:03:59,992
+Remember: explained variance helps
+you keep the largest patterns,
+
+67
+00:03:59,992 --> 00:04:02,770
+but your question decides
+which details matter.

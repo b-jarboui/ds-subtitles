@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:04,270
+Imagine you work for a small
+lender, a business that lends money.
+
+2
+00:00:04,720 --> 00:00:07,490
+Eight people borrowed
+ten units of money each.
+
+3
+00:00:07,940 --> 00:00:09,770
+Four people repaid everything.
+
+4
+00:00:10,220 --> 00:00:13,240
+The other four repaid only two units each.
+
+5
+00:00:13,690 --> 00:00:16,120
+Let's place their eight
+application cards on the screen.
+
+6
+00:00:16,570 --> 00:00:20,290
+A circle with a check mark means
+the person repaid everything.
+
+7
+00:00:20,740 --> 00:00:24,640
+A square with a minus sign means
+the person repaid only part.
+
+8
+00:00:25,090 --> 00:00:29,600
+These cards are our data: the information
+we collected about past borrowers.
+
+9
+00:00:30,050 --> 00:00:31,720
+Now someone new applies for a loan.
+
+10
+00:00:32,170 --> 00:00:36,646
+Can we use these past experiences to
+guess whether this person will repay
+
+11
+00:00:36,646 --> 00:00:37,320
+everything?
+
+12
+00:00:37,770 --> 00:00:40,790
+Such a guess about an unknown
+outcome is called a prediction.
+
+13
+00:00:41,240 --> 00:00:46,140
+Imagine sorting the eight cards into smaller
+piles by asking one question at a time.
+
+14
+00:00:46,590 --> 00:00:48,119
+Before asking anything,
+
+15
+00:00:48,119 --> 00:00:52,840
+we have one pile with four full
+repayments and four partial repayments.
+
+16
+00:00:53,290 --> 00:00:55,160
+Neither outcome is more common,
+
+17
+00:00:55,160 --> 00:00:58,780
+so let's agree to predict no
+whenever the numbers are equal.
+
+18
+00:00:59,230 --> 00:01:03,640
+If we predict no for everyone, four
+of our eight predictions are wrong.
+
+19
+00:01:04,090 --> 00:01:07,580
+Let's see whether asking a question
+helps us make fewer mistakes.
+
+20
+00:01:08,030 --> 00:01:11,190
+Our first question is: does the
+borrower have a steady income?
+
+21
+00:01:11,640 --> 00:01:16,570
+Move the cards answering yes to one side,
+and those answering no to the other.
+
+22
+00:01:17,020 --> 00:01:20,060
+Dividing a group using a
+question is called a split.
+
+23
+00:01:20,510 --> 00:01:25,320
+The steady-income group contains
+applications two, three, four and five.
+
+24
+00:01:25,770 --> 00:01:28,280
+Three repaid everything, and one did not.
+
+25
+00:01:28,730 --> 00:01:33,350
+So our prediction for this group is
+yes, because most repaid everything.
+
+26
+00:01:33,800 --> 00:01:38,250
+The other group contains applications
+one, six, seven and eight.
+
+27
+00:01:38,700 --> 00:01:43,230
+Only one repaid everything, so our
+prediction for this group is no.
+
+28
+00:01:43,680 --> 00:01:45,730
+We now make two mistakes instead of four.
+
+29
+00:01:46,180 --> 00:01:49,380
+Each path leading away from a
+question is called a branch.
+
+30
+00:01:49,830 --> 00:01:52,795
+Let's ask another question
+within the steady-income group:
+
+31
+00:01:52,795 --> 00:01:54,380
+does the borrower have savings?
+
+32
+00:01:54,830 --> 00:01:59,640
+Applications three and four have
+savings, and both repaid everything.
+
+33
+00:02:00,090 --> 00:02:02,956
+Applications two and five have no savings,
+
+34
+00:02:02,956 --> 00:02:05,890
+but their repayment
+outcomes are different.
+
+35
+00:02:06,340 --> 00:02:09,730
+We still make two mistakes
+across all eight applications.
+
+36
+00:02:10,180 --> 00:02:13,908
+Let's ask applications two
+and five one more question:
+
+37
+00:02:13,908 --> 00:02:16,600
+did the borrower repay a previous loan?
+
+38
+00:02:17,050 --> 00:02:22,080
+Application two answers yes and belongs
+to a group predicting full repayment.
+
+39
+00:02:22,530 --> 00:02:27,840
+Application five answers no and belongs
+to a group predicting partial repayment.
+
+40
+00:02:28,290 --> 00:02:31,690
+Only one mistake remains
+across our eight applications.
+
+41
+00:02:32,140 --> 00:02:34,921
+Now return to the borrowers
+without a steady income,
+
+42
+00:02:34,921 --> 00:02:36,740
+and ask whether they have savings.
+
+43
+00:02:37,190 --> 00:02:42,760
+Applications seven and eight have no
+savings, and neither repaid everything.
+
+44
+00:02:43,210 --> 00:02:48,210
+Applications one and six have savings, but
+their repayment outcomes are different.
+
+45
+00:02:48,660 --> 00:02:52,490
+Asking about previous repayment
+separates these last two cards.
+
+46
+00:02:52,940 --> 00:02:58,060
+All eight cards now belong to groups
+containing only one kind of repayment outcome.
+
+47
+00:02:58,510 --> 00:03:03,472
+Watch our mistake count fall from
+four, to two, to two, to one, to one,
+
+48
+00:03:03,472 --> 00:03:04,660
+and finally zero.
+
+49
+00:03:05,110 --> 00:03:07,690
+This branching picture is
+called a decision tree.
+
+50
+00:03:08,140 --> 00:03:12,000
+Each final group, where we stop
+asking questions, is called a leaf.
+
+51
+00:03:12,450 --> 00:03:16,180
+Our tree has six leaves, each
+holding a repayment prediction.
+
+52
+00:03:16,630 --> 00:03:20,810
+Now imagine our new borrower
+has a steady income, no savings,
+
+53
+00:03:20,810 --> 00:03:22,660
+and repaid a previous loan.
+
+54
+00:03:23,110 --> 00:03:26,230
+Start at the top of the tree,
+where the first question is asked.
+
+55
+00:03:26,680 --> 00:03:30,610
+Does this borrower have a steady
+income? Yes, so follow the yes branch.
+
+56
+00:03:31,060 --> 00:03:35,020
+Does this borrower have savings?
+No, so follow the no branch.
+
+57
+00:03:35,470 --> 00:03:40,100
+Did this borrower repay a previous
+loan? Yes, so follow the yes branch.
+
+58
+00:03:40,550 --> 00:03:43,230
+We have reached a leaf that
+predicts full repayment.
+
+59
+00:03:43,680 --> 00:03:47,204
+We can write our prediction rule
+in words: follow the answers,
+
+60
+00:03:47,204 --> 00:03:50,160
+then use the most common
+outcome in the final group.
+
+61
+00:03:50,610 --> 00:03:52,847
+This is what a decision tree is for:
+
+62
+00:03:52,847 --> 00:03:56,390
+making predictions through a
+sequence of small questions.
+
+63
+00:03:56,840 --> 00:04:02,268
+But getting every past repayment right does
+not mean the tree will predict every new
+
+64
+00:04:02,268 --> 00:04:03,560
+repayment correctly.
+
+65
+00:04:04,010 --> 00:04:05,089
+In the next lessons,
+
+66
+00:04:05,089 --> 00:04:09,350
+we will discover how to choose questions
+that separate repayment outcomes well.
+
+67
+00:04:09,800 --> 00:04:14,318
+Remember: a decision tree divides
+past examples into smaller groups,
+
+68
+00:04:14,318 --> 00:04:17,440
+then uses those groups
+to make new predictions.

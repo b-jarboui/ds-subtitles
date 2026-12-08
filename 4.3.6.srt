@@ -1,0 +1,217 @@
+1
+00:00:00,800 --> 00:00:02,860
+Imagine two booths side by side.
+
+2
+00:00:03,310 --> 00:00:08,120
+Our spinner booth pays zero, two
+or four tokens. On average, two.
+
+3
+00:00:08,570 --> 00:00:12,630
+A steady booth next door always
+pays exactly two tokens.
+
+4
+00:00:13,080 --> 00:00:16,390
+Both booths have the same
+expected value: two tokens.
+
+5
+00:00:16,840 --> 00:00:18,540
+But they do not feel the same to play.
+
+6
+00:00:18,990 --> 00:00:23,070
+The steady booth never surprises
+you. Ours swings from zero to four.
+
+7
+00:00:23,520 --> 00:00:25,930
+We need a number for this
+swinging. Let's build it.
+
+8
+00:00:26,380 --> 00:00:30,810
+Step one: measure each payout's
+distance from the expected value, two.
+
+9
+00:00:31,260 --> 00:00:34,670
+Grey pays zero. That is
+two below, so minus two.
+
+10
+00:00:35,120 --> 00:00:38,630
+Blue pays two. That is
+right on target, so zero.
+
+11
+00:00:39,080 --> 00:00:42,190
+Gold pays four. That is
+two above, so plus two.
+
+12
+00:00:42,640 --> 00:00:47,220
+If we averaged these as they are, the minus
+and the plus would cancel out to zero.
+
+13
+00:00:47,670 --> 00:00:51,310
+You saw this with deviations in
+data, in an earlier chapter.
+
+14
+00:00:51,760 --> 00:00:56,780
+Step two: square each distance,
+so every one counts as positive.
+
+15
+00:00:57,230 --> 00:01:02,640
+Minus two squared is four. Zero
+squared is zero. Two squared is four.
+
+16
+00:01:03,090 --> 00:01:07,650
+Step three: weight each squared
+distance by its chance, and add.
+
+17
+00:01:08,100 --> 00:01:09,650
+Four times a quarter is one.
+
+18
+00:01:10,100 --> 00:01:12,090
+Zero times a half is zero.
+
+19
+00:01:12,540 --> 00:01:14,080
+Four times a quarter is one.
+
+20
+00:01:14,530 --> 00:01:16,850
+One plus zero plus one makes two.
+
+21
+00:01:17,300 --> 00:01:20,310
+This number is called the
+variance of the random variable.
+
+22
+00:01:20,760 --> 00:01:23,890
+It is the expected squared
+distance from the expected value.
+
+23
+00:01:24,340 --> 00:01:26,750
+You met variance before, for data.
+
+24
+00:01:27,200 --> 00:01:31,090
+It is the same idea here, with chances
+in place of shares of the data.
+
+25
+00:01:31,540 --> 00:01:36,540
+For the steady booth, every distance
+is zero, so its variance is zero.
+
+26
+00:01:36,990 --> 00:01:39,030
+Now the short version, in one line.
+
+27
+00:01:39,480 --> 00:01:41,040
+Var is short for variance.
+
+28
+00:01:41,490 --> 00:01:48,290
+Var of X equals E of, open bracket, X
+minus E of X, close bracket, squared.
+
+29
+00:01:48,740 --> 00:01:53,770
+Read it from the inside out. X minus E of
+X is the distance from the expected value.
+
+30
+00:01:54,220 --> 00:01:58,950
+Squared, it is the squared distance. E
+of it is its chance-weighted average.
+
+31
+00:01:59,400 --> 00:02:03,000
+Remember the gap from the last
+lesson? Six minus four was two.
+
+32
+00:02:03,450 --> 00:02:07,496
+That is the same two. Mean of the
+squares, minus square of the mean,
+
+33
+00:02:07,496 --> 00:02:09,340
+is a shortcut for the variance.
+
+34
+00:02:09,790 --> 00:02:13,410
+The variance is in squared
+tokens, which is hard to picture.
+
+35
+00:02:13,860 --> 00:02:18,180
+Take its square root to get back to
+tokens. That is the standard deviation.
+
+36
+00:02:18,630 --> 00:02:21,820
+The square root of two is
+about one point four tokens.
+
+37
+00:02:22,270 --> 00:02:27,630
+Half the time the payout is right on two.
+Half the time it is two tokens away.
+
+38
+00:02:28,080 --> 00:02:33,300
+The standard deviation, about one point
+four, sums up this swing in one number.
+
+39
+00:02:33,750 --> 00:02:38,640
+What is it for? It measures risk: how much
+a result can swing around its average.
+
+40
+00:02:39,090 --> 00:02:42,960
+Two choices with the same expected
+value can carry very different risk.
+
+41
+00:02:43,410 --> 00:02:48,430
+Here is a common trap. A bigger variance
+does not mean a bigger payout on average.
+
+42
+00:02:48,880 --> 00:02:52,790
+Both booths pay two tokens on
+average. Only the swings differ.
+
+43
+00:02:53,240 --> 00:02:56,630
+In the next lesson, we look at
+both rounds of the game at once.
+
+44
+00:02:57,080 --> 00:02:57,985
+In one sentence:
+
+45
+00:02:57,985 --> 00:03:02,621
+the variance is the chance-weighted average
+of squared distances from the expected
+
+46
+00:03:02,621 --> 00:03:02,960
+value.

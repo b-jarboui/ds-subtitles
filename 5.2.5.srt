@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:05,410
+On the packaging line, a sealing
+head closes each bag with heat.
+
+2
+00:00:05,860 --> 00:00:09,560
+Sometimes a sealing head fails
+suddenly, and must be replaced.
+
+3
+00:00:10,010 --> 00:00:14,670
+The manager asks: what is the chance
+a new head lasts more than ten weeks?
+
+4
+00:00:15,120 --> 00:00:18,435
+And a second question: a head
+has already worked ten weeks.
+
+5
+00:00:18,435 --> 00:00:20,570
+What is the chance it lasts five more?
+
+6
+00:00:21,020 --> 00:00:25,630
+Let's look at the records first. On
+average, a head fails once every ten weeks.
+
+7
+00:00:26,080 --> 00:00:30,760
+The failures come from sudden events,
+like a power spike, not from slow wear.
+
+8
+00:00:31,210 --> 00:00:35,686
+So every day, a working head has
+the same small chance of failing:
+
+9
+00:00:35,686 --> 00:00:37,110
+about one in seventy.
+
+10
+00:00:37,560 --> 00:00:39,455
+Seventy days is ten weeks.
+
+11
+00:00:39,455 --> 00:00:44,340
+One in seventy each day gives one
+failure per ten weeks on average.
+
+12
+00:00:44,790 --> 00:00:49,610
+This steady chance is called a constant
+failure rate. Here, one per ten weeks.
+
+13
+00:00:50,060 --> 00:00:52,830
+Let's follow one hundred
+new heads, day by day.
+
+14
+00:00:53,280 --> 00:00:57,250
+Each day, sixty-nine of every
+seventy working heads survive.
+
+15
+00:00:57,700 --> 00:01:02,811
+So the group shrinks by the same share
+every day. Many heads fail early,
+
+16
+00:01:02,811 --> 00:01:06,360
+when there are many to
+fail, then fewer and fewer.
+
+17
+00:01:06,810 --> 00:01:09,707
+Repeat that seventy
+times, once for each day,
+
+18
+00:01:09,707 --> 00:01:13,120
+and about thirty-seven heads
+of the hundred are left.
+
+19
+00:01:13,570 --> 00:01:18,150
+So the chance a new head lasts more than
+ten weeks is about thirty-seven percent.
+
+20
+00:01:18,600 --> 00:01:23,270
+Now continue for ten more weeks. The
+same thing happens to the survivors.
+
+21
+00:01:23,720 --> 00:01:27,950
+Thirty-seven percent of thirty-seven
+heads is about fourteen heads.
+
+22
+00:01:28,400 --> 00:01:29,561
+So every ten weeks,
+
+23
+00:01:29,561 --> 00:01:33,840
+the share still working is multiplied
+by about zero point three seven.
+
+24
+00:01:34,290 --> 00:01:39,417
+Draw the share still working against
+time: a smooth curve that falls fast,
+
+25
+00:01:39,417 --> 00:01:41,010
+then slower and slower.
+
+26
+00:01:41,460 --> 00:01:45,243
+This model is called the
+exponential law. Exponential means:
+
+27
+00:01:45,243 --> 00:01:48,270
+shrinks by the same factor
+in each equal period.
+
+28
+00:01:48,720 --> 00:01:52,660
+Now the second question: a head
+that has already worked ten weeks.
+
+29
+00:01:53,110 --> 00:01:55,900
+Ask yourself: does the
+head remember its age?
+
+30
+00:01:56,350 --> 00:02:01,020
+No. Tomorrow it has the same one in
+seventy chance as a brand-new head.
+
+31
+00:02:01,470 --> 00:02:06,604
+So its chance to last five more weeks is
+the same as a new head's chance to last
+
+32
+00:02:06,604 --> 00:02:07,310
+five weeks.
+
+33
+00:02:07,760 --> 00:02:12,050
+That chance is about sixty-one percent,
+for both. We will compute it in a moment.
+
+34
+00:02:12,500 --> 00:02:17,150
+This is called the memoryless property.
+With no wear, old is as good as new.
+
+35
+00:02:17,600 --> 00:02:19,650
+Now the short version, in one line.
+
+36
+00:02:20,100 --> 00:02:24,990
+Let the letter t stand for a number of weeks,
+and ten for the average life in weeks.
+
+37
+00:02:25,440 --> 00:02:29,548
+On screen: the chance to last
+more than t weeks equals e,
+
+38
+00:02:29,548 --> 00:02:31,710
+to the power minus t over ten.
+
+39
+00:02:32,160 --> 00:02:35,772
+The letter e is a fixed number,
+about two point seven two.
+
+40
+00:02:35,772 --> 00:02:39,820
+It appears whenever something
+shrinks smoothly by a steady share.
+
+41
+00:02:40,270 --> 00:02:45,188
+For one whole average life, t is
+ten, so the power is minus one.
+
+42
+00:02:45,188 --> 00:02:48,800
+To the power minus one
+means: one divided by e.
+
+43
+00:02:49,250 --> 00:02:54,547
+For t equals ten: e to the minus
+one is about zero point three seven.
+
+44
+00:02:54,547 --> 00:02:57,310
+Thirty-seven percent, as we counted.
+
+45
+00:02:57,760 --> 00:03:02,850
+For t equals five: e to the minus
+one half is about zero point six one.
+
+46
+00:03:02,850 --> 00:03:04,140
+Sixty-one percent.
+
+47
+00:03:04,590 --> 00:03:07,719
+One more surprise. The
+average life is ten weeks,
+
+48
+00:03:07,719 --> 00:03:11,040
+but half of the heads fail
+before about seven weeks.
+
+49
+00:03:11,490 --> 00:03:15,080
+A few heads last a very long time,
+and they pull the average up.
+
+50
+00:03:15,530 --> 00:03:20,658
+What is it for? Use it for waiting times
+when events strike at a steady rate:
+
+51
+00:03:20,658 --> 00:03:22,390
+failures, calls, arrivals.
+
+52
+00:03:22,840 --> 00:03:26,050
+It is the time partner of the
+Poisson counts from the last chapter.
+
+53
+00:03:26,500 --> 00:03:30,687
+Here is a common trap. Parts that
+wear out, like brakes or belts,
+
+54
+00:03:30,687 --> 00:03:32,040
+get riskier with age.
+
+55
+00:03:32,490 --> 00:03:36,840
+For them the chance of failing grows over
+time, and the exponential law is wrong.
+
+56
+00:03:37,290 --> 00:03:41,060
+In the next lesson, we add several
+of these waiting times together.
+
+57
+00:03:41,510 --> 00:03:44,444
+In one sentence: with a
+constant failure rate,
+
+58
+00:03:44,444 --> 00:03:49,100
+survival shrinks by the same factor
+each period, and age does not matter.

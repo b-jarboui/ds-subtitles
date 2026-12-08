@@ -1,0 +1,237 @@
+1
+00:00:00,800 --> 00:00:03,430
+Imagine our café on a quiet morning shift.
+
+2
+00:00:03,880 --> 00:00:08,420
+Eight customers wait for coffee, and
+you note each wait in whole minutes.
+
+3
+00:00:08,870 --> 00:00:11,980
+The owner asks: which wait
+time happened most often?
+
+4
+00:00:12,430 --> 00:00:17,460
+In arrival order, the first four wait
+three, one, four, and two minutes.
+
+5
+00:00:17,910 --> 00:00:21,530
+Next come three, six,
+two, and three minutes.
+
+6
+00:00:21,980 --> 00:00:25,160
+These eight wait times are our
+data: the numbers we collected.
+
+7
+00:00:25,610 --> 00:00:27,940
+Even eight numbers feel
+jumbled in that order.
+
+8
+00:00:28,390 --> 00:00:31,340
+Imagine scanning eight
+hundred customers this way.
+
+9
+00:00:31,790 --> 00:00:33,860
+Notice that several wait times repeat.
+
+10
+00:00:34,310 --> 00:00:38,280
+Think of sorting loose coins
+into piles to count each size.
+
+11
+00:00:38,730 --> 00:00:41,420
+Let's group matching wait
+times and count each group.
+
+12
+00:00:41,870 --> 00:00:44,040
+Each group's count is its frequency.
+
+13
+00:00:44,490 --> 00:00:48,960
+Like the word frequent, frequency
+means how many times something happens.
+
+14
+00:00:49,410 --> 00:00:54,530
+Give each wait time its own row beside
+its frequency: that is a frequency table.
+
+15
+00:00:54,980 --> 00:00:59,820
+First, find the shortest and
+longest waits: one and six minutes.
+
+16
+00:01:00,270 --> 00:01:03,250
+Make a row for each whole
+minute from one through six.
+
+17
+00:01:03,700 --> 00:01:08,030
+For each customer, add a tick, called
+a tally mark, to the matching row.
+
+18
+00:01:08,480 --> 00:01:11,020
+Three minutes gets one mark
+in the three-minute row.
+
+19
+00:01:11,470 --> 00:01:14,610
+One, four, and two
+minutes each get a mark.
+
+20
+00:01:15,060 --> 00:01:17,300
+Three minutes again adds a second mark.
+
+21
+00:01:17,750 --> 00:01:20,880
+Six minutes gets one mark,
+and two minutes gets a second.
+
+22
+00:01:21,330 --> 00:01:23,410
+Last, three minutes gets a third mark.
+
+23
+00:01:23,860 --> 00:01:26,630
+Now turn each row's
+marks into its frequency.
+
+24
+00:01:27,080 --> 00:01:30,890
+The one-minute row has a single mark,
+so one customer waited that long.
+
+25
+00:01:31,340 --> 00:01:36,050
+Two customers waited two minutes, and
+three customers waited three minutes.
+
+26
+00:01:36,500 --> 00:01:38,160
+One customer waited four minutes.
+
+27
+00:01:38,610 --> 00:01:41,060
+Look at the five-minute
+row: how many marks?
+
+28
+00:01:41,510 --> 00:01:44,500
+None, so zero customers
+waited five minutes.
+
+29
+00:01:44,950 --> 00:01:49,560
+Keeping a row with zero is optional,
+and it shows the gap before six.
+
+30
+00:01:50,010 --> 00:01:52,550
+Finally, one customer waited six minutes.
+
+31
+00:01:53,000 --> 00:01:55,930
+Next, check we did not skip
+or double-count anyone.
+
+32
+00:01:56,380 --> 00:02:00,690
+Add the frequencies: one plus
+two plus three makes six.
+
+33
+00:02:01,140 --> 00:02:04,240
+Add one, zero, and one
+more to reach eight.
+
+34
+00:02:04,690 --> 00:02:09,050
+Adding numbers gives their sum:
+eight, matching our eight customers.
+
+35
+00:02:09,500 --> 00:02:10,620
+So everyone is counted.
+
+36
+00:02:11,070 --> 00:02:14,090
+The sum of the frequencies
+always equals the total.
+
+37
+00:02:14,540 --> 00:02:17,970
+Back to the owner's question: which
+wait time happened most often?
+
+38
+00:02:18,420 --> 00:02:21,720
+Three minutes: three of our
+eight customers waited that long.
+
+39
+00:02:22,170 --> 00:02:26,650
+A frequency table turns a messy list
+into clear counts for one group.
+
+40
+00:02:27,100 --> 00:02:30,660
+Watch out for one trap when
+comparing groups of different sizes.
+
+41
+00:02:31,110 --> 00:02:34,603
+Suppose a café across town
+serves one hundred customers,
+
+42
+00:02:34,603 --> 00:02:36,350
+and four wait three minutes.
+
+43
+00:02:36,800 --> 00:02:41,290
+Across town, more customers waited
+three minutes: four instead of three.
+
+44
+00:02:41,740 --> 00:02:45,340
+Yet here, a bigger share of
+customers waited three minutes.
+
+45
+00:02:45,790 --> 00:02:47,980
+Three of eight is almost half our shift.
+
+46
+00:02:48,430 --> 00:02:50,820
+Four of one hundred is
+just a tiny handful.
+
+47
+00:02:51,270 --> 00:02:55,780
+Next time, we turn counts into shares
+to compare groups of any size.
+
+48
+00:02:56,230 --> 00:02:56,804
+To recap:
+
+49
+00:02:56,804 --> 00:03:02,102
+a frequency table gives each wait time its
+own row and shows how many customers had
+
+50
+00:03:02,102 --> 00:03:02,740
+that wait.

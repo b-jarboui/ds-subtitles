@@ -1,0 +1,300 @@
+1
+00:00:00,800 --> 00:00:03,300
+Imagine you are responsible
+for twelve water pumps.
+
+2
+00:00:03,750 --> 00:00:06,500
+You want to catch every
+pump that is about to fail.
+
+3
+00:00:06,950 --> 00:00:11,200
+But you also want to avoid sending repair
+workers to pumps that are working well.
+
+4
+00:00:11,650 --> 00:00:14,760
+How well does your prediction
+tool do these two jobs?
+
+5
+00:00:15,210 --> 00:00:16,900
+Let's bring back our twelve pump cards.
+
+6
+00:00:17,350 --> 00:00:22,148
+Our tool raises an alert whenever the
+predicted chance of failure reaches sixty
+
+7
+00:00:22,148 --> 00:00:23,120
+percent or more.
+
+8
+00:00:23,570 --> 00:00:28,560
+Pumps one, two, and three receive
+alerts, shown by bells on their cards.
+
+9
+00:00:29,010 --> 00:00:31,690
+Now let's see what actually
+happens during the next ten hours.
+
+10
+00:00:32,140 --> 00:00:35,910
+Pumps two and four fail, so we
+mark them with red diamonds.
+
+11
+00:00:36,360 --> 00:00:39,890
+The other ten do not fail, so we
+mark them with green circles.
+
+12
+00:00:40,340 --> 00:00:43,660
+This time, let's separate the
+cards into just two groups.
+
+13
+00:00:44,110 --> 00:00:47,060
+On the left, we place the two
+pumps that actually failed.
+
+14
+00:00:47,510 --> 00:00:50,520
+On the right, we place the
+ten pumps that did not fail.
+
+15
+00:00:50,970 --> 00:00:53,770
+For now, let's look only at
+the two pumps that failed.
+
+16
+00:00:54,220 --> 00:00:57,390
+Imagine these are two problems
+that your team needs to catch.
+
+17
+00:00:57,840 --> 00:01:00,760
+Pump two has a bell, so the
+tool caught this failure.
+
+18
+00:01:01,210 --> 00:01:04,490
+Pump four has no bell, so
+the tool missed this failure.
+
+19
+00:01:04,940 --> 00:01:06,680
+We caught one failure out of two.
+
+20
+00:01:07,130 --> 00:01:09,430
+That is one half, or fifty percent.
+
+21
+00:01:09,880 --> 00:01:14,220
+This share of real failures that the
+tool catches is called sensitivity.
+
+22
+00:01:14,670 --> 00:01:18,826
+Sensitivity answers the question:
+when a pump really fails,
+
+23
+00:01:18,826 --> 00:01:21,080
+how often does our tool warn us?
+
+24
+00:01:21,530 --> 00:01:24,290
+Now let's turn to the ten
+pumps that did not fail.
+
+25
+00:01:24,740 --> 00:01:28,460
+We want to leave these pumps
+alone and avoid unnecessary work.
+
+26
+00:01:28,910 --> 00:01:31,470
+Look at their cards and
+find the ones with bells.
+
+27
+00:01:31,920 --> 00:01:35,700
+Pumps one and three received alerts
+even though they did not fail.
+
+28
+00:01:36,150 --> 00:01:37,860
+These are our two false alarms.
+
+29
+00:01:38,310 --> 00:01:41,730
+The other eight pumps received no
+alerts, which is what we wanted.
+
+30
+00:01:42,180 --> 00:01:45,260
+We correctly left eight
+out of ten pumps alone.
+
+31
+00:01:45,710 --> 00:01:49,590
+Eight out of ten is eighty out
+of a hundred, or eighty percent.
+
+32
+00:01:50,040 --> 00:01:54,350
+This share of pumps without failures
+that we correctly leave alone is called
+
+33
+00:01:54,350 --> 00:01:55,030
+specificity.
+
+34
+00:01:55,480 --> 00:01:59,478
+Specificity answers the question:
+when a pump does not fail,
+
+35
+00:01:59,478 --> 00:02:01,810
+how often does our tool stay quiet?
+
+36
+00:02:02,260 --> 00:02:04,980
+Let's bring the two groups
+back onto the screen together.
+
+37
+00:02:05,430 --> 00:02:11,400
+Our sensitivity is fifty percent, and
+our specificity is eighty percent.
+
+38
+00:02:11,850 --> 00:02:15,070
+Notice that each number describes
+a different group of pumps.
+
+39
+00:02:15,520 --> 00:02:18,880
+Sensitivity starts with the
+pumps that actually failed.
+
+40
+00:02:19,330 --> 00:02:22,690
+Specificity starts with the
+pumps that did not fail.
+
+41
+00:02:23,140 --> 00:02:26,150
+Now we can write both
+ideas as short formulas.
+
+42
+00:02:26,600 --> 00:02:29,556
+Sensitivity equals the
+number of caught failures,
+
+43
+00:02:29,556 --> 00:02:32,270
+divided by the total
+number of real failures.
+
+44
+00:02:32,720 --> 00:02:36,610
+Here, that is one divided by
+two, giving fifty percent.
+
+45
+00:02:37,060 --> 00:02:40,797
+Specificity equals the number
+correctly left without alerts,
+
+46
+00:02:40,797 --> 00:02:43,600
+divided by the total
+number without failures.
+
+47
+00:02:44,050 --> 00:02:47,890
+Here, that is eight divided by
+ten, giving eighty percent.
+
+48
+00:02:48,340 --> 00:02:53,080
+What happens if we lower our alert threshold
+from sixty percent to thirty percent?
+
+49
+00:02:53,530 --> 00:02:56,690
+Pumps four, five, and six
+now receive alerts too.
+
+50
+00:02:57,140 --> 00:03:02,720
+Both pumps that fail now have bells, so
+sensitivity rises to one hundred percent.
+
+51
+00:03:03,170 --> 00:03:06,590
+But only six of the ten pumps
+without failures are left alone.
+
+52
+00:03:07,040 --> 00:03:10,870
+So specificity falls from eighty
+percent to sixty percent.
+
+53
+00:03:11,320 --> 00:03:15,330
+We catch more failures, but we
+also raise more false alarms.
+
+54
+00:03:15,780 --> 00:03:21,610
+Use sensitivity when missing a real
+problem is especially costly or dangerous.
+
+55
+00:03:22,060 --> 00:03:27,740
+Use specificity when unnecessary alerts
+consume valuable time or resources.
+
+56
+00:03:28,190 --> 00:03:31,280
+But be careful about celebrating
+either number on its own.
+
+57
+00:03:31,730 --> 00:03:35,382
+A tool that warns about every
+pump catches every failure,
+
+58
+00:03:35,382 --> 00:03:37,880
+giving one hundred percent sensitivity.
+
+59
+00:03:38,330 --> 00:03:43,220
+Yet it correctly leaves no pump alone,
+giving zero percent specificity.
+
+60
+00:03:43,670 --> 00:03:47,280
+Always look at both numbers to understand
+what your alerts are achieving.
+
+61
+00:03:47,730 --> 00:03:51,852
+Remember: sensitivity measures
+how many real failures we catch,
+
+62
+00:03:51,852 --> 00:03:57,020
+while specificity measures how many
+non-failing pumps we correctly leave alone.

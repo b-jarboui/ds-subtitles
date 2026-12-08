@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:04,680
+Imagine you want ten extra square
+metres in Cedar or Station.
+
+2
+00:00:05,130 --> 00:00:08,870
+Does the same amount of space add
+the same rent in both neighborhoods?
+
+3
+00:00:09,320 --> 00:00:12,750
+Place the four listing cards
+in two rows by neighborhood.
+
+4
+00:00:13,200 --> 00:00:16,660
+Each row starts at forty square
+metres and ends at fifty.
+
+5
+00:00:17,110 --> 00:00:20,690
+The buildings have the same age,
+and the walks to transit match.
+
+6
+00:00:21,140 --> 00:00:23,620
+Cedar starts at nine
+hundred and eighty dollars.
+
+7
+00:00:24,070 --> 00:00:28,120
+The larger Cedar apartment asks
+one thousand and sixty dollars.
+
+8
+00:00:28,570 --> 00:00:31,080
+Station starts at one
+thousand and twenty dollars.
+
+9
+00:00:31,530 --> 00:00:36,100
+The larger Station apartment asks one
+thousand one hundred and forty dollars.
+
+10
+00:00:36,550 --> 00:00:39,260
+Draw one arrow between
+the two rents in each row.
+
+11
+00:00:39,710 --> 00:00:42,350
+The Cedar arrow rises by eighty dollars.
+
+12
+00:00:42,800 --> 00:00:45,940
+The Station arrow rises by one
+hundred and twenty dollars.
+
+13
+00:00:46,390 --> 00:00:50,830
+The earlier rule gave both arrows
+the same rise of one hundred dollars.
+
+14
+00:00:51,280 --> 00:00:53,790
+Let's build a rule with
+two different rises.
+
+15
+00:00:54,240 --> 00:00:58,110
+Count size steps in blocks of ten
+square metres, starting at forty.
+
+16
+00:00:58,560 --> 00:01:02,740
+The smaller card in each row has zero
+steps and the larger card has one.
+
+17
+00:01:03,190 --> 00:01:06,760
+The neighborhood switch is zero
+in Cedar and one in Station.
+
+18
+00:01:07,210 --> 00:01:10,440
+Start at the small Cedar rent of
+nine hundred and eighty dollars.
+
+19
+00:01:10,890 --> 00:01:12,920
+Add eighty dollars per size step.
+
+20
+00:01:13,370 --> 00:01:17,580
+That reaches the large Cedar rent
+of one thousand and sixty dollars.
+
+21
+00:01:18,030 --> 00:01:22,750
+For small Station, turn the switch on
+to add a starting gap of forty dollars.
+
+22
+00:01:23,200 --> 00:01:25,530
+That reaches one thousand
+and twenty dollars.
+
+23
+00:01:25,980 --> 00:01:29,890
+Try adding just the Cedar rise of
+eighty dollars to this Station rent.
+
+24
+00:01:30,340 --> 00:01:35,150
+That gives one thousand one hundred dollars,
+forty below the large Station card.
+
+25
+00:01:35,600 --> 00:01:39,710
+Station's arrow rises forty
+dollars more than Cedar's arrow.
+
+26
+00:01:40,160 --> 00:01:43,690
+So we need a Station extra of
+forty dollars for each size step.
+
+27
+00:01:44,140 --> 00:01:47,520
+Picture the Station switch as a
+light switch for that extra amount.
+
+28
+00:01:47,970 --> 00:01:52,660
+An off switch cancels the extra
+because any number times zero is zero.
+
+29
+00:01:53,110 --> 00:01:57,450
+On the large Cedar card, one
+size step times zero gives zero.
+
+30
+00:01:57,900 --> 00:02:02,910
+On the small Station card, zero size
+steps times one also gives zero.
+
+31
+00:02:03,360 --> 00:02:07,370
+On the large Station card, one
+size step times one gives one.
+
+32
+00:02:07,820 --> 00:02:11,660
+So the large Station card gets
+one extra amount of forty dollars.
+
+33
+00:02:12,110 --> 00:02:16,770
+The Station rise is eighty plus forty,
+or one hundred and twenty dollars.
+
+34
+00:02:17,220 --> 00:02:20,460
+The result of multiplying
+two numbers is their product.
+
+35
+00:02:20,910 --> 00:02:25,280
+An input is a number the rule uses,
+like size steps or the switch.
+
+36
+00:02:25,730 --> 00:02:29,700
+The part of a rule made by multiplying
+two inputs is a product term.
+
+37
+00:02:30,150 --> 00:02:32,650
+Now read the rent rule
+from the formula box.
+
+38
+00:02:33,100 --> 00:02:35,280
+Start at nine hundred and eighty dollars.
+
+39
+00:02:35,730 --> 00:02:38,080
+Add eighty dollars times the size steps.
+
+40
+00:02:38,530 --> 00:02:40,880
+Add forty dollars times
+the Station switch.
+
+41
+00:02:41,330 --> 00:02:44,570
+Add forty dollars times the
+size steps times the switch.
+
+42
+00:02:45,020 --> 00:02:47,950
+The full rule matches
+the four asking rents.
+
+43
+00:02:48,400 --> 00:02:52,220
+Use a product term when the change
+for one input can depend on another.
+
+44
+00:02:52,670 --> 00:02:57,460
+Here's the trap: the forty-dollar starting
+gap only applies at forty square metres.
+
+45
+00:02:57,910 --> 00:02:59,297
+At fifty square metres,
+
+46
+00:02:59,297 --> 00:03:03,640
+subtract one thousand and sixty from
+one thousand one hundred and forty.
+
+47
+00:03:04,090 --> 00:03:06,690
+That gives a Station
+gap of eighty dollars.
+
+48
+00:03:07,140 --> 00:03:11,200
+A product term lets the rent change
+for extra space differ by neighborhood.

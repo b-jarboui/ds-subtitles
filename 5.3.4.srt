@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:04,900
+Last time, more runs gave a better
+estimate. Today we see why.
+
+2
+00:00:05,350 --> 00:00:10,200
+The depot now asks: on average,
+how many minutes late is a parcel?
+
+3
+00:00:10,650 --> 00:00:13,970
+From our model we know the
+answer. Let's work it out once.
+
+4
+00:00:14,420 --> 00:00:18,340
+Zero minutes, times its chance
+of four tenths, gives zero.
+
+5
+00:00:18,790 --> 00:00:21,370
+Ten minutes, times three
+tenths, gives three.
+
+6
+00:00:21,820 --> 00:00:24,890
+Twenty minutes, times
+two tenths, gives four.
+
+7
+00:00:25,340 --> 00:00:28,160
+Thirty minutes, times
+one tenth, gives three.
+
+8
+00:00:28,610 --> 00:00:34,724
+Zero plus three plus four plus three makes
+ten. You met this as the expected value:
+
+9
+00:00:34,724 --> 00:00:36,050
+the long-run mean.
+
+10
+00:00:36,500 --> 00:00:40,720
+So the true mean delay is ten minutes.
+Let's see if a simulation finds it.
+
+11
+00:00:41,170 --> 00:00:43,303
+We simulate parcels one at a time,
+
+12
+00:00:43,303 --> 00:00:46,440
+and after each parcel we
+work out the mean so far.
+
+13
+00:00:46,890 --> 00:00:49,130
+This mean so far is called
+the running average.
+
+14
+00:00:49,580 --> 00:00:53,460
+Parcel one is twenty minutes late.
+The running average is twenty.
+
+15
+00:00:53,910 --> 00:00:58,929
+Parcel two is on time: zero
+minutes. The total is still twenty.
+
+16
+00:00:58,929 --> 00:01:01,240
+Twenty over two parcels: ten.
+
+17
+00:01:01,690 --> 00:01:06,600
+Parcel three, zero again. Twenty
+over three: about six point seven.
+
+18
+00:01:07,050 --> 00:01:10,580
+Parcel four, zero. Twenty over four: five.
+
+19
+00:01:11,030 --> 00:01:16,270
+Parcel five, twenty. The total is
+now forty. Forty over five: eight.
+
+20
+00:01:16,720 --> 00:01:20,110
+Watch the line on screen. It jumps
+up and down a lot at the start.
+
+21
+00:01:20,560 --> 00:01:25,580
+After ten parcels, the total is
+seventy. The running average is seven.
+
+22
+00:01:26,030 --> 00:01:28,860
+After one hundred parcels,
+it is eleven point four.
+
+23
+00:01:29,310 --> 00:01:32,780
+After one thousand parcels,
+it is ten point zero three.
+
+24
+00:01:33,230 --> 00:01:37,020
+After ten thousand parcels,
+it is ten point zero zero.
+
+25
+00:01:37,470 --> 00:01:41,060
+The line has settled, very
+close to the true mean of ten.
+
+26
+00:01:41,510 --> 00:01:45,650
+Why does it settle? Each new
+parcel is one value among many.
+
+27
+00:01:46,100 --> 00:01:50,170
+When you have five parcels, one new
+parcel changes the average a lot.
+
+28
+00:01:50,620 --> 00:01:53,920
+When you have ten thousand,
+one new parcel barely moves it.
+
+29
+00:01:54,370 --> 00:01:59,144
+Think of one drop of ink in a cup of
+water, then one drop in a bathtub.
+
+30
+00:01:59,144 --> 00:02:01,430
+In the bathtub, you barely see it.
+
+31
+00:02:01,880 --> 00:02:04,840
+This pattern has a name:
+the law of large numbers.
+
+32
+00:02:05,290 --> 00:02:09,028
+It says: average many independent
+values from the same model,
+
+33
+00:02:09,028 --> 00:02:12,460
+and the average gets closer
+and closer to the true mean.
+
+34
+00:02:12,910 --> 00:02:18,040
+Independent, again, means one parcel's
+delay does not affect another's.
+
+35
+00:02:18,490 --> 00:02:23,060
+The short version. Let the letter n
+stand for the number of parcels so far.
+
+36
+00:02:23,510 --> 00:02:28,610
+The running average is written as X
+with a bar on top. We read it: X bar.
+
+37
+00:02:29,060 --> 00:02:33,290
+X bar equals the sum of the
+first n delays, divided by n.
+
+38
+00:02:33,740 --> 00:02:37,560
+As n grows, X bar settles
+near the true mean of ten.
+
+39
+00:02:38,010 --> 00:02:40,356
+This also explains the last lesson.
+
+40
+00:02:40,356 --> 00:02:44,110
+Count a late parcel as one
+and any other parcel as zero.
+
+41
+00:02:44,560 --> 00:02:47,696
+Then the share of late parcels
+is a running average too,
+
+42
+00:02:47,696 --> 00:02:50,440
+so it settles near the
+true chance of one in ten.
+
+43
+00:02:50,890 --> 00:02:54,255
+What is it for? It is the
+reason simulation works.
+
+44
+00:02:54,255 --> 00:02:56,880
+Averages over many runs can be trusted.
+
+45
+00:02:57,330 --> 00:03:01,560
+It is also why insurers and shops
+can plan: single customers vary,
+
+46
+00:03:01,560 --> 00:03:04,060
+but averages over thousands are steady.
+
+47
+00:03:04,510 --> 00:03:08,400
+Here is a common trap. Suppose
+the first parcels were very late.
+
+48
+00:03:08,850 --> 00:03:12,390
+Some people think the next parcels
+must be early, to make up for it.
+
+49
+00:03:12,840 --> 00:03:17,930
+That is false. Each new parcel follows the
+same chances, whatever happened before.
+
+50
+00:03:18,380 --> 00:03:20,432
+The early values are not cancelled.
+
+51
+00:03:20,432 --> 00:03:23,950
+Thousands of new values make
+them very small in the average.
+
+52
+00:03:24,400 --> 00:03:27,809
+In one sentence: the more
+independent values you average,
+
+53
+00:03:27,809 --> 00:03:30,680
+the closer the average
+settles to the true mean.

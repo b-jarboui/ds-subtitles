@@ -1,0 +1,196 @@
+1
+00:00:00,800 --> 00:00:05,070
+It’s the end of week six at our hotel, and
+you need enough staff for the holidays.
+
+2
+00:00:05,520 --> 00:00:09,630
+Copying week six gives you a Christmas
+forecast of twenty-nine rooms.
+
+3
+00:00:10,080 --> 00:00:12,770
+Could last Christmas give
+you a better starting point?
+
+4
+00:00:13,220 --> 00:00:16,840
+Line up the pink dots from last year
+with the cyan dots from this year.
+
+5
+00:00:17,290 --> 00:00:20,300
+Keep this year’s Christmas
+and New Year dots hidden.
+
+6
+00:00:20,750 --> 00:00:23,190
+Last year, week one: eighteen rooms.
+
+7
+00:00:23,640 --> 00:00:24,980
+Week two had twenty-one.
+
+8
+00:00:25,430 --> 00:00:27,040
+Week three had nineteen.
+
+9
+00:00:27,490 --> 00:00:28,980
+Week four had twenty-one.
+
+10
+00:00:29,430 --> 00:00:30,930
+Week five had twenty-two.
+
+11
+00:00:31,380 --> 00:00:32,900
+Week six had twenty-six.
+
+12
+00:00:33,350 --> 00:00:37,130
+Last Christmas, in week
+seven, had thirty-two rooms.
+
+13
+00:00:37,580 --> 00:00:40,620
+Last New Year, in week
+eight, had thirty rooms.
+
+14
+00:00:41,070 --> 00:00:45,240
+Look at last year’s Christmas jump
+from twenty-six to thirty-two rooms.
+
+15
+00:00:45,690 --> 00:00:49,400
+A pattern that returns at regular
+times is called seasonality.
+
+16
+00:00:49,850 --> 00:00:51,940
+Try copying from the same week last year.
+
+17
+00:00:52,390 --> 00:00:57,160
+To forecast Christmas week, we copy
+last Christmas week: thirty-two rooms.
+
+18
+00:00:57,610 --> 00:01:02,240
+To forecast New Year week, we copy
+last New Year week: thirty rooms.
+
+19
+00:01:02,690 --> 00:01:05,230
+This is called the
+seasonal naive forecast.
+
+20
+00:01:05,680 --> 00:01:09,820
+Like the naive forecast, this rule
+copies a count you already know.
+
+21
+00:01:10,270 --> 00:01:14,760
+Here it steps back one full year, which
+is fifty-two weeks in our calendar.
+
+22
+00:01:15,210 --> 00:01:18,430
+Now reveal the real Christmas
+count at thirty-five rooms.
+
+23
+00:01:18,880 --> 00:01:23,010
+The Christmas error is thirty-five
+minus thirty-two, or three rooms.
+
+24
+00:01:23,460 --> 00:01:26,660
+Copying week six missed
+Christmas by six rooms.
+
+25
+00:01:27,110 --> 00:01:30,380
+Now reveal the real New Year
+count at thirty-three rooms.
+
+26
+00:01:30,830 --> 00:01:35,260
+For New Year, the error is
+thirty-three minus thirty: also three.
+
+27
+00:01:35,710 --> 00:01:40,560
+In words, the forecast equals the count
+from the matching week one season ago.
+
+28
+00:01:41,010 --> 00:01:45,810
+Use this rule as a benchmark, a simple
+forecast to compare with others.
+
+29
+00:01:46,260 --> 00:01:50,970
+It is a useful benchmark when busy and
+quiet weeks repeat at the same times.
+
+30
+00:01:51,420 --> 00:01:54,860
+Now compare this year’s counts
+with last year’s before Christmas.
+
+31
+00:01:55,310 --> 00:01:58,380
+Let's subtract last year from
+this year, week by week.
+
+32
+00:01:58,830 --> 00:02:03,220
+Week one is up two rooms, because
+twenty minus eighteen is two.
+
+33
+00:02:03,670 --> 00:02:05,470
+Week two is up three rooms.
+
+34
+00:02:05,920 --> 00:02:07,760
+Week three is up one room.
+
+35
+00:02:08,210 --> 00:02:09,670
+Week four is up two rooms.
+
+36
+00:02:10,120 --> 00:02:11,710
+Week five is up two rooms.
+
+37
+00:02:12,160 --> 00:02:14,110
+Week six is up three rooms.
+
+38
+00:02:14,560 --> 00:02:17,760
+Every week, this year is a
+little busier than last year.
+
+39
+00:02:18,210 --> 00:02:22,110
+The trap is to copy last year when
+the hotel keeps getting busier.
+
+40
+00:02:22,560 --> 00:02:26,510
+Both holiday forecasts are three
+rooms too low in this example.
+
+41
+00:02:26,960 --> 00:02:31,721
+A seasonal naive forecast copies the
+matching week from last season to use the
+
+42
+00:02:31,721 --> 00:02:32,820
+repeating pattern.

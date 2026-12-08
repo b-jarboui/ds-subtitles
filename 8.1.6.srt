@@ -1,0 +1,204 @@
+1
+00:00:00,800 --> 00:00:04,620
+The teacher uses chance to give
+students quiz cards or a review sheet.
+
+2
+00:00:05,070 --> 00:00:07,970
+What should the teacher do if a
+student uses the other activity?
+
+3
+00:00:08,420 --> 00:00:11,220
+Draw four dots, one for each student.
+
+4
+00:00:11,670 --> 00:00:13,430
+Put two under the label for cards.
+
+5
+00:00:13,880 --> 00:00:16,380
+Put the other two under the
+label for the review sheet.
+
+6
+00:00:16,830 --> 00:00:19,064
+These first labels show assignment,
+
+7
+00:00:19,064 --> 00:00:22,320
+meaning the activity the
+teacher gave each student.
+
+8
+00:00:22,770 --> 00:00:25,610
+One student assigned cards
+decides to use the sheet.
+
+9
+00:00:26,060 --> 00:00:29,850
+Draw a little sheet next to that dot
+while leaving the dot under cards.
+
+10
+00:00:30,300 --> 00:00:32,680
+The other students all
+use what they were given.
+
+11
+00:00:33,130 --> 00:00:37,980
+Draw a stack beside each student, with one
+block for each point that student earned.
+
+12
+00:00:38,430 --> 00:00:40,350
+The student who used cards scores eight.
+
+13
+00:00:40,800 --> 00:00:42,840
+The student who switched scores six.
+
+14
+00:00:43,290 --> 00:00:46,400
+Of the students assigned
+the sheet, one scores eight.
+
+15
+00:00:46,850 --> 00:00:47,990
+The other scores four.
+
+16
+00:00:48,440 --> 00:00:50,286
+To compare what the teacher gave out,
+
+17
+00:00:50,286 --> 00:00:52,930
+leave the student who switched
+under the cards label.
+
+18
+00:00:53,380 --> 00:00:57,960
+Including everyone in the comparison
+under their first assignment is called
+
+19
+00:00:57,960 --> 00:00:59,120
+intention to treat.
+
+20
+00:00:59,570 --> 00:01:01,301
+To find each group's average,
+
+21
+00:01:01,301 --> 00:01:05,300
+add its points and picture sharing
+them equally among its students.
+
+22
+00:01:05,750 --> 00:01:08,480
+Add eight and six for the
+students assigned cards.
+
+23
+00:01:08,930 --> 00:01:10,360
+That gives fourteen points.
+
+24
+00:01:10,810 --> 00:01:13,290
+Fourteen points shared by two gives seven.
+
+25
+00:01:13,740 --> 00:01:17,280
+For the students assigned the
+sheet, add eight and four.
+
+26
+00:01:17,730 --> 00:01:18,950
+That gives twelve points.
+
+27
+00:01:19,400 --> 00:01:21,620
+Twelve points shared by two gives six.
+
+28
+00:01:22,070 --> 00:01:23,870
+The short rule reads as follows.
+
+29
+00:01:24,320 --> 00:01:29,348
+Our estimate equals the average for students
+assigned cards minus the average for
+
+30
+00:01:29,348 --> 00:01:30,900
+students assigned sheets.
+
+31
+00:01:31,350 --> 00:01:33,510
+Seven minus six gives one point.
+
+32
+00:01:33,960 --> 00:01:38,184
+This estimates what happens when the
+teacher assigns cards in a class where some
+
+33
+00:01:38,184 --> 00:01:39,240
+students may switch.
+
+34
+00:01:39,690 --> 00:01:42,580
+What if you moved the student who
+switched into the sheet group?
+
+35
+00:01:43,030 --> 00:01:46,290
+Only the student who scored
+eight would be left under cards.
+
+36
+00:01:46,740 --> 00:01:50,160
+The sheet group would have
+scores of six, eight, and four.
+
+37
+00:01:50,610 --> 00:01:52,430
+Six plus eight gives fourteen.
+
+38
+00:01:52,880 --> 00:01:54,180
+Add four to get eighteen.
+
+39
+00:01:54,630 --> 00:01:58,930
+Share those points equally among
+three students to get six each.
+
+40
+00:01:59,380 --> 00:02:03,470
+Eight minus six gives a gap of two
+points when grouped by actual use.
+
+41
+00:02:03,920 --> 00:02:06,340
+The new groups depend on what
+the student chose to use.
+
+42
+00:02:06,790 --> 00:02:11,570
+For example, a student may switch because
+the sheet feels easier for them to use.
+
+43
+00:02:12,020 --> 00:02:16,130
+Then the new score gap could partly
+reflect who chose each activity.
+
+44
+00:02:16,580 --> 00:02:21,101
+Intention to treat keeps students in their
+assigned groups so you can estimate the
+
+45
+00:02:21,101 --> 00:02:22,920
+effect of assigning the activity.

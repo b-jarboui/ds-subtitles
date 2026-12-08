@@ -1,0 +1,298 @@
+1
+00:00:00,800 --> 00:00:04,620
+Imagine a reader writes a new
+review on our library website.
+
+2
+00:00:05,070 --> 00:00:06,790
+The reader uses the word slowly.
+
+3
+00:00:07,240 --> 00:00:12,150
+Our six original reviews contain the word
+slow, but none contains the word slowly.
+
+4
+00:00:12,600 --> 00:00:17,400
+Can the computer represent this new
+word using pieces it already knows?
+
+5
+00:00:17,850 --> 00:00:22,500
+Let's look at three words from our
+original reviews: slow, plot, and loved.
+
+6
+00:00:22,950 --> 00:00:25,580
+We write each word as a
+row of separate letters.
+
+7
+00:00:26,030 --> 00:00:30,700
+Notice that all three words contain
+the letters l and o next to each other.
+
+8
+00:00:31,150 --> 00:00:34,290
+Imagine joining these two
+letters into one piece,
+
+9
+00:00:34,290 --> 00:00:36,790
+like joining two small building blocks.
+
+10
+00:00:37,240 --> 00:00:41,110
+We can now use this larger piece
+inside several different words.
+
+11
+00:00:41,560 --> 00:00:44,110
+A piece smaller than a whole
+word is called a subword.
+
+12
+00:00:44,560 --> 00:00:49,360
+Turning text into tokens that can be
+smaller than whole words is called subword
+
+13
+00:00:49,360 --> 00:00:50,150
+tokenization.
+
+14
+00:00:50,600 --> 00:00:53,370
+But how does the computer
+decide which letters to join?
+
+15
+00:00:53,820 --> 00:00:57,320
+Let's return to all forty-three
+tokens from our six reviews.
+
+16
+00:00:57,770 --> 00:01:01,250
+We start by separating every
+word into individual letters.
+
+17
+00:01:01,700 --> 00:01:04,750
+We keep the spaces between
+words as boundaries,
+
+18
+00:01:04,750 --> 00:01:07,670
+because we only join
+pieces inside each word.
+
+19
+00:01:08,120 --> 00:01:11,460
+Now we count every pair of letters
+that sit next to each other.
+
+20
+00:01:11,910 --> 00:01:13,540
+Let's look at the pair l and o.
+
+21
+00:01:13,990 --> 00:01:18,500
+The word slow appears six times,
+giving us six copies of this pair.
+
+22
+00:01:18,950 --> 00:01:22,520
+Plot appears four times,
+giving us four more copies.
+
+23
+00:01:22,970 --> 00:01:26,240
+Loved appears twice,
+giving us two more copies.
+
+24
+00:01:26,690 --> 00:01:29,200
+Six plus four plus two equals twelve.
+
+25
+00:01:29,650 --> 00:01:33,140
+We compare this count with the
+counts of all the other pairs.
+
+26
+00:01:33,590 --> 00:01:36,160
+The pair l and o has the largest count.
+
+27
+00:01:36,610 --> 00:01:41,150
+So we join l and o into one piece
+everywhere they appear together.
+
+28
+00:01:41,600 --> 00:01:44,410
+Joining two pieces into
+one is called a merge.
+
+29
+00:01:44,860 --> 00:01:49,440
+Slow now has three pieces: s, lo, and w.
+
+30
+00:01:49,890 --> 00:01:54,100
+Plot also has three pieces: p, lo, and t.
+
+31
+00:01:54,550 --> 00:01:59,080
+Loved now has four
+pieces: lo, v, e, and d.
+
+32
+00:01:59,530 --> 00:02:03,547
+This first merge replaces twelve
+pairs with twelve single pieces,
+
+33
+00:02:03,547 --> 00:02:06,390
+reducing our total number
+of pieces by twelve.
+
+34
+00:02:06,840 --> 00:02:09,248
+Now we count neighbouring pieces again,
+
+35
+00:02:09,248 --> 00:02:12,150
+using the pieces we have
+after our first merge.
+
+36
+00:02:12,600 --> 00:02:16,200
+Look at the letters e and
+a inside great and idea.
+
+37
+00:02:16,650 --> 00:02:20,360
+Great appears six times,
+and idea appears once.
+
+38
+00:02:20,810 --> 00:02:22,790
+Six plus one equals seven.
+
+39
+00:02:23,240 --> 00:02:27,920
+The pair e and a now has the largest
+count, so we merge these letters.
+
+40
+00:02:28,370 --> 00:02:32,980
+Great becomes four
+pieces: g, r, ea, and t.
+
+41
+00:02:33,430 --> 00:02:38,760
+Idea becomes three pieces: i, d, and ea.
+
+42
+00:02:39,210 --> 00:02:43,140
+Our second merge reduces the total
+number of pieces by another seven.
+
+43
+00:02:43,590 --> 00:02:46,420
+We count neighbouring pieces
+again for our third merge.
+
+44
+00:02:46,870 --> 00:02:49,890
+Several pairs now share
+the largest count of six.
+
+45
+00:02:50,340 --> 00:02:53,850
+When counts are equal, we need
+a rule for choosing one pair.
+
+46
+00:02:54,300 --> 00:02:59,280
+For this example, we choose s and
+lo, joining them into the piece slo.
+
+47
+00:02:59,730 --> 00:03:04,740
+Every copy of slow now contains
+just two pieces: slo and w.
+
+48
+00:03:05,190 --> 00:03:08,530
+Our third merge removes another
+six pieces from the total.
+
+49
+00:03:08,980 --> 00:03:12,980
+Let's repeat these merges faster and
+watch the total number of pieces fall.
+
+50
+00:03:13,430 --> 00:03:18,260
+By choosing slo and w in a later
+merge, we make slow a single piece.
+
+51
+00:03:18,710 --> 00:03:23,010
+Other frequent words, such as great,
+can also become single pieces.
+
+52
+00:03:23,460 --> 00:03:27,460
+Computers store each of these English
+letters in a small unit called a byte.
+
+53
+00:03:27,910 --> 00:03:32,890
+This repeated method of joining frequent
+pairs is called byte-pair encoding,
+
+54
+00:03:32,890 --> 00:03:33,480
+or B P E.
+
+55
+00:03:33,930 --> 00:03:36,120
+We can write the rule in one short line.
+
+56
+00:03:36,570 --> 00:03:39,980
+The next merge joins the neighbouring
+pair with the largest count.
+
+57
+00:03:40,430 --> 00:03:43,030
+Now let's return to our new word, slowly.
+
+58
+00:03:43,480 --> 00:03:50,170
+Real tokenizers also keep every single
+letter, so slowly becomes slow, l, and y.
+
+59
+00:03:50,620 --> 00:03:55,629
+This helps language models represent unfamiliar
+words without keeping every possible
+
+60
+00:03:55,629 --> 00:03:57,120
+word in their vocabulary.
+
+61
+00:03:57,570 --> 00:04:02,500
+But frequent pieces do not always have a
+meaning of their own, as we see with lo.
+
+62
+00:04:02,950 --> 00:04:08,779
+Subword tokenization learns reusable pieces
+of text by repeatedly joining the most
+
+63
+00:04:08,779 --> 00:04:10,770
+frequent neighbouring pairs.

@@ -1,0 +1,282 @@
+1
+00:00:00,800 --> 00:00:03,570
+A clinic looks at its
+last forty appointments.
+
+2
+00:00:04,020 --> 00:00:06,480
+Which rule best matches what
+happened at the clinic?
+
+3
+00:00:06,930 --> 00:00:08,590
+Each dot stands for one appointment.
+
+4
+00:00:09,040 --> 00:00:11,270
+Ten red dots mark missed appointments.
+
+5
+00:00:11,720 --> 00:00:14,510
+Thirty white dots mark
+appointments people came to.
+
+6
+00:00:14,960 --> 00:00:17,910
+The clinic sent a text
+reminder to half the patients.
+
+7
+00:00:18,360 --> 00:00:22,860
+Each reminder group has ten morning
+appointments and ten afternoon appointments.
+
+8
+00:00:23,310 --> 00:00:26,960
+A model is a rule that gives
+each appointment a miss chance.
+
+9
+00:00:27,410 --> 00:00:29,950
+Model A uses one shared chance.
+
+10
+00:00:30,400 --> 00:00:33,480
+Ten misses out of forty give
+a miss chance of one in four.
+
+11
+00:00:33,930 --> 00:00:36,720
+Model B separates the two reminder groups.
+
+12
+00:00:37,170 --> 00:00:41,810
+Model C also splits each reminder
+group into morning and afternoon rows.
+
+13
+00:00:42,260 --> 00:00:45,080
+To fit a model means to set
+its chances from the record.
+
+14
+00:00:45,530 --> 00:00:47,960
+Set each group's chance
+to its share missed,
+
+15
+00:00:47,960 --> 00:00:50,280
+such as two out of twenty with a reminder.
+
+16
+00:00:50,730 --> 00:00:53,230
+Start with Model A and
+look at one red dot.
+
+17
+00:00:53,680 --> 00:00:57,380
+Give the red dot a score of one
+in four, or zero point two five.
+
+18
+00:00:57,830 --> 00:01:01,890
+Model A gives a kept appointment
+the other three chances in four.
+
+19
+00:01:02,340 --> 00:01:05,600
+That gives a white dot a score
+of zero point seven five.
+
+20
+00:01:06,050 --> 00:01:10,360
+The model treats each appointment's
+outcome as independent of the others.
+
+21
+00:01:10,810 --> 00:01:14,700
+In other words, knowing one outcome
+gives no clue about another.
+
+22
+00:01:15,150 --> 00:01:18,320
+Multiply all forty scores
+to score the whole record.
+
+23
+00:01:18,770 --> 00:01:20,350
+We call this score the likelihood.
+
+24
+00:01:20,800 --> 00:01:24,620
+Multiplying so many chances
+below one gives a tiny score.
+
+25
+00:01:25,070 --> 00:01:29,260
+Use the natural logarithm, often
+marked L N on a calculator.
+
+26
+00:01:29,710 --> 00:01:30,910
+We'll call that number the log.
+
+27
+00:01:31,360 --> 00:01:34,980
+The log of all scores multiplied
+equals the sum of their logs.
+
+28
+00:01:35,430 --> 00:01:37,130
+The log of one is zero.
+
+29
+00:01:37,580 --> 00:01:40,570
+The log of a chance below
+one is a number below zero.
+
+30
+00:01:41,020 --> 00:01:45,190
+The log of zero point two five is
+about minus one point three nine.
+
+31
+00:01:45,640 --> 00:01:49,690
+The log of zero point seven five is
+about minus zero point two nine.
+
+32
+00:01:50,140 --> 00:01:55,070
+The ten red dots contribute about
+minus thirteen point nine altogether.
+
+33
+00:01:55,520 --> 00:01:59,381
+The thirty white dots contribute
+about minus eight point six,
+
+34
+00:01:59,381 --> 00:02:00,900
+using the unrounded log.
+
+35
+00:02:01,350 --> 00:02:05,260
+Add those contributions to get
+about minus twenty-two point five.
+
+36
+00:02:05,710 --> 00:02:07,460
+This sum is called the log-likelihood.
+
+37
+00:02:07,910 --> 00:02:11,690
+Imagine a model that gives every
+appointment its own chance.
+
+38
+00:02:12,140 --> 00:02:15,020
+It gives each red dot a
+chance of one to be missed.
+
+39
+00:02:15,470 --> 00:02:18,480
+It gives each white dot a
+chance of one to be kept.
+
+40
+00:02:18,930 --> 00:02:20,430
+Each dot's score is one.
+
+41
+00:02:20,880 --> 00:02:24,640
+The log of one is zero, so
+their logs add to zero.
+
+42
+00:02:25,090 --> 00:02:29,470
+A rule that can fit every dot
+perfectly is called a saturated model.
+
+43
+00:02:29,920 --> 00:02:34,180
+From minus twenty-two point five to
+zero, the gap is twenty-two point five.
+
+44
+00:02:34,630 --> 00:02:37,540
+The rule doubles that gap
+to get about forty-five.
+
+45
+00:02:37,990 --> 00:02:40,110
+This doubled gap is called the deviance.
+
+46
+00:02:40,560 --> 00:02:45,560
+Repeat these steps for B, giving missed
+dots with reminders a score of one in ten.
+
+47
+00:02:46,010 --> 00:02:48,810
+B's deviance is about
+thirty-nine point nine.
+
+48
+00:02:49,260 --> 00:02:53,750
+Use each row's own chance for C to get a
+deviance of about thirty-nine point one.
+
+49
+00:02:54,200 --> 00:02:56,440
+The shortest bar marks the closest fit.
+
+50
+00:02:56,890 --> 00:03:01,063
+Subtract the fitted model's
+log-likelihood from the saturated model's
+
+51
+00:03:01,063 --> 00:03:01,970
+log-likelihood.
+
+52
+00:03:02,420 --> 00:03:05,510
+Deviance equals two times that difference.
+
+53
+00:03:05,960 --> 00:03:10,365
+Use deviance to compare how closely
+different models fit the same set of
+
+54
+00:03:10,365 --> 00:03:11,160
+appointments.
+
+55
+00:03:11,610 --> 00:03:16,160
+The trap is to pick the saturated model
+just because its deviance is zero.
+
+56
+00:03:16,610 --> 00:03:21,030
+It memorises these appointments and
+gives the clinic no rule for a new one.
+
+57
+00:03:21,480 --> 00:03:24,330
+C can copy B by sharing
+chances across rows.
+
+58
+00:03:24,780 --> 00:03:27,640
+C fits closer here because
+it can set more chances.
+
+59
+00:03:28,090 --> 00:03:32,207
+Deviance is twice the gap in
+log-likelihood from a perfect fit,
+
+60
+00:03:32,207 --> 00:03:34,560
+so a shorter bar means a closer fit.

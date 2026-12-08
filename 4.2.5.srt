@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:03,850
+Our factory, one more time,
+with one hundred parts.
+
+2
+00:00:04,300 --> 00:00:08,590
+Ten are faulty, in orange.
+Ninety are sound, in teal.
+
+3
+00:00:09,040 --> 00:00:11,590
+A part comes down the line,
+and the scanner beeps.
+
+4
+00:00:12,040 --> 00:00:15,540
+A worker asks: how sure can I
+be that this part is faulty?
+
+5
+00:00:15,990 --> 00:00:18,250
+The scanner's habits
+are written on its box.
+
+6
+00:00:18,700 --> 00:00:23,550
+It beeps for ninety percent of faulty
+parts. And for ten percent of sound parts.
+
+7
+00:00:24,000 --> 00:00:28,320
+Many people answer at once: ninety percent
+sure. Let's check if that is right.
+
+8
+00:00:28,770 --> 00:00:30,640
+Before the beep, what did we believe?
+
+9
+00:00:31,090 --> 00:00:35,220
+Ten percent of parts are faulty. So
+our starting chance is ten percent.
+
+10
+00:00:35,670 --> 00:00:39,670
+This starting chance is called the
+prior. Prior means before the clue.
+
+11
+00:00:40,120 --> 00:00:42,590
+Now the beep arrives. Let's use the tree.
+
+12
+00:00:43,040 --> 00:00:45,858
+Way one to a beep: faulty, then beep.
+
+13
+00:00:45,858 --> 00:00:49,590
+Ten percent times ninety
+percent is nine percent.
+
+14
+00:00:50,040 --> 00:00:52,556
+Way two to a beep: sound, then beep.
+
+15
+00:00:52,556 --> 00:00:56,330
+Ninety percent times ten
+percent is also nine percent.
+
+16
+00:00:56,780 --> 00:01:01,390
+Last lesson, we added these: all
+beeps together are eighteen percent.
+
+17
+00:01:01,840 --> 00:01:06,960
+Now the key step. We know a beep happened,
+so we keep only the beeping paths.
+
+18
+00:01:07,410 --> 00:01:10,675
+All beeps together are
+eighteen percent of the parts.
+
+19
+00:01:10,675 --> 00:01:12,770
+The faulty beeps are nine percent.
+
+20
+00:01:13,220 --> 00:01:16,886
+So nine out of every eighteen
+beeps come from faulty parts.
+
+21
+00:01:16,886 --> 00:01:18,440
+Nine is half of eighteen.
+
+22
+00:01:18,890 --> 00:01:23,450
+So after the beep, the chance of a
+fault is fifty percent. Not ninety.
+
+23
+00:01:23,900 --> 00:01:29,246
+Let's check on the grid. Eighteen ringed
+squares. Nine are orange. One half.
+
+24
+00:01:29,246 --> 00:01:30,020
+It matches.
+
+25
+00:01:30,470 --> 00:01:35,050
+This new chance is called the posterior.
+Posterior means after the clue.
+
+26
+00:01:35,500 --> 00:01:40,820
+The beep moved us from ten percent to fifty
+percent. A big step, but far from sure.
+
+27
+00:01:41,270 --> 00:01:44,490
+Why not ninety percent? Because
+sound parts are so common.
+
+28
+00:01:44,940 --> 00:01:48,605
+Only ten percent of them beep,
+but there are ninety of them.
+
+29
+00:01:48,605 --> 00:01:52,880
+That makes nine false alarms. A false
+alarm is a beep on a sound part.
+
+30
+00:01:53,330 --> 00:01:56,670
+And there are nine true
+alarms, beeps on faulty parts.
+
+31
+00:01:56,670 --> 00:02:00,010
+So the false alarms are just
+as many as the true ones.
+
+32
+00:02:00,460 --> 00:02:04,298
+This way of updating a chance
+after a clue is called Bayes' rule.
+
+33
+00:02:04,298 --> 00:02:06,129
+It is named after Thomas Bayes,
+
+34
+00:02:06,129 --> 00:02:10,380
+an English church minister who studied
+chance in the seventeen hundreds.
+
+35
+00:02:10,830 --> 00:02:12,880
+Now the short version, in one line.
+
+36
+00:02:13,330 --> 00:02:18,140
+Chance of faulty given a beep equals a
+top number divided by a bottom number.
+
+37
+00:02:18,590 --> 00:02:22,660
+The top: chance of faulty, times
+chance of beep given faulty.
+
+38
+00:02:23,110 --> 00:02:24,880
+The bottom: chance of beep.
+
+39
+00:02:25,330 --> 00:02:29,630
+With our numbers: ten percent times
+ninety percent is nine percent.
+
+40
+00:02:30,080 --> 00:02:34,820
+Nine percent divided by eighteen
+percent is one half, fifty percent.
+
+41
+00:02:35,270 --> 00:02:39,840
+In everyday words: the beeps from
+faulty parts, divided by all the beeps.
+
+42
+00:02:40,290 --> 00:02:44,720
+The top part is the product rule.
+The bottom part is total probability.
+
+43
+00:02:45,170 --> 00:02:47,986
+And dividing by all the
+beeps is conditioning,
+
+44
+00:02:47,986 --> 00:02:52,760
+from the first lesson of this chapter.
+Bayes' rule puts these pieces together.
+
+45
+00:02:53,210 --> 00:02:55,860
+This tool is for turning
+a question around.
+
+46
+00:02:56,310 --> 00:03:01,610
+The box tells us: given a fault, how
+likely is a beep? That is ninety percent.
+
+47
+00:03:02,060 --> 00:03:06,170
+The worker needs the opposite:
+given a beep, how likely is a fault?
+
+48
+00:03:06,170 --> 00:03:07,520
+That is fifty percent.
+
+49
+00:03:07,970 --> 00:03:10,970
+Bayes' rule takes you from the
+first question to the second.
+
+50
+00:03:11,420 --> 00:03:14,970
+Here is the common trap.
+People swap the two questions.
+
+51
+00:03:15,420 --> 00:03:20,300
+Chance of a beep given a fault is not the
+same as chance of a fault given a beep.
+
+52
+00:03:20,750 --> 00:03:23,860
+Compare: most professional
+basketball players are tall.
+
+53
+00:03:23,860 --> 00:03:27,310
+But most tall people are not
+professional basketball players.
+
+54
+00:03:27,760 --> 00:03:28,821
+In the next lesson,
+
+55
+00:03:28,821 --> 00:03:33,123
+we will see how the same scanner can
+mean something very different in another
+
+56
+00:03:33,123 --> 00:03:33,570
+factory.
+
+57
+00:03:34,020 --> 00:03:38,413
+In one sentence: Bayes' rule updates
+a starting chance after a clue,
+
+58
+00:03:38,413 --> 00:03:41,450
+by keeping only the ways
+the clue could happen.

@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:04,530
+Now the lab has three batches: A, B and C.
+
+2
+00:00:04,980 --> 00:00:07,350
+Four batteries from each, twelve in all.
+
+3
+00:00:07,800 --> 00:00:13,470
+Batch A: fifteen, seventeen,
+seventeen, nineteen. Mean seventeen.
+
+4
+00:00:13,920 --> 00:00:18,730
+Batch B: eighteen, twenty,
+twenty, twenty-two. Mean twenty.
+
+5
+00:00:19,180 --> 00:00:25,110
+Batch C: twenty, twenty-two, twenty-four,
+twenty-six. Mean twenty-three.
+
+6
+00:00:25,560 --> 00:00:29,553
+Let's draw three columns of
+dots, blue, amber and pink,
+
+7
+00:00:29,553 --> 00:00:32,240
+with a short line at each batch mean.
+
+8
+00:00:32,690 --> 00:00:38,120
+The question: do the three batches really
+differ, or could all three gaps be chance?
+
+9
+00:00:38,570 --> 00:00:42,240
+The null hypothesis: all three
+batches have the same true mean.
+
+10
+00:00:42,690 --> 00:00:45,140
+Look at the picture. There
+are two kinds of spread.
+
+11
+00:00:45,590 --> 00:00:49,670
+Spread between batches: how far the
+three mean lines sit from each other.
+
+12
+00:00:50,120 --> 00:00:54,390
+Spread within batches: how far the dots
+scatter around their own mean line.
+
+13
+00:00:54,840 --> 00:00:58,066
+Here is the idea. If the
+batches were truly equal,
+
+14
+00:00:58,066 --> 00:01:00,840
+the mean lines would
+still differ a little,
+
+15
+00:01:00,840 --> 00:01:03,550
+but only as much as normal scatter allows.
+
+16
+00:01:04,000 --> 00:01:08,387
+So we compare the two spreads. If
+between is much bigger than within,
+
+17
+00:01:08,387 --> 00:01:10,040
+the batches likely differ.
+
+18
+00:01:10,490 --> 00:01:15,220
+Step one: the mean of all twelve
+batteries, the grand mean, is twenty.
+
+19
+00:01:15,670 --> 00:01:21,288
+Step two, between batches. Each batch
+mean's distance from twenty: minus three,
+
+20
+00:01:21,288 --> 00:01:22,710
+zero and plus three.
+
+21
+00:01:23,160 --> 00:01:25,770
+Squared: nine, zero and nine.
+
+22
+00:01:26,220 --> 00:01:32,146
+Each batch mean stands for four batteries,
+so we count it four times: thirty-six,
+
+23
+00:01:32,146 --> 00:01:34,780
+zero, thirty-six. Total seventy-two.
+
+24
+00:01:35,230 --> 00:01:39,390
+Three batch means, minus one,
+give two degrees of freedom.
+
+25
+00:01:39,390 --> 00:01:42,330
+Seventy-two divided by two is thirty-six.
+
+26
+00:01:42,780 --> 00:01:45,840
+This thirty-six is called the
+between-batch mean square.
+
+27
+00:01:46,290 --> 00:01:51,708
+Step three, within batches. Square each
+battery's distance from its own batch mean,
+
+28
+00:01:51,708 --> 00:01:52,230
+and add.
+
+29
+00:01:52,680 --> 00:01:58,330
+Batch A gives eight. Batch B gives eight.
+Batch C gives twenty. Total thirty-six.
+
+30
+00:01:58,780 --> 00:02:03,540
+This is the same pot we built in the
+pooled t-test, now with three batches.
+
+31
+00:02:03,990 --> 00:02:08,371
+Twelve batteries minus three batch
+means leaves nine degrees of freedom.
+
+32
+00:02:08,371 --> 00:02:10,500
+Thirty-six divided by nine is four.
+
+33
+00:02:10,950 --> 00:02:13,360
+This four is called the
+within-batch mean square.
+
+34
+00:02:13,810 --> 00:02:19,150
+Step four: divide between by within.
+Thirty-six divided by four is nine.
+
+35
+00:02:19,600 --> 00:02:23,160
+The between-batch spread is nine
+times the within-batch spread.
+
+36
+00:02:23,610 --> 00:02:27,350
+If the null were true, this
+ratio would usually sit near one.
+
+37
+00:02:27,800 --> 00:02:31,520
+Because then both mean squares
+measure the same normal scatter.
+
+38
+00:02:31,970 --> 00:02:36,510
+It follows the F curve from last lesson,
+with two and nine degrees of freedom.
+
+39
+00:02:36,960 --> 00:02:41,758
+Only five percent of F values go
+beyond about four point three.
+
+40
+00:02:41,758 --> 00:02:43,510
+Our nine is far beyond.
+
+41
+00:02:43,960 --> 00:02:46,010
+The p-value is under one percent.
+
+42
+00:02:46,460 --> 00:02:50,650
+This method is called analysis
+of variance, or ANOVA for short.
+
+43
+00:02:51,100 --> 00:02:55,820
+One-way, because the batteries are
+grouped by one thing only: their batch.
+
+44
+00:02:56,270 --> 00:02:59,379
+The formula: F equals the
+between-group mean square,
+
+45
+00:02:59,379 --> 00:03:01,770
+divided by the within-group mean square.
+
+46
+00:03:02,220 --> 00:03:07,550
+A mean square is a total of squared
+distances, divided by its degrees of freedom.
+
+47
+00:03:08,000 --> 00:03:10,727
+In words: how far apart
+the group means are,
+
+48
+00:03:10,727 --> 00:03:13,640
+compared with the normal
+scatter inside groups.
+
+49
+00:03:14,090 --> 00:03:18,200
+What is it for? Testing three
+or more group means in one go.
+
+50
+00:03:18,650 --> 00:03:22,948
+Here is the trap. A large F says
+at least one batch differs.
+
+51
+00:03:22,948 --> 00:03:24,810
+It does not say which one.
+
+52
+00:03:25,260 --> 00:03:30,020
+Is it A against C? B against C? The
+next two lessons answer that question.
+
+53
+00:03:30,470 --> 00:03:31,539
+In one sentence:
+
+54
+00:03:31,539 --> 00:03:37,154
+one-way ANOVA compares the spread between
+group means with the spread within groups,
+
+55
+00:03:37,154 --> 00:03:38,290
+using an F ratio.

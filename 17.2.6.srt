@@ -1,0 +1,283 @@
+1
+00:00:00,800 --> 00:00:05,020
+Imagine we have a new neural network
+that has never learned to read a digit.
+
+2
+00:00:05,470 --> 00:00:09,440
+Here are two training cards,
+showing the digits zero and one.
+
+3
+00:00:09,890 --> 00:00:13,330
+Look at our network, with its
+neurons arranged in layers.
+
+4
+00:00:13,780 --> 00:00:17,130
+Remember: each column of
+neurons is called a layer.
+
+5
+00:00:17,580 --> 00:00:21,410
+Before training begins, every
+connection needs a starting weight.
+
+6
+00:00:21,860 --> 00:00:24,220
+But does the size of these
+starting weights matter?
+
+7
+00:00:24,670 --> 00:00:29,260
+Let us follow one path through our
+network, from one neuron to the next.
+
+8
+00:00:29,710 --> 00:00:33,380
+We will watch the numbers from our
+two cards travel along this path.
+
+9
+00:00:33,830 --> 00:00:38,010
+The picture of zero gives our
+first neuron an activation of zero.
+
+10
+00:00:38,460 --> 00:00:42,560
+The picture of one gives the same
+neuron an activation of four.
+
+11
+00:00:43,010 --> 00:00:45,570
+Look at these two
+activations on a number line.
+
+12
+00:00:46,020 --> 00:00:48,690
+The gap between zero and four is four.
+
+13
+00:00:49,140 --> 00:00:51,990
+This gap helps the network
+tell the two pictures apart.
+
+14
+00:00:52,440 --> 00:00:55,510
+Imagine making a picture
+smaller every time you copy it.
+
+15
+00:00:55,960 --> 00:00:59,980
+After many copies, the details
+may become too small to see.
+
+16
+00:01:00,430 --> 00:01:04,980
+Something similar can happen to numbers
+as they travel through a network.
+
+17
+00:01:05,430 --> 00:01:09,340
+We want starting weights that keep
+useful differences between our pictures.
+
+18
+00:01:09,790 --> 00:01:14,350
+Choosing the weights before training
+begins is called weight initialization.
+
+19
+00:01:14,800 --> 00:01:17,780
+Let us try two different ways of
+choosing these starting weights.
+
+20
+00:01:18,230 --> 00:01:23,260
+In our first test, both connections along
+our path have a weight of zero point five.
+
+21
+00:01:23,710 --> 00:01:28,920
+To keep our example clear, each neuron
+only multiplies its input by the weight.
+
+22
+00:01:29,370 --> 00:01:33,740
+Our first card gives us zero times
+zero point five, which is zero.
+
+23
+00:01:34,190 --> 00:01:38,260
+Our second card gives us four times
+zero point five, which is two.
+
+24
+00:01:38,710 --> 00:01:41,830
+The gap between our activations
+has fallen from four to two.
+
+25
+00:01:42,280 --> 00:01:45,330
+Now both activations
+travel to the next layer.
+
+26
+00:01:45,780 --> 00:01:48,950
+Zero times zero point five is still zero.
+
+27
+00:01:49,400 --> 00:01:51,880
+Two times zero point five gives one.
+
+28
+00:01:52,330 --> 00:01:55,770
+Look at our three gaps:
+four, then two, then one.
+
+29
+00:01:56,220 --> 00:01:58,160
+Each layer cuts the gap in half.
+
+30
+00:01:58,610 --> 00:02:02,240
+Watch what happens when we add more
+layers with the same small weights.
+
+31
+00:02:02,690 --> 00:02:05,030
+The gap becomes smaller and smaller.
+
+32
+00:02:05,480 --> 00:02:09,380
+Now let us return to our first
+activations of zero and four.
+
+33
+00:02:09,830 --> 00:02:13,400
+This time, we give both connections
+a starting weight of two.
+
+34
+00:02:13,850 --> 00:02:17,180
+At the first layer, zero
+times two gives zero.
+
+35
+00:02:17,630 --> 00:02:19,420
+Four times two gives eight.
+
+36
+00:02:19,870 --> 00:02:21,730
+The gap has grown from four to eight.
+
+37
+00:02:22,180 --> 00:02:25,740
+At the next layer, zero
+times two is still zero.
+
+38
+00:02:26,190 --> 00:02:28,060
+Eight times two gives sixteen.
+
+39
+00:02:28,510 --> 00:02:31,860
+Look at our three gaps: four,
+then eight, then sixteen.
+
+40
+00:02:32,310 --> 00:02:33,760
+Each layer doubles the gap.
+
+41
+00:02:34,210 --> 00:02:38,440
+With more layers like these, the
+activations can become very large.
+
+42
+00:02:38,890 --> 00:02:42,370
+We can describe each step along
+our path with a short formula.
+
+43
+00:02:42,820 --> 00:02:46,520
+New activation equals incoming
+activation times weight.
+
+44
+00:02:46,970 --> 00:02:51,360
+Along this simple path, the weight controls
+how the gap changes at each layer.
+
+45
+00:02:51,810 --> 00:02:56,130
+Very small starting weights can make
+useful differences almost disappear.
+
+46
+00:02:56,580 --> 00:03:00,892
+Very large starting weights can make
+the numbers difficult to manage during
+
+47
+00:03:00,892 --> 00:03:01,410
+training.
+
+48
+00:03:01,860 --> 00:03:06,303
+Good weight initialization helps numbers
+travel through the network without
+
+49
+00:03:06,303 --> 00:03:08,080
+shrinking or growing too much.
+
+50
+00:03:08,530 --> 00:03:11,470
+But should we give every
+connection a weight of one?
+
+51
+00:03:11,920 --> 00:03:16,580
+On our path, a weight of one keeps
+the gap at four in every layer.
+
+52
+00:03:17,030 --> 00:03:19,018
+But if all weights start equal,
+
+53
+00:03:19,018 --> 00:03:23,700
+every neuron in a layer computes the
+same thing and gets the same change.
+
+54
+00:03:24,150 --> 00:03:26,325
+Those neurons never become different,
+
+55
+00:03:26,325 --> 00:03:31,087
+so we choose different random starting
+weights within a carefully chosen range of
+
+56
+00:03:31,087 --> 00:03:31,440
+sizes.
+
+57
+00:03:31,890 --> 00:03:36,060
+The useful range depends on how many
+connections each neuron receives.
+
+58
+00:03:36,510 --> 00:03:37,075
+Remember:
+
+59
+00:03:37,075 --> 00:03:42,095
+weight initialization gives the network
+suitable starting weights so that useful
+
+60
+00:03:42,095 --> 00:03:44,730
+information can travel through its layers.

@@ -1,0 +1,363 @@
+1
+00:00:00,800 --> 00:00:06,029
+Imagine your repair team must choose between
+two tools that predict how many hours a
+
+2
+00:00:06,029 --> 00:00:06,900
+pump has left.
+
+3
+00:00:07,350 --> 00:00:10,290
+One tool makes slightly smaller
+mistakes than the other.
+
+4
+00:00:10,740 --> 00:00:12,067
+But is it really better,
+
+5
+00:00:12,067 --> 00:00:15,440
+or did it happen to perform
+better on these particular pumps?
+
+6
+00:00:15,890 --> 00:00:17,920
+Let's bring back our
+twelve water pump cards.
+
+7
+00:00:18,370 --> 00:00:23,600
+Each card shows the actual hours remaining
+and the predictions from Tools A and B.
+
+8
+00:00:24,050 --> 00:00:27,720
+These pumps were not used to teach
+either tool how to make predictions.
+
+9
+00:00:28,170 --> 00:00:28,685
+Remember,
+
+10
+00:00:28,685 --> 00:00:33,150
+the absolute error is the distance between
+a prediction and the actual answer.
+
+11
+00:00:33,600 --> 00:00:36,420
+Look at pump one, which
+actually lasted twelve hours.
+
+12
+00:00:36,870 --> 00:00:40,730
+Tool A predicted eighteen
+hours, giving an error of six.
+
+13
+00:00:41,180 --> 00:00:44,660
+Tool B predicted fourteen
+hours, giving an error of two.
+
+14
+00:00:45,110 --> 00:00:50,470
+Subtracting Tool B's error from Tool A's
+error gives a difference of four hours.
+
+15
+00:00:50,920 --> 00:00:53,270
+Tool B made the smaller
+mistake on this pump.
+
+16
+00:00:53,720 --> 00:00:58,560
+Now look at pump two, where Tool A's
+error was zero and Tool B's error was two.
+
+17
+00:00:59,010 --> 00:01:04,100
+Subtracting two from zero gives minus
+two hours, meaning Tool A did better.
+
+18
+00:01:04,550 --> 00:01:07,960
+Let's calculate the difference
+between the two errors for every pump.
+
+19
+00:01:08,410 --> 00:01:12,650
+We write each difference on its pump card,
+keeping both tools' results together.
+
+20
+00:01:13,100 --> 00:01:17,743
+Our twelve differences are four, minus
+two, minus two, one, minus one, two,
+
+21
+00:01:17,743 --> 00:01:20,590
+minus one, minus one,
+one, one, zero, and one.
+
+22
+00:01:21,040 --> 00:01:24,040
+Adding these differences
+gives a total of three hours.
+
+23
+00:01:24,490 --> 00:01:28,800
+Dividing by twelve pumps gives a mean
+difference of one quarter of an hour.
+
+24
+00:01:29,250 --> 00:01:33,614
+So Tool B makes mistakes that are
+smaller by fifteen minutes, on average,
+
+25
+00:01:33,614 --> 00:01:34,750
+across these pumps.
+
+26
+00:01:35,200 --> 00:01:39,730
+Comparing both tools on the same cases
+is called a paired model comparison.
+
+27
+00:01:40,180 --> 00:01:43,480
+Each pair contains two predictions
+for the very same pump.
+
+28
+00:01:43,930 --> 00:01:46,900
+But what if we had tested our tools
+on a different group of pumps?
+
+29
+00:01:47,350 --> 00:01:52,540
+To explore this uncertainty, imagine
+putting all twelve pump cards into a bag.
+
+30
+00:01:52,990 --> 00:01:57,600
+We mix the cards, draw one without
+looking, and record its error difference.
+
+31
+00:01:58,050 --> 00:02:00,930
+Then we return that card to
+the bag before drawing again.
+
+32
+00:02:01,380 --> 00:02:05,830
+This means we might draw the same pump
+several times and leave other pumps out.
+
+33
+00:02:06,280 --> 00:02:07,393
+After twelve draws,
+
+34
+00:02:07,393 --> 00:02:11,200
+we have a new group of twelve
+cards made from our original cards.
+
+35
+00:02:11,650 --> 00:02:16,110
+We use this group to explore how much
+our mean difference might change.
+
+36
+00:02:16,560 --> 00:02:20,500
+This method of drawing again from our
+existing data is called the bootstrap.
+
+37
+00:02:20,950 --> 00:02:23,850
+Let's complete our first
+round of twelve draws,
+
+38
+00:02:23,850 --> 00:02:26,380
+placing each card in a row as it appears.
+
+39
+00:02:26,830 --> 00:02:31,110
+Adding the twelve differences in this
+new row gives minus three hours.
+
+40
+00:02:31,560 --> 00:02:34,947
+Dividing by twelve gives
+minus one quarter of an hour,
+
+41
+00:02:34,947 --> 00:02:38,020
+suggesting Tool A performed
+better in this round.
+
+42
+00:02:38,470 --> 00:02:42,300
+We place a dot at minus one
+quarter on a line marked in hours.
+
+43
+00:02:42,750 --> 00:02:45,904
+Now we empty the row and
+repeat the twelve draws,
+
+44
+00:02:45,904 --> 00:02:48,350
+always returning each card to the bag.
+
+45
+00:02:48,800 --> 00:02:53,550
+This time, the differences add up to
+zero, giving a mean difference of zero.
+
+46
+00:02:54,000 --> 00:02:58,230
+We place another dot at zero, where
+neither tool has an advantage.
+
+47
+00:02:58,680 --> 00:03:02,800
+Let's complete a third round of twelve
+draws, following the same steps.
+
+48
+00:03:03,250 --> 00:03:06,200
+The differences now add up to two hours.
+
+49
+00:03:06,650 --> 00:03:10,810
+Dividing by twelve gives about
+zero point one seven hours,
+
+50
+00:03:10,810 --> 00:03:13,320
+suggesting Tool B performed better.
+
+51
+00:03:13,770 --> 00:03:15,810
+We place our third dot at that position.
+
+52
+00:03:16,260 --> 00:03:19,210
+Now let the computer repeat
+these draws quickly,
+
+53
+00:03:19,210 --> 00:03:22,590
+building up piles of dots
+for similar mean differences.
+
+54
+00:03:23,040 --> 00:03:24,514
+After one hundred rounds,
+
+55
+00:03:24,514 --> 00:03:29,289
+the middle ninety-five percent stretches
+from about minus zero point five four to
+
+56
+00:03:29,289 --> 00:03:30,940
+one point three three hours.
+
+57
+00:03:31,390 --> 00:03:33,001
+After one thousand rounds,
+
+58
+00:03:33,001 --> 00:03:38,080
+this range runs from about minus zero point
+six seven to one point two five hours.
+
+59
+00:03:38,530 --> 00:03:42,490
+After ten thousand rounds, the ends
+of the range have barely changed.
+
+60
+00:03:42,940 --> 00:03:46,052
+This range is called a
+bootstrap confidence interval,
+
+61
+00:03:46,052 --> 00:03:50,220
+and it helps us describe uncertainty
+about the overall mean difference.
+
+62
+00:03:50,670 --> 00:03:54,740
+Now let's write the calculation
+behind each round as a short formula.
+
+63
+00:03:55,190 --> 00:03:58,728
+Mean difference equals the sum
+of the drawn error differences,
+
+64
+00:03:58,728 --> 00:04:00,840
+divided by the number of drawn cards.
+
+65
+00:04:01,290 --> 00:04:02,501
+To build our interval,
+
+66
+00:04:02,501 --> 00:04:07,070
+we keep the middle ninety-five percent of
+the mean differences from all our rounds.
+
+67
+00:04:07,520 --> 00:04:10,295
+Look at our final
+interval: it includes zero,
+
+68
+00:04:10,295 --> 00:04:13,810
+and it extends to both negative
+and positive differences.
+
+69
+00:04:14,260 --> 00:04:19,184
+These twelve pumps do not give us convincing
+evidence that either tool makes smaller
+
+70
+00:04:19,184 --> 00:04:20,180
+mistakes overall.
+
+71
+00:04:20,630 --> 00:04:23,150
+That does not prove the
+two tools are equally good.
+
+72
+00:04:23,600 --> 00:04:26,792
+Use this method to compare
+tools on the same cases,
+
+73
+00:04:26,792 --> 00:04:30,860
+when those cases are independent
+and represent future cases well.
+
+74
+00:04:31,310 --> 00:04:35,490
+But remember that drawing more cards
+does not give us any new real pumps.
+
+75
+00:04:35,940 --> 00:04:39,999
+A paired model comparison with the
+bootstrap helps us judge whether an observed
+
+76
+00:04:39,999 --> 00:04:43,030
+difference is convincing or
+could reflect chance variation.

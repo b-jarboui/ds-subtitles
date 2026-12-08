@@ -1,0 +1,230 @@
+1
+00:00:00,800 --> 00:00:06,116
+Can the workshop’s camera use one number
+to show where the tile gets darker near a
+
+2
+00:00:06,116 --> 00:00:06,440
+chip?
+
+3
+00:00:06,890 --> 00:00:09,550
+Look at two bright squares
+side by side on the tile.
+
+4
+00:00:10,000 --> 00:00:11,400
+Both squares read four.
+
+5
+00:00:11,850 --> 00:00:14,720
+Take the right reading away
+from the left reading.
+
+6
+00:00:15,170 --> 00:00:16,720
+Four minus four gives zero.
+
+7
+00:00:17,170 --> 00:00:19,690
+Now look at the bright square
+just to the left of the chip.
+
+8
+00:00:20,140 --> 00:00:23,540
+The bright square reads four,
+and the dark square reads one.
+
+9
+00:00:23,990 --> 00:00:25,650
+Four minus one gives three.
+
+10
+00:00:26,100 --> 00:00:28,650
+Each number made this way
+is called an edge score.
+
+11
+00:00:29,100 --> 00:00:32,280
+Zero means the brightness stays
+the same from left to right.
+
+12
+00:00:32,730 --> 00:00:36,160
+Three means the brightness drops
+by three from left to right.
+
+13
+00:00:36,610 --> 00:00:40,810
+Look at the four squares inside the outline
+at the upper left of the score grid.
+
+14
+00:00:41,260 --> 00:00:44,410
+A small group of squares
+like this is called a patch.
+
+15
+00:00:44,860 --> 00:00:48,040
+Across the top row, you see zero and zero.
+
+16
+00:00:48,490 --> 00:00:51,460
+Across the bottom row,
+you see zero and three.
+
+17
+00:00:51,910 --> 00:00:54,750
+Imagine each square holds
+a card with its score.
+
+18
+00:00:55,200 --> 00:00:59,450
+If you keep the biggest card, one number
+can show the biggest drop in brightness.
+
+19
+00:00:59,900 --> 00:01:02,660
+Using one number for the
+whole patch is called pooling.
+
+20
+00:01:03,110 --> 00:01:05,680
+The biggest number in a
+group is called the maximum.
+
+21
+00:01:06,130 --> 00:01:08,620
+When you keep that number,
+you use max pooling.
+
+22
+00:01:09,070 --> 00:01:13,330
+The top row has two zeros, so
+the biggest score so far is zero.
+
+23
+00:01:13,780 --> 00:01:15,830
+The bottom left also has zero.
+
+24
+00:01:16,280 --> 00:01:19,540
+The bottom right has three,
+which is bigger than zero.
+
+25
+00:01:19,990 --> 00:01:22,850
+Put three in one new square
+for the whole patch.
+
+26
+00:01:23,300 --> 00:01:24,610
+Look at the formula box.
+
+27
+00:01:25,060 --> 00:01:27,790
+The new score equals the
+biggest score in the patch.
+
+28
+00:01:28,240 --> 00:01:32,660
+What happens to the new score if the three
+and the upper-left zero trade places?
+
+29
+00:01:33,110 --> 00:01:36,890
+Three is still the biggest score,
+so the new score stays three.
+
+30
+00:01:37,340 --> 00:01:39,550
+Now look at the patch
+just below the first one.
+
+31
+00:01:40,000 --> 00:01:42,000
+The top row has zero and three.
+
+32
+00:01:42,450 --> 00:01:44,430
+The bottom row has two zeros.
+
+33
+00:01:44,880 --> 00:01:47,130
+The biggest score here is three too.
+
+34
+00:01:47,580 --> 00:01:52,356
+Use max pooling to find the biggest drop
+in brightness from left to right in each
+
+35
+00:01:52,356 --> 00:01:52,710
+patch.
+
+36
+00:01:53,160 --> 00:01:56,462
+Watch how the first patch sends
+its result to the next layer,
+
+37
+00:01:56,462 --> 00:01:57,870
+the next group of circles.
+
+38
+00:01:58,320 --> 00:02:01,370
+These four scores give the
+next layer one score, three.
+
+39
+00:02:01,820 --> 00:02:04,540
+The next layer can use these
+scores to look for a chip.
+
+40
+00:02:04,990 --> 00:02:07,620
+A sharp change from dark
+to bright can be missed.
+
+41
+00:02:08,070 --> 00:02:12,360
+From one to four, the score is
+minus three, so zero beats it.
+
+42
+00:02:12,810 --> 00:02:15,710
+The new square tells you which
+patch the three came from.
+
+43
+00:02:16,160 --> 00:02:19,120
+The three could have come from
+any square inside that patch.
+
+44
+00:02:19,570 --> 00:02:24,380
+Max pooling keeps the biggest score in
+each patch and loses its exact spot.
+
+45
+00:02:24,830 --> 00:02:26,178
+Predict the new score,
+
+46
+00:02:26,178 --> 00:02:30,220
+then drag the three to another
+square inside the outline to check.
+
+47
+00:02:30,670 --> 00:02:33,083
+The other three scores are already zero,
+
+48
+00:02:33,083 --> 00:02:36,400
+so change the three to zero
+to make the new score zero.
+
+49
+00:02:36,850 --> 00:02:41,480
+Tap New data, then choose the biggest
+score before you check the formula box.

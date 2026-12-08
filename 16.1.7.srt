@@ -1,0 +1,303 @@
+1
+00:00:00,800 --> 00:00:05,590
+Imagine you manage our water company's
+visits across the North and South districts.
+
+2
+00:00:06,040 --> 00:00:10,470
+You want every home with an urgent
+water problem to receive timely help.
+
+3
+00:00:10,920 --> 00:00:15,737
+Does the model give urgent requests in
+both districts an equal chance of joining
+
+4
+00:00:15,737 --> 00:00:16,520
+today's list?
+
+5
+00:00:16,970 --> 00:00:19,200
+Let's look again at our four requests.
+
+6
+00:00:19,650 --> 00:00:21,930
+Homes A and B are in the North district.
+
+7
+00:00:22,380 --> 00:00:24,780
+Homes C and D are in the South district.
+
+8
+00:00:25,230 --> 00:00:28,460
+Home A has a predicted
+risk of ninety percent.
+
+9
+00:00:28,910 --> 00:00:30,460
+Home B has ten percent.
+
+10
+00:00:30,910 --> 00:00:32,620
+Home C has fifty percent.
+
+11
+00:00:33,070 --> 00:00:34,670
+Home D has thirty percent.
+
+12
+00:00:35,120 --> 00:00:39,380
+Our rule puts homes with a risk of
+fifty percent or more on today's list.
+
+13
+00:00:39,830 --> 00:00:42,080
+Homes A and C join today's list.
+
+14
+00:00:42,530 --> 00:00:45,070
+Homes B and D stay off today's list.
+
+15
+00:00:45,520 --> 00:00:49,370
+Now let's show which visits the
+crews later confirm as urgent.
+
+16
+00:00:49,820 --> 00:00:53,550
+Homes A, C and D really
+need urgent visits.
+
+17
+00:00:54,000 --> 00:00:56,120
+Home B does not need an urgent visit.
+
+18
+00:00:56,570 --> 00:00:59,630
+Imagine two baskets,
+one for each district.
+
+19
+00:01:00,080 --> 00:01:04,500
+We place a copy of each confirmed urgent
+request in its district's basket.
+
+20
+00:01:04,950 --> 00:01:06,920
+The North basket contains Home A.
+
+21
+00:01:07,370 --> 00:01:10,350
+The South basket contains homes C and D.
+
+22
+00:01:10,800 --> 00:01:14,500
+We leave Home B outside the baskets
+because its request is not urgent.
+
+23
+00:01:14,950 --> 00:01:19,910
+Now we place a green mark beside each
+urgent request that joins today's list.
+
+24
+00:01:20,360 --> 00:01:22,060
+Home A receives a green mark.
+
+25
+00:01:22,510 --> 00:01:24,470
+Home C also receives a green mark.
+
+26
+00:01:24,920 --> 00:01:26,990
+Home D does not receive a green mark.
+
+27
+00:01:27,440 --> 00:01:31,460
+Let's compare the share of urgent
+requests with green marks in each basket.
+
+28
+00:01:31,910 --> 00:01:34,710
+We want this share to be
+the same in both districts.
+
+29
+00:01:35,160 --> 00:01:38,620
+This rule for measuring fairness
+is called equal opportunity.
+
+30
+00:01:39,070 --> 00:01:43,551
+Equal opportunity means that genuinely
+urgent requests have the same chance of
+
+31
+00:01:43,551 --> 00:01:44,930
+selection across groups.
+
+32
+00:01:45,380 --> 00:01:47,600
+Let's count the green
+marks in the North basket.
+
+33
+00:01:48,050 --> 00:01:51,420
+One out of one urgent
+request joins today's list.
+
+34
+00:01:51,870 --> 00:01:55,350
+One divided by one gives one
+whole, or one hundred percent.
+
+35
+00:01:55,800 --> 00:01:58,080
+Now let's count the green
+marks in the South basket.
+
+36
+00:01:58,530 --> 00:02:01,680
+One out of two urgent
+requests joins today's list.
+
+37
+00:02:02,130 --> 00:02:05,710
+One divided by two gives
+one half, or fifty percent.
+
+38
+00:02:06,160 --> 00:02:11,410
+We call the share of urgent requests
+correctly selected the true positive rate.
+
+39
+00:02:11,860 --> 00:02:14,260
+Let's draw two bars to
+compare these rates.
+
+40
+00:02:14,710 --> 00:02:16,820
+The North bar reaches one hundred percent.
+
+41
+00:02:17,270 --> 00:02:19,310
+The South bar reaches fifty percent.
+
+42
+00:02:19,760 --> 00:02:23,730
+The distance between the ends of
+these bars is fifty percentage points.
+
+43
+00:02:24,180 --> 00:02:26,750
+We call this distance the
+equal-opportunity gap.
+
+44
+00:02:27,200 --> 00:02:30,550
+Now we can write our two
+calculations as short formulas.
+
+45
+00:02:31,000 --> 00:02:35,842
+True positive rate equals correctly
+selected urgent requests divided by all
+
+46
+00:02:35,842 --> 00:02:37,520
+confirmed urgent requests.
+
+47
+00:02:37,970 --> 00:02:42,730
+We multiply this result by one hundred
+to express the rate as a percentage.
+
+48
+00:02:43,180 --> 00:02:48,328
+Equal-opportunity gap equals the higher
+true positive rate minus the lower true
+
+49
+00:02:48,328 --> 00:02:49,240
+positive rate.
+
+50
+00:02:49,690 --> 00:02:53,870
+One hundred minus fifty gives us
+a gap of fifty percentage points.
+
+51
+00:02:54,320 --> 00:02:58,360
+A gap of zero means the two groups
+have the same true positive rate.
+
+52
+00:02:58,810 --> 00:03:03,800
+Equal opportunity helps you check whether
+a model misses genuinely urgent requests
+
+53
+00:03:03,800 --> 00:03:05,260
+more often in one group.
+
+54
+00:03:05,710 --> 00:03:10,736
+But equal opportunity does not tell us
+how often nonurgent requests join today's
+
+55
+00:03:10,736 --> 00:03:11,050
+list.
+
+56
+00:03:11,500 --> 00:03:15,900
+North has one nonurgent request,
+while South has none in our data.
+
+57
+00:03:16,350 --> 00:03:20,647
+So we cannot compare that type of mistake
+across these two districts using these
+
+58
+00:03:20,647 --> 00:03:21,130
+requests.
+
+59
+00:03:21,580 --> 00:03:26,301
+Different fairness criteria measure
+different ways a model may treat groups
+
+60
+00:03:26,301 --> 00:03:26,930
+unequally.
+
+61
+00:03:27,380 --> 00:03:30,345
+Be careful: our gap comes
+from very few requests,
+
+62
+00:03:30,345 --> 00:03:33,370
+so we need more data before
+reaching a conclusion.
+
+63
+00:03:33,820 --> 00:03:38,230
+Even a gap of zero does not mean
+a model is fair in every way.
+
+64
+00:03:38,680 --> 00:03:39,337
+Remember:
+
+65
+00:03:39,337 --> 00:03:45,399
+equal opportunity compares how often a
+model correctly selects people who genuinely
+
+66
+00:03:45,399 --> 00:03:46,640
+need the service.

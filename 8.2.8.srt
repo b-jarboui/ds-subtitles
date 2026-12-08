@@ -1,0 +1,218 @@
+1
+00:00:00,800 --> 00:00:02,477
+In a new part of the rollout,
+
+2
+00:00:02,477 --> 00:00:05,830
+East gets its passes this month
+and West is still waiting.
+
+3
+00:00:06,280 --> 00:00:10,080
+East's commute gets faster, but how
+much of that saving came from the pass?
+
+4
+00:00:10,530 --> 00:00:12,970
+Draw a before and an after spot for East.
+
+5
+00:00:13,420 --> 00:00:16,730
+The average at East goes from
+forty minutes to thirty minutes.
+
+6
+00:00:17,180 --> 00:00:19,380
+Now add a before and after spot for West.
+
+7
+00:00:19,830 --> 00:00:23,380
+Its average goes from fifty
+minutes to forty-five minutes.
+
+8
+00:00:23,830 --> 00:00:27,690
+Join each workplace's two dots so
+you can see both lines slope down.
+
+9
+00:00:28,140 --> 00:00:31,840
+Even at West, where nobody got the
+new pass yet, commutes got shorter.
+
+10
+00:00:32,290 --> 00:00:35,720
+Maybe the weather improved, or
+roadworks across the city ended.
+
+11
+00:00:36,170 --> 00:00:40,050
+So West's drop is a clue to how much
+East might have improved anyway.
+
+12
+00:00:40,500 --> 00:00:44,360
+The direction and size of a change
+over time is called a trend.
+
+13
+00:00:44,810 --> 00:00:46,396
+Suppose that, without passes,
+
+14
+00:00:46,396 --> 00:00:49,950
+both workplaces would have dropped
+by the same number of minutes.
+
+15
+00:00:50,400 --> 00:00:54,460
+Then their two lines would run side
+by side, like parallel train tracks.
+
+16
+00:00:54,910 --> 00:00:57,030
+This is called the
+parallel-trends assumption.
+
+17
+00:00:57,480 --> 00:01:01,000
+An assumption is something we
+rely on but cannot fully check.
+
+18
+00:01:01,450 --> 00:01:04,850
+Read West's change as
+forty-five minus fifty.
+
+19
+00:01:05,300 --> 00:01:08,190
+That's negative five, or
+a drop of five minutes.
+
+20
+00:01:08,640 --> 00:01:11,850
+Start an imagined line
+at East's forty minutes.
+
+21
+00:01:12,300 --> 00:01:14,890
+Give it the same five-minute drop as West.
+
+22
+00:01:15,340 --> 00:01:17,150
+It lands at thirty-five minutes.
+
+23
+00:01:17,600 --> 00:01:21,370
+That's where East would have ended up
+without passes, under our assumption.
+
+24
+00:01:21,820 --> 00:01:23,620
+East actually ended at thirty minutes.
+
+25
+00:01:24,070 --> 00:01:26,310
+That's five minutes
+below the imagined line.
+
+26
+00:01:26,760 --> 00:01:30,370
+Now read East's observed
+change as thirty minus forty.
+
+27
+00:01:30,820 --> 00:01:33,620
+That's negative ten, or
+a drop of ten minutes.
+
+28
+00:01:34,070 --> 00:01:37,750
+We can get the same answer by subtracting
+West's change from East's change.
+
+29
+00:01:38,200 --> 00:01:40,702
+That rule is called
+difference in differences,
+
+30
+00:01:40,702 --> 00:01:43,530
+because you take the difference
+between two changes.
+
+31
+00:01:43,980 --> 00:01:47,440
+Read the rule as East's
+change minus West's change.
+
+32
+00:01:47,890 --> 00:01:52,240
+Negative ten minus negative five
+gives negative five minutes.
+
+33
+00:01:52,690 --> 00:01:55,750
+Of the ten minutes East saved,
+five match West's drop.
+
+34
+00:01:56,200 --> 00:01:58,815
+That leaves five extra
+minutes saved at East,
+
+35
+00:01:58,815 --> 00:02:01,140
+our estimate of what the pass did there.
+
+36
+00:02:01,590 --> 00:02:06,520
+This tool is for programs that start in
+one place first while another place waits.
+
+37
+00:02:06,970 --> 00:02:10,897
+A common trap is overlooking something
+else that changed only at East,
+
+38
+00:02:10,897 --> 00:02:12,860
+like a new road opening that month.
+
+39
+00:02:13,310 --> 00:02:16,110
+That change would break the
+equal drops we were counting on.
+
+40
+00:02:16,560 --> 00:02:21,110
+So check the years before, too: did the
+two lines already move side by side?
+
+41
+00:02:21,560 --> 00:02:26,930
+In Try it, drag the before and after dots
+and watch the imagined East line update.
+
+42
+00:02:27,380 --> 00:02:31,060
+Use West's drop to place the
+imagined East dot at thirty-five.
+
+43
+00:02:31,510 --> 00:02:34,950
+Then find the gap between that
+dot and the actual East result.
+
+44
+00:02:35,400 --> 00:02:38,710
+Tap New data to compare two fresh lines.
+
+45
+00:02:39,160 --> 00:02:44,115
+Difference in differences subtracts the
+waiting group's change to estimate the extra
+
+46
+00:02:44,115 --> 00:02:45,000
+change at East.

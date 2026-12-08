@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:03,180
+The phone maker sends a firmware update.
+
+2
+00:00:03,630 --> 00:00:06,847
+Firmware is the phone's
+built-in control software.
+
+3
+00:00:06,847 --> 00:00:09,550
+The update promises a longer battery life.
+
+4
+00:00:10,000 --> 00:00:14,255
+The lab takes the same four batteries
+from batch A and tests them again,
+
+5
+00:00:14,255 --> 00:00:15,260
+after the update.
+
+6
+00:00:15,710 --> 00:00:20,880
+Before the update, they lasted fifteen,
+seventeen, seventeen and nineteen hours.
+
+7
+00:00:21,330 --> 00:00:25,517
+After the update, the same
+batteries last sixteen, nineteen,
+
+8
+00:00:25,517 --> 00:00:27,610
+nineteen and twenty-two hours.
+
+9
+00:00:28,060 --> 00:00:32,560
+Let's draw each battery as a pair of dots:
+before on the left, after on the right.
+
+10
+00:00:33,010 --> 00:00:36,380
+A thin line joins the two
+dots of the same battery.
+
+11
+00:00:36,830 --> 00:00:41,550
+Look: every line goes up. Every single
+battery lasts longer after the update.
+
+12
+00:00:42,000 --> 00:00:46,270
+But look at the columns too. The before
+dots spread from fifteen to nineteen.
+
+13
+00:00:46,720 --> 00:00:51,740
+The after dots spread from sixteen to
+twenty-two. The two clouds overlap a lot.
+
+14
+00:00:52,190 --> 00:00:56,730
+So which picture should we trust:
+the lines, or the overlapping clouds?
+
+15
+00:00:57,180 --> 00:01:01,236
+The key fact: the before and after
+readings come from the same battery.
+
+16
+00:01:01,236 --> 00:01:02,150
+They are a pair.
+
+17
+00:01:02,600 --> 00:01:07,840
+A strong battery is strong both times.
+A weak battery is weak both times.
+
+18
+00:01:08,290 --> 00:01:11,590
+That battery-to-battery difference
+has nothing to do with the update.
+
+19
+00:01:12,040 --> 00:01:16,210
+So let's remove it. For each
+battery, we take after minus before.
+
+20
+00:01:16,660 --> 00:01:19,960
+Battery one: sixteen minus fifteen is one.
+
+21
+00:01:20,410 --> 00:01:23,880
+Battery two: nineteen
+minus seventeen is two.
+
+22
+00:01:24,330 --> 00:01:26,260
+Battery three: also two.
+
+23
+00:01:26,710 --> 00:01:30,410
+Battery four: twenty-two
+minus nineteen is three.
+
+24
+00:01:30,860 --> 00:01:36,440
+Now we have just four numbers: one, two,
+two, three. These are the differences.
+
+25
+00:01:36,890 --> 00:01:42,200
+Two pictures became one simple list.
+And all four differences are above zero.
+
+26
+00:01:42,650 --> 00:01:47,800
+The question becomes: is the mean difference
+really above zero, or is it chance?
+
+27
+00:01:48,250 --> 00:01:52,407
+That is a one-sample t-test, like
+last lesson, on the differences.
+
+28
+00:01:52,407 --> 00:01:57,320
+The claimed value is zero, because zero
+would mean the update changes nothing.
+
+29
+00:01:57,770 --> 00:01:59,750
+The mean difference is two hours.
+
+30
+00:02:00,200 --> 00:02:04,874
+The differences spread very little.
+Their typical distance from their mean,
+
+31
+00:02:04,874 --> 00:02:07,990
+the standard deviation, is
+about zero point eight.
+
+32
+00:02:08,440 --> 00:02:11,466
+Divide by the square root
+of four, which is two:
+
+33
+00:02:11,466 --> 00:02:14,240
+the standard error is
+about zero point four.
+
+34
+00:02:14,690 --> 00:02:18,680
+t equals two divided by zero
+point four: about four point nine.
+
+35
+00:02:19,130 --> 00:02:22,604
+Four differences minus one
+gives three degrees of freedom.
+
+36
+00:02:22,604 --> 00:02:25,240
+The p-value is about
+one and a half percent.
+
+37
+00:02:25,690 --> 00:02:28,430
+Below five percent, so we reject the null:
+
+38
+00:02:28,430 --> 00:02:32,280
+the data are hard to explain
+if the update changed nothing.
+
+39
+00:02:32,730 --> 00:02:34,450
+This is called the paired t-test.
+
+40
+00:02:34,900 --> 00:02:39,330
+The formula: t equals the mean
+difference, divided by its standard error.
+
+41
+00:02:39,780 --> 00:02:44,410
+In words: the average change, measured
+in standard errors of the change.
+
+42
+00:02:44,860 --> 00:02:48,054
+What is it for? Before-and-after
+studies, twins,
+
+43
+00:02:48,054 --> 00:02:53,310
+or the same person's left and right hands:
+any time each reading has a partner.
+
+44
+00:02:53,760 --> 00:02:56,313
+Now the trap. What if we forget the pairs,
+
+45
+00:02:56,313 --> 00:02:59,170
+and compare the two
+columns as separate groups?
+
+46
+00:02:59,620 --> 00:03:03,250
+Then the big battery-to-battery
+spread stays in the picture.
+
+47
+00:03:03,700 --> 00:03:06,035
+Treated as two unrelated groups,
+
+48
+00:03:06,035 --> 00:03:09,829
+the same data give a t of
+only about one point four,
+
+49
+00:03:09,829 --> 00:03:13,040
+and a p-value of about
+twenty-three percent.
+
+50
+00:03:13,490 --> 00:03:16,470
+The real improvement
+hides inside the noise.
+
+51
+00:03:16,920 --> 00:03:21,870
+So always ask: does each reading have a
+partner? If yes, test the differences.
+
+52
+00:03:22,320 --> 00:03:27,313
+The test assumes the differences roughly
+follow a bell shape. With four batteries,
+
+53
+00:03:27,313 --> 00:03:28,470
+look at them first.
+
+54
+00:03:28,920 --> 00:03:33,574
+In one sentence: the paired t-test
+turns matched readings into differences,
+
+55
+00:03:33,574 --> 00:03:35,870
+and tests whether their mean is zero.

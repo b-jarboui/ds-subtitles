@@ -1,0 +1,330 @@
+1
+00:00:00,800 --> 00:00:04,500
+Imagine Ana asks you to suggest
+another book from your bookshop.
+
+2
+00:00:04,950 --> 00:00:09,010
+Can we learn something from her earlier
+ratings to predict her missing ratings?
+
+3
+00:00:09,460 --> 00:00:12,770
+Ana gives Trail four
+stars and Clues two stars.
+
+4
+00:00:13,220 --> 00:00:16,670
+Her boxes for River, Castle
+and Island are still empty.
+
+5
+00:00:17,120 --> 00:00:21,900
+Remember, a table of numbers arranged
+in rows and columns is called a matrix.
+
+6
+00:00:22,350 --> 00:00:26,720
+Imagine replacing this large table
+of ratings with two smaller tables.
+
+7
+00:00:27,170 --> 00:00:29,656
+One table gives each reader two numbers,
+
+8
+00:00:29,656 --> 00:00:32,390
+while the other gives
+each book two numbers.
+
+9
+00:00:32,840 --> 00:00:35,814
+These numbers describe
+hidden patterns in ratings,
+
+10
+00:00:35,814 --> 00:00:38,670
+without needing names like
+Adventure or Mystery.
+
+11
+00:00:39,120 --> 00:00:41,460
+We call these hidden
+numbers latent factors.
+
+12
+00:00:41,910 --> 00:00:45,580
+We combine a reader's factors with a
+book's factors to predict a rating.
+
+13
+00:00:46,030 --> 00:00:51,120
+This method is called matrix factorization
+because it represents one matrix using
+
+14
+00:00:51,120 --> 00:00:52,440
+two smaller matrices.
+
+15
+00:00:52,890 --> 00:00:57,910
+Normally, we learn both the reader factors
+and the book factors from known ratings.
+
+16
+00:00:58,360 --> 00:01:02,840
+For this example, keep the book factors
+fixed and learn only Ana's factors.
+
+17
+00:01:03,290 --> 00:01:05,930
+Give Trail the factors one and zero.
+
+18
+00:01:06,380 --> 00:01:08,650
+Give Clues the factors zero and one.
+
+19
+00:01:09,100 --> 00:01:12,550
+Start Ana's factors at two
+and zero, as our first guess.
+
+20
+00:01:13,000 --> 00:01:17,740
+To predict Ana's rating for Trail, place
+her factors beside Trail's factors.
+
+21
+00:01:18,190 --> 00:01:22,030
+Multiply the first pair of
+numbers: two times one gives two.
+
+22
+00:01:22,480 --> 00:01:26,810
+Multiply the second pair:
+zero times zero gives zero.
+
+23
+00:01:27,260 --> 00:01:30,920
+Add these results together to
+predict two stars for Trail.
+
+24
+00:01:31,370 --> 00:01:35,360
+For Clues, two times zero plus
+zero times one gives zero.
+
+25
+00:01:35,810 --> 00:01:40,270
+These are early guesses, so they can even
+fall outside our usual range of stars.
+
+26
+00:01:40,720 --> 00:01:44,300
+Both predictions are two stars
+below Ana's real ratings.
+
+27
+00:01:44,750 --> 00:01:49,586
+Multiply each error by itself to measure
+the size of the error without its
+
+28
+00:01:49,586 --> 00:01:50,240
+direction.
+
+29
+00:01:50,690 --> 00:01:53,130
+Two times two gives four for each book.
+
+30
+00:01:53,580 --> 00:01:56,330
+Their average is four,
+which we call our loss,
+
+31
+00:01:56,330 --> 00:01:58,900
+a measure of how wrong
+our predictions are.
+
+32
+00:01:59,350 --> 00:02:02,790
+Notice that Ana's first factor
+controls her Trail prediction,
+
+33
+00:02:02,790 --> 00:02:05,440
+while her second controls
+her Clues prediction.
+
+34
+00:02:05,890 --> 00:02:10,600
+To reduce both errors, we increase both
+factors towards the correct ratings.
+
+35
+00:02:11,050 --> 00:02:14,500
+We choose to correct half of
+each error at every step.
+
+36
+00:02:14,950 --> 00:02:19,410
+This fraction is our learning rate,
+which controls the size of each change.
+
+37
+00:02:19,860 --> 00:02:23,130
+In our first step, half of
+each two-star error is one.
+
+38
+00:02:23,580 --> 00:02:28,220
+Add one to both factors, giving
+Ana new factors of three and one.
+
+39
+00:02:28,670 --> 00:02:33,200
+Our predictions are now three stars
+for Trail and one star for Clues.
+
+40
+00:02:33,650 --> 00:02:37,060
+Both errors fall to one star,
+so our loss falls to one.
+
+41
+00:02:37,510 --> 00:02:41,730
+In our second step, half of each
+one-star error is zero point five.
+
+42
+00:02:42,180 --> 00:02:48,020
+Add zero point five to both factors, giving
+three point five and one point five.
+
+43
+00:02:48,470 --> 00:02:53,563
+Our predictions are now three point five
+stars for Trail and one point five for
+
+44
+00:02:53,563 --> 00:02:53,950
+Clues.
+
+45
+00:02:54,400 --> 00:02:58,590
+Both errors are half a star, so our
+loss falls to zero point two five.
+
+46
+00:02:59,040 --> 00:03:03,650
+In our third step, half of each
+half-star error is zero point two five.
+
+47
+00:03:04,100 --> 00:03:06,193
+Add this amount to both factors,
+
+48
+00:03:06,193 --> 00:03:09,790
+giving three point seven five
+and one point seven five.
+
+49
+00:03:10,240 --> 00:03:14,730
+Both predictions are now only a quarter
+of a star below the real ratings.
+
+50
+00:03:15,180 --> 00:03:18,840
+Our loss falls again, to zero
+point zero six two five.
+
+51
+00:03:19,290 --> 00:03:24,060
+Now repeat these steps faster and watch
+Ana's factors move towards four and two.
+
+52
+00:03:24,510 --> 00:03:28,880
+Watch the loss curve fall from four
+towards zero as our predictions improve.
+
+53
+00:03:29,330 --> 00:03:33,900
+Now use Ana's learned factors to predict
+ratings for books she has not rated.
+
+54
+00:03:34,350 --> 00:03:37,140
+River has factors of
+one and zero point five.
+
+55
+00:03:37,590 --> 00:03:42,630
+Four times one plus two times zero
+point five gives five stars for River.
+
+56
+00:03:43,080 --> 00:03:46,150
+Castle has factors of
+zero point five and one.
+
+57
+00:03:46,600 --> 00:03:51,420
+Four times zero point five plus two
+times one gives four stars for Castle.
+
+58
+00:03:51,870 --> 00:03:56,634
+We call this calculation a dot
+product: multiply matching factors,
+
+59
+00:03:56,634 --> 00:03:58,150
+then add the results.
+
+60
+00:03:58,600 --> 00:03:59,965
+Now write our formula:
+
+61
+00:03:59,965 --> 00:04:04,370
+predicted rating equals the dot
+product of the reader and book factors.
+
+62
+00:04:04,820 --> 00:04:09,500
+The bookshop can use these predicted
+ratings to recommend River before Castle.
+
+63
+00:04:09,950 --> 00:04:12,162
+But if our learning rate is too large,
+
+64
+00:04:12,162 --> 00:04:15,480
+the factors may jump past the
+correct numbers repeatedly.
+
+65
+00:04:15,930 --> 00:04:20,562
+And matching Ana's known ratings does
+not guarantee correct predictions for her
+
+66
+00:04:20,562 --> 00:04:21,500
+missing ratings.
+
+67
+00:04:21,950 --> 00:04:22,518
+Remember:
+
+68
+00:04:22,518 --> 00:04:27,444
+matrix factorization learns hidden numbers
+from known ratings and uses them to
+
+69
+00:04:27,444 --> 00:04:28,960
+predict missing ratings.

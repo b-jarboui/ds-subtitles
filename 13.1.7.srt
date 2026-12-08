@@ -1,0 +1,362 @@
+1
+00:00:00,800 --> 00:00:05,810
+Imagine our fruit sorter is deciding
+whether a new fruit is a plum or an apple.
+
+2
+00:00:06,260 --> 00:00:09,450
+Should it always choose the
+group whose centre is closest?
+
+3
+00:00:09,900 --> 00:00:13,750
+Let's return to our drawing of
+four plums and four apples.
+
+4
+00:00:14,200 --> 00:00:17,910
+The plum centre is at one hundred
+grams, with a hue of three.
+
+5
+00:00:18,360 --> 00:00:22,440
+The apple centre is at three hundred
+grams, also with a hue of three.
+
+6
+00:00:22,890 --> 00:00:26,380
+Notice how the plums gather
+tightly around their centre.
+
+7
+00:00:26,830 --> 00:00:29,590
+The apples are spread
+across a much larger area.
+
+8
+00:00:30,040 --> 00:00:34,170
+In our previous lesson, we gave both
+groups the same pattern of spread.
+
+9
+00:00:34,620 --> 00:00:37,790
+This time, let's allow each
+group to keep its own pattern.
+
+10
+00:00:38,240 --> 00:00:42,050
+Imagine building a smooth mound
+above each group of fruits.
+
+11
+00:00:42,500 --> 00:00:46,990
+Each mound is highest at its group's
+centre and becomes lower as we move away.
+
+12
+00:00:47,440 --> 00:00:50,760
+The height shows how typical those
+measurements are for that fruit type.
+
+13
+00:00:51,210 --> 00:00:55,160
+Because the plums gather tightly,
+their mound is narrow and tall.
+
+14
+00:00:55,610 --> 00:00:59,720
+Because the apples spread farther,
+their mound is wider and shorter.
+
+15
+00:01:00,170 --> 00:01:04,690
+Both mounds contain the same total volume
+because both fruit types have equal
+
+16
+00:01:04,690 --> 00:01:06,040
+starting probabilities.
+
+17
+00:01:06,490 --> 00:01:10,120
+Imagine placing a new fruit
+somewhere beneath these two mounds.
+
+18
+00:01:10,570 --> 00:01:12,894
+Instead of comparing distances alone,
+
+19
+00:01:12,894 --> 00:01:16,600
+our machine compares the heights
+directly above that fruit.
+
+20
+00:01:17,050 --> 00:01:20,490
+Whichever mound is higher
+gives us the predicted label.
+
+21
+00:01:20,940 --> 00:01:24,930
+This approach is called quadratic
+discriminant analysis, or QDA.
+
+22
+00:01:25,380 --> 00:01:29,356
+Quadratic refers to calculations
+that involve squared measurements,
+
+23
+00:01:29,356 --> 00:01:31,730
+which can produce curved dividing lines.
+
+24
+00:01:32,180 --> 00:01:34,690
+Let's see how our machine
+builds these two mounds.
+
+25
+00:01:35,140 --> 00:01:39,401
+Remember that variance measures spread
+by averaging squared differences from a
+
+26
+00:01:39,401 --> 00:01:40,220
+group's centre.
+
+27
+00:01:40,670 --> 00:01:45,030
+Our plums have a variance of zero
+point five in both drawing directions.
+
+28
+00:01:45,480 --> 00:01:48,530
+Our apples have a variance
+of two in both directions.
+
+29
+00:01:48,980 --> 00:01:52,906
+Within each group, weight
+and hue have zero covariance,
+
+30
+00:01:52,906 --> 00:01:55,690
+so neither mound needs a diagonal tilt.
+
+31
+00:01:56,140 --> 00:02:01,401
+These fitted spreads make the apple mound
+twice as wide as the plum mound in each
+
+32
+00:02:01,401 --> 00:02:02,050
+direction.
+
+33
+00:02:02,500 --> 00:02:06,386
+Now imagine a fruit weighing one
+hundred and seventy-five grams,
+
+34
+00:02:06,386 --> 00:02:07,600
+with a hue of three.
+
+35
+00:02:08,050 --> 00:02:11,880
+Place it directly between the two group
+centres, closer to the plum centre.
+
+36
+00:02:12,330 --> 00:02:14,950
+It is one and a half grid
+spaces from the plum centre.
+
+37
+00:02:15,400 --> 00:02:19,080
+Its squared distance from that
+centre is two point two five.
+
+38
+00:02:19,530 --> 00:02:22,340
+It is two and a half grid
+spaces from the apple centre.
+
+39
+00:02:22,790 --> 00:02:26,140
+Its squared distance from that
+centre is six point two five.
+
+40
+00:02:26,590 --> 00:02:31,390
+To compare mound heights, the machine
+uses a calculation called a logarithm.
+
+41
+00:02:31,840 --> 00:02:36,524
+A logarithm turns positive numbers into
+scores while keeping their order from
+
+42
+00:02:36,524 --> 00:02:37,740
+smallest to largest.
+
+43
+00:02:38,190 --> 00:02:43,044
+Our narrow plum mound starts with a score
+of approximately positive zero point six
+
+44
+00:02:43,044 --> 00:02:43,340
+nine.
+
+45
+00:02:43,790 --> 00:02:48,532
+Our wider apple mound starts with a lower
+score of approximately negative zero point
+
+46
+00:02:48,532 --> 00:02:49,040
+six nine.
+
+47
+00:02:49,490 --> 00:02:50,014
+For plum,
+
+48
+00:02:50,014 --> 00:02:54,440
+subtract its squared distance of two
+point two five from its starting score.
+
+49
+00:02:54,890 --> 00:02:58,050
+This gives approximately
+negative one point five six.
+
+50
+00:02:58,500 --> 00:03:02,920
+For apple, divide its squared distance
+of six point two five by four.
+
+51
+00:03:03,370 --> 00:03:06,114
+Subtract this result
+from its starting score,
+
+52
+00:03:06,114 --> 00:03:09,040
+giving approximately
+negative two point two six.
+
+53
+00:03:09,490 --> 00:03:12,910
+The plum score is higher, so
+our machine predicts plum.
+
+54
+00:03:13,360 --> 00:03:17,930
+Now move the fruit upwards by two hue
+steps, without changing its weight.
+
+55
+00:03:18,380 --> 00:03:22,610
+The plum score falls to approximately
+negative five point five six.
+
+56
+00:03:23,060 --> 00:03:25,262
+The apple score falls more slowly,
+
+57
+00:03:25,262 --> 00:03:28,630
+reaching approximately
+negative three point two six.
+
+58
+00:03:29,080 --> 00:03:33,850
+Apple now has the higher score, even
+though its centre is still farther away.
+
+59
+00:03:34,300 --> 00:03:38,600
+Watch as we colour every position
+according to whichever mound is higher.
+
+60
+00:03:39,050 --> 00:03:44,104
+The places where both mounds have equal
+heights form a curved decision boundary,
+
+61
+00:03:44,104 --> 00:03:45,620
+a circle in our example.
+
+62
+00:03:46,070 --> 00:03:51,167
+For these circular mounds and equal
+starting probabilities, the formula is:
+
+63
+00:03:51,167 --> 00:03:54,158
+score equals negative
+logarithm of variance,
+
+64
+00:03:54,158 --> 00:03:57,760
+minus squared distance
+divided by twice the variance.
+
+65
+00:03:58,210 --> 00:04:02,960
+QDA is useful when different groups have
+different amounts or directions of spread.
+
+66
+00:04:03,410 --> 00:04:08,700
+But with very few known fruits, the machine
+may estimate each group's spread poorly.
+
+67
+00:04:09,150 --> 00:04:13,595
+In Try it, drag the unknown fruit
+and watch the mound heights, scores,
+
+68
+00:04:13,595 --> 00:04:15,310
+and predicted label update.
+
+69
+00:04:15,760 --> 00:04:16,190
+First,
+
+70
+00:04:16,190 --> 00:04:21,923
+place the fruit at one hundred and
+seventy-five grams and hue three to make plum
+
+71
+00:04:21,923 --> 00:04:22,210
+win.
+
+72
+00:04:22,660 --> 00:04:27,400
+Next, keep its weight unchanged but
+move it upwards until apple wins.
+
+73
+00:04:27,850 --> 00:04:31,919
+Make both groups have the same spread
+and watch the boundary straighten,
+
+74
+00:04:31,919 --> 00:04:34,180
+then explore fresh groups with New data.
+
+75
+00:04:34,630 --> 00:04:38,246
+Remember: QDA gives each group
+its own pattern of spread,
+
+76
+00:04:38,246 --> 00:04:42,180
+allowing curved boundaries when
+a straight line is not enough.

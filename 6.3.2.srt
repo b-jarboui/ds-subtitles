@@ -1,0 +1,316 @@
+1
+00:00:00,800 --> 00:00:03,955
+Last lesson, the repair
+shop wrote down its prior:
+
+2
+00:00:03,955 --> 00:00:07,300
+one hundred points of belief
+over five failure rates.
+
+3
+00:00:07,750 --> 00:00:12,872
+Ten percent had ten points, twenty
+percent thirty, thirty percent thirty,
+
+4
+00:00:12,872 --> 00:00:15,960
+forty percent twenty,
+and fifty percent ten.
+
+5
+00:00:16,410 --> 00:00:19,230
+Now the new batch arrives.
+Ten parts are inspected.
+
+6
+00:00:19,680 --> 00:00:24,741
+Let's watch them one by one. Fail, pass,
+pass, fail, pass, pass, pass, fail, pass,
+
+7
+00:00:24,741 --> 00:00:25,050
+pass.
+
+8
+00:00:25,500 --> 00:00:27,660
+Three parts failed. Seven passed.
+
+9
+00:00:28,110 --> 00:00:31,650
+The question: how should these
+results change the owner's belief?
+
+10
+00:00:32,100 --> 00:00:37,833
+Here is the idea. A candidate rate that
+explains the batch well should gain belief.
+
+11
+00:00:37,833 --> 00:00:41,010
+One that explains it
+badly should lose belief.
+
+12
+00:00:41,460 --> 00:00:45,754
+So, for each candidate, we ask:
+if this were the true rate,
+
+13
+00:00:45,754 --> 00:00:48,010
+how likely is this exact batch?
+
+14
+00:00:48,460 --> 00:00:52,610
+You met this question in chapter six
+point one: it is called the likelihood.
+
+15
+00:00:53,060 --> 00:00:56,626
+Take the candidate ten percent.
+Failures would be rare.
+
+16
+00:00:56,626 --> 00:00:58,830
+Seeing three in ten is surprising.
+
+17
+00:00:59,280 --> 00:01:04,490
+Take fifty percent. Half would fail. Seeing
+only three is a little surprising too.
+
+18
+00:01:04,940 --> 00:01:09,430
+Take thirty percent. Three failures in
+ten is exactly what we would expect.
+
+19
+00:01:09,880 --> 00:01:14,099
+A computer works out the exact chance
+of this batch for each candidate.
+
+20
+00:01:14,099 --> 00:01:17,010
+The numbers are tiny, so
+we compare them instead.
+
+21
+00:01:17,460 --> 00:01:20,452
+We give each candidate a
+likelihood score: its chance,
+
+22
+00:01:20,452 --> 00:01:22,780
+compared with the best candidate's chance.
+
+23
+00:01:23,230 --> 00:01:27,150
+Thirty percent explains the batch
+best. It gets a score of one.
+
+24
+00:01:27,600 --> 00:01:30,020
+Forty percent gets about zero point eight.
+
+25
+00:01:30,470 --> 00:01:33,670
+Twenty percent gets about
+zero point seven five.
+
+26
+00:01:34,120 --> 00:01:37,120
+Fifty percent gets about
+zero point four five.
+
+27
+00:01:37,570 --> 00:01:40,440
+Ten percent gets only
+about zero point two.
+
+28
+00:01:40,890 --> 00:01:44,590
+Let's draw these scores as orange
+bars next to the blue prior bars.
+
+29
+00:01:45,040 --> 00:01:47,657
+Now we combine the two.
+For each candidate,
+
+30
+00:01:47,657 --> 00:01:50,640
+multiply its prior share
+by its likelihood score.
+
+31
+00:01:51,090 --> 00:01:56,215
+We write the prior shares as parts
+of one: ten points is one tenth,
+
+32
+00:01:56,215 --> 00:01:58,510
+thirty points is three tenths.
+
+33
+00:01:58,960 --> 00:02:04,180
+Ten percent: a tenth, times zero
+point two, gives zero point zero two.
+
+34
+00:02:04,630 --> 00:02:08,927
+Twenty percent: three tenths,
+times zero point seven five,
+
+35
+00:02:08,927 --> 00:02:11,150
+gives zero point two two five.
+
+36
+00:02:11,600 --> 00:02:16,530
+Thirty percent: three tenths,
+times one, gives zero point three.
+
+37
+00:02:16,980 --> 00:02:22,730
+Forty percent: two tenths, times zero
+point eight, gives zero point one six.
+
+38
+00:02:23,180 --> 00:02:29,380
+Fifty percent: a tenth, times zero point
+four five, gives zero point zero four five.
+
+39
+00:02:29,830 --> 00:02:33,467
+These five numbers add up to
+only zero point seven five.
+
+40
+00:02:33,467 --> 00:02:35,870
+But belief shares must add up to one.
+
+41
+00:02:36,320 --> 00:02:40,597
+So we rescale: we divide each
+number by zero point seven five,
+
+42
+00:02:40,597 --> 00:02:42,390
+so the total is one again.
+
+43
+00:02:42,840 --> 00:02:48,910
+Rescaling is like resizing a photo. The
+shapes stay the same. Only the size changes.
+
+44
+00:02:49,360 --> 00:02:55,158
+After rescaling, in points out of one
+hundred: three, thirty, forty, twenty one,
+
+45
+00:02:55,158 --> 00:02:57,840
+and six. Together, one hundred again.
+
+46
+00:02:58,290 --> 00:03:02,970
+Let's draw these as green bars. They are
+the new belief, after seeing the batch.
+
+47
+00:03:03,420 --> 00:03:07,450
+This new belief is called the
+posterior. Posterior means after.
+
+48
+00:03:07,900 --> 00:03:12,280
+Compare blue and green. Thirty percent
+grew from thirty points to forty.
+
+49
+00:03:12,730 --> 00:03:18,150
+Ten percent fell from ten points to three.
+Fifty percent fell from ten to six.
+
+50
+00:03:18,600 --> 00:03:21,710
+The data did not throw away
+the prior. They moved it.
+
+51
+00:03:22,160 --> 00:03:24,680
+Here is the short version, in one line.
+
+52
+00:03:25,130 --> 00:03:31,020
+Posterior equals prior, times likelihood,
+then rescaled so the total is one.
+
+53
+00:03:31,470 --> 00:03:34,430
+In everyday words: start
+from what you believed,
+
+54
+00:03:34,430 --> 00:03:39,240
+reward the values that explain the data
+well, then share out the belief again.
+
+55
+00:03:39,690 --> 00:03:42,225
+This way of updating
+is called Bayes' rule,
+
+56
+00:03:42,225 --> 00:03:47,000
+named after the minister who first wrote
+it down, nearly three hundred years ago.
+
+57
+00:03:47,450 --> 00:03:50,239
+What is it for? Any time
+new evidence arrives,
+
+58
+00:03:50,239 --> 00:03:53,270
+it tells you exactly how
+much to change your mind.
+
+59
+00:03:53,720 --> 00:03:57,461
+And tomorrow's posterior can become
+the prior for the next batch.
+
+60
+00:03:57,461 --> 00:03:59,360
+Learning can go on, step by step.
+
+61
+00:03:59,810 --> 00:04:04,090
+Here is a common trap. The posterior
+is not the batch's share alone.
+
+62
+00:04:04,540 --> 00:04:08,237
+The batch alone says three failures
+out of ten, thirty percent.
+
+63
+00:04:08,237 --> 00:04:11,640
+The posterior still keeps some
+belief on twenty and forty.
+
+64
+00:04:12,090 --> 00:04:16,510
+Ten parts are not enough to be sure.
+The posterior honestly shows that doubt.
+
+65
+00:04:16,960 --> 00:04:20,480
+In one sentence: the posterior
+is your prior belief,
+
+66
+00:04:20,480 --> 00:04:24,000
+reweighted by how well each
+value explains the data.

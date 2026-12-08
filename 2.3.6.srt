@@ -1,0 +1,179 @@
+1
+00:00:00,800 --> 00:00:04,170
+You help the bus service find out
+how riders feel about route A.
+
+2
+00:00:04,620 --> 00:00:07,280
+How many of its riders are
+happy with the service?
+
+3
+00:00:07,730 --> 00:00:10,520
+The service asks five
+hundred route A riders.
+
+4
+00:00:10,970 --> 00:00:13,770
+Seventy-two percent
+say they are satisfied.
+
+5
+00:00:14,220 --> 00:00:18,560
+That means seventy-two out of every
+hundred people who answer, on average.
+
+6
+00:00:19,010 --> 00:00:22,730
+Put one dot at seventy-two on
+a ruler marked in percent.
+
+7
+00:00:23,180 --> 00:00:24,694
+The dot is our estimate,
+
+8
+00:00:24,694 --> 00:00:28,480
+a number we use to guess the
+share among all route A riders.
+
+9
+00:00:28,930 --> 00:00:33,020
+Why might a new group of five hundred
+give a slightly different answer?
+
+10
+00:00:33,470 --> 00:00:36,100
+It may include different
+people with different answers.
+
+11
+00:00:36,550 --> 00:00:39,070
+Draw a line through the
+dot along the ruler.
+
+12
+00:00:39,520 --> 00:00:41,740
+Start the line at sixty-eight percent.
+
+13
+00:00:42,190 --> 00:00:44,070
+End it at seventy-six percent.
+
+14
+00:00:44,520 --> 00:00:47,370
+Now you can see both the estimate
+and some room around it.
+
+15
+00:00:47,820 --> 00:00:53,160
+That room shows uncertainty, the fact
+that we cannot pin down the exact share.
+
+16
+00:00:53,610 --> 00:00:55,650
+A range like this is called an interval.
+
+17
+00:00:56,100 --> 00:00:59,505
+The label reads ninety-five
+percent confidence interval,
+
+18
+00:00:59,505 --> 00:01:01,450
+the name for this kind of range.
+
+19
+00:01:01,900 --> 00:01:03,700
+Here is what that label means.
+
+20
+00:01:04,150 --> 00:01:07,340
+Imagine taking many new
+samples in the same way.
+
+21
+00:01:07,790 --> 00:01:10,800
+A sample is a group picked from
+the people we want to know about.
+
+22
+00:01:11,250 --> 00:01:13,690
+Each new sample gives
+its own dot and line.
+
+23
+00:01:14,140 --> 00:01:16,364
+With the conditions for the method met,
+
+24
+00:01:16,364 --> 00:01:20,300
+about ninety-five in a hundred such
+intervals contain the true share.
+
+25
+00:01:20,750 --> 00:01:24,330
+Think of a fixed mark for the
+share among all route A riders.
+
+26
+00:01:24,780 --> 00:01:28,720
+The true share is the percent of all
+route A riders who would say yes.
+
+27
+00:01:29,170 --> 00:01:33,300
+It stays fixed while the survey answers
+change from one sample to another.
+
+28
+00:01:33,750 --> 00:01:34,970
+Read this chart in order.
+
+29
+00:01:35,420 --> 00:01:38,010
+First read the dot at seventy-two percent.
+
+30
+00:01:38,460 --> 00:01:42,240
+Then read both ends, from
+sixty-eight to seventy-six percent.
+
+31
+00:01:42,690 --> 00:01:45,700
+Finally read the label so you
+know how the line was made.
+
+32
+00:01:46,150 --> 00:01:49,820
+This kind of chart helps you judge
+how precise a survey estimate is.
+
+33
+00:01:50,270 --> 00:01:52,935
+For intervals with the
+same confidence level,
+
+34
+00:01:52,935 --> 00:01:55,600
+a shorter line shows a
+more precise estimate.
+
+35
+00:01:56,050 --> 00:02:00,080
+A common trap is to read the ends
+as scores for individual riders.
+
+36
+00:02:00,530 --> 00:02:05,260
+Each rider gives an answer, and the
+interval is about the share who say yes.
+
+37
+00:02:05,710 --> 00:02:07,770
+The dot gives the survey estimate,
+
+38
+00:02:07,770 --> 00:02:11,830
+and the labeled interval shows
+uncertainty about the overall share.

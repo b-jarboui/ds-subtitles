@@ -1,0 +1,309 @@
+1
+00:00:00,800 --> 00:00:06,479
+Imagine the café posts seven parcels of
+coffee beans and records each delivery in
+
+2
+00:00:06,479 --> 00:00:06,830
+days.
+
+3
+00:00:07,280 --> 00:00:10,840
+Which took fewer days, which
+took longer, and by how much?
+
+4
+00:00:11,290 --> 00:00:15,330
+Each parcel appears as a glowing
+dot on a line marked in days.
+
+5
+00:00:15,780 --> 00:00:20,160
+On the left, the faster parcels
+took three, four, and four days.
+
+6
+00:00:20,610 --> 00:00:23,270
+Right in the middle sits
+a parcel at five days.
+
+7
+00:00:23,720 --> 00:00:28,100
+On the right, the slower parcels
+took six, six, and seven days.
+
+8
+00:00:28,550 --> 00:00:31,810
+These seven times are our
+data: the numbers we recorded.
+
+9
+00:00:32,260 --> 00:00:38,050
+First, find the total by adding them in
+easy pairs: three and seven make ten.
+
+10
+00:00:38,500 --> 00:00:42,470
+Four and six make ten, and the
+other four and six make another ten.
+
+11
+00:00:42,920 --> 00:00:47,920
+Three tens make thirty, and the middle
+five brings the total to thirty-five days.
+
+12
+00:00:48,370 --> 00:00:52,830
+Now share those thirty-five days
+equally across all seven parcels.
+
+13
+00:00:53,280 --> 00:00:58,540
+Thirty-five divided by seven is five,
+because five sevens make thirty-five.
+
+14
+00:00:58,990 --> 00:01:01,770
+You can watch that fair share
+happen right on the line.
+
+15
+00:01:02,220 --> 00:01:05,830
+Slide two days from seven over
+to three, so both meet at five.
+
+16
+00:01:06,280 --> 00:01:11,890
+Slide one day from each six over to a
+four, and every parcel lands on five.
+
+17
+00:01:12,340 --> 00:01:15,430
+That fair-share time is
+called the mean: five days.
+
+18
+00:01:15,880 --> 00:01:20,820
+Now put each parcel back at its real delivery
+time, and draw a bright line at five.
+
+19
+00:01:21,270 --> 00:01:24,560
+From that line at five, draw
+an arrow out to every dot.
+
+20
+00:01:25,010 --> 00:01:28,200
+Left arrows point to fewer
+days and get a minus sign.
+
+21
+00:01:28,650 --> 00:01:33,130
+Faster delivery is good news, yet
+a shorter time still gets a minus.
+
+22
+00:01:33,580 --> 00:01:36,650
+Right arrows point to more
+days and get a plus sign.
+
+23
+00:01:37,100 --> 00:01:41,510
+Each arrow shows how far and which
+way a parcel moves away from the mean.
+
+24
+00:01:41,960 --> 00:01:47,130
+Moving away from a mark is called deviating,
+so we call that arrow a deviation.
+
+25
+00:01:47,580 --> 00:01:52,500
+At five itself, the parcel sits right
+on the line, with no arrow: zero.
+
+26
+00:01:52,950 --> 00:01:57,610
+To find the number for any parcel, take
+its delivery time and subtract the mean.
+
+27
+00:01:58,060 --> 00:02:01,650
+That order always makes fewer
+days minus and more days plus.
+
+28
+00:02:02,100 --> 00:02:05,750
+Try the three-day parcel: start
+at three and take away five.
+
+29
+00:02:06,200 --> 00:02:10,380
+Taking three brings you to zero,
+and two more lands at minus two.
+
+30
+00:02:10,830 --> 00:02:15,270
+Minus two is not a delivery time; it
+just means two days under the mean.
+
+31
+00:02:15,720 --> 00:02:19,640
+For each four-day parcel,
+four minus five is minus one.
+
+32
+00:02:20,090 --> 00:02:23,230
+At five days, five minus five is zero.
+
+33
+00:02:23,680 --> 00:02:29,910
+Above five, subtracting five gives plus
+one for each six, and plus two for seven.
+
+34
+00:02:30,360 --> 00:02:33,080
+Now combine all seven deviations.
+
+35
+00:02:33,530 --> 00:02:35,640
+Their combined total is called the sum.
+
+36
+00:02:36,090 --> 00:02:41,330
+On the left, minus two, minus one,
+and minus one combine to minus four.
+
+37
+00:02:41,780 --> 00:02:47,150
+On the right, plus one, plus one,
+and plus two combine to plus four.
+
+38
+00:02:47,600 --> 00:02:50,890
+The parcel at five is zero,
+so it changes nothing.
+
+39
+00:02:51,340 --> 00:02:55,000
+Minus four and plus four cancel
+out, so the sum is zero.
+
+40
+00:02:55,450 --> 00:03:00,480
+Here the arrows matched in pairs, but
+uneven groups also balance to zero.
+
+41
+00:03:00,930 --> 00:03:05,170
+Picture three parcels:
+four, four, and seven days.
+
+42
+00:03:05,620 --> 00:03:11,250
+Together they total fifteen days,
+and fifteen divided by three is five.
+
+43
+00:03:11,700 --> 00:03:16,580
+To level them at five, slide two days
+off seven and give one to each four.
+
+44
+00:03:17,030 --> 00:03:20,250
+All three meet at five, so
+their mean is five days.
+
+45
+00:03:20,700 --> 00:03:25,390
+Put them back at four, four, and
+seven, and draw arrows from five.
+
+46
+00:03:25,840 --> 00:03:28,470
+Seven sits two past five: plus two.
+
+47
+00:03:28,920 --> 00:03:34,450
+Each four sits one short of five: minus
+one and minus one, which make minus two.
+
+48
+00:03:34,900 --> 00:03:38,390
+Plus two and minus two
+still cancel out to zero.
+
+49
+00:03:38,840 --> 00:03:40,020
+Why does this always happen?
+
+50
+00:03:40,470 --> 00:03:42,568
+To level any group to its mean,
+
+51
+00:03:42,568 --> 00:03:46,290
+you only slide days from
+slower parcels to faster ones.
+
+52
+00:03:46,740 --> 00:03:51,050
+Every extra day you take off a slow
+parcel goes straight to a fast parcel.
+
+53
+00:03:51,500 --> 00:03:53,920
+No day is ever added or lost.
+
+54
+00:03:54,370 --> 00:03:58,620
+So extra days above the mean must
+always match missing days below it.
+
+55
+00:03:59,070 --> 00:04:03,460
+Written as a short rule: deviation
+equals delivery time minus mean.
+
+56
+00:04:03,910 --> 00:04:07,120
+And the sum of all deviations
+always equals zero.
+
+57
+00:04:07,570 --> 00:04:13,120
+Deviations quickly show which deliveries
+beat or missed the mean, and by how much.
+
+58
+00:04:13,570 --> 00:04:18,750
+Watch out for one trap: a zero sum does
+not mean every parcel took five days.
+
+59
+00:04:19,200 --> 00:04:21,655
+Ours ran from three to seven days,
+
+60
+00:04:21,655 --> 00:04:25,410
+yet adding deviations hides
+how far apart they were.
+
+61
+00:04:25,860 --> 00:04:28,920
+Next, we will stop pluses
+and minuses from cancelling,
+
+62
+00:04:28,920 --> 00:04:31,640
+so we can measure how
+spread out deliveries are.
+
+63
+00:04:32,090 --> 00:04:36,467
+Each deviation shows how far and
+which way a parcel sits from the mean,
+
+64
+00:04:36,467 --> 00:04:38,070
+and together they balance.

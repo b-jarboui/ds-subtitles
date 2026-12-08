@@ -1,0 +1,323 @@
+1
+00:00:00,800 --> 00:00:06,368
+Our museum has a network that learned to
+place similar pottery pictures near each
+
+2
+00:00:06,368 --> 00:00:06,780
+other.
+
+3
+00:00:07,230 --> 00:00:10,390
+But how do we know whether the
+network has learned something useful?
+
+4
+00:00:10,840 --> 00:00:13,920
+Let's place our four teaching
+pictures beside each other again.
+
+5
+00:00:14,370 --> 00:00:18,770
+Vessel A has brightness
+numbers four, zero, four, zero.
+
+6
+00:00:19,220 --> 00:00:22,410
+Vessel B has zero, four, zero, four.
+
+7
+00:00:22,860 --> 00:00:25,770
+Vessel C has three, one, three, one.
+
+8
+00:00:26,220 --> 00:00:29,000
+Vessel D has one, three, one, three.
+
+9
+00:00:29,450 --> 00:00:32,320
+Remember, our network
+learned from vessels A and B.
+
+10
+00:00:32,770 --> 00:00:37,270
+We kept vessels C and D separate, so
+the network has never learned from them.
+
+11
+00:00:37,720 --> 00:00:40,266
+Imagine teaching someone
+to recognise pottery,
+
+12
+00:00:40,266 --> 00:00:43,200
+then testing them with
+pictures they have never seen.
+
+13
+00:00:43,650 --> 00:00:45,670
+We can test our network in the same way.
+
+14
+00:00:46,120 --> 00:00:48,990
+Let's draw the encoder
+from our previous lesson,
+
+15
+00:00:48,990 --> 00:00:51,740
+with two input neurons
+and two output neurons.
+
+16
+00:00:52,190 --> 00:00:55,700
+The first weight has reached four,
+and the second has reached zero.
+
+17
+00:00:56,150 --> 00:00:58,560
+We keep both weights fixed
+throughout this lesson.
+
+18
+00:00:59,010 --> 00:01:02,090
+Keeping the weights fixed is
+called freezing the network.
+
+19
+00:01:02,540 --> 00:01:05,840
+First, pass vessel A
+through the frozen network.
+
+20
+00:01:06,290 --> 00:01:09,420
+The two output neurons
+give us two and zero.
+
+21
+00:01:09,870 --> 00:01:13,400
+Place vessel A two units to the
+right of the centre of our map.
+
+22
+00:01:13,850 --> 00:01:19,790
+Vessel B gives us minus two and zero,
+placing vessel B two units to the left.
+
+23
+00:01:20,240 --> 00:01:22,700
+Now pass vessel C
+through the same network.
+
+24
+00:01:23,150 --> 00:01:25,860
+Its two output numbers are one and zero.
+
+25
+00:01:26,310 --> 00:01:29,260
+Place vessel C one unit to
+the right of the centre.
+
+26
+00:01:29,710 --> 00:01:35,550
+Vessel D gives us minus one and zero,
+placing vessel D one unit to the left.
+
+27
+00:01:36,000 --> 00:01:40,380
+Each pair of numbers is a smaller description
+of a picture, called an embedding.
+
+28
+00:01:40,830 --> 00:01:44,440
+Notice that the network has placed
+our four pictures along a line.
+
+29
+00:01:44,890 --> 00:01:50,067
+Now the museum gives us two pieces of
+information that the network never received
+
+30
+00:01:50,067 --> 00:01:51,090
+during learning.
+
+31
+00:01:51,540 --> 00:01:53,898
+Vessel A belongs to the Blue collection,
+
+32
+00:01:53,898 --> 00:01:56,610
+and vessel B belongs to
+the Orange collection.
+
+33
+00:01:57,060 --> 00:02:00,984
+These collection names are called labels
+because they tell us which group each
+
+34
+00:02:00,984 --> 00:02:01,890
+vessel belongs to.
+
+35
+00:02:02,340 --> 00:02:05,820
+Colour vessel A blue and
+vessel B orange on our map.
+
+36
+00:02:06,270 --> 00:02:09,820
+We still hide the collection
+labels of vessels C and D.
+
+37
+00:02:10,270 --> 00:02:14,760
+Let's make a rule: give each new vessel
+the label of its nearest labeled vessel.
+
+38
+00:02:15,210 --> 00:02:18,480
+A rule that assigns things to
+groups is called a classifier.
+
+39
+00:02:18,930 --> 00:02:22,290
+The middle point between
+minus two and two is zero.
+
+40
+00:02:22,740 --> 00:02:27,420
+Draw a line through zero to separate the
+two groups, called the decision boundary.
+
+41
+00:02:27,870 --> 00:02:31,140
+Our rule predicts Blue on the
+right and Orange on the left.
+
+42
+00:02:31,590 --> 00:02:34,990
+We did not change any network
+weights to create this rule.
+
+43
+00:02:35,440 --> 00:02:39,490
+Let's test vessel C, whose
+first output number is one.
+
+44
+00:02:39,940 --> 00:02:44,960
+Vessel C is one unit from vessel
+A and three units from vessel B.
+
+45
+00:02:45,410 --> 00:02:49,060
+Vessel A is nearer, so our
+classifier predicts Blue.
+
+46
+00:02:49,510 --> 00:02:53,560
+Now test vessel D, whose first
+output number is minus one.
+
+47
+00:02:54,010 --> 00:02:58,970
+Vessel D is three units from vessel
+A and one unit from vessel B.
+
+48
+00:02:59,420 --> 00:03:02,840
+Vessel B is nearer, so our
+classifier predicts Orange.
+
+49
+00:03:03,290 --> 00:03:07,030
+Let's reveal the real collection
+labels of our two test vessels.
+
+50
+00:03:07,480 --> 00:03:12,340
+Vessel C belongs to the Blue collection,
+so our first prediction is correct.
+
+51
+00:03:12,790 --> 00:03:18,040
+Vessel D belongs to the Orange collection,
+so our second prediction is also correct.
+
+52
+00:03:18,490 --> 00:03:21,890
+We made two correct predictions
+from two test pictures.
+
+53
+00:03:22,340 --> 00:03:25,790
+The share of predictions that
+are correct is called accuracy.
+
+54
+00:03:26,240 --> 00:03:30,795
+Our formula is accuracy equals the number
+of correct predictions divided by the
+
+55
+00:03:30,795 --> 00:03:32,410
+total number of predictions.
+
+56
+00:03:32,860 --> 00:03:37,190
+Two divided by two is one, which
+means one hundred percent accuracy.
+
+57
+00:03:37,640 --> 00:03:42,242
+Testing whether embeddings contain useful
+information for another task is called
+
+58
+00:03:42,242 --> 00:03:43,450
+embedding evaluation.
+
+59
+00:03:43,900 --> 00:03:48,598
+Our result shows that these embeddings help
+us separate the two collections in this
+
+60
+00:03:48,598 --> 00:03:49,390
+small example.
+
+61
+00:03:49,840 --> 00:03:54,890
+This method helps us test and compare
+representations before using them for larger
+
+62
+00:03:54,890 --> 00:03:55,260
+tasks.
+
+63
+00:03:55,710 --> 00:04:00,158
+But two correct predictions do not
+prove that the network will work well on
+
+64
+00:04:00,158 --> 00:04:01,700
+thousands of other photos.
+
+65
+00:04:02,150 --> 00:04:07,025
+We need many more unseen test pictures
+with known labels to judge how well the
+
+66
+00:04:07,025 --> 00:04:07,900
+network works.
+
+67
+00:04:08,350 --> 00:04:12,914
+Embedding evaluation tests what a
+network has learned by using its frozen
+
+68
+00:04:12,914 --> 00:04:15,290
+representations to solve another task.

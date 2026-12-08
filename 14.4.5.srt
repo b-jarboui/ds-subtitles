@@ -1,0 +1,326 @@
+1
+00:00:00,800 --> 00:00:03,660
+Imagine you want to organise small
+reading groups at your bookshop.
+
+2
+00:00:04,110 --> 00:00:07,400
+Can the friendships between your
+readers help you choose these groups?
+
+3
+00:00:07,850 --> 00:00:12,370
+Here are our four readers:
+Ana, Ben, Cara and Dan.
+
+4
+00:00:12,820 --> 00:00:14,310
+Ana is friends with Ben.
+
+5
+00:00:14,760 --> 00:00:16,460
+Ben is friends with Cara.
+
+6
+00:00:16,910 --> 00:00:18,450
+Cara is friends with Dan.
+
+7
+00:00:18,900 --> 00:00:22,160
+Draw a circle around Ana
+and Ben to make one group.
+
+8
+00:00:22,610 --> 00:00:26,250
+Draw another circle around Cara
+and Dan to make a second group.
+
+9
+00:00:26,700 --> 00:00:28,940
+Two friendships stay inside the groups.
+
+10
+00:00:29,390 --> 00:00:32,690
+Only one friendship crosses
+from one group to the other.
+
+11
+00:00:33,140 --> 00:00:36,180
+These groups look like a good
+choice, but how can we measure that?
+
+12
+00:00:36,630 --> 00:00:39,130
+Imagine a group with many
+friendships inside it.
+
+13
+00:00:39,580 --> 00:00:44,350
+A large group may have many friendships
+inside it just because it is large.
+
+14
+00:00:44,800 --> 00:00:49,250
+So we need to compare the friendships inside
+groups with what we expect by chance.
+
+15
+00:00:49,700 --> 00:00:51,870
+Let's look at our three
+friendship lines again.
+
+16
+00:00:52,320 --> 00:00:55,740
+Each friendship line has two
+ends, one at each reader.
+
+17
+00:00:56,190 --> 00:00:59,530
+Together, the three friendship
+lines have six ends.
+
+18
+00:00:59,980 --> 00:01:05,230
+Ana has one end, Ben has two,
+Cara has two, and Dan has one.
+
+19
+00:01:05,680 --> 00:01:09,820
+Imagine placing six cards in a
+bag, one for each friendship end.
+
+20
+00:01:10,270 --> 00:01:13,810
+Pick one card, return the card to
+the bag, and pick another card.
+
+21
+00:01:14,260 --> 00:01:19,610
+These two choices give us a simple model
+of how connections might form by chance.
+
+22
+00:01:20,060 --> 00:01:23,760
+Ana and Ben together own
+three of the six ends.
+
+23
+00:01:24,210 --> 00:01:27,910
+So each choice has a one-half chance
+of landing inside their group.
+
+24
+00:01:28,360 --> 00:01:31,850
+Half of one-half is one-quarter,
+or twenty-five percent.
+
+25
+00:01:32,300 --> 00:01:36,660
+That is the chance that both choices
+land inside Ana and Ben's group.
+
+26
+00:01:37,110 --> 00:01:43,710
+Cara and Dan also own three ends, giving
+their group the same twenty-five percent.
+
+27
+00:01:44,160 --> 00:01:49,080
+Add these two chances to find that we
+expect fifty percent of connections inside
+
+28
+00:01:49,080 --> 00:01:49,510
+groups.
+
+29
+00:01:49,960 --> 00:01:54,600
+But in our real friendships, two out of
+three connections stay inside groups.
+
+30
+00:01:55,050 --> 00:01:57,676
+The real share is about
+sixty-seven percent,
+
+31
+00:01:57,676 --> 00:02:00,540
+which is higher than the
+expected fifty percent.
+
+32
+00:02:00,990 --> 00:02:04,840
+We call the difference between
+these two shares modularity.
+
+33
+00:02:05,290 --> 00:02:10,433
+Modularity measures how many more
+connections stay inside groups than we expect
+
+34
+00:02:10,433 --> 00:02:11,930
+under our chance model.
+
+35
+00:02:12,380 --> 00:02:16,880
+Finding groups with strong internal
+connections is called community detection.
+
+36
+00:02:17,330 --> 00:02:21,010
+Let's use modularity to search for
+good groups, one change at a time.
+
+37
+00:02:21,460 --> 00:02:24,900
+Start with four separate groups,
+each containing one reader.
+
+38
+00:02:25,350 --> 00:02:28,370
+No real friendships stay
+inside these groups.
+
+39
+00:02:28,820 --> 00:02:33,261
+Our chance model expects about twenty-seven
+point eight percent of connections
+
+40
+00:02:33,261 --> 00:02:34,400
+inside these groups.
+
+41
+00:02:34,850 --> 00:02:38,850
+The modularity score starts at
+negative zero point two seven eight.
+
+42
+00:02:39,300 --> 00:02:44,140
+Now join Ana and Ben, leaving
+Cara and Dan in separate groups.
+
+43
+00:02:44,590 --> 00:02:48,530
+One of our three real friendships
+now stays inside a group.
+
+44
+00:02:48,980 --> 00:02:53,513
+Our chance model expects about thirty-nine
+percent of connections inside these
+
+45
+00:02:53,513 --> 00:02:53,920
+groups.
+
+46
+00:02:54,370 --> 00:02:59,890
+The score rises to about negative zero
+point zero five six, so keep this change.
+
+47
+00:03:00,340 --> 00:03:03,910
+Next, join Cara and Dan to make
+our second group of friends.
+
+48
+00:03:04,360 --> 00:03:05,514
+As we saw earlier,
+
+49
+00:03:05,514 --> 00:03:09,940
+about sixty-seven percent of real
+connections now stay inside groups.
+
+50
+00:03:10,390 --> 00:03:12,059
+We expect fifty percent,
+
+51
+00:03:12,059 --> 00:03:16,230
+giving a modularity score of
+about zero point one six seven.
+
+52
+00:03:16,680 --> 00:03:19,800
+The score rises again,
+so keep this change too.
+
+53
+00:03:20,250 --> 00:03:23,930
+Finally, try joining all four
+readers into one large group.
+
+54
+00:03:24,380 --> 00:03:27,011
+All real connections
+stay inside this group,
+
+55
+00:03:27,011 --> 00:03:30,000
+and we also expect all
+connections to stay inside.
+
+56
+00:03:30,450 --> 00:03:34,350
+The difference is zero, so the
+modularity score falls to zero.
+
+57
+00:03:34,800 --> 00:03:38,320
+Reject this change and return
+to our two smaller groups.
+
+58
+00:03:38,770 --> 00:03:42,038
+Watch the score curve rise
+with each accepted change,
+
+59
+00:03:42,038 --> 00:03:44,690
+then stop when no
+further join improves it.
+
+60
+00:03:45,140 --> 00:03:47,834
+We can write our calculation as a formula:
+
+61
+00:03:47,834 --> 00:03:51,810
+modularity equals the observed
+share minus the expected share.
+
+62
+00:03:52,260 --> 00:03:57,990
+Here, two-thirds minus one-half gives
+one-sixth, or about zero point one six seven.
+
+63
+00:03:58,440 --> 00:04:02,324
+Community detection helps us discover
+groups in friendship networks,
+
+64
+00:04:02,324 --> 00:04:04,780
+customer networks and
+other connected data.
+
+65
+00:04:05,230 --> 00:04:09,660
+But a group of connected readers does
+not necessarily enjoy the same books.
+
+66
+00:04:10,110 --> 00:04:10,672
+Remember:
+
+67
+00:04:10,672 --> 00:04:15,663
+modularity helps us find groups with more
+internal connections than we expect by
+
+68
+00:04:15,663 --> 00:04:16,100
+chance.

@@ -1,0 +1,287 @@
+1
+00:00:00,800 --> 00:00:04,919
+Monday's four bottles are still on
+screen: four hundred and ninety-nine,
+
+2
+00:00:04,919 --> 00:00:08,980
+five hundred, five hundred and two,
+five hundred and three millilitres.
+
+3
+00:00:09,430 --> 00:00:13,900
+In the last lesson, we gave each
+candidate average a likelihood score.
+
+4
+00:00:14,350 --> 00:00:17,980
+The score was the bell's heights
+above the four dots, multiplied.
+
+5
+00:00:18,430 --> 00:00:21,297
+Five hundred scored about
+zero point one seven.
+
+6
+00:00:21,297 --> 00:00:24,590
+Five hundred and one scored
+about zero point two nine.
+
+7
+00:00:25,040 --> 00:00:29,030
+Four hundred and ninety-nine scored
+only about zero point zero four.
+
+8
+00:00:29,480 --> 00:00:33,340
+Today we want the single best
+candidate. Where is the score highest?
+
+9
+00:00:33,790 --> 00:00:37,730
+Let's slide the bell slowly from left
+to right, and draw the score as we go.
+
+10
+00:00:38,180 --> 00:00:41,796
+Below the dots, a new curve
+appears: the likelihood curve.
+
+11
+00:00:41,796 --> 00:00:44,290
+One point for each position of the bell.
+
+12
+00:00:44,740 --> 00:00:49,560
+At four hundred and ninety-nine, the
+curve is low: zero point zero four.
+
+13
+00:00:50,010 --> 00:00:53,200
+At five hundred, it climbs
+to zero point one seven.
+
+14
+00:00:53,650 --> 00:00:57,840
+At five hundred and one, it reaches
+its top: zero point two nine.
+
+15
+00:00:58,290 --> 00:01:02,140
+At five hundred and two, it falls
+back to zero point one seven.
+
+16
+00:01:02,590 --> 00:01:05,960
+At five hundred and three,
+down to zero point zero four.
+
+17
+00:01:06,410 --> 00:01:09,500
+The curve is a hill, and its top
+sits at five hundred and one.
+
+18
+00:01:09,950 --> 00:01:14,260
+The candidate at the top of the hill is
+called the maximum likelihood estimate.
+
+19
+00:01:14,710 --> 00:01:19,180
+Maximum means the highest. So it is
+the value that best explains the data.
+
+20
+00:01:19,630 --> 00:01:23,570
+Now look at the four dots again.
+Their total is two thousand and four.
+
+21
+00:01:24,020 --> 00:01:28,130
+Shared over four bottles: five hundred
+and one. That is the sample mean.
+
+22
+00:01:28,580 --> 00:01:32,820
+The top of the hill is exactly the
+plain average. Is that a coincidence?
+
+23
+00:01:33,270 --> 00:01:34,740
+No. Let's see why.
+
+24
+00:01:35,190 --> 00:01:39,630
+The bell is tallest near its centre
+and falls fast as you move away.
+
+25
+00:01:40,080 --> 00:01:44,840
+So the score is high when the dots
+sit close to the centre, all together.
+
+26
+00:01:45,290 --> 00:01:50,670
+Let's measure closeness: each dot's distance
+from the centre, squared, then added.
+
+27
+00:01:51,120 --> 00:01:55,840
+With the centre at five hundred and one,
+the distances are two, one, one and two.
+
+28
+00:01:56,290 --> 00:02:00,080
+Squared, they are four, one,
+one and four. Added: ten.
+
+29
+00:02:00,530 --> 00:02:03,336
+With the centre at four
+hundred and ninety-nine,
+
+30
+00:02:03,336 --> 00:02:05,850
+the squared distances
+add up to twenty-six.
+
+31
+00:02:06,300 --> 00:02:10,576
+At five hundred: fourteen. At
+five hundred and two: fourteen.
+
+32
+00:02:10,576 --> 00:02:13,240
+At five hundred and three: twenty-six.
+
+33
+00:02:13,690 --> 00:02:18,530
+The smallest total, ten, is at five hundred
+and one, where the score is highest.
+
+34
+00:02:18,980 --> 00:02:23,294
+This is no accident. The bell's height
+drops with the squared distance,
+
+35
+00:02:23,294 --> 00:02:26,150
+so a smaller total always
+means a higher score.
+
+36
+00:02:26,600 --> 00:02:30,741
+And the point with the smallest total
+squared distance is always the mean:
+
+37
+00:02:30,741 --> 00:02:32,420
+the balance point of the dots.
+
+38
+00:02:32,870 --> 00:02:35,207
+In a formula: for a bell-shaped model,
+
+39
+00:02:35,207 --> 00:02:39,820
+the maximum likelihood estimate of the
+average equals sum divided by count.
+
+40
+00:02:40,270 --> 00:02:44,440
+In words: the best centre for the bell
+is the plain average of the fills.
+
+41
+00:02:44,890 --> 00:02:50,524
+So recipe A, the inspector's plain average,
+is also the maximum likelihood answer.
+
+42
+00:02:50,524 --> 00:02:52,860
+Two roads lead to the same recipe.
+
+43
+00:02:53,310 --> 00:02:58,330
+What is it for? Maximum likelihood is a
+general recipe for building estimators.
+
+44
+00:02:58,780 --> 00:03:04,237
+Write a model, compute the likelihood,
+and find its top. It works for averages,
+
+45
+00:03:04,237 --> 00:03:06,240
+chances, rates and much more.
+
+46
+00:03:06,690 --> 00:03:10,163
+Many models in data science
+are fitted exactly this way,
+
+47
+00:03:10,163 --> 00:03:12,830
+by a computer climbing
+the likelihood hill.
+
+48
+00:03:13,280 --> 00:03:17,120
+Here is a common trap. The answer
+is only as good as the model.
+
+49
+00:03:17,570 --> 00:03:20,535
+Imagine the bottle at five
+hundred and three had leaked,
+
+50
+00:03:20,535 --> 00:03:22,600
+and read four hundred and eighty-seven.
+
+51
+00:03:23,050 --> 00:03:25,241
+The bell model still trusts every dot.
+
+52
+00:03:25,241 --> 00:03:28,700
+The new total is one thousand
+nine hundred and eighty-eight.
+
+53
+00:03:29,150 --> 00:03:33,080
+Shared over four, the best guess drops
+to four hundred and ninety-seven.
+
+54
+00:03:33,530 --> 00:03:37,414
+One strange bottle pulled the
+answer four millilitres down.
+
+55
+00:03:37,414 --> 00:03:39,850
+The bell model did not expect a leak.
+
+56
+00:03:40,300 --> 00:03:43,576
+So always look at your data,
+and check the model fits,
+
+57
+00:03:43,576 --> 00:03:45,820
+before you trust the top of the hill.
+
+58
+00:03:46,270 --> 00:03:47,292
+In one sentence:
+
+59
+00:03:47,292 --> 00:03:51,762
+maximum likelihood picks the value
+that best explains the data we saw,
+
+60
+00:03:51,762 --> 00:03:55,530
+and for a bell-shaped model of
+fills it is the sample mean.

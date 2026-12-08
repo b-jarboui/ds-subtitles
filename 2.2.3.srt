@@ -1,0 +1,164 @@
+1
+00:00:00,800 --> 00:00:03,490
+You run the bike station
+on dry and rainy days.
+
+2
+00:00:03,940 --> 00:00:07,040
+Do you need as many bikes
+around midday when it rains?
+
+3
+00:00:07,490 --> 00:00:11,450
+The station records how many bikes
+people rent in each midday hour.
+
+4
+00:00:11,900 --> 00:00:16,620
+Make two rows, one for dry
+hours and one for rainy hours.
+
+5
+00:00:17,070 --> 00:00:20,520
+Under both rows, draw one ruler
+for the number of bikes rented.
+
+6
+00:00:20,970 --> 00:00:23,640
+A dot in either row uses that same ruler.
+
+7
+00:00:24,090 --> 00:00:25,240
+Start with the dry row.
+
+8
+00:00:25,690 --> 00:00:29,210
+The first two dots sit at
+thirty and thirty-five rentals.
+
+9
+00:00:29,660 --> 00:00:32,080
+The next two sit at forty and forty-two.
+
+10
+00:00:32,530 --> 00:00:35,090
+The last two sit at forty-five and fifty.
+
+11
+00:00:35,540 --> 00:00:36,760
+Now use the rainy row.
+
+12
+00:00:37,210 --> 00:00:40,090
+The first two dots sit at
+ten and twelve rentals.
+
+13
+00:00:40,540 --> 00:00:42,050
+The middle dot sits at fifteen.
+
+14
+00:00:42,500 --> 00:00:44,810
+The last two sit at eighteen and twenty.
+
+15
+00:00:45,260 --> 00:00:47,810
+The rainy dots stay toward the left.
+
+16
+00:00:48,260 --> 00:00:51,430
+Even the last rainy dot sits
+left of the first dry dot.
+
+17
+00:00:51,880 --> 00:00:55,290
+The way dots sit along a ruler
+is called a distribution.
+
+18
+00:00:55,740 --> 00:00:58,590
+It shows where the numbers
+gather and how far they spread.
+
+19
+00:00:59,040 --> 00:01:02,680
+Showing one distribution per group
+gives us grouped distributions.
+
+20
+00:01:03,130 --> 00:01:04,600
+Let's find the middle of each row.
+
+21
+00:01:05,050 --> 00:01:06,700
+The rainy row has five dots.
+
+22
+00:01:07,150 --> 00:01:09,470
+Its middle dot is at fifteen rentals.
+
+23
+00:01:09,920 --> 00:01:11,440
+The dry row has six dots.
+
+24
+00:01:11,890 --> 00:01:15,630
+Its two middle dots sit at
+forty and forty-two rentals.
+
+25
+00:01:16,080 --> 00:01:19,710
+Halfway from forty to forty-two
+is one step above forty.
+
+26
+00:01:20,160 --> 00:01:22,170
+That puts the middle at forty-one.
+
+27
+00:01:22,620 --> 00:01:24,630
+This middle number is called the median.
+
+28
+00:01:25,080 --> 00:01:29,390
+With an even number of dots, the median
+is the mean of the two middle numbers.
+
+29
+00:01:29,840 --> 00:01:33,300
+That means you add them and share
+the total equally between two.
+
+30
+00:01:33,750 --> 00:01:37,370
+The middle of the rainy row is far
+lower than the middle of the dry row.
+
+31
+00:01:37,820 --> 00:01:41,130
+These rows compare the midday
+hours the station recorded.
+
+32
+00:01:41,580 --> 00:01:45,040
+This picture helps you compare a typical
+hour and see the spread around it.
+
+33
+00:01:45,490 --> 00:01:49,620
+A common trap is to give each row a
+ruler that fits just its own dots.
+
+34
+00:01:50,070 --> 00:01:54,740
+A dot halfway along one row could then stand
+for a different count in the other row.
+
+35
+00:01:55,190 --> 00:01:59,246
+Grouped distributions use a common ruler
+so you can compare where each group's
+
+36
+00:01:59,246 --> 00:01:59,870
+numbers sit.

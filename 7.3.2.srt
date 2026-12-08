@@ -1,0 +1,307 @@
+1
+00:00:00,800 --> 00:00:04,800
+Last lesson, we compared one count
+with a fixed chance of one half.
+
+2
+00:00:05,250 --> 00:00:10,430
+Now the help desk wants a fairer test:
+old script and new script, side by side,
+
+3
+00:00:10,430 --> 00:00:11,610
+in the same month.
+
+4
+00:00:12,060 --> 00:00:15,920
+One hundred tickets get the old script.
+Another hundred get the new script.
+
+5
+00:00:16,370 --> 00:00:20,082
+Old script: forty-five tickets
+resolved out of one hundred.
+
+6
+00:00:20,082 --> 00:00:21,780
+That is forty-five percent.
+
+7
+00:00:22,230 --> 00:00:26,460
+New script: sixty resolved out of
+one hundred. That is sixty percent.
+
+8
+00:00:26,910 --> 00:00:30,737
+A proportion, also called a
+rate, is a share of a group.
+
+9
+00:00:30,737 --> 00:00:34,290
+Forty-five out of one hundred
+is forty-five percent.
+
+10
+00:00:34,740 --> 00:00:41,070
+Let's draw two bars: amber for old, at
+forty-five, and cyan for new, at sixty.
+
+11
+00:00:41,520 --> 00:00:45,077
+The gap between the bars is
+fifteen percentage points.
+
+12
+00:00:45,077 --> 00:00:49,030
+That means we subtract the
+percents: sixty minus forty-five.
+
+13
+00:00:49,480 --> 00:00:51,965
+Your question: is a
+fifteen-point gap real,
+
+14
+00:00:51,965 --> 00:00:54,450
+or could two equal
+scripts give it by luck?
+
+15
+00:00:54,900 --> 00:00:58,830
+The null hypothesis says: both
+scripts have the same resolution rate.
+
+16
+00:00:59,280 --> 00:01:02,610
+If that is true, what is that
+shared rate? We do not know it.
+
+17
+00:01:02,610 --> 00:01:05,230
+So we estimate it from
+all the tickets together.
+
+18
+00:01:05,680 --> 00:01:08,590
+Put both groups in one
+pile: two hundred tickets.
+
+19
+00:01:09,040 --> 00:01:13,590
+Resolved in total: forty-five plus
+sixty makes one hundred and five.
+
+20
+00:01:14,040 --> 00:01:18,360
+One hundred and five out of two hundred
+is fifty-two and a half percent.
+
+21
+00:01:18,810 --> 00:01:21,382
+This combined rate is
+called the pooled rate.
+
+22
+00:01:21,382 --> 00:01:23,840
+Pooled means poured
+together into one pool.
+
+23
+00:01:24,290 --> 00:01:28,861
+Next we ask: if both scripts really
+resolve fifty-two and a half percent,
+
+24
+00:01:28,861 --> 00:01:31,240
+how much would the gap wobble by luck?
+
+25
+00:01:31,690 --> 00:01:35,670
+Imagine running this trial again
+and again, with two equal scripts.
+
+26
+00:01:36,120 --> 00:01:39,735
+Sometimes old would win by a
+few points, sometimes new would.
+
+27
+00:01:39,735 --> 00:01:41,690
+The gap would bounce around zero.
+
+28
+00:01:42,140 --> 00:01:45,266
+The typical size of that bounce
+is called the standard error.
+
+29
+00:01:45,266 --> 00:01:48,750
+You met it when we built test
+statistics, at the start of this unit.
+
+30
+00:01:49,200 --> 00:01:51,850
+Here it comes out at about
+seven percentage points.
+
+31
+00:01:52,300 --> 00:01:57,287
+It uses the pooled rate, fifty-two and
+a half percent, and the two group sizes,
+
+32
+00:01:57,287 --> 00:01:58,360
+one hundred each.
+
+33
+00:01:58,810 --> 00:02:03,150
+We use the pooled rate because, under
+the null, both scripts share one rate.
+
+34
+00:02:03,600 --> 00:02:05,870
+Now we measure our gap in these units.
+
+35
+00:02:06,320 --> 00:02:11,359
+Fifteen points, divided by seven points,
+is a little over two. More exactly,
+
+36
+00:02:11,359 --> 00:02:12,950
+about two point one two.
+
+37
+00:02:13,400 --> 00:02:18,700
+This number is called z. It says how many
+standard errors our gap is away from zero.
+
+38
+00:02:19,150 --> 00:02:22,215
+In the picture: a bell
+curve centred on zero,
+
+39
+00:02:22,215 --> 00:02:24,940
+and our gap marked at two point one two.
+
+40
+00:02:25,390 --> 00:02:28,659
+From the bell curve, a value
+this far out, on either side,
+
+41
+00:02:28,659 --> 00:02:30,970
+has a chance of about three in a hundred.
+
+42
+00:02:31,420 --> 00:02:35,220
+That is the p-value: about
+zero point zero three four.
+
+43
+00:02:35,670 --> 00:02:39,595
+It is below the usual five percent
+line. So we reject the null:
+
+44
+00:02:39,595 --> 00:02:41,340
+the new script looks better.
+
+45
+00:02:41,790 --> 00:02:44,300
+Here is the short version, the formula.
+
+46
+00:02:44,750 --> 00:02:49,320
+z equals the difference in proportions,
+divided by the pooled standard error.
+
+47
+00:02:49,770 --> 00:02:54,640
+Read it: the gap between the two shares,
+measured in units of typical luck.
+
+48
+00:02:55,090 --> 00:02:57,610
+And the pooled standard
+error is found like this.
+
+49
+00:02:58,060 --> 00:03:01,250
+Multiply the pooled rate by
+one minus the pooled rate.
+
+50
+00:03:01,700 --> 00:03:06,540
+Multiply that by one over the first group
+size, plus one over the second group size.
+
+51
+00:03:06,990 --> 00:03:08,240
+Then take the square root.
+
+52
+00:03:08,690 --> 00:03:12,603
+You do not need to work this by
+hand. The idea is what matters:
+
+53
+00:03:12,603 --> 00:03:13,970
+gap divided by wobble.
+
+54
+00:03:14,420 --> 00:03:19,736
+What is it for? Comparing two shares
+from two separate groups. For example,
+
+55
+00:03:19,736 --> 00:03:22,500
+two adverts, two treatments, two shops.
+
+56
+00:03:22,950 --> 00:03:26,610
+Here is a common trap: the
+bell curve needs enough cases.
+
+57
+00:03:27,060 --> 00:03:28,038
+A rule of thumb:
+
+58
+00:03:28,038 --> 00:03:32,440
+expect at least about five resolved
+and five not resolved in each group.
+
+59
+00:03:32,890 --> 00:03:35,791
+With tiny groups, the bell
+curve is a poor guide.
+
+60
+00:03:35,791 --> 00:03:38,810
+We will meet an exact method
+later in this chapter.
+
+61
+00:03:39,260 --> 00:03:42,418
+Another trap: the same
+customers in both groups.
+
+62
+00:03:42,418 --> 00:03:45,510
+This test needs two
+separate groups of tickets.
+
+63
+00:03:45,960 --> 00:03:46,989
+In one sentence:
+
+64
+00:03:46,989 --> 00:03:52,199
+the two-proportion z-test asks whether
+the gap between two shares is big compared
+
+65
+00:03:52,199 --> 00:03:53,550
+with what luck gives.

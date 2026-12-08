@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:05,550
+Imagine it is the middle of February, and
+you plan to visit the library this Sunday.
+
+2
+00:00:06,000 --> 00:00:10,450
+You ask the library's chat assistant: what
+time does the library open on Sunday?
+
+3
+00:00:10,900 --> 00:00:13,078
+The assistant is a language model:
+
+4
+00:00:13,078 --> 00:00:16,410
+a computer program that
+writes answers in sentences.
+
+5
+00:00:16,860 --> 00:00:21,470
+It answers from the library's guide, a
+booklet of opening hours and lending rules.
+
+6
+00:00:21,920 --> 00:00:23,770
+How do we decide whether
+its answer is right?
+
+7
+00:00:24,220 --> 00:00:27,920
+To test it, the library keeps
+ten held-out question cards.
+
+8
+00:00:28,370 --> 00:00:33,430
+Those are ten real questions set aside, and
+never used while building the assistant.
+
+9
+00:00:33,880 --> 00:00:38,270
+Each card carries the question, the date
+it was asked, and an agreed answer.
+
+10
+00:00:38,720 --> 00:00:43,230
+Two librarians agreed on that answer,
+so it is not one person's guess.
+
+11
+00:00:43,680 --> 00:00:44,560
+Let's look at card one.
+
+12
+00:00:45,010 --> 00:00:47,840
+Question: what time does
+the library open on Sunday?
+
+13
+00:00:48,290 --> 00:00:51,010
+Date stamp: asked on fifteen February.
+
+14
+00:00:51,460 --> 00:00:54,609
+Now a piece of history.
+Until twenty-eight February,
+
+15
+00:00:54,609 --> 00:00:56,910
+the library opened at noon on Sundays.
+
+16
+00:00:57,360 --> 00:01:02,450
+From one March, the rule changed: Sunday
+opening moved to ten in the morning.
+
+17
+00:01:02,900 --> 00:01:06,847
+Let's draw this as a timeline.
+February on the left, marked noon.
+
+18
+00:01:06,847 --> 00:01:08,730
+March on the right, marked ten.
+
+19
+00:01:09,180 --> 00:01:12,530
+The card's date, fifteen
+February, falls on the left side.
+
+20
+00:01:12,980 --> 00:01:17,440
+So for that person, the true answer was
+noon. That is the agreed answer on the card.
+
+21
+00:01:17,890 --> 00:01:22,294
+Now jump to today, months later.
+The guide was updated in March,
+
+22
+00:01:22,294 --> 00:01:23,670
+and it now says ten.
+
+23
+00:01:24,120 --> 00:01:28,850
+We run the test today, so the assistant
+answers: the library opens at ten.
+
+24
+00:01:29,300 --> 00:01:33,870
+Ten is the rule today. But the person
+asked in February, when it was noon.
+
+25
+00:01:34,320 --> 00:01:37,980
+They would have arrived at ten,
+and waited outside for two hours.
+
+26
+00:01:38,430 --> 00:01:39,600
+So card one is wrong.
+
+27
+00:01:40,050 --> 00:01:44,340
+Notice something. The answer "ten"
+is fully backed by today's guide.
+
+28
+00:01:44,790 --> 00:01:47,578
+In the last lesson, we
+called that grounded:
+
+29
+00:01:47,578 --> 00:01:50,240
+every claim is found in the cited passage.
+
+30
+00:01:50,690 --> 00:01:53,416
+Here, the answer is
+grounded and still wrong.
+
+31
+00:01:53,416 --> 00:01:56,020
+The passage is the
+wrong one for that date.
+
+32
+00:01:56,470 --> 00:01:58,870
+A library rule like this
+is called a policy.
+
+33
+00:01:59,320 --> 00:02:03,920
+The policy that applies on a given day is
+called the policy in force on that day.
+
+34
+00:02:04,370 --> 00:02:08,723
+Checking an answer against the policy in
+force on the question's date is called
+
+35
+00:02:08,723 --> 00:02:09,770
+answer correctness.
+
+36
+00:02:10,220 --> 00:02:13,060
+Now let's grade all ten cards
+this way, one at a time.
+
+37
+00:02:13,510 --> 00:02:17,900
+For each card, we compare the assistant's
+answer with the agreed answer on the card.
+
+38
+00:02:18,350 --> 00:02:22,930
+The words do not have to be the same. The
+answer only has to say the same thing.
+
+39
+00:02:23,380 --> 00:02:26,360
+Card one: wrong, as we saw. A cross.
+
+40
+00:02:26,810 --> 00:02:31,360
+Cards two, three and four: the
+answers match. Three checks.
+
+41
+00:02:31,810 --> 00:02:35,150
+Card five: the answer
+does not match. A cross.
+
+42
+00:02:35,600 --> 00:02:39,220
+Cards six, seven and eight
+match. Three more checks.
+
+43
+00:02:39,670 --> 00:02:41,660
+Card nine: wrong. A cross.
+
+44
+00:02:42,110 --> 00:02:44,450
+Card ten matches. One more check.
+
+45
+00:02:44,900 --> 00:02:46,610
+Let's count the checks: seven.
+
+46
+00:02:47,060 --> 00:02:51,150
+Seven right out of ten is the same
+as seventy out of one hundred.
+
+47
+00:02:51,600 --> 00:02:55,030
+We say seventy percent. Percent
+means out of one hundred.
+
+48
+00:02:55,480 --> 00:02:57,990
+Here is the short version, in one line.
+
+49
+00:02:58,440 --> 00:03:01,540
+Answer correctness equals
+the number of right answers,
+
+50
+00:03:01,540 --> 00:03:03,550
+divided by the number of questions.
+
+51
+00:03:04,000 --> 00:03:06,600
+Seven divided by ten: seventy percent.
+
+52
+00:03:07,050 --> 00:03:07,783
+What is it for?
+
+53
+00:03:07,783 --> 00:03:11,250
+It tells you how often a person gets
+the answer that was true for them.
+
+54
+00:03:11,700 --> 00:03:15,104
+It matters most when rules
+change, like opening hours.
+
+55
+00:03:15,104 --> 00:03:17,500
+That is why every card keeps its date.
+
+56
+00:03:17,950 --> 00:03:22,270
+Now a trap. What if we lazily grade
+every card against today's guide?
+
+57
+00:03:22,720 --> 00:03:25,530
+Then card one's answer,
+ten, would count as right.
+
+58
+00:03:25,980 --> 00:03:29,950
+The score would be eight out of ten,
+eighty percent instead of seventy.
+
+59
+00:03:30,400 --> 00:03:34,430
+The score looks better, but it hides the
+one mistake caused by a changed rule.
+
+60
+00:03:34,880 --> 00:03:35,248
+Recap:
+
+61
+00:03:35,248 --> 00:03:40,222
+answer correctness grades each answer
+against the rule in force on the day it was
+
+62
+00:03:40,222 --> 00:03:40,590
+asked.

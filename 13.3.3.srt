@@ -1,0 +1,291 @@
+1
+00:00:00,800 --> 00:00:03,430
+Imagine you are working at
+our recycling facility again.
+
+2
+00:00:03,880 --> 00:00:07,110
+You want the computer to recognise
+what each item is made of.
+
+3
+00:00:07,560 --> 00:00:10,910
+But you also want it to warn workers
+about items with sharp edges.
+
+4
+00:00:11,360 --> 00:00:13,750
+Can one photograph tell us both things?
+
+5
+00:00:14,200 --> 00:00:17,400
+Let's look at four photographs
+that a worker has already checked.
+
+6
+00:00:17,850 --> 00:00:21,710
+The first photograph shows a
+plastic item with no sharp edges.
+
+7
+00:00:22,160 --> 00:00:25,270
+We place a blue label
+beneath it, saying Plastic.
+
+8
+00:00:25,720 --> 00:00:30,460
+The second photograph also shows a plastic
+item, but this one has sharp edges.
+
+9
+00:00:30,910 --> 00:00:32,920
+We give it the same blue Plastic label.
+
+10
+00:00:33,370 --> 00:00:36,650
+Beside it, we add a purple
+label saying Protect hands.
+
+11
+00:00:37,100 --> 00:00:40,580
+The third photograph shows a
+metal item with sharp edges.
+
+12
+00:00:41,030 --> 00:00:45,040
+It receives an orange Metal label
+and a purple Protect hands label.
+
+13
+00:00:45,490 --> 00:00:49,380
+The fourth photograph shows a
+metal item with no sharp edges.
+
+14
+00:00:49,830 --> 00:00:52,220
+It receives only the orange Metal label.
+
+15
+00:00:52,670 --> 00:00:57,140
+Look at our four photographs: some
+have one label, while others have two.
+
+16
+00:00:57,590 --> 00:01:01,180
+Imagine putting stickers on a
+box to describe what is inside.
+
+17
+00:01:01,630 --> 00:01:03,930
+One sticker could say what
+the contents are made of.
+
+18
+00:01:04,380 --> 00:01:07,230
+Another could warn you to
+handle the contents carefully.
+
+19
+00:01:07,680 --> 00:01:11,070
+Adding the warning does not mean
+removing the first sticker.
+
+20
+00:01:11,520 --> 00:01:13,930
+Our computer needs to
+work in the same way.
+
+21
+00:01:14,380 --> 00:01:20,350
+Giving one item several labels when several
+apply is called multilabel prediction.
+
+22
+00:01:20,800 --> 00:01:23,530
+Let's see how the computer
+could choose those labels.
+
+23
+00:01:23,980 --> 00:01:26,580
+Here is our metal item
+with sharp edges again.
+
+24
+00:01:27,030 --> 00:01:29,620
+The computer gives each
+possible label a score.
+
+25
+00:01:30,070 --> 00:01:34,360
+A higher score means the computer believes
+that label is more likely to apply.
+
+26
+00:01:34,810 --> 00:01:38,390
+For Plastic, the computer gives
+a score of twenty percent.
+
+27
+00:01:38,840 --> 00:01:41,630
+For Metal, it gives a
+score of eighty percent.
+
+28
+00:01:42,080 --> 00:01:45,540
+For Protect hands, it gives
+a score of ninety percent.
+
+29
+00:01:45,990 --> 00:01:48,400
+We begin by answering the
+question about material.
+
+30
+00:01:48,850 --> 00:01:53,570
+In our facility example, each item
+belongs to only one material group.
+
+31
+00:01:54,020 --> 00:01:57,210
+Metal has the higher score,
+so we select the Metal label.
+
+32
+00:01:57,660 --> 00:02:01,560
+Now we answer a separate question:
+should workers protect their hands?
+
+33
+00:02:02,010 --> 00:02:06,730
+Let's agree to add the warning whenever
+its score reaches at least fifty percent.
+
+34
+00:02:07,180 --> 00:02:11,539
+This dividing point between selecting
+and not selecting a label is called a
+
+35
+00:02:11,539 --> 00:02:12,120
+threshold.
+
+36
+00:02:12,570 --> 00:02:16,800
+The Protect hands score is ninety
+percent, which is above our threshold.
+
+37
+00:02:17,250 --> 00:02:20,630
+So we add the purple warning label
+beside the orange Metal label.
+
+38
+00:02:21,080 --> 00:02:24,460
+Let's try the same steps with our
+plastic item that has sharp edges.
+
+39
+00:02:24,910 --> 00:02:29,810
+Its Plastic score is ninety percent,
+while its Metal score is ten percent.
+
+40
+00:02:30,260 --> 00:02:33,260
+Plastic has the higher
+score, so we select Plastic.
+
+41
+00:02:33,710 --> 00:02:37,960
+Its Protect hands score is eighty
+percent, so we add the warning too.
+
+42
+00:02:38,410 --> 00:02:41,500
+Now consider our metal
+item with no sharp edges.
+
+43
+00:02:41,950 --> 00:02:46,890
+Its Plastic score is ten percent, and
+its Metal score is ninety percent.
+
+44
+00:02:47,340 --> 00:02:51,650
+Its Protect hands score is only
+twenty percent, below our threshold.
+
+45
+00:02:52,100 --> 00:02:55,250
+So this photograph receives
+only the Metal label.
+
+46
+00:02:55,700 --> 00:02:58,600
+We can write our two
+decisions as short rules.
+
+47
+00:02:59,050 --> 00:03:02,210
+Selected material equals the
+material with the higher score.
+
+48
+00:03:02,660 --> 00:03:08,020
+Protect hands is selected when its score
+is greater than or equal to fifty percent.
+
+49
+00:03:08,470 --> 00:03:13,948
+Multilabel prediction is useful whenever
+several descriptions or warnings can apply
+
+50
+00:03:13,948 --> 00:03:15,070
+to the same item.
+
+51
+00:03:15,520 --> 00:03:20,440
+It can help our facility recognise materials
+and communicate handling warnings at
+
+52
+00:03:20,440 --> 00:03:21,290
+the same time.
+
+53
+00:03:21,740 --> 00:03:24,410
+But there is a common trap
+when looking at these scores.
+
+54
+00:03:24,860 --> 00:03:30,089
+Our sharp metal item received eighty
+percent for Metal and ninety percent for
+
+55
+00:03:30,089 --> 00:03:31,040
+Protect hands.
+
+56
+00:03:31,490 --> 00:03:35,419
+These scores do not need to add up to
+one hundred percent because they answer
+
+57
+00:03:35,419 --> 00:03:36,440
+different questions.
+
+58
+00:03:36,890 --> 00:03:40,490
+And even a high score does not
+guarantee that a label is correct.
+
+59
+00:03:40,940 --> 00:03:45,683
+Remember: multilabel prediction lets
+one item receive several labels,
+
+60
+00:03:45,683 --> 00:03:49,120
+while respecting which
+labels can belong together.

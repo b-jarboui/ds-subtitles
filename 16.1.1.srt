@@ -1,0 +1,291 @@
+1
+00:00:00,800 --> 00:00:05,100
+Imagine you work for a water company that
+sends crews to homes with water problems.
+
+2
+00:00:05,550 --> 00:00:09,160
+Some visits are urgent, meaning
+a crew needs to come today.
+
+3
+00:00:09,610 --> 00:00:11,980
+How can you decide which
+homes to visit first?
+
+4
+00:00:12,430 --> 00:00:13,402
+You have a model,
+
+5
+00:00:13,402 --> 00:00:17,460
+a tool that uses information to
+estimate the chance of an urgent visit.
+
+6
+00:00:17,910 --> 00:00:22,480
+Your model uses two pieces of information:
+the number of calls and the type of pipe.
+
+7
+00:00:22,930 --> 00:00:24,880
+Let's look at four requests from the past.
+
+8
+00:00:25,330 --> 00:00:29,100
+We kept these four requests separate
+from the data the model learned from.
+
+9
+00:00:29,550 --> 00:00:32,180
+Home A made two calls
+and has an older pipe.
+
+10
+00:00:32,630 --> 00:00:35,310
+Home B made zero calls
+and has a newer pipe.
+
+11
+00:00:35,760 --> 00:00:38,510
+Home C made two calls
+and has a newer pipe.
+
+12
+00:00:38,960 --> 00:00:42,150
+Home D made zero calls
+and has an older pipe.
+
+13
+00:00:42,600 --> 00:00:47,020
+A crew later checked each home to find
+out which visits really were urgent.
+
+14
+00:00:47,470 --> 00:00:50,870
+Homes A, C and D needed urgent visits.
+
+15
+00:00:51,320 --> 00:00:53,340
+Home B did not need an urgent visit.
+
+16
+00:00:53,790 --> 00:00:56,450
+Now let's see what the model
+predicts for these four homes.
+
+17
+00:00:56,900 --> 00:01:00,190
+We call the estimated chance
+of an urgent visit the risk.
+
+18
+00:01:00,640 --> 00:01:02,420
+Percent means out of one hundred.
+
+19
+00:01:02,870 --> 00:01:05,980
+The model gives Home A a
+risk of ninety percent.
+
+20
+00:01:06,430 --> 00:01:07,750
+Home B gets ten percent.
+
+21
+00:01:08,200 --> 00:01:09,920
+Home C gets fifty percent.
+
+22
+00:01:10,370 --> 00:01:12,140
+Home D gets thirty percent.
+
+23
+00:01:12,590 --> 00:01:17,270
+Our rule is to put any home with a risk
+of fifty percent or more on today's list.
+
+24
+00:01:17,720 --> 00:01:21,050
+So the model puts homes
+A and C on today's list.
+
+25
+00:01:21,500 --> 00:01:23,210
+Homes B and D must wait.
+
+26
+00:01:23,660 --> 00:01:26,090
+Let's compare these decisions
+with what the crew found.
+
+27
+00:01:26,540 --> 00:01:31,350
+The model makes one wrong decision: Home
+D needed an urgent visit but must wait.
+
+28
+00:01:31,800 --> 00:01:36,420
+One wrong decision out of four gives us
+twenty-five percent wrong decisions.
+
+29
+00:01:36,870 --> 00:01:39,720
+We call this share of
+wrong decisions the loss.
+
+30
+00:01:40,170 --> 00:01:43,280
+Now imagine you want to know how much
+the number of calls helps the model.
+
+31
+00:01:43,730 --> 00:01:47,350
+Imagine four cards, each showing
+the number of calls from one home.
+
+32
+00:01:47,800 --> 00:01:51,140
+Let's mix the cards and give them back
+to the homes in a different order.
+
+33
+00:01:51,590 --> 00:01:54,580
+Home A now gets zero calls,
+and Home B gets two.
+
+34
+00:01:55,030 --> 00:01:58,220
+Home C now gets zero calls,
+and Home D gets two.
+
+35
+00:01:58,670 --> 00:02:01,230
+We only change the call numbers
+on our copy of the data.
+
+36
+00:02:01,680 --> 00:02:05,450
+The pipe types and the results of
+the crew's visits stay the same.
+
+37
+00:02:05,900 --> 00:02:10,070
+This mixing of existing numbers is
+called shuffling, or a permutation.
+
+38
+00:02:10,520 --> 00:02:13,720
+Each piece of information the
+model uses is called a feature.
+
+39
+00:02:14,170 --> 00:02:19,030
+Measuring how much worse the model performs
+after shuffling one feature is called
+
+40
+00:02:19,030 --> 00:02:20,410
+permutation importance.
+
+41
+00:02:20,860 --> 00:02:25,150
+Let's ask the same model to make new
+predictions using the shuffled call numbers.
+
+42
+00:02:25,600 --> 00:02:28,780
+Home A gets thirty percent
+and stays off today's list.
+
+43
+00:02:29,230 --> 00:02:32,340
+Home B gets fifty percent
+and joins today's list.
+
+44
+00:02:32,790 --> 00:02:35,900
+Home C gets ten percent
+and stays off today's list.
+
+45
+00:02:36,350 --> 00:02:39,540
+Home D gets ninety percent
+and joins today's list.
+
+46
+00:02:39,990 --> 00:02:44,370
+This time, the model makes wrong
+decisions for homes A, B and C.
+
+47
+00:02:44,820 --> 00:02:50,040
+Three wrong decisions out of four give
+us a loss of seventy-five percent.
+
+48
+00:02:50,490 --> 00:02:54,510
+The loss has increased from twenty-five
+percent to seventy-five percent.
+
+49
+00:02:54,960 --> 00:02:58,810
+The difference between these two
+percentages is fifty percentage points.
+
+50
+00:02:59,260 --> 00:03:02,320
+We can now write our steps
+in two short formulas.
+
+51
+00:03:02,770 --> 00:03:07,450
+Loss equals the number of wrong decisions
+divided by the total number of decisions.
+
+52
+00:03:07,900 --> 00:03:13,180
+Permutation importance equals the loss
+after shuffling minus the original loss.
+
+53
+00:03:13,630 --> 00:03:18,481
+Permutation importance helps you find which
+features a trained model depends on for
+
+54
+00:03:18,481 --> 00:03:19,650
+correct predictions.
+
+55
+00:03:20,100 --> 00:03:24,832
+You can test another feature by restoring
+the original data and shuffling the pipe
+
+56
+00:03:24,832 --> 00:03:25,640
+types instead.
+
+57
+00:03:26,090 --> 00:03:30,211
+Be careful: one shuffle can give
+a different result from another,
+
+58
+00:03:30,211 --> 00:03:32,050
+especially with so few homes.
+
+59
+00:03:32,500 --> 00:03:36,770
+You can repeat the test with different
+shuffles and find the mean increase in loss.
+
+60
+00:03:37,220 --> 00:03:41,030
+Remember: the more the loss
+increases after shuffling a feature,
+
+61
+00:03:41,030 --> 00:03:43,590
+the more the model
+depends on that feature.

@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:04,580
+Our batch of sixteen bottles gave
+a test statistic of plus two.
+
+2
+00:00:05,020 --> 00:00:08,130
+The batch mean sits two standard
+errors above the target.
+
+3
+00:00:08,580 --> 00:00:13,280
+Now the key question: if the machine were
+fine, would a result like this be rare?
+
+4
+00:00:13,730 --> 00:00:17,532
+Let's imagine a perfect machine,
+exactly at five hundred,
+
+5
+00:00:17,532 --> 00:00:19,600
+and inspect it again and again.
+
+6
+00:00:20,050 --> 00:00:23,880
+Each inspection weighs sixteen
+new bottles and gives a new z.
+
+7
+00:00:24,330 --> 00:00:28,830
+We drop each z as a dot on a line,
+and the dots pile up into a hill.
+
+8
+00:00:29,280 --> 00:00:33,460
+Most dots land near zero. Fewer
+land far out on either side.
+
+9
+00:00:33,910 --> 00:00:37,850
+The hill has the bell shape of the
+normal curve, met earlier in the course.
+
+10
+00:00:38,300 --> 00:00:40,930
+This curve shows what z looks
+like when the null is true.
+
+11
+00:00:41,380 --> 00:00:44,650
+Now we mark our z, plus
+two, on this curve.
+
+12
+00:00:45,100 --> 00:00:50,150
+We ask: how often does a perfect machine
+give a z at least this far from zero?
+
+13
+00:00:50,600 --> 00:00:55,760
+"At least this far" means two or
+more, on either side: above plus two,
+
+14
+00:00:55,760 --> 00:00:57,160
+or below minus two.
+
+15
+00:00:57,610 --> 00:01:01,770
+Why both sides? Because our
+alternative was "drifted up or down".
+
+16
+00:01:02,220 --> 00:01:06,610
+A batch two below the target would be
+just as surprising as one two above.
+
+17
+00:01:07,060 --> 00:01:12,280
+We shade the two tails of the curve: the
+parts beyond plus two and beyond minus two.
+
+18
+00:01:12,730 --> 00:01:16,180
+The right tail holds about two
+point three percent of the dots.
+
+19
+00:01:16,630 --> 00:01:20,250
+The left tail holds the same,
+about two point three percent.
+
+20
+00:01:20,700 --> 00:01:23,202
+Together: about four point six percent,
+
+21
+00:01:23,202 --> 00:01:26,090
+or about forty-six
+inspections in a thousand.
+
+22
+00:01:26,540 --> 00:01:28,540
+This share is called the p-value.
+
+23
+00:01:28,990 --> 00:01:32,139
+The p-value is the chance,
+if the null were true,
+
+24
+00:01:32,139 --> 00:01:34,710
+of a result at least as extreme as ours.
+
+25
+00:01:35,160 --> 00:01:38,710
+Extreme, here, means at
+least as far from zero.
+
+26
+00:01:39,160 --> 00:01:42,380
+Here, p is about zero point zero four six.
+
+27
+00:01:42,830 --> 00:01:47,480
+A small p-value means: a fine machine
+rarely gives results like this.
+
+28
+00:01:47,930 --> 00:01:52,560
+So either we saw a rare fluke, a rare
+stroke of luck, or the null is wrong.
+
+29
+00:01:53,010 --> 00:01:57,660
+How small is small enough? Many
+teams pick a cut-off before testing:
+
+30
+00:01:57,660 --> 00:02:00,600
+five in a hundred, or
+zero point zero five.
+
+31
+00:02:01,050 --> 00:02:03,440
+This cut-off is called
+the significance level.
+
+32
+00:02:03,890 --> 00:02:09,390
+Our p, zero point zero four six, is
+just below zero point zero five.
+
+33
+00:02:09,840 --> 00:02:14,440
+So the batch counts as evidence that the
+machine has drifted. We reject the null.
+
+34
+00:02:14,890 --> 00:02:18,514
+Rejecting means we decide the
+null does not fit the data well.
+
+35
+00:02:18,514 --> 00:02:20,910
+It does not tell us the new mean exactly.
+
+36
+00:02:21,360 --> 00:02:25,989
+In short: p equals the chance that
+z is at least as far out as ours,
+
+37
+00:02:25,989 --> 00:02:27,350
+if the null is true.
+
+38
+00:02:27,800 --> 00:02:32,281
+On screen: p equals the chance
+of z beyond plus or minus two,
+
+39
+00:02:32,281 --> 00:02:35,220
+which is about zero point zero four six.
+
+40
+00:02:35,670 --> 00:02:39,310
+What is it for? It turns
+"how far" into "how rare",
+
+41
+00:02:39,310 --> 00:02:41,950
+on one common scale from zero to one.
+
+42
+00:02:42,400 --> 00:02:48,130
+Small p: the data clash with the null.
+Large p: the data fit the null well enough.
+
+43
+00:02:48,580 --> 00:02:50,460
+Here is the most common trap of all.
+
+44
+00:02:50,910 --> 00:02:53,730
+The p-value is not the chance
+that the null is true.
+
+45
+00:02:54,180 --> 00:02:56,412
+It is computed assuming the null is true.
+
+46
+00:02:56,412 --> 00:02:59,570
+It tells how surprising the
+data would be if it were true.
+
+47
+00:03:00,020 --> 00:03:04,803
+So p equal to zero point zero four six
+does not mean "a four point six percent
+
+48
+00:03:04,803 --> 00:03:06,520
+chance the machine is fine".
+
+49
+00:03:06,970 --> 00:03:10,532
+Also, a p just under the
+cut-off is only weak evidence.
+
+50
+00:03:10,532 --> 00:03:13,770
+A p just over it would tell
+almost the same story.
+
+51
+00:03:14,220 --> 00:03:18,180
+In the next lesson, we ask when it
+is fair to look at only one tail.
+
+52
+00:03:18,630 --> 00:03:19,762
+In one sentence:
+
+53
+00:03:19,762 --> 00:03:25,210
+the p-value is how rare a result this
+extreme would be if the null were true.

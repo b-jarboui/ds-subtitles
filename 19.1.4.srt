@@ -1,0 +1,268 @@
+1
+00:00:00,800 --> 00:00:03,850
+Imagine you are writing a book
+review on our library website.
+
+2
+00:00:04,300 --> 00:00:07,600
+You type the word a, and the
+website offers you the word great.
+
+3
+00:00:08,050 --> 00:00:11,060
+How does the computer know
+which word to suggest next?
+
+4
+00:00:11,510 --> 00:00:14,260
+Let's look at the six reviews
+our library already has.
+
+5
+00:00:14,710 --> 00:00:18,330
+We turn each review into tokens
+and keep the original word order.
+
+6
+00:00:18,780 --> 00:00:21,860
+Now we highlight every place
+where the word a appears.
+
+7
+00:00:22,310 --> 00:00:23,780
+There are nine places in total.
+
+8
+00:00:24,230 --> 00:00:27,020
+Let's look at the word
+immediately after each a.
+
+9
+00:00:27,470 --> 00:00:29,510
+Six times, the next word is great.
+
+10
+00:00:29,960 --> 00:00:32,020
+Twice, the next word is slow.
+
+11
+00:00:32,470 --> 00:00:34,500
+And once, the next word is boring.
+
+12
+00:00:34,950 --> 00:00:39,010
+Let's draw nine small cards, one
+for each of these pairs of words.
+
+13
+00:00:39,460 --> 00:00:40,610
+Six cards say a great.
+
+14
+00:00:41,060 --> 00:00:42,270
+Two cards say a slow.
+
+15
+00:00:42,720 --> 00:00:43,920
+One card says a boring.
+
+16
+00:00:44,370 --> 00:00:48,100
+Imagine closing your eyes and picking
+one of these nine cards at random.
+
+17
+00:00:48,550 --> 00:00:51,070
+Every card has the same
+chance of being picked.
+
+18
+00:00:51,520 --> 00:00:54,140
+You have six chances out of
+nine of picking a great.
+
+19
+00:00:54,590 --> 00:00:57,580
+Six out of nine is the
+same as two out of three.
+
+20
+00:00:58,030 --> 00:01:00,770
+You have two chances out
+of nine of picking a slow.
+
+21
+00:01:01,220 --> 00:01:03,550
+And one chance out of
+nine of picking a boring.
+
+22
+00:01:04,000 --> 00:01:08,460
+A number that describes how likely something
+is to happen is called a probability.
+
+23
+00:01:08,910 --> 00:01:12,800
+We can use these probabilities to
+predict which word comes next.
+
+24
+00:01:13,250 --> 00:01:17,750
+A method that uses patterns in text to
+predict words is called a language model.
+
+25
+00:01:18,200 --> 00:01:20,980
+A group of neighbouring
+tokens is called an n-gram.
+
+26
+00:01:21,430 --> 00:01:24,670
+The letter n tells us how
+many tokens are in the group.
+
+27
+00:01:25,120 --> 00:01:27,900
+A group of two neighbouring
+tokens is called a bigram.
+
+28
+00:01:28,350 --> 00:01:33,170
+Our method uses pairs of tokens, so
+we call it a bigram language model.
+
+29
+00:01:33,620 --> 00:01:39,440
+We count pairs inside each review, never
+joining the end of one review to another.
+
+30
+00:01:39,890 --> 00:01:42,340
+Now imagine you accept
+the suggestion great.
+
+31
+00:01:42,780 --> 00:01:44,400
+Your text now says a great.
+
+32
+00:01:44,850 --> 00:01:46,980
+What word should the
+computer suggest next?
+
+33
+00:01:47,430 --> 00:01:52,330
+We return to our six reviews and
+highlight every place where great appears.
+
+34
+00:01:52,780 --> 00:01:55,120
+The word great appears six times.
+
+35
+00:01:55,570 --> 00:01:57,450
+Three times, the next word is plot.
+
+36
+00:01:57,900 --> 00:01:59,760
+Twice, the next word is book.
+
+37
+00:02:00,210 --> 00:02:02,050
+And once, the next word is idea.
+
+38
+00:02:02,500 --> 00:02:06,310
+So the probability of plot
+after great is three out of six.
+
+39
+00:02:06,760 --> 00:02:09,920
+That is the same as one
+out of two, or one half.
+
+40
+00:02:10,370 --> 00:02:13,560
+The probability of book is
+two out of six, or one third.
+
+41
+00:02:14,010 --> 00:02:17,020
+And the probability of
+idea is one out of six.
+
+42
+00:02:17,470 --> 00:02:21,700
+Now what is the probability that the
+model chooses great and then plot after a?
+
+43
+00:02:22,150 --> 00:02:25,370
+Imagine nine possible paths
+starting from the word a.
+
+44
+00:02:25,820 --> 00:02:28,070
+Six of these paths continue to great.
+
+45
+00:02:28,520 --> 00:02:31,720
+Our model then gives half
+of those six paths to plot.
+
+46
+00:02:32,170 --> 00:02:36,850
+Half of six is three, so three out
+of nine paths reach great plot.
+
+47
+00:02:37,300 --> 00:02:41,340
+We can find this same probability by
+multiplying two thirds by one half.
+
+48
+00:02:41,790 --> 00:02:43,050
+The answer is one third.
+
+49
+00:02:43,500 --> 00:02:45,950
+Now we can write our
+rule as a short formula.
+
+50
+00:02:46,400 --> 00:02:50,619
+Next-word probability equals the count of
+the pair divided by the total count of
+
+51
+00:02:50,619 --> 00:02:52,570
+pairs starting with the current word.
+
+52
+00:02:53,020 --> 00:02:58,190
+Language models use such probabilities
+to suggest words and generate new text.
+
+53
+00:02:58,640 --> 00:03:01,910
+But imagine you want the computer
+to suggest ending after great.
+
+54
+00:03:02,360 --> 00:03:05,600
+The pair great ending never
+appears in our six reviews.
+
+55
+00:03:06,050 --> 00:03:10,920
+Our model gives that pair a probability of
+zero, even though the phrase makes sense.
+
+56
+00:03:11,370 --> 00:03:16,602
+An n-gram language model uses patterns in
+earlier text to estimate which word is
+
+57
+00:03:16,602 --> 00:03:17,910
+likely to come next.

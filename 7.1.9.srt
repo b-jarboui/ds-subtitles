@@ -1,0 +1,281 @@
+1
+00:00:00,800 --> 00:00:04,700
+The machine was repaired. Now the manager
+wants to show it is back on target.
+
+2
+00:00:05,150 --> 00:00:09,860
+Not exactly five hundred. No machine
+is exact. Close enough is fine.
+
+3
+00:00:10,310 --> 00:00:14,171
+Before any weighing, the team
+agrees what close enough means:
+
+4
+00:00:14,171 --> 00:00:16,070
+within three grams either way.
+
+5
+00:00:16,520 --> 00:00:20,745
+So the safe zone runs from four hundred
+ninety-seven to five hundred and three
+
+6
+00:00:20,745 --> 00:00:21,070
+grams.
+
+7
+00:00:21,520 --> 00:00:25,373
+These two edges are called the tolerance
+bounds. They are fixed in advance,
+
+8
+00:00:25,373 --> 00:00:25,990
+like a null.
+
+9
+00:00:26,440 --> 00:00:30,426
+Can an ordinary test show this?
+No. It can only show a drift,
+
+10
+00:00:30,426 --> 00:00:32,060
+never the absence of one.
+
+11
+00:00:32,510 --> 00:00:33,770
+So we flip the stories.
+
+12
+00:00:34,220 --> 00:00:38,020
+The new null says: the machine
+is outside the safe zone.
+
+13
+00:00:38,470 --> 00:00:42,560
+The new alternative says: the
+machine is inside the safe zone.
+
+14
+00:00:43,010 --> 00:00:48,160
+Now, to show the machine is fine, the data
+must reject the null, just as before.
+
+15
+00:00:48,610 --> 00:00:51,042
+We weigh sixteen bottles after the repair.
+
+16
+00:00:51,042 --> 00:00:53,590
+Their mean is five
+hundred and a half grams.
+
+17
+00:00:54,040 --> 00:00:55,960
+The standard error is still one gram.
+
+18
+00:00:56,410 --> 00:01:02,380
+Being outside the zone means too low or
+too high. So we run two one-sided tests.
+
+19
+00:01:02,830 --> 00:01:07,520
+Test one asks: is the mean above the
+lower edge, four hundred ninety-seven?
+
+20
+00:01:07,970 --> 00:01:12,829
+The distance from four hundred ninety-seven
+to five hundred and a half is three and
+
+21
+00:01:12,829 --> 00:01:13,590
+a half grams.
+
+22
+00:01:14,040 --> 00:01:17,570
+That is three and a half steps.
+z equals three point five.
+
+23
+00:01:18,020 --> 00:01:23,750
+The one-sided p-value is about zero
+point zero zero zero two. Very small.
+
+24
+00:01:24,200 --> 00:01:28,610
+Test two asks: is the mean below the
+upper edge, five hundred and three?
+
+25
+00:01:29,060 --> 00:01:33,860
+From five hundred and a half up to five
+hundred and three is two and a half grams.
+
+26
+00:01:34,310 --> 00:01:37,770
+Our mean sits below that
+edge, so the sign is minus.
+
+27
+00:01:38,220 --> 00:01:40,571
+z equals minus two point five.
+
+28
+00:01:40,571 --> 00:01:44,960
+The one-sided p-value is about
+zero point zero zero six.
+
+29
+00:01:45,410 --> 00:01:49,280
+Both p-values are below five
+percent. Both edges are rejected.
+
+30
+00:01:49,730 --> 00:01:53,936
+So we conclude: the long-run
+mean lies inside the safe zone.
+
+31
+00:01:53,936 --> 00:01:57,020
+The machine is within
+three grams of target.
+
+32
+00:01:57,470 --> 00:02:02,986
+This is called an equivalence test. This
+two-test method is often called TOST:
+
+33
+00:02:02,986 --> 00:02:04,400
+two one-sided tests.
+
+34
+00:02:04,850 --> 00:02:06,720
+There is a picture that
+gives the same answer.
+
+35
+00:02:07,170 --> 00:02:10,938
+Draw a ninety percent confidence
+interval, met earlier in the course,
+
+36
+00:02:10,938 --> 00:02:12,140
+around the batch mean.
+
+37
+00:02:12,590 --> 00:02:17,680
+It is five hundred and a half, plus or
+minus one point six four standard errors.
+
+38
+00:02:18,130 --> 00:02:22,198
+It runs from about four hundred ninety-eight
+point nine to about five hundred two
+
+39
+00:02:22,198 --> 00:02:22,700
+point one.
+
+40
+00:02:23,150 --> 00:02:27,947
+Why ninety? Each one-sided test
+spends five percent in one tail.
+
+41
+00:02:27,947 --> 00:02:31,170
+Five plus five leaves
+ninety in the middle.
+
+42
+00:02:31,620 --> 00:02:36,020
+The whole interval sits inside
+the safe zone. Equivalence shown.
+
+43
+00:02:36,470 --> 00:02:41,672
+What is it for? Proving that a change
+made no meaningful difference: a repair,
+
+44
+00:02:41,672 --> 00:02:43,740
+a new supplier, a cheaper part.
+
+45
+00:02:44,190 --> 00:02:48,320
+Here is the trap. Suppose we
+had weighed only four bottles.
+
+46
+00:02:48,770 --> 00:02:53,983
+The square root of four is two. So the
+standard error is four divided by two:
+
+47
+00:02:53,983 --> 00:02:54,660
+two grams.
+
+48
+00:02:55,110 --> 00:02:57,483
+Same mean, five hundred and a half.
+
+49
+00:02:57,483 --> 00:03:03,110
+The ordinary test gives z equals zero point
+two five, and p about zero point eight.
+
+50
+00:03:03,560 --> 00:03:07,340
+"No evidence of drift," someone
+says. "The machine is fine."
+
+51
+00:03:07,790 --> 00:03:12,345
+But the ninety percent interval now runs
+from about four hundred ninety-seven point
+
+52
+00:03:12,345 --> 00:03:14,430
+two to five hundred three point eight.
+
+53
+00:03:14,880 --> 00:03:18,640
+It pokes past the upper edge.
+Equivalence is not shown.
+
+54
+00:03:19,090 --> 00:03:24,970
+The data are too few to tell. No evidence
+of a drift is not evidence of no drift.
+
+55
+00:03:25,420 --> 00:03:30,262
+In short: to claim "no meaningful
+difference", fix the bounds first,
+
+56
+00:03:30,262 --> 00:03:31,900
+then reject both edges.
+
+57
+00:03:32,350 --> 00:03:35,803
+This closes our chapter on
+how a test works. Next,
+
+58
+00:03:35,803 --> 00:03:38,290
+we use these ideas to compare means.
+
+59
+00:03:38,740 --> 00:03:44,041
+In one sentence: an equivalence test
+shows a mean lies within agreed bounds,
+
+60
+00:03:44,041 --> 00:03:47,040
+by rejecting both "too
+low" and "too high".

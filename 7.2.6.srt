@@ -1,0 +1,221 @@
+1
+00:00:00,800 --> 00:00:04,290
+Batch C looked more spread out
+than batch A. Is that real?
+
+2
+00:00:04,740 --> 00:00:09,960
+Let's look again. Batch A: fifteen,
+seventeen, seventeen, nineteen.
+
+3
+00:00:10,410 --> 00:00:14,780
+Batch C: twenty, twenty-two,
+twenty-four, twenty-six.
+
+4
+00:00:15,230 --> 00:00:20,230
+On the hours line, the blue dots huddle
+close. The pink dots stretch wider.
+
+5
+00:00:20,680 --> 00:00:25,237
+Their variances are about two point
+seven and six point seven. Remember:
+
+6
+00:00:25,237 --> 00:00:28,528
+a variance adds the squared
+distances from the mean,
+
+7
+00:00:28,528 --> 00:00:31,060
+then divides by one less than the count.
+
+8
+00:00:31,510 --> 00:00:34,810
+To compare two spreads, we
+divide one by the other.
+
+9
+00:00:35,260 --> 00:00:39,450
+Six point seven divided by two
+point seven is two and a half.
+
+10
+00:00:39,900 --> 00:00:43,400
+Batch C's variance is two
+and a half times batch A's.
+
+11
+00:00:43,850 --> 00:00:47,777
+If both spreads were truly the
+same, the ratio would be near one.
+
+12
+00:00:47,777 --> 00:00:49,650
+Is two and a half far from one?
+
+13
+00:00:50,100 --> 00:00:55,170
+Last lesson, we met the chi-square
+curve: a total of squared distances.
+
+14
+00:00:55,620 --> 00:01:01,677
+Each variance is built from such a total,
+divided by its degrees of freedom. Here,
+
+15
+00:01:01,677 --> 00:01:02,490
+three each.
+
+16
+00:01:02,940 --> 00:01:08,386
+So our ratio is one chi-square total, shared
+out over its three degrees of freedom,
+
+17
+00:01:08,386 --> 00:01:11,470
+divided by another one
+shared out the same way.
+
+18
+00:01:11,920 --> 00:01:13,445
+Let's ask chance again.
+
+19
+00:01:13,445 --> 00:01:17,554
+Imagine two batches of four with
+exactly the same true spread.
+
+20
+00:01:17,554 --> 00:01:20,670
+Then that true spread
+cancels out in the ratio.
+
+21
+00:01:21,120 --> 00:01:24,931
+A computer measures both variances,
+divides one by the other,
+
+22
+00:01:24,931 --> 00:01:27,180
+and repeats this thousands of times.
+
+23
+00:01:27,630 --> 00:01:29,460
+Each ratio drops into a bar chart.
+
+24
+00:01:29,910 --> 00:01:35,160
+Look at the shape. No ratio is below zero,
+because variances are never negative.
+
+25
+00:01:35,610 --> 00:01:39,500
+Many ratios sit near one. But
+the tail on the right is long.
+
+26
+00:01:39,950 --> 00:01:45,220
+Ratios of two, three, even five
+appear quite often, just by luck.
+
+27
+00:01:45,670 --> 00:01:50,460
+This shape is called the F distribution.
+F honours the statistician Fisher.
+
+28
+00:01:50,910 --> 00:01:56,127
+It has two degrees-of-freedom counts: one
+for the top variance, one for the bottom.
+
+29
+00:01:56,127 --> 00:01:57,510
+Here, three and three.
+
+30
+00:01:57,960 --> 00:01:59,450
+Where does our two and a half fall?
+
+31
+00:01:59,900 --> 00:02:03,940
+Ratios this big or bigger happen
+about twenty-four percent of the time.
+
+32
+00:02:04,390 --> 00:02:07,950
+Only five percent of ratios go
+beyond about nine point three.
+
+33
+00:02:08,400 --> 00:02:11,637
+So two and a half is quite
+ordinary for groups of four.
+
+34
+00:02:11,637 --> 00:02:14,050
+We have no proof that the spreads differ.
+
+35
+00:02:14,500 --> 00:02:18,170
+The formula: F equals one
+variance divided by another.
+
+36
+00:02:18,620 --> 00:02:24,069
+More exactly: each variance is a chi-square
+total divided by its degrees of freedom,
+
+37
+00:02:24,069 --> 00:02:26,080
+and F divides one by the other.
+
+38
+00:02:26,530 --> 00:02:31,690
+In words: a ratio of two spreads,
+each measured fairly for its size.
+
+39
+00:02:32,140 --> 00:02:36,770
+What is it for? It is the reference curve
+whenever we divide one spread by another.
+
+40
+00:02:37,220 --> 00:02:41,297
+In the next lesson, it becomes
+the heart of analysis of variance,
+
+41
+00:02:41,297 --> 00:02:43,430
+which compares many means at once.
+
+42
+00:02:43,880 --> 00:02:48,570
+Here is the trap. With small groups,
+spread estimates are very shaky.
+
+43
+00:02:49,020 --> 00:02:53,490
+A ratio that looks large, like two
+and a half, can easily be chance.
+
+44
+00:02:53,940 --> 00:02:57,847
+The two groups must also be
+independent, and roughly bell-shaped,
+
+45
+00:02:57,847 --> 00:02:59,230
+for the F curve to fit.
+
+46
+00:02:59,680 --> 00:03:00,738
+In one sentence:
+
+47
+00:03:00,738 --> 00:03:05,830
+the F distribution tells us how much a
+ratio of two spreads swings by chance.

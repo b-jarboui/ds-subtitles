@@ -1,0 +1,278 @@
+1
+00:00:00,800 --> 00:00:03,190
+Look at the small picture
+cut from a parcel label.
+
+2
+00:00:03,640 --> 00:00:06,820
+The back of the card tells us
+the correct digit is three.
+
+3
+00:00:07,270 --> 00:00:09,120
+Our neural network predicts eight.
+
+4
+00:00:09,570 --> 00:00:13,281
+How much of the gradient, the number
+that helps the network learn,
+
+5
+00:00:13,281 --> 00:00:14,630
+reaches the first layer?
+
+6
+00:00:15,080 --> 00:00:17,550
+Watch the picture enter
+the network on the left.
+
+7
+00:00:18,000 --> 00:00:22,710
+Each neuron does a small calculation
+and holds the result, its activation.
+
+8
+00:00:23,160 --> 00:00:26,510
+Remember: each column of
+neurons is called a layer.
+
+9
+00:00:26,960 --> 00:00:31,730
+The activations move left to right
+until the network makes its prediction.
+
+10
+00:00:32,180 --> 00:00:35,630
+We compare the prediction with the
+correct digit and measure the loss.
+
+11
+00:00:36,080 --> 00:00:38,520
+The higher the loss, the
+worse the prediction.
+
+12
+00:00:38,970 --> 00:00:43,170
+To learn, the network does a backward
+pass, working back from the right.
+
+13
+00:00:43,620 --> 00:00:44,500
+At each neuron,
+
+14
+00:00:44,500 --> 00:00:49,310
+it asks how much a small change in that
+neuron's activation would change the loss.
+
+15
+00:00:49,760 --> 00:00:54,230
+We show that number beside the neuron,
+and remember, it is called the gradient.
+
+16
+00:00:54,680 --> 00:00:58,080
+For this example, the gradient
+at the output starts at one.
+
+17
+00:00:58,530 --> 00:01:03,146
+That means a small change at the rightmost
+neuron changes the loss by the same
+
+18
+00:01:03,146 --> 00:01:03,560
+amount.
+
+19
+00:01:04,010 --> 00:01:08,420
+Follow the highlighted path of four
+connections back to the first layer.
+
+20
+00:01:08,870 --> 00:01:13,240
+Before we move left, watch what one of
+these connections does going forward.
+
+21
+00:01:13,690 --> 00:01:18,330
+A small change at the left neuron makes
+half as much change at the right neuron.
+
+22
+00:01:18,780 --> 00:01:21,535
+Only half the change
+reaches the right neuron,
+
+23
+00:01:21,535 --> 00:01:24,110
+so the effect on the
+loss is half as large.
+
+24
+00:01:24,560 --> 00:01:28,180
+That is why the gradient halves when
+we go backward across this connection.
+
+25
+00:01:28,630 --> 00:01:31,380
+All four connections on
+our path work the same way.
+
+26
+00:01:31,830 --> 00:01:33,960
+Picture folding a strip of paper in half.
+
+27
+00:01:34,410 --> 00:01:37,860
+Each new fold halves the
+length left by the last fold.
+
+28
+00:01:38,310 --> 00:01:41,900
+Watch the gradient shrink the
+same way as it moves left.
+
+29
+00:01:42,350 --> 00:01:45,640
+The first connection takes
+half of one, leaving one half.
+
+30
+00:01:46,090 --> 00:01:49,760
+The second connection takes half
+of that, leaving one quarter.
+
+31
+00:01:50,210 --> 00:01:53,670
+Watch the third connection halve
+the gradient again to one eighth.
+
+32
+00:01:54,120 --> 00:01:57,060
+The fourth connection
+leaves one sixteenth.
+
+33
+00:01:57,510 --> 00:02:02,410
+All four connections belong to one backward
+pass, a single trip from right to left.
+
+34
+00:02:02,860 --> 00:02:06,420
+Look at the one on the right and
+the one sixteenth on the left.
+
+35
+00:02:06,870 --> 00:02:10,990
+Only one sixteenth of the starting
+gradient reaches the first layer.
+
+36
+00:02:11,440 --> 00:02:11,915
+Remember:
+
+37
+00:02:11,915 --> 00:02:16,133
+the numbers that show how the loss changes
+when we make small changes are called
+
+38
+00:02:16,133 --> 00:02:16,660
+gradients.
+
+39
+00:02:17,110 --> 00:02:21,930
+When gradients become very small on the
+way back, we call them vanishing gradients.
+
+40
+00:02:22,380 --> 00:02:26,400
+The rate of change across one connection
+is called its local gradient.
+
+41
+00:02:26,850 --> 00:02:31,020
+The local gradient is one half at
+every connection we just followed.
+
+42
+00:02:31,470 --> 00:02:36,154
+The formula says the gradient on the left
+equals the gradient on the right times the
+
+43
+00:02:36,154 --> 00:02:36,990
+local gradient.
+
+44
+00:02:37,440 --> 00:02:41,780
+The network learns by changing its
+weights, one weight on each connection.
+
+45
+00:02:42,230 --> 00:02:46,730
+A weight controls how much one neuron's
+activation affects the next neuron.
+
+46
+00:02:47,180 --> 00:02:51,841
+The gradient at a neuron helps the network
+decide how to change its weights to lower
+
+47
+00:02:51,841 --> 00:02:52,340
+the loss.
+
+48
+00:02:52,790 --> 00:02:57,830
+When an early neuron gets a tiny gradient,
+its weights may change very little.
+
+49
+00:02:58,280 --> 00:03:03,658
+Compare gradients across layers to see
+why later layers may improve while early
+
+50
+00:03:03,658 --> 00:03:05,020
+layers learn slowly.
+
+51
+00:03:05,470 --> 00:03:08,301
+The loss measures how
+wrong the prediction is,
+
+52
+00:03:08,301 --> 00:03:11,810
+while the gradient measures
+how quickly the loss changes.
+
+53
+00:03:12,260 --> 00:03:16,790
+Even with a high loss, the gradient can
+shrink before it reaches the first layer.
+
+54
+00:03:17,240 --> 00:03:22,530
+In Try it, add connections or drag a local
+gradient and watch the gradients change.
+
+55
+00:03:22,980 --> 00:03:26,003
+Use the picture to work
+through both challenges,
+
+56
+00:03:26,003 --> 00:03:28,270
+or select New data for a fresh path.
+
+57
+00:03:28,720 --> 00:03:31,407
+When connections keep
+shrinking the gradient,
+
+58
+00:03:31,407 --> 00:03:34,990
+vanishing gradients can make
+early layers learn very slowly.

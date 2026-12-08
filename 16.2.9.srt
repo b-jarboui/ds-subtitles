@@ -1,0 +1,272 @@
+1
+00:00:00,800 --> 00:00:04,490
+Imagine you manage our bakery
+with its North and South shops.
+
+2
+00:00:04,940 --> 00:00:09,100
+At seven on Tuesday morning, the
+computer predicts Tuesday's sales.
+
+3
+00:00:09,550 --> 00:00:11,890
+The forecast is thirty-four dollars.
+
+4
+00:00:12,340 --> 00:00:16,560
+On Wednesday, you want to understand exactly
+how the computer produced that number.
+
+5
+00:00:17,010 --> 00:00:20,140
+Is knowing the forecast enough
+to repeat the same work?
+
+6
+00:00:20,590 --> 00:00:23,470
+Let's look at the sales records
+available on Tuesday morning.
+
+7
+00:00:23,920 --> 00:00:27,370
+The saved copy named Dawn contains
+four tickets from Monday.
+
+8
+00:00:27,820 --> 00:00:30,020
+Ticket A is worth four dollars.
+
+9
+00:00:30,470 --> 00:00:32,640
+Ticket C is worth six dollars.
+
+10
+00:00:33,090 --> 00:00:35,160
+Ticket D is worth ten dollars.
+
+11
+00:00:35,610 --> 00:00:38,170
+Ticket E is worth fourteen dollars.
+
+12
+00:00:38,620 --> 00:00:40,690
+Four plus six makes ten dollars.
+
+13
+00:00:41,140 --> 00:00:43,250
+Plus ten makes twenty dollars.
+
+14
+00:00:43,700 --> 00:00:46,170
+Plus fourteen makes thirty-four dollars.
+
+15
+00:00:46,620 --> 00:00:50,480
+Our bakery uses a very simple
+rule to predict sales.
+
+16
+00:00:50,930 --> 00:00:55,740
+The computer predicts that today's total
+sales will equal yesterday's total sales.
+
+17
+00:00:56,190 --> 00:00:59,160
+Monday's saved sales
+total thirty-four dollars.
+
+18
+00:00:59,610 --> 00:01:02,430
+So the computer predicts
+thirty-four dollars for Tuesday.
+
+19
+00:01:02,880 --> 00:01:06,170
+But imagine we want to repeat
+this work several weeks later.
+
+20
+00:01:06,620 --> 00:01:11,990
+The sales records may have changed, and the
+computer may use different instructions.
+
+21
+00:01:12,440 --> 00:01:15,500
+Think about a baker who wants
+to make the same bread again.
+
+22
+00:01:15,950 --> 00:01:18,885
+The baker writes down the
+recipe, the ingredients,
+
+23
+00:01:18,885 --> 00:01:20,880
+the oven used and its temperature.
+
+24
+00:01:21,330 --> 00:01:24,440
+Recording only the finished
+bread would not be enough.
+
+25
+00:01:24,890 --> 00:01:26,880
+We need a similar record for our forecast.
+
+26
+00:01:27,330 --> 00:01:31,720
+Each time the computer follows instructions
+to produce a result, we call that a run.
+
+27
+00:01:32,170 --> 00:01:35,880
+Trying a method and studying its
+result is called an experiment.
+
+28
+00:01:36,330 --> 00:01:41,140
+Recording how each experiment runs and
+what it produces is called experiment
+
+29
+00:01:41,140 --> 00:01:41,710
+tracking.
+
+30
+00:01:42,160 --> 00:01:45,800
+Let's create a small card that
+records our Tuesday morning run.
+
+31
+00:01:46,250 --> 00:01:49,740
+First, we record the instructions
+the computer follows.
+
+32
+00:01:50,190 --> 00:01:53,080
+Instructions written for a
+computer are called code.
+
+33
+00:01:53,530 --> 00:01:56,760
+We name our first saved version
+of the code Baseline One.
+
+34
+00:01:57,210 --> 00:02:00,700
+Second, we record the exact
+copy of the sales records.
+
+35
+00:02:01,150 --> 00:02:02,270
+We write Dawn on our card.
+
+36
+00:02:02,720 --> 00:02:07,020
+Third, we record the programs and
+their versions that the computer uses.
+
+37
+00:02:07,470 --> 00:02:09,990
+Together, these form the
+software environment.
+
+38
+00:02:10,440 --> 00:02:13,250
+Our saved software environment
+is named Bakery Setup.
+
+39
+00:02:13,700 --> 00:02:17,880
+Fourth, we record the choices that
+control how the instructions work.
+
+40
+00:02:18,330 --> 00:02:19,990
+These choices are called settings.
+
+41
+00:02:20,440 --> 00:02:24,310
+Our setting tells the computer to
+use one previous day of sales.
+
+42
+00:02:24,760 --> 00:02:29,176
+Finally, we record the forecast of
+thirty-four dollars and its time,
+
+43
+00:02:29,176 --> 00:02:30,800
+seven on Tuesday morning.
+
+44
+00:02:31,250 --> 00:02:35,750
+Now our run card connects the result to
+everything used to produce the result.
+
+45
+00:02:36,200 --> 00:02:40,310
+We can also write our forecast rule
+in one short line, called a formula.
+
+46
+00:02:40,760 --> 00:02:45,610
+Today's forecast equals the previous day's
+sales total from the selected saved copy.
+
+47
+00:02:46,060 --> 00:02:50,866
+Experiment tracking helps us repeat earlier
+work and understand why different runs
+
+48
+00:02:50,866 --> 00:02:52,390
+produce different results.
+
+49
+00:02:52,840 --> 00:02:56,760
+But imagine we forget to record
+which saved copy we used.
+
+50
+00:02:57,210 --> 00:03:02,180
+At eight thirty on Tuesday morning, the
+bakery publishes the snapshot named Updated.
+
+51
+00:03:02,630 --> 00:03:06,210
+Updated includes the late
+ticket B, worth eight dollars.
+
+52
+00:03:06,660 --> 00:03:09,140
+Thirty-four plus eight
+makes forty-two dollars.
+
+53
+00:03:09,590 --> 00:03:14,433
+Using Updated with the same instructions
+gives a forecast of forty-two dollars
+
+54
+00:03:14,433 --> 00:03:14,930
+instead.
+
+55
+00:03:15,380 --> 00:03:20,360
+The forecast changes because the data
+changes, not because the instructions change.
+
+56
+00:03:20,810 --> 00:03:23,800
+Without our run card, we might not
+know what caused the difference.
+
+57
+00:03:24,250 --> 00:03:28,839
+Remember: experiment tracking connects
+each result to its code, data,
+
+58
+00:03:28,839 --> 00:03:31,100
+software environment and settings.

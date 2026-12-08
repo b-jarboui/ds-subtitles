@@ -1,0 +1,290 @@
+1
+00:00:00,800 --> 00:00:04,860
+The library assistant from this chapter
+doesn't only serve English speakers.
+
+2
+00:00:05,310 --> 00:00:09,490
+Many borrowers write in Spanish, and
+they deserve answers just as good.
+
+3
+00:00:09,940 --> 00:00:12,196
+The assistant is a language model:
+
+4
+00:00:12,196 --> 00:00:16,110
+a program that writes text by
+predicting likely next words.
+
+5
+00:00:16,560 --> 00:00:20,684
+So here is the question: does
+assistant A, the one in use today,
+
+6
+00:00:20,684 --> 00:00:22,360
+answer as well in Spanish?
+
+7
+00:00:22,810 --> 00:00:27,580
+Remember the ten question cards the
+library keeps aside, used only for testing.
+
+8
+00:00:28,030 --> 00:00:31,580
+Each card has a question and the
+answer two librarians agreed on.
+
+9
+00:00:32,030 --> 00:00:36,337
+Grading means checking each of A's
+answers against that agreed answer:
+
+10
+00:00:36,337 --> 00:00:37,260
+right or wrong.
+
+11
+00:00:37,710 --> 00:00:40,480
+In English, A got seven
+of the ten cards right.
+
+12
+00:00:40,930 --> 00:00:46,470
+Now a librarian carefully translates
+the same ten questions into Spanish.
+
+13
+00:00:46,920 --> 00:00:51,031
+Card one in English sits next to
+card one in Spanish. Same question,
+
+14
+00:00:51,031 --> 00:00:52,180
+same agreed answer.
+
+15
+00:00:52,630 --> 00:00:55,930
+Questions paired up like this
+are called matched questions.
+
+16
+00:00:56,380 --> 00:00:58,560
+Why not just write ten
+new Spanish questions?
+
+17
+00:00:59,010 --> 00:01:03,180
+Because the new set might be harder,
+or easier, than the English one.
+
+18
+00:01:03,630 --> 00:01:07,370
+Then you couldn't tell if a gap came
+from the language or from the questions.
+
+19
+00:01:07,820 --> 00:01:12,250
+With matched questions, the questions
+stay the same. Only the language changes.
+
+20
+00:01:12,700 --> 00:01:15,735
+It's like giving the same
+exam in two languages:
+
+21
+00:01:15,735 --> 00:01:18,390
+a gap can't be blamed on easier questions.
+
+22
+00:01:18,840 --> 00:01:21,670
+Now we ask A the ten Spanish
+questions and grade them.
+
+23
+00:01:22,120 --> 00:01:24,450
+In Spanish, A gets five of ten right.
+
+24
+00:01:24,900 --> 00:01:28,610
+So seventy percent in English,
+fifty percent in Spanish.
+
+25
+00:01:29,060 --> 00:01:31,577
+When you subtract one
+percentage from another,
+
+26
+00:01:31,577 --> 00:01:33,930
+the result is counted
+in percentage points.
+
+27
+00:01:34,380 --> 00:01:37,710
+Seventy minus fifty is
+twenty percentage points.
+
+28
+00:01:38,160 --> 00:01:41,830
+Points just means the plain difference
+between the two percentages.
+
+29
+00:01:42,280 --> 00:01:47,016
+Checking an assistant across languages
+like this is called a multilingual
+
+30
+00:01:47,016 --> 00:01:47,730
+evaluation.
+
+31
+00:01:48,180 --> 00:01:52,350
+Because the questions are matched, we
+can go further and compare card by card.
+
+32
+00:01:52,800 --> 00:01:55,130
+Let's sort the ten pairs into four boxes.
+
+33
+00:01:55,580 --> 00:01:59,540
+Box one: right in both
+languages. Five cards land here.
+
+34
+00:01:59,990 --> 00:02:03,160
+Box two: right in English only. Two cards.
+
+35
+00:02:03,610 --> 00:02:07,170
+Box three: right in
+Spanish only. Zero cards.
+
+36
+00:02:07,620 --> 00:02:14,000
+Box four: wrong in both. Three cards: the
+same three A already misses in English.
+
+37
+00:02:14,450 --> 00:02:18,551
+Let's check: five plus two plus
+zero plus three makes ten.
+
+38
+00:02:18,551 --> 00:02:20,460
+Every card is counted once.
+
+39
+00:02:20,910 --> 00:02:22,410
+Now look where the gap comes from.
+
+40
+00:02:22,860 --> 00:02:27,010
+Cards in box one and box four came
+out the same in both languages.
+
+41
+00:02:27,460 --> 00:02:29,220
+So they don't push the gap either way.
+
+42
+00:02:29,670 --> 00:02:32,680
+The gap comes only from cards
+that changed with the language.
+
+43
+00:02:33,130 --> 00:02:37,670
+Two cards were right in English but wrong
+in Spanish. Zero went the other way.
+
+44
+00:02:38,120 --> 00:02:41,040
+Two minus zero is two cards, out of ten.
+
+45
+00:02:41,490 --> 00:02:44,072
+Two out of ten is twenty
+percent of the cards:
+
+46
+00:02:44,072 --> 00:02:46,430
+the same twenty point gap we found before.
+
+47
+00:02:46,880 --> 00:02:50,831
+As a short rule: the gap equals
+cards right only in English,
+
+48
+00:02:50,831 --> 00:02:53,070
+minus cards right only in Spanish.
+
+49
+00:02:53,520 --> 00:02:55,470
+Then divide by the number of cards.
+
+50
+00:02:55,920 --> 00:03:00,560
+The card-by-card view also shows which
+questions to fix first: those two.
+
+51
+00:03:01,010 --> 00:03:05,376
+Ten cards is still a small test.
+Treat this gap as a clear warning,
+
+52
+00:03:05,376 --> 00:03:07,200
+then add more matched cards.
+
+53
+00:03:07,650 --> 00:03:12,587
+What is this for? It shows whether speakers
+of each language get the same quality,
+
+54
+00:03:12,587 --> 00:03:13,490
+on a fair test.
+
+55
+00:03:13,940 --> 00:03:18,120
+Here is a trap: putting the two
+languages together into one score.
+
+56
+00:03:18,570 --> 00:03:22,540
+Together A gets seven plus five,
+twelve right out of twenty.
+
+57
+00:03:22,990 --> 00:03:26,770
+Twelve of twenty is sixty
+percent. That sounds acceptable.
+
+58
+00:03:27,220 --> 00:03:29,910
+But Spanish speakers
+only get fifty percent.
+
+59
+00:03:30,360 --> 00:03:33,430
+One combined score can hide
+a group that is served badly.
+
+60
+00:03:33,880 --> 00:03:37,440
+So always show each language's
+score on its own, side by side.
+
+61
+00:03:37,890 --> 00:03:42,240
+Recap: ask the same questions in
+each language, compare card by card,
+
+62
+00:03:42,240 --> 00:03:44,510
+and report each language separately.

@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:04,558
+Here is our café notebook
+again. Each row is one order.
+
+2
+00:00:04,558 --> 00:00:07,770
+Each column records one
+thing about the orders.
+
+3
+00:00:08,220 --> 00:00:13,390
+The owner looks at it and wonders: is a
+large drink twice as big as a small one?
+
+4
+00:00:13,840 --> 00:00:19,040
+To answer, we will ask each column four
+kinds of question, from easy to hard.
+
+5
+00:00:19,490 --> 00:00:23,930
+Let's start with the drink column:
+coffee, tea, coffee, juice, coffee, tea.
+
+6
+00:00:24,380 --> 00:00:28,270
+Row one is a coffee. Row two is a
+tea. We can say they are different.
+
+7
+00:00:28,720 --> 00:00:32,475
+But is tea more than coffee?
+Drinks have no order of their own,
+
+8
+00:00:32,475 --> 00:00:34,680
+the way sizes go from small to large.
+
+9
+00:00:35,130 --> 00:00:38,910
+Putting things in order, from
+least to most, is called ranking.
+
+10
+00:00:38,910 --> 00:00:40,350
+Drinks cannot be ranked.
+
+11
+00:00:40,800 --> 00:00:45,048
+We can still count them: three
+coffees, two teas, one juice.
+
+12
+00:00:45,048 --> 00:00:47,030
+But counting is not ranking.
+
+13
+00:00:47,480 --> 00:00:52,130
+So between two drinks, there is only
+one question: same, or different?
+
+14
+00:00:52,580 --> 00:00:58,040
+Now the size column: small, medium,
+large, medium, medium, small.
+
+15
+00:00:58,490 --> 00:01:02,730
+Sizes can be ranked: small,
+then medium, then large.
+
+16
+00:01:03,180 --> 00:01:06,100
+So sizes allow a second
+question: which is more?
+
+17
+00:01:06,550 --> 00:01:10,610
+Row three, a large, is more
+than row one, a small.
+
+18
+00:01:11,060 --> 00:01:14,150
+But how much more? The
+size column does not say.
+
+19
+00:01:14,600 --> 00:01:19,940
+Is the gap from small to medium the same
+as from medium to large? We cannot tell.
+
+20
+00:01:20,390 --> 00:01:25,220
+So, is a large twice as big as a small?
+From this column, we cannot say.
+
+21
+00:01:25,670 --> 00:01:31,300
+Now the price column: three, four,
+five, four, four and three dollars.
+
+22
+00:01:31,750 --> 00:01:37,030
+Careful: price is what a drink costs, not
+how big it is. It is a different column.
+
+23
+00:01:37,480 --> 00:01:41,260
+Prices can be ranked: five dollars
+is more than three dollars.
+
+24
+00:01:41,710 --> 00:01:44,617
+Prices allow a third
+question: how much more?
+
+25
+00:01:44,617 --> 00:01:47,460
+Five dollars is two
+dollars more than three.
+
+26
+00:01:47,910 --> 00:01:50,940
+Every dollar is the same
+amount. So the gaps are equal.
+
+27
+00:01:51,390 --> 00:01:55,690
+Three to four is one dollar,
+and four to five is one dollar.
+
+28
+00:01:56,140 --> 00:02:00,890
+Price also has a true zero. Zero
+dollars means free: no money at all.
+
+29
+00:02:01,340 --> 00:02:07,200
+Because zero means nothing, prices allow
+a fourth question: how many times as much?
+
+30
+00:02:07,650 --> 00:02:13,172
+Imagine a six-dollar order. It costs
+twice a three-dollar order: three dollars,
+
+31
+00:02:13,172 --> 00:02:14,850
+then three dollars more.
+
+32
+00:02:15,300 --> 00:02:18,170
+Let's stack our four questions,
+like the steps of a ladder.
+
+33
+00:02:18,620 --> 00:02:22,920
+Step one: same or different?
+Step two: which is more?
+
+34
+00:02:23,370 --> 00:02:27,990
+Step three: how much more? Step
+four: how many times as much?
+
+35
+00:02:28,440 --> 00:02:32,311
+A column that reaches a step can
+also answer the steps below it.
+
+36
+00:02:32,311 --> 00:02:34,610
+Prices can still be the same, or more.
+
+37
+00:02:35,060 --> 00:02:38,330
+The highest step a column reaches
+is called its measurement scale.
+
+38
+00:02:38,780 --> 00:02:43,790
+Drink reaches step one. This is a nominal
+scale. Nominal means "names only".
+
+39
+00:02:44,240 --> 00:02:48,890
+Size reaches step two. This is an
+ordinal scale. Ordinal means "in order".
+
+40
+00:02:49,340 --> 00:02:54,390
+Some columns stop at step three. A
+thermometer in degrees Celsius is like that.
+
+41
+00:02:54,840 --> 00:02:59,754
+Its gaps are equal, but zero degrees
+is only the freezing point of water.
+
+42
+00:02:59,754 --> 00:03:01,100
+It is not "no heat".
+
+43
+00:03:01,550 --> 00:03:06,605
+So twenty degrees is not twice as hot
+as ten. This is an interval scale.
+
+44
+00:03:06,605 --> 00:03:08,080
+An interval is a gap.
+
+45
+00:03:08,530 --> 00:03:11,719
+Price reaches step four.
+This is a ratio scale.
+
+46
+00:03:11,719 --> 00:03:14,500
+A ratio is a "how many times" comparison.
+
+47
+00:03:14,950 --> 00:03:21,259
+Here is a common trap. Someone types the
+sizes as numbers: small is one, medium two,
+
+48
+00:03:21,259 --> 00:03:22,160
+large three.
+
+49
+00:03:22,610 --> 00:03:26,600
+Now the column looks like numbers,
+and three looks like three times one.
+
+50
+00:03:27,050 --> 00:03:30,162
+But these numbers only mark
+positions in the order.
+
+51
+00:03:30,162 --> 00:03:33,030
+They do not say a large
+is three times a small.
+
+52
+00:03:33,480 --> 00:03:36,590
+Writing a value as a number
+does not change its scale.
+
+53
+00:03:37,040 --> 00:03:40,004
+This is what scales are
+for: before you calculate,
+
+54
+00:03:40,004 --> 00:03:42,020
+check how high the column reaches.
+
+55
+00:03:42,470 --> 00:03:46,530
+The owner can add up prices: the six
+orders bring in twenty-three dollars.
+
+56
+00:03:46,980 --> 00:03:52,240
+Adding up sizes gives nothing useful.
+Small plus large is not a size.
+
+57
+00:03:52,690 --> 00:03:56,948
+In short: drink is nominal, size
+is ordinal, price is ratio,
+
+58
+00:03:56,948 --> 00:04:00,710
+and the scale tells you
+which comparisons make sense.

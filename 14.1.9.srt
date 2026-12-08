@@ -1,0 +1,321 @@
+1
+00:00:00,800 --> 00:00:04,640
+Imagine you have divided our six
+bicycle stations into two groups.
+
+2
+00:00:05,090 --> 00:00:07,831
+Before using these groups
+to plan your services,
+
+3
+00:00:07,831 --> 00:00:10,230
+you want to check whether they make sense.
+
+4
+00:00:10,680 --> 00:00:15,110
+Let's bring back our six station dots,
+with departures across and returns up.
+
+5
+00:00:15,560 --> 00:00:22,060
+Colour stations A, B and C blue,
+and stations D, E and F orange.
+
+6
+00:00:22,510 --> 00:00:25,870
+Look at station B,
+sitting between A and C.
+
+7
+00:00:26,320 --> 00:00:27,900
+Does B really belong in the blue group?
+
+8
+00:00:28,350 --> 00:00:30,950
+Imagine standing with a
+group of friends in a park.
+
+9
+00:00:31,400 --> 00:00:35,395
+You feel part of your group when your
+friends are nearby and other groups are
+
+10
+00:00:35,395 --> 00:00:36,070
+farther away.
+
+11
+00:00:36,520 --> 00:00:40,150
+We can check whether a station fits
+its group using this same idea.
+
+12
+00:00:40,600 --> 00:00:45,410
+First, we measure how close B is to
+the other stations in its own group.
+
+13
+00:00:45,860 --> 00:00:50,680
+Draw a straight line from B to A, which
+is about one point four one units long.
+
+14
+00:00:51,130 --> 00:00:54,820
+Draw another line from B to
+C, which has the same length.
+
+15
+00:00:55,270 --> 00:00:58,960
+Add these two distances together to
+get about two point eight three.
+
+16
+00:00:59,410 --> 00:01:02,680
+Divide by two because B has two
+other stations in its group.
+
+17
+00:01:03,130 --> 00:01:05,640
+The mean distance is
+about one point four one.
+
+18
+00:01:06,090 --> 00:01:09,960
+Notice that we do not include
+the distance from B to itself.
+
+19
+00:01:10,410 --> 00:01:15,540
+This measurement describes how closely
+B sits among its own group members.
+
+20
+00:01:15,990 --> 00:01:18,920
+This closeness within a
+group is called cohesion.
+
+21
+00:01:19,370 --> 00:01:22,790
+Now let's measure how far B is from
+the stations in the orange group.
+
+22
+00:01:23,240 --> 00:01:27,870
+Draw a line from B to D, measuring
+about five point one zero units.
+
+23
+00:01:28,320 --> 00:01:31,440
+The distance from B to E is exactly six.
+
+24
+00:01:31,890 --> 00:01:35,620
+The distance from B to F is
+about eight point zero six.
+
+25
+00:01:36,070 --> 00:01:40,600
+Add these three distances together
+to get about nineteen point one six.
+
+26
+00:01:41,050 --> 00:01:44,760
+Divide by three to get a mean distance
+of about six point three nine.
+
+27
+00:01:45,210 --> 00:01:48,440
+This measurement describes how
+far B sits from the other group.
+
+28
+00:01:48,890 --> 00:01:51,610
+This distance from another
+group is called separation.
+
+29
+00:01:52,060 --> 00:01:54,680
+Place our two mean distances side by side.
+
+30
+00:01:55,130 --> 00:01:58,260
+B is much closer to its own
+group than to the other group.
+
+31
+00:01:58,710 --> 00:02:00,440
+That suggests B belongs where it is.
+
+32
+00:02:00,890 --> 00:02:04,690
+We can turn this comparison into one
+number called the silhouette score.
+
+33
+00:02:05,140 --> 00:02:09,480
+First, subtract the smaller own-group
+distance from the other-group distance.
+
+34
+00:02:09,930 --> 00:02:14,660
+Six point three nine minus one point four
+one gives about four point nine eight.
+
+35
+00:02:15,110 --> 00:02:19,010
+Now divide this difference by the
+larger of our two mean distances.
+
+36
+00:02:19,460 --> 00:02:24,194
+Four point nine eight divided by six point
+three nine gives about zero point seven
+
+37
+00:02:24,194 --> 00:02:24,540
+eight.
+
+38
+00:02:24,990 --> 00:02:29,010
+Draw a number line running from
+minus one through zero to plus one.
+
+39
+00:02:29,460 --> 00:02:34,010
+Place B's score near the positive end,
+showing that B fits its group well.
+
+40
+00:02:34,460 --> 00:02:39,531
+Now let's deliberately give station C
+the wrong group by changing its colour to
+
+41
+00:02:39,531 --> 00:02:39,980
+orange.
+
+42
+00:02:40,430 --> 00:02:44,254
+Its mean distance to its new
+group members, D, E and F,
+
+43
+00:02:44,254 --> 00:02:46,410
+is about five point four three.
+
+44
+00:02:46,860 --> 00:02:51,820
+Its mean distance to A and B, in the
+blue group, is about two point one two.
+
+45
+00:02:52,270 --> 00:02:57,348
+Subtract five point four three from two
+point one two to get minus three point three
+
+46
+00:02:57,348 --> 00:02:57,590
+one.
+
+47
+00:02:58,040 --> 00:03:01,383
+Divide by the larger distance,
+five point four three,
+
+48
+00:03:01,383 --> 00:03:03,780
+to get about minus zero point six one.
+
+49
+00:03:04,230 --> 00:03:08,820
+C's score is negative because it is
+closer, on average, to the other group.
+
+50
+00:03:09,270 --> 00:03:13,900
+Move C back to blue, where it belongs
+more naturally under our distance rule.
+
+51
+00:03:14,350 --> 00:03:17,400
+We can now write our
+calculation as a short formula.
+
+52
+00:03:17,850 --> 00:03:22,554
+Let the letter a represent the mean distance
+to the other members of a station's own
+
+53
+00:03:22,554 --> 00:03:22,890
+group.
+
+54
+00:03:23,340 --> 00:03:27,590
+Let the letter b represent the mean
+distance to the nearest other group.
+
+55
+00:03:28,040 --> 00:03:29,853
+If several other groups exist,
+
+56
+00:03:29,853 --> 00:03:33,420
+calculate their mean distances
+and choose the smallest one.
+
+57
+00:03:33,870 --> 00:03:39,770
+Silhouette score equals b minus a,
+divided by whichever is larger, a or b.
+
+58
+00:03:40,220 --> 00:03:42,812
+A score near plus one suggests a good fit,
+
+59
+00:03:42,812 --> 00:03:46,330
+while a negative score suggests
+a better group elsewhere.
+
+60
+00:03:46,780 --> 00:03:50,350
+A score near zero means the two
+mean distances are nearly equal.
+
+61
+00:03:50,800 --> 00:03:55,140
+If a station is alone in its group, we
+give it a score of zero by convention.
+
+62
+00:03:55,590 --> 00:04:00,255
+You can calculate this score for every
+station and take their mean to compare entire
+
+63
+00:04:00,255 --> 00:04:00,810
+groupings.
+
+64
+00:04:01,260 --> 00:04:05,553
+Be careful: a high score means the
+groups fit the chosen distance rule,
+
+65
+00:04:05,553 --> 00:04:07,730
+not necessarily your business needs.
+
+66
+00:04:08,180 --> 00:04:08,728
+Remember:
+
+67
+00:04:08,728 --> 00:04:13,723
+the silhouette score checks how closely a
+station fits its own group compared with
+
+68
+00:04:13,723 --> 00:04:15,550
+its nearest alternative group.

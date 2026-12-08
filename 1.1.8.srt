@@ -1,0 +1,309 @@
+1
+00:00:00,800 --> 00:00:02,440
+Imagine you run a small café.
+
+2
+00:00:02,890 --> 00:00:06,430
+Between eight and nine this
+morning, you served six orders.
+
+3
+00:00:06,880 --> 00:00:08,960
+Each order has a price, in dollars.
+
+4
+00:00:09,410 --> 00:00:12,890
+At nine o'clock, you wonder: how
+much money came in this hour?
+
+5
+00:00:13,340 --> 00:00:16,050
+The money that comes in from
+sales is called revenue.
+
+6
+00:00:16,500 --> 00:00:20,180
+Here are the six prices,
+one by one, all in dollars.
+
+7
+00:00:20,630 --> 00:00:22,440
+Order one: three dollars.
+
+8
+00:00:22,890 --> 00:00:23,850
+Order two: four.
+
+9
+00:00:24,300 --> 00:00:25,850
+Order three: five.
+
+10
+00:00:26,300 --> 00:00:27,580
+Order four: four.
+
+11
+00:00:28,030 --> 00:00:29,320
+Order five: four.
+
+12
+00:00:29,770 --> 00:00:31,230
+Order six: three.
+
+13
+00:00:31,680 --> 00:00:35,220
+To find the revenue, we add
+the prices, one at a time.
+
+14
+00:00:35,670 --> 00:00:38,110
+Start with three. Plus four makes seven.
+
+15
+00:00:38,560 --> 00:00:39,910
+Plus five makes twelve.
+
+16
+00:00:40,360 --> 00:00:41,830
+Plus four makes sixteen.
+
+17
+00:00:42,280 --> 00:00:43,540
+Plus four makes twenty.
+
+18
+00:00:43,990 --> 00:00:45,860
+Plus three makes twenty-three.
+
+19
+00:00:46,310 --> 00:00:49,080
+The answer you get by adding
+up a list is called the sum.
+
+20
+00:00:49,530 --> 00:00:53,100
+Here, the sum is twenty-three
+dollars. That is the revenue.
+
+21
+00:00:53,550 --> 00:00:57,870
+With six hundred orders, writing
+every plus sign would fill pages.
+
+22
+00:00:58,320 --> 00:01:03,728
+A formula is a short rule, written with
+signs. Formulas use one sign that means:
+
+23
+00:01:03,728 --> 00:01:04,810
+add them all up.
+
+24
+00:01:05,260 --> 00:01:07,660
+Let's learn to read
+it, in two small steps.
+
+25
+00:01:08,110 --> 00:01:12,370
+Step one: x stands for a price.
+Here, a letter is only a short name.
+
+26
+00:01:12,820 --> 00:01:16,409
+To pick one price, we write the
+order's number next to the x,
+
+27
+00:01:16,409 --> 00:01:17,880
+small and a little lower.
+
+28
+00:01:18,330 --> 00:01:22,040
+So x one means the price of
+order one: three dollars.
+
+29
+00:01:22,490 --> 00:01:25,960
+x two means the price of
+order two: four dollars.
+
+30
+00:01:26,410 --> 00:01:29,470
+And so on, down to x six: three dollars.
+
+31
+00:01:29,920 --> 00:01:34,180
+This is a name, not a multiplication.
+Nothing is multiplied here.
+
+32
+00:01:34,630 --> 00:01:36,860
+Now we want one name that
+works for any order.
+
+33
+00:01:37,310 --> 00:01:40,460
+So in place of the small number,
+we write a small letter i.
+
+34
+00:01:40,910 --> 00:01:44,920
+Think of i as a counter, like
+a finger moving down the list.
+
+35
+00:01:45,370 --> 00:01:47,970
+It starts at one, then
+goes up by one each time.
+
+36
+00:01:48,420 --> 00:01:52,950
+When the counter is at one,
+x i is x one: three dollars.
+
+37
+00:01:53,400 --> 00:01:57,720
+When it is at three, x i
+is x three: five dollars.
+
+38
+00:01:58,170 --> 00:02:02,290
+When it is at six, x i
+is x six: three dollars.
+
+39
+00:02:02,740 --> 00:02:06,210
+So x i always means: the price
+the counter is pointing at.
+
+40
+00:02:06,660 --> 00:02:09,460
+Step two: the sign itself. Here it is.
+
+41
+00:02:09,910 --> 00:02:15,380
+Its name is sigma, a Greek letter. You only
+need its look and its meaning: add up.
+
+42
+00:02:15,830 --> 00:02:18,510
+Now let's read the small parts
+around it, one at a time.
+
+43
+00:02:18,960 --> 00:02:23,690
+Below the sign: i equals one. That
+means: the counter starts at one.
+
+44
+00:02:24,140 --> 00:02:29,810
+Above the sign: six. That means:
+the last order to add is order six.
+
+45
+00:02:30,260 --> 00:02:35,350
+To the right of the sign: x i. That
+is what we add each time: the price.
+
+46
+00:02:35,800 --> 00:02:41,190
+In everyday words, the whole line says:
+add the prices of orders one to six.
+
+47
+00:02:41,640 --> 00:02:43,900
+Let's follow it, the same
+way we added before.
+
+48
+00:02:44,350 --> 00:02:46,770
+The counter starts at one. x one is three.
+
+49
+00:02:47,220 --> 00:02:51,900
+Counter two: x two is four.
+Three plus four makes seven.
+
+50
+00:02:52,350 --> 00:02:56,350
+Counter three: x three is
+five. Plus five makes twelve.
+
+51
+00:02:56,800 --> 00:03:00,600
+Counter four: x four is four.
+Plus four makes sixteen.
+
+52
+00:03:01,050 --> 00:03:04,860
+Counter five: x five is
+four. Plus four makes twenty.
+
+53
+00:03:05,310 --> 00:03:09,970
+Counter six: x six is three.
+Plus three makes twenty-three.
+
+54
+00:03:10,420 --> 00:03:14,130
+Six was the number on top. We
+added order six, so now we stop.
+
+55
+00:03:14,580 --> 00:03:17,720
+The sum is twenty-three
+dollars: the same as by hand.
+
+56
+00:03:18,170 --> 00:03:22,500
+This is what the sign is for: it
+writes a long sum in one short line.
+
+57
+00:03:22,950 --> 00:03:27,450
+With six hundred orders, only the number
+on top changes, from six to six hundred.
+
+58
+00:03:27,900 --> 00:03:31,880
+Many formulas in this course start
+with this sign. Now you can read them.
+
+59
+00:03:32,330 --> 00:03:36,570
+A common trap. The order numbers,
+one to six, are numbers too.
+
+60
+00:03:37,020 --> 00:03:41,831
+It is easy to add them by mistake.
+One plus two plus three, up to six,
+
+61
+00:03:41,831 --> 00:03:43,000
+makes twenty-one.
+
+62
+00:03:43,450 --> 00:03:47,620
+But the revenue is twenty-three.
+The counter only says which price.
+
+63
+00:03:48,070 --> 00:03:50,230
+What we add is what stands
+to the right of the sign.
+
+64
+00:03:50,680 --> 00:03:53,360
+To recap: the sigma sign means add up.
+
+65
+00:03:53,810 --> 00:03:57,360
+Add the thing on its right, from the
+number below to the number on top.
+
+66
+00:03:57,810 --> 00:04:03,330
+In the next lesson, we turn the question
+"how busy are we?" into orders per hour.

@@ -1,0 +1,211 @@
+1
+00:00:00,800 --> 00:00:05,750
+Imagine a machine that looks at a tile and
+must tell whether its two corners match.
+
+2
+00:00:06,200 --> 00:00:10,880
+Can we build a tiny part that turns
+the two corners into one useful number?
+
+3
+00:00:11,330 --> 00:00:15,190
+Look at a tile with a blue left
+corner and an orange right corner.
+
+4
+00:00:15,640 --> 00:00:16,920
+We write blue as one.
+
+5
+00:00:17,370 --> 00:00:19,230
+We write orange as zero.
+
+6
+00:00:19,680 --> 00:00:23,960
+So this tile gives two numbers: one
+on the left and zero on the right.
+
+7
+00:00:24,410 --> 00:00:27,170
+Draw each number inside a small circle.
+
+8
+00:00:27,620 --> 00:00:29,580
+These starting numbers
+are called the inputs.
+
+9
+00:00:30,030 --> 00:00:34,530
+Now draw one more circle to the right,
+and a line from each input to it.
+
+10
+00:00:34,980 --> 00:00:36,710
+Each line is called a connection.
+
+11
+00:00:37,160 --> 00:00:39,970
+Each connection carries
+a number called a weight,
+
+12
+00:00:39,970 --> 00:00:42,780
+which multiplies the input
+that travels along it.
+
+13
+00:00:43,230 --> 00:00:44,720
+Set the left weight to one.
+
+14
+00:00:45,170 --> 00:00:47,270
+Set the right weight to negative one.
+
+15
+00:00:47,720 --> 00:00:51,570
+A negative weight takes away from
+the total when its input is one.
+
+16
+00:00:52,020 --> 00:00:55,790
+The left input is one, and
+one times one adds one.
+
+17
+00:00:56,240 --> 00:01:01,080
+The right input is zero, and zero
+times negative one adds zero.
+
+18
+00:01:01,530 --> 00:01:04,810
+Both connections meet
+inside the new circle.
+
+19
+00:01:05,260 --> 00:01:08,390
+Add what they bring, one
+plus zero, to get one.
+
+20
+00:01:08,840 --> 00:01:11,650
+Now the circle adds one
+fixed number to that total.
+
+21
+00:01:12,100 --> 00:01:14,340
+It adds the same number for every tile.
+
+22
+00:01:14,790 --> 00:01:16,440
+This fixed number is called a bias.
+
+23
+00:01:16,890 --> 00:01:18,970
+Here the bias is negative two.
+
+24
+00:01:19,420 --> 00:01:22,340
+The total started at one
+and ends at negative one.
+
+25
+00:01:22,790 --> 00:01:27,320
+Last, the circle applies one rule to
+its total before it sends a number on.
+
+26
+00:01:27,770 --> 00:01:31,580
+Our rule turns any total
+below zero into zero.
+
+27
+00:01:32,030 --> 00:01:35,510
+A total of zero or more
+passes through unchanged.
+
+28
+00:01:35,960 --> 00:01:38,080
+Our negative one becomes zero.
+
+29
+00:01:38,530 --> 00:01:40,890
+This rule is called an
+activation function.
+
+30
+00:01:41,340 --> 00:01:44,310
+The number the circle sends
+out is called its activation.
+
+31
+00:01:44,760 --> 00:01:48,590
+This whole circle is called an artificial
+neuron, or a neuron for short.
+
+32
+00:01:49,040 --> 00:01:51,560
+Let's put the steps into
+a short calculation.
+
+33
+00:01:52,010 --> 00:01:57,300
+The total equals each input times its
+weight, added together, plus the bias.
+
+34
+00:01:57,750 --> 00:02:03,150
+Here that is one times one, plus zero
+times negative one, plus negative two.
+
+35
+00:02:03,600 --> 00:02:08,850
+The total is negative one, and the activation
+function gives an activation of zero.
+
+36
+00:02:09,300 --> 00:02:13,774
+Many neurons, joined by weighted
+connections and arranged in columns,
+
+37
+00:02:13,774 --> 00:02:15,200
+make a neural network.
+
+38
+00:02:15,650 --> 00:02:19,940
+A neuron is useful when several
+inputs must become one number.
+
+39
+00:02:20,390 --> 00:02:24,550
+A common slip is to forget the bias and
+send the weighted sum straight to the
+
+40
+00:02:24,550 --> 00:02:25,630
+activation function.
+
+41
+00:02:26,080 --> 00:02:28,870
+Here that slip would send
+out one instead of zero.
+
+42
+00:02:29,320 --> 00:02:32,980
+In Try it, keep this tile
+and move the bias to zero.
+
+43
+00:02:33,430 --> 00:02:37,820
+Before you move the bias back to
+negative two, predict the activation.
+
+44
+00:02:38,270 --> 00:02:40,779
+An artificial neuron weights its inputs,
+
+45
+00:02:40,779 --> 00:02:45,170
+adds a bias and applies an activation
+function to send out one number.

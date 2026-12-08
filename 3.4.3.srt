@@ -1,0 +1,244 @@
+1
+00:00:00,800 --> 00:00:05,140
+Here again is our week of noon
+readings, in the array called readings.
+
+2
+00:00:05,590 --> 00:00:11,350
+Twenty, twenty-two, twenty-five, thirty,
+twenty-four, twenty-one, twenty-six.
+
+3
+00:00:11,800 --> 00:00:16,470
+Many greenhouse plants start to suffer when
+it gets hotter than twenty-five degrees.
+
+4
+00:00:16,920 --> 00:00:20,110
+Your question: on which days
+was it hotter than twenty-five?
+
+5
+00:00:20,560 --> 00:00:24,740
+With indexing, we could fetch the days
+one by one and check each by eye.
+
+6
+00:00:25,190 --> 00:00:29,710
+For seven days, fine. For a whole
+year of readings, far too slow.
+
+7
+00:00:30,160 --> 00:00:35,760
+Instead, let's ask the computer one
+yes-or-no question, for every day at once.
+
+8
+00:00:36,210 --> 00:00:39,270
+The question is: is this reading
+greater than twenty-five?
+
+9
+00:00:39,720 --> 00:00:40,600
+Monday, twenty: no.
+
+10
+00:00:41,050 --> 00:00:42,140
+Tuesday, twenty-two: no.
+
+11
+00:00:42,590 --> 00:00:48,350
+Wednesday, twenty-five: no. Twenty-five
+is equal to twenty-five, not greater.
+
+12
+00:00:48,800 --> 00:00:50,540
+Thursday, thirty: yes.
+
+13
+00:00:50,990 --> 00:00:52,550
+Friday, twenty-four: no.
+
+14
+00:00:53,000 --> 00:00:54,520
+Saturday, twenty-one: no.
+
+15
+00:00:54,970 --> 00:00:56,770
+Sunday, twenty-six: yes.
+
+16
+00:00:57,220 --> 00:01:00,510
+The computer writes yes
+as True, and no as False.
+
+17
+00:01:00,960 --> 00:01:05,536
+A value that can only be True or False
+is called a Boolean. It is an odd name,
+
+18
+00:01:05,536 --> 00:01:07,120
+taken from a mathematician.
+
+19
+00:01:07,570 --> 00:01:12,384
+In code, the question is short:
+readings, then the greater-than sign,
+
+20
+00:01:12,384 --> 00:01:13,570
+then twenty-five.
+
+21
+00:01:14,020 --> 00:01:16,884
+The greater-than sign
+looks like an arrow tip.
+
+22
+00:01:16,884 --> 00:01:19,250
+Its wide side faces the bigger number.
+
+23
+00:01:19,700 --> 00:01:22,745
+This works because readings
+is a data-tool array.
+
+24
+00:01:22,745 --> 00:01:26,350
+A plain Python list cannot
+answer for every value at once.
+
+25
+00:01:26,800 --> 00:01:32,330
+The answer is a new row of seven: False,
+False, False, True, False, False, True.
+
+26
+00:01:32,780 --> 00:01:36,510
+One answer for each day, in
+the same order as the readings.
+
+27
+00:01:36,960 --> 00:01:41,210
+Now picture this row of answers as
+a stencil, laid over the readings.
+
+28
+00:01:41,660 --> 00:01:45,990
+Where the stencil says True, there is
+a hole, and the reading shows through.
+
+29
+00:01:46,440 --> 00:01:49,080
+Where it says False,
+the reading is covered.
+
+30
+00:01:49,530 --> 00:01:52,500
+This row of True and False
+is called a Boolean mask.
+
+31
+00:01:52,950 --> 00:01:56,790
+Using a mask to keep only some
+values is called filtering.
+
+32
+00:01:57,240 --> 00:02:01,440
+In code, it looks like indexing:
+readings, then square brackets.
+
+33
+00:02:01,890 --> 00:02:06,240
+But inside the brackets, instead of
+one position, we put the whole mask.
+
+34
+00:02:06,690 --> 00:02:09,850
+Two readings show through:
+thirty and twenty-six.
+
+35
+00:02:10,300 --> 00:02:14,410
+So two days were hotter than
+twenty-five: Thursday and Sunday.
+
+36
+00:02:14,860 --> 00:02:19,630
+The original readings are not changed.
+The mask only chooses what we look at.
+
+37
+00:02:20,080 --> 00:02:21,820
+Now we can work with just the hot days.
+
+38
+00:02:22,270 --> 00:02:24,750
+How many? Count the True answers: two.
+
+39
+00:02:25,200 --> 00:02:30,490
+How hot, on average? Recall the mean:
+add everything, then divide by how many.
+
+40
+00:02:30,940 --> 00:02:36,900
+Thirty plus twenty-six is fifty-six. Divided
+by two, that is twenty-eight degrees.
+
+41
+00:02:37,350 --> 00:02:41,204
+What is a mask for? It picks out
+the values that answer a question,
+
+42
+00:02:41,204 --> 00:02:42,470
+from data of any size.
+
+43
+00:02:42,920 --> 00:02:47,550
+Seven days or seven million
+readings, the same short line works.
+
+44
+00:02:48,000 --> 00:02:50,700
+Here is a common trap: the edge value.
+
+45
+00:02:51,150 --> 00:02:55,200
+Greater than twenty-five leaves out
+Wednesday, which was exactly twenty-five.
+
+46
+00:02:55,650 --> 00:03:01,130
+If you mean twenty-five or more, use a
+different sign: greater than or equal to.
+
+47
+00:03:01,580 --> 00:03:06,210
+Then three days show through:
+twenty-five, thirty and twenty-six.
+
+48
+00:03:06,660 --> 00:03:10,400
+One small sign changes the
+answer from two days to three.
+
+49
+00:03:10,850 --> 00:03:15,480
+So say your question in words first,
+then choose the sign that matches it.
+
+50
+00:03:15,930 --> 00:03:16,931
+In one sentence:
+
+51
+00:03:16,931 --> 00:03:21,934
+a Boolean mask is a row of True and False
+that keeps only the values that answer
+
+52
+00:03:21,934 --> 00:03:22,810
+your question.

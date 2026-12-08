@@ -1,0 +1,334 @@
+1
+00:00:00,800 --> 00:00:05,930
+Imagine our language model becomes larger
+as we train it on more campus newsletters.
+
+2
+00:00:06,380 --> 00:00:09,480
+The model needs more memory
+to store all its numbers.
+
+3
+00:00:09,930 --> 00:00:14,090
+Can we use less memory without losing
+important information during learning?
+
+4
+00:00:14,540 --> 00:00:19,380
+Draw our neural network: neurons in
+layers, joined by weighted lines.
+
+5
+00:00:19,830 --> 00:00:22,320
+Each connecting line has
+a number called a weight.
+
+6
+00:00:22,770 --> 00:00:26,670
+During training, the computer makes
+small changes to these weights.
+
+7
+00:00:27,120 --> 00:00:29,540
+Let's examine one weight
+that starts at one.
+
+8
+00:00:29,990 --> 00:00:34,200
+Computers store numbers using tiny
+units of information called bits.
+
+9
+00:00:34,650 --> 00:00:37,020
+Each bit can hold either zero or one.
+
+10
+00:00:37,470 --> 00:00:41,670
+Using more bits allows the computer
+to store numbers with finer detail.
+
+11
+00:00:42,120 --> 00:00:44,910
+We call this level of
+numerical detail precision.
+
+12
+00:00:45,360 --> 00:00:49,916
+A common format using thirty-two bits
+keeps about seven important digits of a
+
+13
+00:00:49,916 --> 00:00:50,330
+number.
+
+14
+00:00:50,780 --> 00:00:55,811
+The common half-precision format uses
+sixteen bits and keeps about three important
+
+15
+00:00:55,811 --> 00:00:56,240
+digits.
+
+16
+00:00:56,690 --> 00:01:02,630
+Imagine two measuring rulers, one with many
+fine marks and another with fewer marks.
+
+17
+00:01:03,080 --> 00:01:07,390
+The ruler with fewer marks cannot
+show very small changes accurately.
+
+18
+00:01:07,840 --> 00:01:12,330
+Something similar happens when computers
+store numbers using fewer bits.
+
+19
+00:01:12,780 --> 00:01:17,540
+But sixteen-bit numbers need only half
+the memory of thirty-two-bit numbers.
+
+20
+00:01:17,990 --> 00:01:23,460
+One million weights need four megabytes of
+memory when stored using thirty-two bits.
+
+21
+00:01:23,910 --> 00:01:27,250
+A megabyte is a unit we use
+to measure computer memory.
+
+22
+00:01:27,700 --> 00:01:32,310
+The same weights need only two megabytes
+when stored using sixteen bits.
+
+23
+00:01:32,760 --> 00:01:35,540
+So using fewer bits can save
+a large amount of memory.
+
+24
+00:01:35,990 --> 00:01:38,840
+But let's watch what happens
+when our network tries to learn.
+
+25
+00:01:39,290 --> 00:01:42,120
+Follow the numbers moving
+forward through the layers.
+
+26
+00:01:42,570 --> 00:01:44,033
+After measuring the loss,
+
+27
+00:01:44,033 --> 00:01:47,660
+the computer sends the gradients
+backward through the network.
+
+28
+00:01:48,110 --> 00:01:53,880
+Suppose the computer needs to increase our
+weight by zero point zero zero zero one.
+
+29
+00:01:54,330 --> 00:01:58,620
+Draw two number lines showing how
+each format stores numbers near one.
+
+30
+00:01:59,070 --> 00:02:00,446
+On the sixteen-bit line,
+
+31
+00:02:00,446 --> 00:02:04,230
+neighboring numbers are about one
+thousandth apart just above one.
+
+32
+00:02:04,680 --> 00:02:08,330
+Our change is much smaller than
+the distance between these marks.
+
+33
+00:02:08,780 --> 00:02:13,330
+In the first step, adding our change
+gives one point zero zero zero one.
+
+34
+00:02:13,780 --> 00:02:16,630
+The sixteen-bit format rounds
+this number back to one.
+
+35
+00:02:17,080 --> 00:02:22,358
+The thirty-two-bit format keeps the new
+weight at approximately one point zero zero
+
+36
+00:02:22,358 --> 00:02:22,930
+zero one.
+
+37
+00:02:23,380 --> 00:02:27,210
+In the second step, the sixteen-bit
+weight returns to one again.
+
+38
+00:02:27,660 --> 00:02:33,030
+The thirty-two-bit weight reaches
+approximately one point zero zero zero two.
+
+39
+00:02:33,480 --> 00:02:37,030
+In the third step, the sixteen-bit
+weight still remains at one.
+
+40
+00:02:37,480 --> 00:02:42,640
+The thirty-two-bit weight reaches
+approximately one point zero zero zero three.
+
+41
+00:02:43,090 --> 00:02:46,850
+Now repeat these updates faster
+and watch the two weights separate.
+
+42
+00:02:47,300 --> 00:02:50,780
+After ten updates, the
+sixteen-bit weight is still one.
+
+43
+00:02:51,230 --> 00:02:56,240
+The thirty-two-bit weight reaches
+approximately one point zero zero one.
+
+44
+00:02:56,690 --> 00:03:02,223
+Every small update disappears when we store
+the updated weight directly in sixteen
+
+45
+00:03:02,223 --> 00:03:02,560
+bits.
+
+46
+00:03:03,010 --> 00:03:06,910
+Instead, keep a main copy of the
+weights using thirty-two bits.
+
+47
+00:03:07,360 --> 00:03:12,350
+Use sixteen bits for the large multiplication
+operations inside the network.
+
+48
+00:03:12,800 --> 00:03:18,170
+Keep important weight updates and sums in
+thirty-two bits to protect small changes.
+
+49
+00:03:18,620 --> 00:03:22,981
+Using different levels of precision for
+different calculations is called mixed
+
+50
+00:03:22,981 --> 00:03:23,540
+precision.
+
+51
+00:03:23,990 --> 00:03:28,740
+Use mixed precision to reduce memory use
+and often speed up language model training.
+
+52
+00:03:29,190 --> 00:03:32,520
+But another problem appears when
+the gradients become very small.
+
+53
+00:03:32,970 --> 00:03:37,680
+Remember that a gradient measures how
+changing a weight affects the loss.
+
+54
+00:03:38,130 --> 00:03:43,059
+Half precision cannot store positive numbers
+smaller than about six in one hundred
+
+55
+00:03:43,059 --> 00:03:43,540
+million.
+
+56
+00:03:43,990 --> 00:03:47,494
+A gradient of one in one
+hundred million becomes zero,
+
+57
+00:03:47,494 --> 00:03:49,440
+so this weight stops learning.
+
+58
+00:03:49,890 --> 00:03:51,558
+To protect this gradient,
+
+59
+00:03:51,558 --> 00:03:56,830
+multiply the loss by one thousand and
+twenty-four before calculating gradients.
+
+60
+00:03:57,280 --> 00:04:01,084
+The gradient also becomes one thousand
+and twenty-four times larger,
+
+61
+00:04:01,084 --> 00:04:03,490
+reaching about one in
+one hundred thousand.
+
+62
+00:04:03,940 --> 00:04:07,010
+Half precision can now
+store this larger gradient.
+
+63
+00:04:07,460 --> 00:04:09,500
+This method is called loss scaling.
+
+64
+00:04:09,950 --> 00:04:10,960
+The formula is:
+
+65
+00:04:10,960 --> 00:04:15,810
+restored gradient equals scaled gradient
+divided by the loss multiplier.
+
+66
+00:04:16,260 --> 00:04:20,694
+Perform this division in thirty-two
+bits before updating the weight.
+
+67
+00:04:20,694 --> 00:04:26,040
+Another sixteen-bit format keeps a wider
+range, so it often needs no loss scaling.
+
+68
+00:04:26,490 --> 00:04:27,006
+Remember:
+
+69
+00:04:27,006 --> 00:04:31,536
+mixed precision saves memory by using
+smaller numbers while protecting the tiny
+
+70
+00:04:31,536 --> 00:04:33,600
+changes that make learning possible.

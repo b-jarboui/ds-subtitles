@@ -1,0 +1,244 @@
+1
+00:00:00,800 --> 00:00:05,830
+The owner has a new question: how did
+January sales build up, sale after sale?
+
+2
+00:00:06,280 --> 00:00:11,650
+Last lesson, grouping gave us totals. But
+every single sale disappeared into them.
+
+3
+00:00:12,100 --> 00:00:16,450
+This time, we want to keep every
+sale, and still see the total growing.
+
+4
+00:00:16,900 --> 00:00:20,890
+Let's line up the six sales in order:
+by order number, then by line.
+
+5
+00:00:21,340 --> 00:00:27,460
+Their amounts are: twenty, twenty, fifteen,
+twenty, thirty, and twenty-five dollars.
+
+6
+00:00:27,910 --> 00:00:31,080
+Next to each sale, we will
+write the total so far.
+
+7
+00:00:31,530 --> 00:00:34,930
+First sale: twenty. Total so far: twenty.
+
+8
+00:00:35,380 --> 00:00:38,990
+Second sale: twenty.
+Twenty plus twenty: forty.
+
+9
+00:00:39,440 --> 00:00:43,580
+Third sale: fifteen. Forty
+plus fifteen: fifty-five.
+
+10
+00:00:44,030 --> 00:00:48,630
+Fourth sale: twenty. Fifty-five
+plus twenty: seventy-five.
+
+11
+00:00:49,080 --> 00:00:53,840
+Fifth sale: thirty. Seventy-five
+plus thirty: one hundred and five.
+
+12
+00:00:54,290 --> 00:00:58,422
+Sixth sale: twenty-five. One
+hundred and five plus twenty-five:
+
+13
+00:00:58,422 --> 00:00:59,930
+one hundred and thirty.
+
+14
+00:01:00,380 --> 00:01:04,280
+The last number is one hundred and
+thirty, the full January total.
+
+15
+00:01:04,730 --> 00:01:06,960
+This growing total is
+called a running total.
+
+16
+00:01:07,410 --> 00:01:11,030
+It is like the score in a game,
+which rises after every point.
+
+17
+00:01:11,480 --> 00:01:14,209
+Look at the table. All
+six rows are still here.
+
+18
+00:01:14,209 --> 00:01:16,590
+Each one just has a new column beside it.
+
+19
+00:01:17,040 --> 00:01:19,080
+That is the big difference
+from the last lesson.
+
+20
+00:01:19,530 --> 00:01:24,003
+Grouping folds many rows into
+one. This keeps every row,
+
+21
+00:01:24,003 --> 00:01:26,320
+and adds a result next to it.
+
+22
+00:01:26,770 --> 00:01:30,070
+For each row, the computer looks
+at a set of rows around it.
+
+23
+00:01:30,520 --> 00:01:33,990
+Here, that set is this row
+and all the rows before it.
+
+24
+00:01:34,440 --> 00:01:39,180
+Picture a frame sliding down the table,
+growing by one row at each step.
+
+25
+00:01:39,630 --> 00:01:41,565
+That set of rows is called a window,
+
+26
+00:01:41,565 --> 00:01:44,360
+like a window you look
+through at part of the table.
+
+27
+00:01:44,810 --> 00:01:49,040
+A calculation done through such a
+window is called a window function.
+
+28
+00:01:49,490 --> 00:01:53,560
+Remember, the amount is the copies
+times the price, from the last lesson.
+
+29
+00:01:54,010 --> 00:01:58,610
+In SQL, we write: SUM of amount,
+OVER, ORDER BY order and line.
+
+30
+00:01:59,060 --> 00:02:02,781
+Let's read it in words. Add up
+the amounts, through a window,
+
+31
+00:02:02,781 --> 00:02:05,160
+with the rows sorted by order and line.
+
+32
+00:02:05,610 --> 00:02:09,500
+The word OVER is what makes it
+a window, and keeps every row.
+
+33
+00:02:09,950 --> 00:02:12,690
+Window functions can do
+more than running totals.
+
+34
+00:02:13,140 --> 00:02:19,200
+They can number the rows, one, two, three.
+Or compare each sale with the one before.
+
+35
+00:02:19,650 --> 00:02:23,250
+They can also start again for each
+group, with the words PARTITION BY.
+
+36
+00:02:23,700 --> 00:02:28,490
+For example, one running total for
+North, and a separate one for South.
+
+37
+00:02:28,940 --> 00:02:33,540
+Use a window function when you need a
+summary but also want to keep every detail
+
+38
+00:02:33,540 --> 00:02:33,770
+row.
+
+39
+00:02:34,220 --> 00:02:37,090
+Here is the common trap:
+the order of the rows.
+
+40
+00:02:37,540 --> 00:02:41,290
+A running total only means
+something when the order is stated.
+
+41
+00:02:41,740 --> 00:02:44,824
+Sort the same six sales
+from biggest to smallest,
+
+42
+00:02:44,824 --> 00:02:47,970
+and the first running value
+is thirty, not twenty.
+
+43
+00:02:48,420 --> 00:02:53,326
+Every number in between changes. Only
+the final total, one hundred and thirty,
+
+44
+00:02:53,326 --> 00:02:54,270
+stays the same.
+
+45
+00:02:54,720 --> 00:02:58,446
+And if you leave out ORDER BY, the
+window becomes the whole table.
+
+46
+00:02:58,446 --> 00:03:00,930
+Every row just shows
+one hundred and thirty.
+
+47
+00:03:01,380 --> 00:03:06,070
+So always write the ORDER BY, and make it
+match the question, such as time order.
+
+48
+00:03:06,520 --> 00:03:10,300
+Next, we will change the shape of
+a whole table, from wide to long.
+
+49
+00:03:10,750 --> 00:03:11,754
+In one sentence:
+
+50
+00:03:11,754 --> 00:03:16,395
+a window function works out a result
+for each row from the rows around it,
+
+51
+00:03:16,395 --> 00:03:19,030
+like a running total, and keeps every row.

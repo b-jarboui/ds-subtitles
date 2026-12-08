@@ -1,0 +1,317 @@
+1
+00:00:00,800 --> 00:00:04,570
+Imagine you want to build a better
+language model for our campus newsletters.
+
+2
+00:00:05,020 --> 00:00:07,520
+You can spend more time and
+money training the model.
+
+3
+00:00:07,970 --> 00:00:09,700
+But how much better will the model become?
+
+4
+00:00:10,150 --> 00:00:14,810
+Let's look at four language models trained
+on our collection of campus newsletters.
+
+5
+00:00:15,260 --> 00:00:20,930
+Draw each model as a neural network:
+neurons in layers, joined by weighted lines.
+
+6
+00:00:21,380 --> 00:00:24,710
+During training, numbers
+travel along these lines,
+
+7
+00:00:24,710 --> 00:00:27,640
+and the computer performs
+many calculations.
+
+8
+00:00:28,090 --> 00:00:33,206
+Larger models usually contain more connections
+and need more calculations for each
+
+9
+00:00:33,206 --> 00:00:33,580
+token.
+
+10
+00:00:34,030 --> 00:00:37,890
+Reading more tokens also increases
+the number of calculations.
+
+11
+00:00:38,340 --> 00:00:42,170
+We call the total amount of arithmetic
+used during training compute.
+
+12
+00:00:42,620 --> 00:00:45,260
+Our first model uses one unit of compute.
+
+13
+00:00:45,710 --> 00:00:47,780
+Our second model uses four units.
+
+14
+00:00:48,230 --> 00:00:50,460
+Our third model uses sixteen units.
+
+15
+00:00:50,910 --> 00:00:53,470
+Our fourth model uses sixty-four units.
+
+16
+00:00:53,920 --> 00:00:58,033
+Now give each model the same newsletters
+that none of the models read during
+
+17
+00:00:58,033 --> 00:00:58,520
+training.
+
+18
+00:00:58,970 --> 00:01:01,704
+We call this separate
+collection validation data,
+
+19
+00:01:01,704 --> 00:01:04,550
+which helps us measure
+learning on unfamiliar text.
+
+20
+00:01:05,000 --> 00:01:05,556
+Remember:
+
+21
+00:01:05,556 --> 00:01:10,370
+the cross-entropy loss measures how poorly
+a model predicts the correct token.
+
+22
+00:01:10,820 --> 00:01:14,130
+The first model gives an average
+loss of six bits per token.
+
+23
+00:01:14,580 --> 00:01:16,440
+The second model gives four bits.
+
+24
+00:01:16,890 --> 00:01:18,790
+The third model gives three bits.
+
+25
+00:01:19,240 --> 00:01:21,450
+The fourth model gives
+two point five bits.
+
+26
+00:01:21,900 --> 00:01:25,740
+Let's draw these four results
+as glowing dots on a graph.
+
+27
+00:01:26,190 --> 00:01:28,530
+The horizontal direction shows compute,
+
+28
+00:01:28,530 --> 00:01:31,290
+and the vertical direction
+shows average loss.
+
+29
+00:01:31,740 --> 00:01:35,830
+Each horizontal step represents
+four times as much compute.
+
+30
+00:01:36,280 --> 00:01:40,690
+This way of spacing numbers by
+multiplication is called a logarithmic axis.
+
+31
+00:01:41,140 --> 00:01:44,720
+Notice that the dots become
+lower as compute increases.
+
+32
+00:01:45,170 --> 00:01:47,990
+But the improvement becomes
+smaller with every step.
+
+33
+00:01:48,440 --> 00:01:50,540
+Imagine trying to clean a dusty window.
+
+34
+00:01:50,990 --> 00:01:55,660
+The first cleaning removes much of the
+dust, while later cleanings remove less.
+
+35
+00:01:56,110 --> 00:01:59,350
+Our models show a similar
+pattern of smaller improvements.
+
+36
+00:01:59,800 --> 00:02:02,590
+Draw a smooth curve
+through our four results.
+
+37
+00:02:03,040 --> 00:02:08,124
+A mathematical relationship that describes
+how loss changes with compute is called a
+
+38
+00:02:08,124 --> 00:02:08,850
+scaling law.
+
+39
+00:02:09,300 --> 00:02:13,090
+Our curve approaches a loss of
+two bits, but never reaches two.
+
+40
+00:02:13,540 --> 00:02:19,514
+This lower limit represents the uncertainty
+that our fitted curve says more training
+
+41
+00:02:19,514 --> 00:02:20,510
+cannot remove.
+
+42
+00:02:20,960 --> 00:02:23,320
+Draw a horizontal line at two bits.
+
+43
+00:02:23,770 --> 00:02:26,590
+Now measure the distance
+between each dot and this line.
+
+44
+00:02:27,040 --> 00:02:29,740
+The first model sits four
+bits above the line.
+
+45
+00:02:30,190 --> 00:02:32,970
+The second model sits
+two bits above the line.
+
+46
+00:02:33,420 --> 00:02:35,590
+The third model sits
+one bit above the line.
+
+47
+00:02:36,040 --> 00:02:38,460
+The fourth model sits half
+a bit above the line.
+
+48
+00:02:38,910 --> 00:02:41,920
+Every time compute
+becomes four times larger,
+
+49
+00:02:41,920 --> 00:02:44,930
+the remaining distance
+becomes half as large.
+
+50
+00:02:45,380 --> 00:02:49,440
+Can we use this pattern to predict the
+result of our next training experiment?
+
+51
+00:02:49,890 --> 00:02:53,950
+Four times sixty-four gives two
+hundred and fifty-six units of compute.
+
+52
+00:02:54,400 --> 00:02:59,340
+Our remaining distance should become half
+of half a bit, or one quarter of a bit.
+
+53
+00:02:59,790 --> 00:03:02,850
+Add this quarter to our
+lower limit of two bits.
+
+54
+00:03:03,300 --> 00:03:06,570
+We predict a loss of two
+point two five bits per token.
+
+55
+00:03:07,020 --> 00:03:10,840
+We can describe this fitted
+curve using one short formula.
+
+56
+00:03:11,290 --> 00:03:16,070
+Average loss equals two plus four
+divided by the square root of compute.
+
+57
+00:03:16,520 --> 00:03:21,290
+A square root is a number that gives the
+original number when multiplied by itself.
+
+58
+00:03:21,740 --> 00:03:25,180
+The square root of two hundred
+and fifty-six is sixteen.
+
+59
+00:03:25,630 --> 00:03:29,650
+Four divided by sixteen gives one
+quarter, confirming our prediction.
+
+60
+00:03:30,100 --> 00:03:35,210
+Use scaling laws to estimate how much
+compute you need to reach a desired loss.
+
+61
+00:03:35,660 --> 00:03:40,476
+But increasing compute from sixty-four to
+two hundred and fifty-six units lowers the
+
+62
+00:03:40,476 --> 00:03:42,310
+loss by only a quarter of a bit.
+
+63
+00:03:42,760 --> 00:03:46,960
+Real curves fall more slowly; our
+numbers are chosen to be easy.
+
+64
+00:03:47,410 --> 00:03:50,929
+We cannot assume the pattern
+continues beyond our experiments,
+
+65
+00:03:50,929 --> 00:03:53,540
+even if we keep the
+training method unchanged.
+
+66
+00:03:53,990 --> 00:03:58,123
+Remember: scaling laws help estimate
+the benefits of more training,
+
+67
+00:03:58,123 --> 00:04:00,590
+but those benefits often become smaller.

@@ -1,0 +1,283 @@
+1
+00:00:00,800 --> 00:00:03,180
+Back to our factory,
+with one hundred parts.
+
+2
+00:00:03,630 --> 00:00:07,920
+Ten are faulty, in orange.
+Ninety are sound, in teal.
+
+3
+00:00:08,370 --> 00:00:12,530
+Before we know anything, the chance
+a part is faulty is ten percent.
+
+4
+00:00:12,980 --> 00:00:17,130
+Two lessons ago, a beep changed
+this chance to fifty percent.
+
+5
+00:00:17,580 --> 00:00:21,099
+Today's question: does every
+new fact change the chance?
+
+6
+00:00:21,099 --> 00:00:23,110
+Or do some facts change nothing?
+
+7
+00:00:23,560 --> 00:00:27,640
+Here is a new fact. The parts were
+made by two teams, called shifts.
+
+8
+00:00:27,640 --> 00:00:30,160
+A shift is a team that works at set hours.
+
+9
+00:00:30,610 --> 00:00:35,610
+The morning shift made fifty parts. The
+afternoon shift made the other fifty.
+
+10
+00:00:36,060 --> 00:00:40,140
+Let's split the grid in two: morning
+on the left, afternoon on the right.
+
+11
+00:00:40,590 --> 00:00:42,420
+Now look at the orange squares.
+
+12
+00:00:42,870 --> 00:00:45,020
+Five faulty parts are on the morning side.
+
+13
+00:00:45,470 --> 00:00:47,580
+Five faulty parts are
+on the afternoon side.
+
+14
+00:00:48,030 --> 00:00:50,656
+You learn that your part
+came from the morning shift.
+
+15
+00:00:50,656 --> 00:00:52,390
+Let's fade the afternoon side away.
+
+16
+00:00:52,840 --> 00:00:56,430
+Count inside the morning group:
+five faulty out of fifty.
+
+17
+00:00:56,880 --> 00:00:59,140
+Five out of fifty is ten percent.
+
+18
+00:00:59,590 --> 00:01:02,920
+That is the same ten percent we
+had before we knew the shift.
+
+19
+00:01:03,370 --> 00:01:07,100
+Now try the afternoon: five out
+of fifty, ten percent again.
+
+20
+00:01:07,550 --> 00:01:10,260
+So knowing the shift tells
+us nothing new about faults.
+
+21
+00:01:10,710 --> 00:01:14,012
+When knowing one thing does not
+change the chance of another,
+
+22
+00:01:14,012 --> 00:01:15,690
+the two are called independent.
+
+23
+00:01:16,140 --> 00:01:19,080
+Fault and shift are
+independent in this factory.
+
+24
+00:01:19,530 --> 00:01:20,640
+Now compare with the beep.
+
+25
+00:01:21,090 --> 00:01:25,190
+Knowing about a beep moved the chance
+from ten percent to fifty percent.
+
+26
+00:01:25,640 --> 00:01:29,860
+So fault and beep are not independent.
+We say they are dependent.
+
+27
+00:01:30,310 --> 00:01:35,240
+That is good news. A scanner is only useful
+because its beep tells us something.
+
+28
+00:01:35,690 --> 00:01:36,449
+A comparison:
+
+29
+00:01:36,449 --> 00:01:40,830
+the weather in a far-away country does
+not change whether your bus is late.
+
+30
+00:01:41,280 --> 00:01:45,871
+But heavy rain on your own street might.
+The first is independent of your bus;
+
+31
+00:01:45,871 --> 00:01:46,930
+the second is not.
+
+32
+00:01:47,380 --> 00:01:49,890
+Here is the short version, in one line.
+
+33
+00:01:50,340 --> 00:01:56,020
+A and B are independent when the chance
+of A, given B, equals the chance of A.
+
+34
+00:01:56,470 --> 00:02:00,930
+In everyday words: learning B leaves
+the chance of A where it was.
+
+35
+00:02:01,380 --> 00:02:04,510
+There is a second way to check,
+with last lesson's product rule.
+
+36
+00:02:04,960 --> 00:02:10,340
+The product rule says: chance of both equals
+chance of A, times chance of B given A.
+
+37
+00:02:10,790 --> 00:02:15,250
+If they are independent, chance
+of B given A is just chance of B.
+
+38
+00:02:15,250 --> 00:02:19,230
+So the chance of both is the
+two plain chances multiplied.
+
+39
+00:02:19,680 --> 00:02:23,329
+Morning is fifty percent.
+Faulty is ten percent.
+
+40
+00:02:23,329 --> 00:02:26,750
+Fifty percent of ten
+percent is five percent.
+
+41
+00:02:27,200 --> 00:02:32,760
+Real count: five morning faulty parts out
+of one hundred, five percent. It matches.
+
+42
+00:02:33,210 --> 00:02:34,680
+Try the same check with the beep.
+
+43
+00:02:35,130 --> 00:02:40,093
+Eighteen parts beep, so beep is eighteen
+percent. Faulty is ten percent.
+
+44
+00:02:40,093 --> 00:02:44,160
+Ten percent of eighteen percent
+is one point eight percent.
+
+45
+00:02:44,610 --> 00:02:49,620
+But the real count of faulty beeping parts
+is nine out of one hundred, nine percent.
+
+46
+00:02:50,070 --> 00:02:53,760
+The numbers do not match, so
+fault and beep are dependent.
+
+47
+00:02:54,210 --> 00:02:56,810
+This tool is for deciding
+which facts matter.
+
+48
+00:02:57,260 --> 00:02:59,786
+If a fact is independent
+of what you care about,
+
+49
+00:02:59,786 --> 00:03:01,680
+you can ignore it for that question.
+
+50
+00:03:02,130 --> 00:03:06,220
+If it is dependent, it carries
+information, and you should use it.
+
+51
+00:03:06,670 --> 00:03:08,067
+Here is a common trap.
+
+52
+00:03:08,067 --> 00:03:12,320
+Independent does not mean the two
+things can never happen together.
+
+53
+00:03:12,770 --> 00:03:15,140
+Morning parts can be
+faulty. Five of them are.
+
+54
+00:03:15,590 --> 00:03:20,220
+Independent only means that knowing one
+does not change the chance of the other.
+
+55
+00:03:20,670 --> 00:03:25,729
+One more care point. In real data, the
+two chances are rarely exactly equal.
+
+56
+00:03:25,729 --> 00:03:29,790
+Later in the course, we will
+learn how close is close enough.
+
+57
+00:03:30,240 --> 00:03:34,600
+In the next lesson, we will use the tree
+to find the overall chance of a beep.
+
+58
+00:03:35,050 --> 00:03:36,010
+In one sentence:
+
+59
+00:03:36,010 --> 00:03:40,510
+two things are independent when learning
+one leaves the chance of the other
+
+60
+00:03:40,510 --> 00:03:41,110
+unchanged.

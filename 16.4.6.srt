@@ -1,0 +1,305 @@
+1
+00:00:00,800 --> 00:00:05,370
+Imagine our city wants to estimate
+temperatures in a district without sensors.
+
+2
+00:00:05,820 --> 00:00:09,453
+But how can the city know whether its
+estimates will be close to the real
+
+3
+00:00:09,453 --> 00:00:10,100
+temperatures?
+
+4
+00:00:10,550 --> 00:00:13,010
+Let's return to our four
+sensors along the street.
+
+5
+00:00:13,460 --> 00:00:17,860
+In West District, sensor A
+reads eighteen degrees Celsius.
+
+6
+00:00:18,310 --> 00:00:21,740
+Sensor B also reads
+eighteen degrees Celsius.
+
+7
+00:00:22,190 --> 00:00:26,460
+In East District, sensor C reads
+twenty-two degrees Celsius.
+
+8
+00:00:26,910 --> 00:00:30,230
+Sensor D also reads
+twenty-two degrees Celsius.
+
+9
+00:00:30,680 --> 00:00:33,287
+Imagine covering some
+readings with small cards,
+
+10
+00:00:33,287 --> 00:00:35,350
+like hiding the answers to a question.
+
+11
+00:00:35,800 --> 00:00:40,190
+We estimate each hidden temperature
+using only the readings we can still see.
+
+12
+00:00:40,640 --> 00:00:43,890
+An estimate made before we see
+the answer is called a prediction.
+
+13
+00:00:44,340 --> 00:00:48,170
+Then we remove the cards and compare
+our predictions with the real readings.
+
+14
+00:00:48,620 --> 00:00:52,080
+Testing predictions against hidden
+readings is called validation.
+
+15
+00:00:52,530 --> 00:00:56,000
+For our test, we use a very
+simple prediction rule.
+
+16
+00:00:56,450 --> 00:01:01,042
+Each hidden sensor receives the temperature
+of the nearest sensor whose reading we
+
+17
+00:01:01,042 --> 00:01:01,490
+can see.
+
+18
+00:01:01,940 --> 00:01:05,730
+First, let's select two sensors by
+chance, like drawing names from a bag.
+
+19
+00:01:06,180 --> 00:01:09,110
+This time, we select sensors B and D.
+
+20
+00:01:09,560 --> 00:01:13,290
+We cover their temperature readings
+but leave their positions visible.
+
+21
+00:01:13,740 --> 00:01:16,450
+The nearest visible sensor to B is A.
+
+22
+00:01:16,900 --> 00:01:19,490
+So we predict eighteen
+degrees Celsius for B.
+
+23
+00:01:19,940 --> 00:01:22,840
+The nearest visible sensor to D is C.
+
+24
+00:01:23,290 --> 00:01:26,150
+So we predict twenty-two
+degrees Celsius for D.
+
+25
+00:01:26,600 --> 00:01:28,870
+Now let's uncover the two hidden readings.
+
+26
+00:01:29,320 --> 00:01:33,530
+Sensor B really reads eighteen
+degrees, exactly as we predicted.
+
+27
+00:01:33,980 --> 00:01:38,210
+Sensor D really reads twenty-two
+degrees, also as we predicted.
+
+28
+00:01:38,660 --> 00:01:42,963
+The size of the gap between a prediction
+and the real reading is called the absolute
+
+29
+00:01:42,963 --> 00:01:43,270
+error.
+
+30
+00:01:43,720 --> 00:01:46,190
+We draw the two gaps
+beside our predictions.
+
+31
+00:01:46,640 --> 00:01:48,980
+Both absolute errors are zero degrees.
+
+32
+00:01:49,430 --> 00:01:51,260
+Their mean is also zero degrees.
+
+33
+00:01:51,710 --> 00:01:54,320
+This result is called
+the mean absolute error.
+
+34
+00:01:54,770 --> 00:01:56,465
+Our predictions look very good,
+
+35
+00:01:56,465 --> 00:01:59,800
+but have we tested the situation
+the city really cares about?
+
+36
+00:02:00,250 --> 00:02:04,590
+The city wants to predict temperatures in
+a whole district without visible readings.
+
+37
+00:02:05,040 --> 00:02:08,360
+Let's uncover every reading
+and prepare a different test.
+
+38
+00:02:08,810 --> 00:02:13,515
+This time, we treat each district
+as one group of nearby positions,
+
+39
+00:02:13,515 --> 00:02:15,130
+called a spatial block.
+
+40
+00:02:15,580 --> 00:02:18,550
+We cover all the readings
+in East District together.
+
+41
+00:02:19,000 --> 00:02:23,860
+Hiding a whole spatial block to test
+predictions is called spatial block validation.
+
+42
+00:02:24,310 --> 00:02:28,970
+Sensors C and D are now hidden,
+while A and B remain visible.
+
+43
+00:02:29,420 --> 00:02:32,370
+We use exactly the same
+prediction rule as before.
+
+44
+00:02:32,820 --> 00:02:35,340
+The nearest visible sensor to C is B.
+
+45
+00:02:35,790 --> 00:02:38,450
+We predict eighteen degrees Celsius for C.
+
+46
+00:02:38,900 --> 00:02:41,840
+The nearest visible sensor to D is also B.
+
+47
+00:02:42,290 --> 00:02:44,910
+We predict eighteen degrees Celsius for D.
+
+48
+00:02:45,360 --> 00:02:47,430
+Now let's uncover the real readings.
+
+49
+00:02:47,880 --> 00:02:52,450
+Sensor C reads twenty-two degrees, so
+the absolute error is four degrees.
+
+50
+00:02:52,900 --> 00:02:58,400
+Sensor D also reads twenty-two degrees,
+so the absolute error is four degrees.
+
+51
+00:02:58,850 --> 00:03:01,160
+We add four and four to get eight.
+
+52
+00:03:01,610 --> 00:03:06,330
+We divide eight by two to get a mean
+absolute error of four degrees Celsius.
+
+53
+00:03:06,780 --> 00:03:10,140
+We can write our error
+calculation in one short formula.
+
+54
+00:03:10,590 --> 00:03:15,597
+Mean absolute error equals the sum of the
+absolute errors divided by the number of
+
+55
+00:03:15,597 --> 00:03:16,330
+predictions.
+
+56
+00:03:16,780 --> 00:03:20,660
+Both tests hide two readings and
+use the same prediction rule.
+
+57
+00:03:21,110 --> 00:03:26,610
+Our first test gives a mean absolute error
+of zero, but our second test gives four.
+
+58
+00:03:27,060 --> 00:03:32,118
+Spatial block validation helps the city
+test how well its prediction rule works in
+
+59
+00:03:32,118 --> 00:03:33,660
+an area without readings.
+
+60
+00:03:34,110 --> 00:03:38,212
+A test that hides readings by chance
+can give overly good results when nearby
+
+61
+00:03:38,212 --> 00:03:39,650
+readings are still visible.
+
+62
+00:03:40,100 --> 00:03:44,313
+But these four sensors are not enough to
+tell us how large the error will be across
+
+63
+00:03:44,313 --> 00:03:44,770
+the city.
+
+64
+00:03:45,220 --> 00:03:45,773
+Remember:
+
+65
+00:03:45,773 --> 00:03:50,444
+spatial block validation tests predictions
+by hiding a whole group of nearby
+
+66
+00:03:50,444 --> 00:03:51,550
+readings together.

@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:04,300
+Our hotel still needs a room
+forecast for Christmas week.
+
+2
+00:00:04,750 --> 00:00:09,000
+Remember the frame that gave each
+of its four weeks an equal say?
+
+3
+00:00:09,450 --> 00:00:12,220
+This time you want recent
+weeks to have more say.
+
+4
+00:00:12,670 --> 00:00:16,000
+Show week one’s cyan dot and keep
+the other counts covered for now.
+
+5
+00:00:16,450 --> 00:00:18,180
+Keep the Christmas dot hidden.
+
+6
+00:00:18,630 --> 00:00:21,630
+Place a marker on the
+first dot at twenty rooms.
+
+7
+00:00:22,080 --> 00:00:26,710
+The marker is our level, a guess for
+a typical week that we keep updating.
+
+8
+00:00:27,160 --> 00:00:31,010
+Week two comes in at twenty-four,
+four rooms above the old guess.
+
+9
+00:00:31,460 --> 00:00:36,170
+The error before the move is four rooms
+because the guess is four rooms low.
+
+10
+00:00:36,620 --> 00:00:38,590
+Move halfway toward the new dot.
+
+11
+00:00:39,040 --> 00:00:41,620
+Move up two rooms to make
+the new guess twenty-two.
+
+12
+00:00:42,070 --> 00:00:45,040
+The marker is now two
+rooms from week two’s dot.
+
+13
+00:00:45,490 --> 00:00:48,100
+For week three, start with
+that guess of twenty-two.
+
+14
+00:00:48,550 --> 00:00:52,100
+The actual count is twenty, so
+the guess is two rooms high.
+
+15
+00:00:52,550 --> 00:00:54,530
+Half of two rooms is one room.
+
+16
+00:00:54,980 --> 00:00:57,490
+Move the marker down
+one room to twenty-one.
+
+17
+00:00:57,940 --> 00:01:01,040
+The marker is now one room
+from week three’s dot.
+
+18
+00:01:01,490 --> 00:01:03,390
+For week four, start at twenty-one.
+
+19
+00:01:03,840 --> 00:01:07,790
+The real count is twenty-three,
+so the guess is two rooms low.
+
+20
+00:01:08,240 --> 00:01:11,620
+Move up one room, halfway
+across the gap, to twenty-two.
+
+21
+00:01:12,070 --> 00:01:15,070
+Again, the marker ends
+one room from the dot.
+
+22
+00:01:15,520 --> 00:01:17,960
+Now move through the
+remaining updates faster.
+
+23
+00:01:18,410 --> 00:01:21,540
+Week five’s twenty-four pulls
+the marker up to twenty-three.
+
+24
+00:01:21,990 --> 00:01:25,150
+Week six’s twenty-nine pulls
+the marker up to twenty-six.
+
+25
+00:01:25,600 --> 00:01:28,600
+Draw a short bar for the
+gap before each move.
+
+26
+00:01:29,050 --> 00:01:31,980
+Beside it, draw the shorter
+bar for the gap after the move.
+
+27
+00:01:32,430 --> 00:01:36,820
+Each move halves its own gap, even
+when the next dot is farther away.
+
+28
+00:01:37,270 --> 00:01:40,940
+Draw a whole strip for the shares
+that make up the level at week six.
+
+29
+00:01:41,390 --> 00:01:42,770
+Half comes from the newest dot.
+
+30
+00:01:43,220 --> 00:01:45,020
+The other half comes from the old marker.
+
+31
+00:01:45,470 --> 00:01:48,430
+That old marker gave half of
+its own share to week five.
+
+32
+00:01:48,880 --> 00:01:52,360
+Split the old marker’s half
+into two equal pieces.
+
+33
+00:01:52,810 --> 00:01:56,610
+One piece is a quarter of the whole
+strip, and that goes to week five.
+
+34
+00:01:57,060 --> 00:01:58,100
+Week four gets an eighth.
+
+35
+00:01:58,550 --> 00:02:00,130
+Week three gets a sixteenth.
+
+36
+00:02:00,580 --> 00:02:02,340
+Week two gets a thirty-second.
+
+37
+00:02:02,790 --> 00:02:07,150
+Week one supplies the last thirty-second
+because its count started the marker.
+
+38
+00:02:07,600 --> 00:02:10,620
+Each share is called a weight,
+or how much say a count gets.
+
+39
+00:02:11,070 --> 00:02:14,870
+Each step back halves the weight
+until only the starting share is left.
+
+40
+00:02:15,320 --> 00:02:19,750
+That repeated halving is the exponential
+part of exponential smoothing.
+
+41
+00:02:20,200 --> 00:02:23,200
+Smoothing means softening
+sudden jumps in the counts.
+
+42
+00:02:23,650 --> 00:02:25,950
+Here is the update rule in words.
+
+43
+00:02:26,400 --> 00:02:31,460
+New level equals old level plus half
+the gap from old level to the new count.
+
+44
+00:02:31,910 --> 00:02:33,930
+Use the last level for the next guess.
+
+45
+00:02:34,380 --> 00:02:38,460
+Draw twenty-six rooms as the
+dashed amber Christmas forecast.
+
+46
+00:02:38,910 --> 00:02:41,490
+Now reveal the real thirty-five rooms.
+
+47
+00:02:41,940 --> 00:02:43,800
+The forecast was nine rooms low.
+
+48
+00:02:44,250 --> 00:02:48,880
+Use this rule for a typical count that
+changes slowly and has brief bumps.
+
+49
+00:02:49,330 --> 00:02:54,220
+The trap is that even rising dots leave
+you with a flat forecast line ahead.
+
+50
+00:02:54,670 --> 00:03:00,215
+Exponential smoothing moves a running
+guess toward each new count and gives newer
+
+51
+00:03:00,215 --> 00:03:01,310
+counts more say.

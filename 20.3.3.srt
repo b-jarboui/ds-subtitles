@@ -1,0 +1,242 @@
+1
+00:00:00,800 --> 00:00:05,490
+In the last lesson, greedy decoding
+answered: The library will open at nine.
+
+2
+00:00:05,940 --> 00:00:08,550
+That path had a probability
+of eighteen percent.
+
+3
+00:00:09,000 --> 00:00:12,660
+But "on Monday" had twenty-four
+percent, and greedy never saw it.
+
+4
+00:00:13,110 --> 00:00:15,810
+Can we catch it without checking
+every path in the tree?
+
+5
+00:00:16,260 --> 00:00:22,090
+Here is the idea: instead of keeping one
+path, keep the best two at every step.
+
+6
+00:00:22,540 --> 00:00:25,530
+Step one. Here are the
+five first tokens again.
+
+7
+00:00:25,980 --> 00:00:32,590
+At, forty-five percent. On, thirty.
+Soon, fifteen. Late, six. Purple, four.
+
+8
+00:00:33,040 --> 00:00:36,310
+Keep the two tallest:
+"at" and "on". They glow.
+
+9
+00:00:36,760 --> 00:00:40,630
+Soon, late and purple fade
+away. We stop following them.
+
+10
+00:00:41,080 --> 00:00:44,870
+Step two. Now extend both
+kept paths by one token.
+
+11
+00:00:45,320 --> 00:00:47,740
+"At" can continue with nine, ten or noon.
+
+12
+00:00:48,190 --> 00:00:50,580
+"On" can continue with Monday or time.
+
+13
+00:00:51,030 --> 00:00:55,950
+That makes five candidate paths. A
+candidate is a path we are still judging.
+
+14
+00:00:56,400 --> 00:01:01,290
+For each one, find the probability of
+the whole path, as we did last lesson.
+
+15
+00:01:01,740 --> 00:01:05,850
+At nine: forty percent of
+forty-five is eighteen percent.
+
+16
+00:01:06,300 --> 00:01:10,960
+At ten: thirty percent of forty-five
+is thirteen and a half percent.
+
+17
+00:01:11,410 --> 00:01:14,380
+At noon: also thirteen and a half percent.
+
+18
+00:01:14,830 --> 00:01:18,770
+On Monday: eighty percent of
+thirty is twenty-four percent.
+
+19
+00:01:19,220 --> 00:01:22,630
+On time: twenty percent
+of thirty is six percent.
+
+20
+00:01:23,080 --> 00:01:25,960
+Now sort the five and
+keep the best two again.
+
+21
+00:01:26,410 --> 00:01:29,030
+First, "on Monday", twenty-four percent.
+
+22
+00:01:29,480 --> 00:01:32,070
+Second, "at nine", eighteen percent.
+
+23
+00:01:32,520 --> 00:01:34,300
+The other three fade away.
+
+24
+00:01:34,750 --> 00:01:39,350
+In our small tree we stop after two
+steps, so we pick the best kept path.
+
+25
+00:01:39,800 --> 00:01:42,110
+It is "on Monday". This time we found it.
+
+26
+00:01:42,560 --> 00:01:44,570
+This method is called beam search.
+
+27
+00:01:45,020 --> 00:01:49,050
+Picture a flashlight beam that lights
+up only a few paths at a time.
+
+28
+00:01:49,500 --> 00:01:53,290
+The number of paths we keep is called
+the beam width. Here it is two.
+
+29
+00:01:53,740 --> 00:01:57,960
+In words: at every step, extend
+each kept path by one token,
+
+30
+00:01:57,960 --> 00:02:02,673
+find each path's probability by
+multiplying its step probabilities,
+
+31
+00:02:02,673 --> 00:02:04,220
+and keep the best few.
+
+32
+00:02:04,670 --> 00:02:09,400
+When the kept paths reach an end token,
+choose the one with the highest probability.
+
+33
+00:02:09,850 --> 00:02:11,610
+Notice two special cases.
+
+34
+00:02:12,060 --> 00:02:16,300
+With a beam width of one, beam
+search is exactly greedy decoding.
+
+35
+00:02:16,750 --> 00:02:19,972
+With a huge beam width, it
+would check every path,
+
+36
+00:02:19,972 --> 00:02:22,420
+which is far too slow for real models.
+
+37
+00:02:22,870 --> 00:02:24,420
+Let's compare the work at step two.
+
+38
+00:02:24,870 --> 00:02:28,870
+Greedy scored three candidates:
+the three branches after "at".
+
+39
+00:02:29,320 --> 00:02:31,470
+Beam search with width two scored five.
+
+40
+00:02:31,920 --> 00:02:33,950
+More work, but a better answer here.
+
+41
+00:02:34,400 --> 00:02:35,520
+What is beam search for?
+
+42
+00:02:35,970 --> 00:02:39,740
+It looks for the most likely whole
+answer, not just the best next token.
+
+43
+00:02:40,190 --> 00:02:44,690
+It is useful when there is one right output,
+like a translation or a short summary.
+
+44
+00:02:45,140 --> 00:02:45,760
+Now the trap.
+
+45
+00:02:46,210 --> 00:02:48,350
+A path dropped early never comes back.
+
+46
+00:02:48,800 --> 00:02:52,380
+"Soon" had fifteen percent,
+and we dropped it at step one.
+
+47
+00:02:52,830 --> 00:02:57,740
+Even if "soon" led to a great sentence
+later, the beam could not see it.
+
+48
+00:02:58,190 --> 00:03:01,440
+A wider beam lowers this
+risk, but costs more work.
+
+49
+00:03:01,890 --> 00:03:05,610
+And the most likely answer is
+not always the most useful one.
+
+50
+00:03:06,060 --> 00:03:10,180
+Very likely text is often
+dull, or repeats itself.
+
+51
+00:03:10,630 --> 00:03:15,289
+Recap: beam search keeps the few most
+likely partial answers at each step,
+
+52
+00:03:15,289 --> 00:03:18,500
+so it can find answers that
+greedy decoding misses.

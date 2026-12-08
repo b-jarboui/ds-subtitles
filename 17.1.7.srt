@@ -1,0 +1,254 @@
+1
+00:00:00,800 --> 00:00:04,570
+Imagine one weight that is used
+in two places in our network.
+
+2
+00:00:05,020 --> 00:00:09,590
+Can we tell how the loss moves when that
+one shared weight changes both paths?
+
+3
+00:00:10,040 --> 00:00:12,290
+Take a tile with two blue corners.
+
+4
+00:00:12,740 --> 00:00:13,850
+Both inputs are one.
+
+5
+00:00:14,300 --> 00:00:15,780
+Set the shared weight to two.
+
+6
+00:00:16,230 --> 00:00:19,310
+It is the weight from the left
+input to the left-only neuron.
+
+7
+00:00:19,760 --> 00:00:23,170
+It is also the weight from the right
+input to the right-only neuron.
+
+8
+00:00:23,620 --> 00:00:26,800
+Watch the same number appear
+on two different connections.
+
+9
+00:00:27,250 --> 00:00:32,300
+In the left-only neuron, two times
+one, minus one, gives a total of one.
+
+10
+00:00:32,750 --> 00:00:36,370
+The right-only neuron does the same
+calculation and also gets one.
+
+11
+00:00:36,820 --> 00:00:39,460
+ReLU passes each positive one through.
+
+12
+00:00:39,910 --> 00:00:45,240
+The output neuron starts from its bias
+of one and takes away both activations.
+
+13
+00:00:45,690 --> 00:00:48,570
+One minus one minus
+one gives negative one.
+
+14
+00:00:49,020 --> 00:00:51,710
+The target is one,
+because the corners match.
+
+15
+00:00:52,160 --> 00:00:56,030
+The error is negative one minus
+one, which is negative two.
+
+16
+00:00:56,480 --> 00:01:00,290
+The loss is negative two times
+negative two, which is four.
+
+17
+00:01:00,740 --> 00:01:04,940
+Remember, the gradient of the loss at
+the output is two times the error.
+
+18
+00:01:05,390 --> 00:01:08,090
+Two times negative two
+gives negative four.
+
+19
+00:01:08,540 --> 00:01:11,760
+Check it with a nudge: raise
+the output by zero point one.
+
+20
+00:01:12,210 --> 00:01:17,440
+The error becomes negative one point nine,
+and the loss becomes three point six one.
+
+21
+00:01:17,890 --> 00:01:21,470
+The loss falls by about zero
+point four, four times the nudge.
+
+22
+00:01:21,920 --> 00:01:24,890
+So the gradient at the
+output is negative four.
+
+23
+00:01:25,340 --> 00:01:28,930
+Now walk back along the first
+path, through the left-only neuron.
+
+24
+00:01:29,380 --> 00:01:33,760
+First change only the first connection's
+weight, and keep the second one at two.
+
+25
+00:01:34,210 --> 00:01:38,705
+A rise in the left-only activation
+lowers the output by the same amount,
+
+26
+00:01:38,705 --> 00:01:41,140
+so that local gradient is negative one.
+
+27
+00:01:41,590 --> 00:01:46,230
+ReLU passes a small change straight
+through, so its local gradient is one.
+
+28
+00:01:46,680 --> 00:01:50,177
+The total changes with the
+weight at local gradient one,
+
+29
+00:01:50,177 --> 00:01:52,050
+because the left input is one.
+
+30
+00:01:52,500 --> 00:01:57,230
+Multiply negative four by negative
+one, then by one, and by one again.
+
+31
+00:01:57,680 --> 00:01:59,890
+The first path gives positive four.
+
+32
+00:02:00,340 --> 00:02:04,850
+Now change only the second connection's
+weight, and keep the first one at two.
+
+33
+00:02:05,300 --> 00:02:09,360
+The second path has the same steps,
+so it also gives positive four.
+
+34
+00:02:09,810 --> 00:02:13,360
+When the shared weight moves,
+both paths change together.
+
+35
+00:02:13,810 --> 00:02:17,953
+The gradient of the shared weight equals
+the first path's part plus the second
+
+36
+00:02:17,953 --> 00:02:18,590
+path's part.
+
+37
+00:02:19,040 --> 00:02:20,520
+Four plus four makes eight.
+
+38
+00:02:20,970 --> 00:02:23,360
+A program can do all of this work for us.
+
+39
+00:02:23,810 --> 00:02:28,090
+During the forward pass, it records
+every step of the computation graph.
+
+40
+00:02:28,540 --> 00:02:32,750
+It finds the gradient at the output
+once and uses it on both paths.
+
+41
+00:02:33,200 --> 00:02:36,710
+It walks backward, multiplying
+by each step's local gradient.
+
+42
+00:02:37,160 --> 00:02:41,200
+When both backward paths reach the
+shared weight, it adds their parts.
+
+43
+00:02:41,650 --> 00:02:43,890
+This is called automatic differentiation.
+
+44
+00:02:44,340 --> 00:02:48,110
+The gradients of all the weights,
+together, form one list,
+
+45
+00:02:48,110 --> 00:02:50,320
+which is also called the gradient.
+
+46
+00:02:50,770 --> 00:02:55,700
+Automatic differentiation is useful when
+many neurons share the same weight.
+
+47
+00:02:56,150 --> 00:02:58,672
+If you stop at the first
+path back to the weight,
+
+48
+00:02:58,672 --> 00:03:00,680
+you count four and miss the other four.
+
+49
+00:03:01,130 --> 00:03:06,110
+In Try it, use the starting tile and predict
+the gradient by adding the two parts.
+
+50
+00:03:06,560 --> 00:03:11,135
+Then predict whether the loss will rise or
+fall when you move the shared weight to
+
+51
+00:03:11,135 --> 00:03:11,470
+three.
+
+52
+00:03:11,920 --> 00:03:14,500
+Compare the new loss with
+the starting loss of four.
+
+53
+00:03:14,950 --> 00:03:19,962
+Automatic differentiation follows every
+path to a shared weight and adds the parts
+
+54
+00:03:19,962 --> 00:03:20,940
+of the gradient.

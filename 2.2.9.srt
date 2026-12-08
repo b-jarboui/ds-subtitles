@@ -1,0 +1,186 @@
+1
+00:00:00,800 --> 00:00:04,570
+You run the bike station and want to know
+how rentals change with temperature.
+
+2
+00:00:05,020 --> 00:00:07,220
+Here are six hours from two kinds of days.
+
+3
+00:00:07,670 --> 00:00:11,870
+The ruler across shows temperature,
+and the ruler up shows rentals.
+
+4
+00:00:12,320 --> 00:00:16,470
+Put down a dot at eight degrees
+Celsius and forty rentals.
+
+5
+00:00:16,920 --> 00:00:20,170
+Then put one at ten degrees
+and thirty-eight rentals.
+
+6
+00:00:20,620 --> 00:00:24,590
+The third dot sits at twelve
+degrees and thirty-six rentals.
+
+7
+00:00:25,040 --> 00:00:28,900
+Now place a dot at twenty
+degrees and seventy rentals.
+
+8
+00:00:29,350 --> 00:00:32,970
+Place the next at twenty-two
+degrees and sixty-eight rentals.
+
+9
+00:00:33,420 --> 00:00:37,320
+Place the last at twenty-four
+degrees and sixty-six rentals.
+
+10
+00:00:37,770 --> 00:00:39,720
+Step back and look at all six dots.
+
+11
+00:00:40,170 --> 00:00:43,640
+The dots on the left have fewer
+rentals than the dots on the right.
+
+12
+00:00:44,090 --> 00:00:47,680
+Across the whole picture, warmer
+hours tend to have more rentals.
+
+13
+00:00:48,130 --> 00:00:51,290
+Keep each dot in the same place
+as we mark the two groups.
+
+14
+00:00:51,740 --> 00:00:54,930
+Use amber for the three
+weekday morning hours.
+
+15
+00:00:55,380 --> 00:00:57,480
+Use pink for the three weekend hours.
+
+16
+00:00:57,930 --> 00:00:59,260
+Look at just the amber dots.
+
+17
+00:00:59,710 --> 00:01:04,430
+From eight to twelve degrees, rentals
+fall from forty to thirty-six.
+
+18
+00:01:04,880 --> 00:01:06,190
+Look at just the pink dots.
+
+19
+00:01:06,640 --> 00:01:11,370
+From twenty to twenty-four degrees,
+rentals fall from seventy to sixty-six.
+
+20
+00:01:11,820 --> 00:01:14,910
+Both groups slope down when
+you look at them one at a time.
+
+21
+00:01:15,360 --> 00:01:19,350
+The weekend hours are both warmer
+and busier than the weekday hours.
+
+22
+00:01:19,800 --> 00:01:23,670
+Mixing those groups puts all three
+weekday dots on the cold side.
+
+23
+00:01:24,120 --> 00:01:26,740
+It puts all three weekend
+dots on the warm side.
+
+24
+00:01:27,190 --> 00:01:31,647
+A pattern that reverses when you split
+the data like this is called Simpson's
+
+25
+00:01:31,647 --> 00:01:32,110
+paradox.
+
+26
+00:01:32,560 --> 00:01:36,380
+The reversal is easier to see if
+we add a number to each picture.
+
+27
+00:01:36,830 --> 00:01:41,450
+Pearson correlation measures the direction
+and strength of a straight-line pattern.
+
+28
+00:01:41,900 --> 00:01:44,230
+Use all six pairs for
+the first calculation.
+
+29
+00:01:44,680 --> 00:01:47,670
+The result is about plus
+zero point nine three.
+
+30
+00:01:48,120 --> 00:01:51,390
+Use only the three weekday
+pairs for the next calculation.
+
+31
+00:01:51,840 --> 00:01:56,300
+The result is minus one because those
+dots sit on a falling straight line.
+
+32
+00:01:56,750 --> 00:02:00,280
+Use only the three weekend pairs
+and you get minus one again.
+
+33
+00:02:00,730 --> 00:02:04,320
+Use this check when your data mix
+groups with different starting levels.
+
+34
+00:02:04,770 --> 00:02:09,720
+Here it tells you to compare hours of the
+same kind before making a staffing guess.
+
+35
+00:02:10,170 --> 00:02:15,199
+A common trap is to treat the overall
+rise as proof that more heat brings more
+
+36
+00:02:15,199 --> 00:02:15,650
+riders.
+
+37
+00:02:16,100 --> 00:02:20,320
+These hours compare different times
+as well as different kinds of day.
+
+38
+00:02:20,770 --> 00:02:25,203
+Simpson's paradox is a reversal you can
+see when you compare the whole picture with
+
+39
+00:02:25,203 --> 00:02:25,790
+each group.

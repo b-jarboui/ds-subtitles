@@ -1,0 +1,339 @@
+1
+00:00:00,800 --> 00:00:05,290
+Imagine you are building a decision tree
+using our eight past loan applications.
+
+2
+00:00:05,740 --> 00:00:10,590
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+3
+00:00:11,040 --> 00:00:14,250
+Let's place all eight application
+cards together on the screen.
+
+4
+00:00:14,700 --> 00:00:19,155
+We want to divide these cards into groups
+where repayment outcomes are easier to
+
+5
+00:00:19,155 --> 00:00:19,600
+predict.
+
+6
+00:00:20,050 --> 00:00:21,910
+But which question should we ask first?
+
+7
+00:00:22,360 --> 00:00:26,350
+Let's compare two questions and see
+what happens when we use each one.
+
+8
+00:00:26,800 --> 00:00:31,080
+Our first question is: did the borrower
+request reminders about their repayments?
+
+9
+00:00:31,530 --> 00:00:35,780
+Applications three, four,
+five and seven answer yes.
+
+10
+00:00:36,230 --> 00:00:39,660
+Two repaid everything,
+and two repaid only part.
+
+11
+00:00:40,110 --> 00:00:44,480
+Applications one, two,
+six and eight answer no.
+
+12
+00:00:44,930 --> 00:00:49,360
+Again, two repaid everything,
+and two repaid only part.
+
+13
+00:00:49,810 --> 00:00:52,560
+Look at these two groups compared
+with our original group.
+
+14
+00:00:53,010 --> 00:00:57,350
+Both groups are smaller, but their
+repayment outcomes are still equally mixed.
+
+15
+00:00:57,800 --> 00:01:02,573
+Knowing whether someone requested reminders
+has not helped us predict repayment in
+
+16
+00:01:02,573 --> 00:01:03,330
+this example.
+
+17
+00:01:03,780 --> 00:01:07,030
+Let's bring the eight cards together
+again and try a different question.
+
+18
+00:01:07,480 --> 00:01:10,460
+This time, ask whether the
+borrower has a steady income.
+
+19
+00:01:10,910 --> 00:01:15,080
+Applications two, three,
+four and five answer yes.
+
+20
+00:01:15,530 --> 00:01:19,100
+Three repaid everything,
+and only one repaid part.
+
+21
+00:01:19,550 --> 00:01:23,780
+Applications one, six,
+seven and eight answer no.
+
+22
+00:01:24,230 --> 00:01:27,950
+Only one repaid everything,
+and three repaid part.
+
+23
+00:01:28,400 --> 00:01:32,620
+Look: each group now has one outcome
+that is more common than the other.
+
+24
+00:01:33,070 --> 00:01:37,830
+This question has made the repayment outcomes
+easier to predict within these groups.
+
+25
+00:01:38,280 --> 00:01:42,280
+We want to measure how much
+uncertainty each question removes.
+
+26
+00:01:42,730 --> 00:01:47,530
+Remember entropy, our measure of
+uncertainty about an outcome within a group.
+
+27
+00:01:47,980 --> 00:01:52,460
+The amount by which a question reduces
+entropy is called information gain.
+
+28
+00:01:52,910 --> 00:01:56,680
+Let's calculate it for our steady-income
+question, one step at a time.
+
+29
+00:01:57,130 --> 00:02:02,470
+Before splitting, our eight cards are
+equally mixed, giving an entropy of one bit.
+
+30
+00:02:02,920 --> 00:02:04,053
+After splitting,
+
+31
+00:02:04,053 --> 00:02:09,080
+the yes group contains three full
+repayments and one partial repayment.
+
+32
+00:02:09,530 --> 00:02:11,109
+From our previous lesson,
+
+33
+00:02:11,109 --> 00:02:15,340
+we know its entropy is approximately
+zero point eight one one bits.
+
+34
+00:02:15,790 --> 00:02:20,600
+The no group has the opposite mixture,
+giving exactly the same entropy.
+
+35
+00:02:21,050 --> 00:02:25,580
+Now we need one number describing the
+uncertainty across both groups together.
+
+36
+00:02:26,030 --> 00:02:30,170
+Imagine each original card having
+an equal say in this calculation.
+
+37
+00:02:30,620 --> 00:02:33,490
+The yes group contains
+four of our eight cards,
+
+38
+00:02:33,490 --> 00:02:35,810
+so it receives half of the importance.
+
+39
+00:02:36,260 --> 00:02:38,752
+Multiply its entropy by one half,
+
+40
+00:02:38,752 --> 00:02:42,680
+giving approximately zero
+point four zero five five.
+
+41
+00:02:43,130 --> 00:02:45,840
+The no group also contains
+half of our cards.
+
+42
+00:02:46,290 --> 00:02:49,970
+Multiply its entropy by one
+half, giving the same result.
+
+43
+00:02:50,420 --> 00:02:55,710
+Add these two contributions to get
+approximately zero point eight one one bits.
+
+44
+00:02:56,160 --> 00:02:57,898
+This is called weighted entropy,
+
+45
+00:02:57,898 --> 00:03:01,590
+because each group's contribution
+depends on its share of the cards.
+
+46
+00:03:02,040 --> 00:03:07,006
+We started with one bit of uncertainty and
+now have approximately zero point eight
+
+47
+00:03:07,006 --> 00:03:07,490
+one one.
+
+48
+00:03:07,940 --> 00:03:11,820
+Subtract the new uncertainty
+from the original uncertainty.
+
+49
+00:03:12,270 --> 00:03:17,040
+The difference is approximately zero point
+one eight nine bits of information gain.
+
+50
+00:03:17,490 --> 00:03:20,460
+Now return to our question
+about requested reminders.
+
+51
+00:03:20,910 --> 00:03:25,910
+Both resulting groups are equally mixed,
+so each has an entropy of one bit.
+
+52
+00:03:26,360 --> 00:03:31,170
+Half times one, plus half times one,
+gives a weighted entropy of one.
+
+53
+00:03:31,620 --> 00:03:35,990
+Subtract one from one, and
+the information gain is zero.
+
+54
+00:03:36,440 --> 00:03:39,490
+We can now write our
+calculation as a short formula.
+
+55
+00:03:39,940 --> 00:03:45,339
+Information gain equals the original
+entropy minus the weighted entropy after
+
+56
+00:03:45,339 --> 00:03:46,040
+splitting.
+
+57
+00:03:46,490 --> 00:03:51,618
+Asking about savings or previous repayment
+also gives approximately zero point one
+
+58
+00:03:51,618 --> 00:03:53,870
+eight nine bits of information gain.
+
+59
+00:03:54,320 --> 00:03:56,141
+When questions are equally good,
+
+60
+00:03:56,141 --> 00:03:59,840
+our example chooses the first one
+in the recorded question order.
+
+61
+00:04:00,290 --> 00:04:03,150
+So we choose the steady-income
+question for our first split.
+
+62
+00:04:03,600 --> 00:04:08,782
+Decision trees can use information gain to
+choose questions that reduce uncertainty
+
+63
+00:04:08,782 --> 00:04:10,280
+about recorded outcomes.
+
+64
+00:04:10,730 --> 00:04:13,722
+But imagine a question
+that creates one tiny,
+
+65
+00:04:13,722 --> 00:04:17,180
+perfectly matching group
+and one large, mixed group.
+
+66
+00:04:17,630 --> 00:04:22,146
+Giving both groups equal importance could
+make that question look better than it
+
+67
+00:04:22,146 --> 00:04:22,710
+really is.
+
+68
+00:04:23,160 --> 00:04:27,294
+Always use each group's share of the
+original cards when calculating its
+
+69
+00:04:27,294 --> 00:04:28,040
+contribution.
+
+70
+00:04:28,490 --> 00:04:33,372
+Remember: information gain measures how
+much uncertainty a question removes,
+
+71
+00:04:33,372 --> 00:04:36,520
+accounting for the sizes
+of the resulting groups.

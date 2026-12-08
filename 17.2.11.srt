@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine our neural network is learning
+to read the digits on parcel labels.
+
+2
+00:00:05,430 --> 00:00:10,220
+After several passes through our training
+cards, the network makes fewer mistakes.
+
+3
+00:00:10,670 --> 00:00:14,520
+But can the network also read pictures
+it has never used for training?
+
+4
+00:00:14,970 --> 00:00:18,300
+Let us place two trays of
+digit cards beside our network.
+
+5
+00:00:18,750 --> 00:00:22,290
+The first tray contains the cards
+we use to change the weights.
+
+6
+00:00:22,740 --> 00:00:24,560
+We call these cards our training data.
+
+7
+00:00:25,010 --> 00:00:29,840
+The second tray contains different
+pictures, which we keep apart from training.
+
+8
+00:00:30,290 --> 00:00:34,886
+We use these cards to check how well the
+network reads pictures outside its training
+
+9
+00:00:34,886 --> 00:00:35,160
+data.
+
+10
+00:00:35,610 --> 00:00:37,950
+We call these cards our validation data.
+
+11
+00:00:38,400 --> 00:00:40,870
+The network makes
+predictions for both trays,
+
+12
+00:00:40,870 --> 00:00:43,560
+but only the training
+cards guide weight updates.
+
+13
+00:00:44,010 --> 00:00:48,270
+We measure how wrong the predictions
+are using a number called the loss.
+
+14
+00:00:48,720 --> 00:00:51,110
+A smaller loss means better predictions.
+
+15
+00:00:51,560 --> 00:00:55,590
+Let us draw two lines to follow
+the loss as training continues.
+
+16
+00:00:56,040 --> 00:01:00,110
+One line shows the training loss,
+measured using our training cards.
+
+17
+00:01:00,560 --> 00:01:05,400
+The other line shows the validation loss,
+measured using our validation cards.
+
+18
+00:01:05,850 --> 00:01:09,650
+Remember, one complete pass through
+the training cards is called an epoch.
+
+19
+00:01:10,100 --> 00:01:14,080
+At the end of our first epoch, the
+training loss is zero point nine.
+
+20
+00:01:14,530 --> 00:01:16,340
+The validation loss is one.
+
+21
+00:01:16,790 --> 00:01:20,540
+Let us save a copy of all the
+current weights in a small box.
+
+22
+00:01:20,990 --> 00:01:24,820
+After the second epoch, the training
+loss falls to zero point six.
+
+23
+00:01:25,270 --> 00:01:29,390
+The validation loss also falls,
+reaching zero point seven.
+
+24
+00:01:29,840 --> 00:01:33,490
+The network is making better
+predictions on both groups of cards.
+
+25
+00:01:33,940 --> 00:01:37,180
+We replace our saved weights with
+the weights from this second epoch.
+
+26
+00:01:37,630 --> 00:01:42,400
+After the third epoch, the training loss
+falls again, reaching zero point four.
+
+27
+00:01:42,850 --> 00:01:45,670
+The validation loss
+falls to zero point five.
+
+28
+00:01:46,120 --> 00:01:50,390
+This is our smallest validation loss
+so far, so we save these weights.
+
+29
+00:01:50,840 --> 00:01:52,970
+Now watch what happens
+during the fourth epoch.
+
+30
+00:01:53,420 --> 00:01:56,180
+The training loss falls
+to zero point three.
+
+31
+00:01:56,630 --> 00:01:59,680
+But the validation loss
+rises to zero point six.
+
+32
+00:02:00,130 --> 00:02:03,243
+The network makes better
+predictions on its training cards,
+
+33
+00:02:03,243 --> 00:02:05,670
+but worse predictions on
+its validation cards.
+
+34
+00:02:06,120 --> 00:02:10,253
+Imagine a student who remembers practice
+answers but struggles with different
+
+35
+00:02:10,253 --> 00:02:10,790
+questions.
+
+36
+00:02:11,240 --> 00:02:15,657
+A network can also learn details that help
+with training pictures but not with other
+
+37
+00:02:15,657 --> 00:02:16,130
+pictures.
+
+38
+00:02:16,580 --> 00:02:18,350
+We call this problem overfitting.
+
+39
+00:02:18,800 --> 00:02:22,800
+Should we stop training as soon
+as the validation loss rises?
+
+40
+00:02:23,250 --> 00:02:27,120
+Not always, because the validation
+loss can sometimes fall again.
+
+41
+00:02:27,570 --> 00:02:32,103
+Let us allow two epochs in a row without
+a new lowest validation loss before
+
+42
+00:02:32,103 --> 00:02:32,640
+stopping.
+
+43
+00:02:33,090 --> 00:02:35,730
+The number of epochs we
+wait is called patience.
+
+44
+00:02:36,180 --> 00:02:41,160
+Our fourth epoch gives us one epoch without
+improvement, so our counter shows one.
+
+45
+00:02:41,610 --> 00:02:43,390
+We continue to the fifth epoch.
+
+46
+00:02:43,840 --> 00:02:46,280
+The training loss falls to zero point two.
+
+47
+00:02:46,730 --> 00:02:50,570
+But the validation loss rises
+again, reaching zero point eight.
+
+48
+00:02:51,020 --> 00:02:54,290
+Our counter reaches two, our
+patience, so we stop training.
+
+49
+00:02:54,740 --> 00:02:58,030
+Now we compare the validation
+losses from all five epochs.
+
+50
+00:02:58,480 --> 00:03:02,980
+The smallest validation loss is zero
+point five, from our third epoch.
+
+51
+00:03:03,430 --> 00:03:06,780
+We open our saved box and return
+those weights to the network.
+
+52
+00:03:07,230 --> 00:03:10,890
+Stopping training based on validation
+loss is called early stopping.
+
+53
+00:03:11,340 --> 00:03:13,980
+We can write our stopping
+rule in one short line.
+
+54
+00:03:14,430 --> 00:03:18,700
+Stop when the number of epochs in a row
+without improvement reaches our patience.
+
+55
+00:03:19,150 --> 00:03:23,840
+Whenever the validation loss reaches a
+new low, we reset the counter to zero.
+
+56
+00:03:24,290 --> 00:03:28,566
+Early stopping helps us avoid training
+for too long and reduces the risk of
+
+57
+00:03:28,566 --> 00:03:29,250
+overfitting.
+
+58
+00:03:29,700 --> 00:03:33,570
+But stopping too soon can prevent the
+network from learning useful information.
+
+59
+00:03:34,020 --> 00:03:35,445
+So we need enough patience,
+
+60
+00:03:35,445 --> 00:03:39,140
+and validation cards that look like
+the pictures we expect to receive.
+
+61
+00:03:39,590 --> 00:03:40,168
+Remember:
+
+62
+00:03:40,168 --> 00:03:45,306
+early stopping watches validation loss
+and returns the network to its best saved
+
+63
+00:03:45,306 --> 00:03:45,820
+weights.

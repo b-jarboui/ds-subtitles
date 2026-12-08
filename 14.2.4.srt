@@ -1,0 +1,415 @@
+1
+00:00:00,800 --> 00:00:05,459
+Imagine you want to discover how the workshop
+machine behaves in its two operating
+
+2
+00:00:05,459 --> 00:00:05,800
+modes.
+
+3
+00:00:06,250 --> 00:00:11,242
+You have collected six vibration readings
+without recording which mode produced each
+
+4
+00:00:11,242 --> 00:00:11,480
+one.
+
+5
+00:00:11,930 --> 00:00:13,550
+Let's place those readings on a line.
+
+6
+00:00:14,000 --> 00:00:14,350
+Two.
+
+7
+00:00:14,800 --> 00:00:15,250
+Three.
+
+8
+00:00:15,700 --> 00:00:16,110
+Four.
+
+9
+00:00:16,560 --> 00:00:17,120
+Six.
+
+10
+00:00:17,570 --> 00:00:18,050
+Seven.
+
+11
+00:00:18,500 --> 00:00:19,050
+And eight.
+
+12
+00:00:19,500 --> 00:00:23,543
+We want to find where to place our two
+bell-shaped curves so they describe these
+
+13
+00:00:23,543 --> 00:00:24,250
+readings well.
+
+14
+00:00:24,700 --> 00:00:26,662
+Let's begin with our earlier guesses,
+
+15
+00:00:26,662 --> 00:00:29,950
+placing the blue center at two
+and the orange center at eight.
+
+16
+00:00:30,400 --> 00:00:31,403
+For this lesson,
+
+17
+00:00:31,403 --> 00:00:36,040
+both curves keep a standard deviation
+of two and a share of fifty percent.
+
+18
+00:00:36,490 --> 00:00:40,810
+Imagine each reading has a small weight
+that it can share between the two curves.
+
+19
+00:00:41,260 --> 00:00:45,958
+A reading that gives more weight to the
+blue curve has more influence over its
+
+20
+00:00:45,958 --> 00:00:46,380
+center.
+
+21
+00:00:46,830 --> 00:00:50,910
+Each curve moves its center toward
+the readings that give it more weight.
+
+22
+00:00:51,360 --> 00:00:54,250
+After the centers move, we
+work out those shares again.
+
+23
+00:00:54,700 --> 00:00:59,590
+By repeating these two steps, we gradually
+improve the positions of our curves.
+
+24
+00:01:00,040 --> 00:01:05,170
+This method is called
+expectation–maximization, or EM for short.
+
+25
+00:01:05,620 --> 00:01:09,090
+Each complete round of these two
+steps is called an iteration.
+
+26
+00:01:09,540 --> 00:01:13,640
+We also need a number that tells us how
+well our curves describe the readings.
+
+27
+00:01:14,090 --> 00:01:17,568
+We look at the combined
+curve's height at each reading,
+
+28
+00:01:17,568 --> 00:01:20,160
+giving a larger penalty to lower heights.
+
+29
+00:01:20,610 --> 00:01:23,560
+We add these penalties to
+get a number called the loss.
+
+30
+00:01:24,010 --> 00:01:28,601
+A smaller loss means our curves describe
+the collected readings better according to
+
+31
+00:01:28,601 --> 00:01:29,320
+this measure.
+
+32
+00:01:29,770 --> 00:01:33,370
+Our starting loss is approximately
+fourteen point five six.
+
+33
+00:01:33,820 --> 00:01:37,541
+Let's begin our first iteration by
+calculating the membership shares,
+
+34
+00:01:37,541 --> 00:01:39,590
+just as we did in the previous lesson.
+
+35
+00:01:40,040 --> 00:01:44,550
+The reading at two gives about ninety-nine
+percent of its weight to the blue curve.
+
+36
+00:01:45,000 --> 00:01:49,910
+Multiply its reading, two, by its blue
+share, about zero point nine nine.
+
+37
+00:01:50,360 --> 00:01:54,070
+This gives a weighted reading of
+approximately one point nine eight.
+
+38
+00:01:54,520 --> 00:01:58,360
+We do the same for every reading,
+using its own blue share.
+
+39
+00:01:58,810 --> 00:02:02,850
+Adding these weighted readings gives
+approximately nine point six two.
+
+40
+00:02:03,300 --> 00:02:07,180
+Adding the six blue membership shares
+gives a total weight of three.
+
+41
+00:02:07,630 --> 00:02:11,880
+Divide the weighted total by the total
+weight to find the blue curve's new center.
+
+42
+00:02:12,330 --> 00:02:17,130
+Nine point six two divided by three
+gives approximately three point two one.
+
+43
+00:02:17,580 --> 00:02:21,760
+Repeating these calculations with the
+orange shares gives its new center at
+
+44
+00:02:21,760 --> 00:02:23,710
+approximately six point seven nine.
+
+45
+00:02:24,160 --> 00:02:27,376
+Both centers move inward by
+about one point two one,
+
+46
+00:02:27,376 --> 00:02:30,220
+and the loss falls to
+thirteen point two four.
+
+47
+00:02:30,670 --> 00:02:32,092
+In our second iteration,
+
+48
+00:02:32,092 --> 00:02:36,300
+we calculate the membership shares
+again using the new curve positions.
+
+49
+00:02:36,750 --> 00:02:41,992
+The new weighted totals are approximately
+ten point five three for blue and nineteen
+
+50
+00:02:41,992 --> 00:02:43,740
+point four seven for orange.
+
+51
+00:02:44,190 --> 00:02:49,051
+Dividing each total by its membership
+weight of three gives new centers at three
+
+52
+00:02:49,051 --> 00:02:51,420
+point five one and six point four nine.
+
+53
+00:02:51,870 --> 00:02:54,851
+Each center moves inward
+by about zero point three,
+
+54
+00:02:54,851 --> 00:02:57,540
+and the loss falls to
+thirteen point one four.
+
+55
+00:02:57,990 --> 00:02:59,515
+In our third iteration,
+
+56
+00:02:59,515 --> 00:03:04,820
+we calculate fresh membership shares and
+find weighted totals of about ten point
+
+57
+00:03:04,820 --> 00:03:07,340
+nine six and nineteen point zero four.
+
+58
+00:03:07,790 --> 00:03:13,331
+Dividing each total by three moves the
+centers to approximately three point six five
+
+59
+00:03:13,331 --> 00:03:14,980
+and six point three five.
+
+60
+00:03:15,430 --> 00:03:18,681
+Each center moves inward by
+about zero point one four,
+
+61
+00:03:18,681 --> 00:03:21,390
+and the loss falls to
+thirteen point one two.
+
+62
+00:03:21,840 --> 00:03:26,162
+Now let's speed up the remaining iterations
+and watch the curve positions change by
+
+63
+00:03:26,162 --> 00:03:27,620
+smaller and smaller amounts.
+
+64
+00:03:28,070 --> 00:03:32,379
+The centers settle near three point
+nine zero and six point one zero,
+
+65
+00:03:32,379 --> 00:03:34,940
+with a loss near thirteen point one zero.
+
+66
+00:03:35,390 --> 00:03:39,202
+Calculating the membership shares
+is called the expectation step,
+
+67
+00:03:39,202 --> 00:03:42,780
+because we estimate each reading's
+possible group membership.
+
+68
+00:03:43,230 --> 00:03:46,437
+Updating the curves is called
+the maximization step,
+
+69
+00:03:46,437 --> 00:03:50,200
+because we improve how well the
+model describes the readings.
+
+70
+00:03:50,650 --> 00:03:55,381
+Our center-update formula is: new center
+equals the sum of weighted readings,
+
+71
+00:03:55,381 --> 00:03:57,900
+divided by the sum of membership weights.
+
+72
+00:03:58,350 --> 00:04:02,882
+EM is useful when you want to learn about
+overlapping groups without knowing which
+
+73
+00:04:02,882 --> 00:04:04,430
+group produced each reading.
+
+74
+00:04:04,880 --> 00:04:07,742
+But look what happens if
+both centers start at five:
+
+75
+00:04:07,742 --> 00:04:11,430
+their membership shares remain
+identical, and neither center moves.
+
+76
+00:04:11,880 --> 00:04:16,959
+In Try it, press Step to see one
+iteration, including the old centers,
+
+77
+00:04:16,959 --> 00:04:20,660
+membership shares, loss,
+movements and new centers.
+
+78
+00:04:21,110 --> 00:04:21,661
+Use Play,
+
+79
+00:04:21,661 --> 00:04:26,620
+Pause and the speed slider to watch the
+iteration counter grow and the loss curve
+
+80
+00:04:26,620 --> 00:04:27,110
+develop.
+
+81
+00:04:27,560 --> 00:04:33,128
+Reset the example and try to bring the loss
+below thirteen point one two in as few
+
+82
+00:04:33,128 --> 00:04:34,690
+iterations as possible.
+
+83
+00:04:35,140 --> 00:04:39,423
+Set both starting centers to five,
+predict whether they will separate,
+
+84
+00:04:39,423 --> 00:04:41,870
+then press Play to test your prediction.
+
+85
+00:04:42,320 --> 00:04:44,798
+Press New data to explore fresh readings,
+
+86
+00:04:44,798 --> 00:04:49,876
+and experiment with different starting
+centers to see which positions help or hinder
+
+87
+00:04:49,876 --> 00:04:50,420
+learning.
+
+88
+00:04:50,870 --> 00:04:51,487
+Remember:
+
+89
+00:04:51,487 --> 00:04:56,831
+expectation–maximization learns about
+overlapping groups by repeatedly sharing
+
+90
+00:04:56,831 --> 00:05:01,490
+readings between curves and improving
+the curves using those shares.

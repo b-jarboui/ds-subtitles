@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:03,800
+A storm closed the road to
+our hotel in week three.
+
+2
+00:00:04,250 --> 00:00:06,370
+You need a staffing guess
+for the Christmas shift.
+
+3
+00:00:06,820 --> 00:00:10,580
+Should one quiet Saturday still
+have much say in that guess?
+
+4
+00:00:11,030 --> 00:00:12,800
+Look at our cyan dots for this year.
+
+5
+00:00:13,250 --> 00:00:16,100
+Each dot shows how many rooms
+guests took that Saturday.
+
+6
+00:00:16,550 --> 00:00:18,040
+We are at the end of week six.
+
+7
+00:00:18,490 --> 00:00:21,550
+Keep the Christmas dot hidden
+until you make your guess.
+
+8
+00:00:22,000 --> 00:00:25,620
+Cover weeks five and six while
+you replay the earlier guesses.
+
+9
+00:00:26,070 --> 00:00:28,500
+Start a frame around the first four dots.
+
+10
+00:00:28,950 --> 00:00:31,810
+Make a stack of blocks for
+each week in the frame.
+
+11
+00:00:32,260 --> 00:00:34,610
+Its first stack has twenty
+rooms from week one.
+
+12
+00:00:35,060 --> 00:00:37,490
+Its second stack has
+twenty-four from week two.
+
+13
+00:00:37,940 --> 00:00:41,670
+Its third stack has twenty rooms
+from week three, when the storm hit.
+
+14
+00:00:42,120 --> 00:00:44,860
+Its fourth stack has
+twenty-three from week four.
+
+15
+00:00:45,310 --> 00:00:46,890
+Each block stands for one room.
+
+16
+00:00:47,340 --> 00:00:50,630
+Share the blocks until all four
+stacks have the same height.
+
+17
+00:00:51,080 --> 00:00:54,290
+You can split a block to make
+the shares equal in this picture.
+
+18
+00:00:54,740 --> 00:00:57,690
+Each stack now has the same
+fair share of the total.
+
+19
+00:00:58,140 --> 00:01:01,070
+That fair share is the
+average of the four counts.
+
+20
+00:01:01,520 --> 00:01:05,692
+This frame is called a trailing window
+because it holds the latest weeks you have
+
+21
+00:01:05,692 --> 00:01:05,950
+seen.
+
+22
+00:01:06,400 --> 00:01:09,550
+A guess made before the count
+arrives is called a forecast.
+
+23
+00:01:10,000 --> 00:01:13,030
+Together the four stacks
+hold eighty-seven rooms.
+
+24
+00:01:13,480 --> 00:01:17,680
+Each of the four equal stacks gets
+twenty-one and three quarters rooms.
+
+25
+00:01:18,130 --> 00:01:20,190
+Use that as the forecast for week five.
+
+26
+00:01:20,640 --> 00:01:25,050
+Week five has twenty-four rooms, so the
+guess is two and a quarter rooms low.
+
+27
+00:01:25,500 --> 00:01:27,540
+Slide the frame one week to the right.
+
+28
+00:01:27,990 --> 00:01:30,310
+Week one’s twenty rooms leave the frame.
+
+29
+00:01:30,760 --> 00:01:33,390
+Week five’s twenty-four
+rooms enter the frame.
+
+30
+00:01:33,840 --> 00:01:38,030
+The fair share inside this sliding
+frame is called a moving average.
+
+31
+00:01:38,480 --> 00:01:43,420
+We replaced twenty rooms with twenty-four,
+so the total grows by four rooms.
+
+32
+00:01:43,870 --> 00:01:48,250
+Sharing the extra four adds
+one room to each equal stack.
+
+33
+00:01:48,700 --> 00:01:52,390
+The new fair share is twenty-two
+and three quarters rooms.
+
+34
+00:01:52,840 --> 00:01:54,530
+That is the forecast for week six.
+
+35
+00:01:54,980 --> 00:01:59,460
+Week six has twenty-nine rooms, so the
+guess is six and a quarter rooms low.
+
+36
+00:01:59,910 --> 00:02:04,030
+Slide the frame again and remove
+week two’s twenty-four rooms.
+
+37
+00:02:04,480 --> 00:02:07,050
+Add week six’s twenty-nine
+rooms at the other end.
+
+38
+00:02:07,500 --> 00:02:10,370
+Now the frame holds
+weeks three through six.
+
+39
+00:02:10,820 --> 00:02:13,250
+See the new stacks side by
+side before we add them.
+
+40
+00:02:13,700 --> 00:02:16,110
+Twenty plus twenty-three
+gives forty-three.
+
+41
+00:02:16,560 --> 00:02:18,750
+Add twenty-four to get sixty-seven.
+
+42
+00:02:19,200 --> 00:02:21,440
+Add twenty-nine to get ninety-six.
+
+43
+00:02:21,890 --> 00:02:24,970
+Share ninety-six equally
+among four stacks.
+
+44
+00:02:25,420 --> 00:02:28,860
+Each stack gets twenty-four
+rooms, the new moving average.
+
+45
+00:02:29,310 --> 00:02:33,730
+Draw the dashed amber forecast for
+Christmas week at twenty-four rooms.
+
+46
+00:02:34,180 --> 00:02:34,769
+In words,
+
+47
+00:02:34,769 --> 00:02:40,140
+forecast equals the total inside the window
+divided by the number of weeks inside.
+
+48
+00:02:40,590 --> 00:02:43,970
+One quarter of the forecast comes
+from each week in the frame.
+
+49
+00:02:44,420 --> 00:02:48,000
+Use this method when a brief dip
+should affect only part of the guess.
+
+50
+00:02:48,450 --> 00:02:51,810
+Now reveal the white
+Christmas dot at thirty-five.
+
+51
+00:02:52,260 --> 00:02:55,730
+The forecast error is the real
+count minus the forecast.
+
+52
+00:02:56,180 --> 00:02:59,820
+Thirty-five minus twenty-four
+gives an error of eleven rooms.
+
+53
+00:03:00,270 --> 00:03:03,180
+The trap appears when the
+hotel keeps getting busier.
+
+54
+00:03:03,630 --> 00:03:07,400
+Older, quieter weeks can keep
+the guess below the latest count.
+
+55
+00:03:07,850 --> 00:03:12,920
+A moving average gives the latest few
+weeks an equal say to soften brief swings.

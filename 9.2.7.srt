@@ -1,0 +1,284 @@
+1
+00:00:00,800 --> 00:00:05,590
+Last lesson, we stepped one tenth of
+the gradient each time. Why one tenth?
+
+2
+00:00:06,040 --> 00:00:08,190
+Let's find out by trying other step sizes.
+
+3
+00:00:08,640 --> 00:00:12,374
+To keep the picture simple, we
+move only the step price again.
+
+4
+00:00:12,374 --> 00:00:14,120
+The middle rent stays at ten.
+
+5
+00:00:14,570 --> 00:00:18,058
+So we are back on the U: loss
+eleven at step price zero,
+
+6
+00:00:18,058 --> 00:00:20,550
+and a bottom of three at step price two.
+
+7
+00:00:21,000 --> 00:00:24,340
+At step price zero, the
+derivative is minus eight.
+
+8
+00:00:24,790 --> 00:00:28,290
+The rule is: new step price
+equals old step price,
+
+9
+00:00:28,290 --> 00:00:31,160
+minus learning rate times the derivative.
+
+10
+00:00:31,610 --> 00:00:33,153
+Minus a minus is a plus,
+
+11
+00:00:33,153 --> 00:00:37,010
+so here the new step price is
+the learning rate times eight.
+
+12
+00:00:37,460 --> 00:00:40,360
+First, a tiny learning
+rate: one hundredth.
+
+13
+00:00:40,810 --> 00:00:43,159
+The step price moves to eight hundredths.
+
+14
+00:00:43,159 --> 00:00:46,080
+The loss drops from eleven
+to about ten point four.
+
+15
+00:00:46,530 --> 00:00:48,234
+Barely a change. At this pace,
+
+16
+00:00:48,234 --> 00:00:52,380
+the walk would need more than a hundred
+steps to get close to the bottom.
+
+17
+00:00:52,830 --> 00:00:55,680
+Now our learning rate from
+last time: one tenth.
+
+18
+00:00:56,130 --> 00:00:58,450
+The step price moves to zero point eight,
+
+19
+00:00:58,450 --> 00:01:00,940
+and the loss drops to
+about five point nine.
+
+20
+00:01:01,390 --> 00:01:02,500
+A good stride downhill.
+
+21
+00:01:02,950 --> 00:01:03,620
+Now a quarter.
+
+22
+00:01:04,070 --> 00:01:08,208
+The step price moves to two: right
+at the bottom. The loss is three,
+
+23
+00:01:08,208 --> 00:01:09,790
+the lowest it can be here.
+
+24
+00:01:10,240 --> 00:01:13,240
+Lucky. A perfect landing in one step.
+
+25
+00:01:13,690 --> 00:01:14,730
+Now one half.
+
+26
+00:01:15,180 --> 00:01:19,940
+The step price moves to four. The loss
+there is eleven: exactly where we started.
+
+27
+00:01:20,390 --> 00:01:24,750
+We jumped clean over the valley and landed
+at the same height on the other side.
+
+28
+00:01:25,200 --> 00:01:26,170
+No progress at all.
+
+29
+00:01:26,620 --> 00:01:28,000
+Now three quarters.
+
+30
+00:01:28,450 --> 00:01:34,180
+The step price moves to six. Let's check:
+the guesses are four, ten and sixteen.
+
+31
+00:01:34,630 --> 00:01:39,963
+The misses are minus five, minus one
+and plus three. Squared, twenty-five,
+
+32
+00:01:39,963 --> 00:01:40,900
+one and nine.
+
+33
+00:01:41,350 --> 00:01:45,200
+The loss is thirty-five. It went
+up, from eleven to thirty-five.
+
+34
+00:01:45,650 --> 00:01:48,610
+A step meant to go downhill
+made the loss worse.
+
+35
+00:01:49,060 --> 00:01:53,310
+And it gets worse. At step price
+six, the U is steep and climbing.
+
+36
+00:01:53,760 --> 00:01:58,390
+Using our rule from the derivatives
+lesson, four times, six minus two,
+
+37
+00:01:58,390 --> 00:02:00,440
+the derivative is plus sixteen.
+
+38
+00:02:00,890 --> 00:02:05,661
+Three quarters of sixteen is twelve,
+so the next step goes back by twelve:
+
+39
+00:02:05,661 --> 00:02:07,080
+from six to minus six.
+
+40
+00:02:07,530 --> 00:02:09,780
+The loss there is one
+hundred and thirty-one.
+
+41
+00:02:09,780 --> 00:02:11,830
+Each jump lands higher on the other wall.
+
+42
+00:02:12,280 --> 00:02:15,690
+The walk bounces out of the
+valley. This is called diverging.
+
+43
+00:02:16,140 --> 00:02:19,055
+The number we have been
+changing is the learning rate:
+
+44
+00:02:19,055 --> 00:02:21,700
+the fraction of the
+derivative we step each time.
+
+45
+00:02:22,150 --> 00:02:25,821
+Why can a big step fail? The
+derivative is a local reading,
+
+46
+00:02:25,821 --> 00:02:27,750
+true only near where you stand.
+
+47
+00:02:28,200 --> 00:02:32,410
+A big step trusts it too far, past
+the bottom, onto the other wall.
+
+48
+00:02:32,860 --> 00:02:37,370
+For this U, any learning rate
+above one half makes the loss grow.
+
+49
+00:02:37,820 --> 00:02:42,260
+Training means this repeated stepping
+that teaches a model its numbers.
+
+50
+00:02:42,710 --> 00:02:48,208
+This is what it is for: choosing the learning
+rate decides whether training is slow,
+
+51
+00:02:48,208 --> 00:02:49,190
+fast or broken.
+
+52
+00:02:49,640 --> 00:02:52,086
+In practice, people try a few rates,
+
+53
+00:02:52,086 --> 00:02:56,230
+and pick the largest one whose
+loss still goes down steadily.
+
+54
+00:02:56,680 --> 00:03:02,046
+Here is the trap: if the loss rises during
+training, the model is not always bad.
+
+55
+00:03:02,046 --> 00:03:04,100
+The step may simply be too big.
+
+56
+00:03:04,550 --> 00:03:07,180
+Lowering the learning
+rate is often the fix.
+
+57
+00:03:07,630 --> 00:03:12,613
+In Try it, slide the learning rate and
+press step, and watch the dot crawl,
+
+58
+00:03:12,613 --> 00:03:13,610
+land or bounce.
+
+59
+00:03:14,060 --> 00:03:18,347
+Then find the learning rate where the
+first step leaves the loss exactly where it
+
+60
+00:03:18,347 --> 00:03:18,770
+started.
+
+61
+00:03:19,220 --> 00:03:21,921
+Recap: the learning rate
+sets the step size,
+
+62
+00:03:21,921 --> 00:03:26,280
+and a step that is too big can jump
+over the valley and raise the loss.

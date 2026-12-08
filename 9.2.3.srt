@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:05,480
+So far, we only moved the step price.
+The middle rent stayed stuck at ten.
+
+2
+00:00:05,930 --> 00:00:08,940
+But the rent line has two
+numbers, and both can move.
+
+3
+00:00:09,390 --> 00:00:14,160
+Think of a machine with two knobs: one for
+the step price, one for the middle rent.
+
+4
+00:00:14,610 --> 00:00:17,280
+Every setting of the two
+knobs gives one loss.
+
+5
+00:00:17,730 --> 00:00:21,370
+Let's draw a map. Step price goes
+across, middle rent goes up.
+
+6
+00:00:21,820 --> 00:00:26,416
+Each spot on the map is one rent line.
+Its colour shows the loss of that line:
+
+7
+00:00:26,416 --> 00:00:28,950
+the brighter the spot,
+the bigger the loss.
+
+8
+00:00:29,400 --> 00:00:34,210
+Spots with the same loss are joined by
+rings, like height lines on a hiking map.
+
+9
+00:00:34,660 --> 00:00:39,090
+The rings circle one lowest spot:
+step price two, middle rent eleven.
+
+10
+00:00:39,540 --> 00:00:43,650
+There the loss is zero, because that
+line passes through all three dots.
+
+11
+00:00:44,100 --> 00:00:49,520
+We start at the flat line: step price
+zero, middle rent ten. Its loss is eleven.
+
+12
+00:00:49,970 --> 00:00:54,680
+Question: if you turn just one knob a
+little, how fast does the loss change?
+
+13
+00:00:55,130 --> 00:00:58,900
+First, hold the middle rent at
+ten and turn only the step price.
+
+14
+00:00:59,350 --> 00:01:02,540
+On the map, you walk straight
+across, along one row.
+
+15
+00:01:02,990 --> 00:01:07,507
+That row is exactly the U from the
+last lesson. At step price zero,
+
+16
+00:01:07,507 --> 00:01:09,530
+its derivative is minus eight.
+
+17
+00:01:09,980 --> 00:01:13,650
+Now hold the step price at zero
+and turn only the middle rent.
+
+18
+00:01:14,100 --> 00:01:16,940
+On the map, you walk straight
+up, along one column.
+
+19
+00:01:17,390 --> 00:01:20,850
+Middle rent ten gives a
+loss of eleven, as before.
+
+20
+00:01:21,300 --> 00:01:24,583
+With a step price of
+zero, the line stays flat.
+
+21
+00:01:24,583 --> 00:01:29,613
+Middle rent eleven means every guess
+is eleven. The misses are plus two,
+
+22
+00:01:29,613 --> 00:01:30,940
+zero and minus two.
+
+23
+00:01:31,390 --> 00:01:35,490
+Squared, they are four, zero
+and four. The loss is eight.
+
+24
+00:01:35,940 --> 00:01:40,976
+Middle rent twelve: the misses are
+plus three, plus one and minus one.
+
+25
+00:01:40,976 --> 00:01:44,070
+The loss is nine plus
+one plus one: eleven.
+
+26
+00:01:44,520 --> 00:01:49,310
+Along this column, the loss makes
+another U: eleven, eight, eleven.
+
+27
+00:01:49,760 --> 00:01:53,030
+Zoom in at middle rent ten,
+as we did last lesson.
+
+28
+00:01:53,480 --> 00:01:55,658
+Raise the middle rent by one tenth,
+
+29
+00:01:55,658 --> 00:01:59,080
+and the loss drops from eleven
+to ten point four three.
+
+30
+00:01:59,530 --> 00:02:04,930
+That is a drop of about six tenths for
+one tenth: a steepness of about minus six.
+
+31
+00:02:05,380 --> 00:02:08,740
+Zooming closer, it settles
+on exactly minus six.
+
+32
+00:02:09,190 --> 00:02:11,920
+Each of these readings is
+called a partial derivative.
+
+33
+00:02:12,370 --> 00:02:16,910
+Partial, because it looks at only one
+knob, while the other is held fixed.
+
+34
+00:02:17,360 --> 00:02:20,590
+So at our starting line, there
+are two partial derivatives.
+
+35
+00:02:21,040 --> 00:02:26,288
+With respect to the step price: minus
+eight. With respect to the middle rent:
+
+36
+00:02:26,288 --> 00:02:26,970
+minus six.
+
+37
+00:02:27,420 --> 00:02:30,710
+"With respect to" just
+means: which knob we turned.
+
+38
+00:02:31,160 --> 00:02:34,900
+Both are negative. So turning
+either knob up lowers the loss.
+
+39
+00:02:35,350 --> 00:02:38,697
+Ignoring the minus signs,
+eight is bigger than six.
+
+40
+00:02:38,697 --> 00:02:43,620
+So the same tiny turn lowers the loss
+a little more on the step price knob.
+
+41
+00:02:44,070 --> 00:02:48,981
+In a formula: a partial derivative is
+the derivative with one input moving,
+
+42
+00:02:48,981 --> 00:02:50,880
+and every other input frozen.
+
+43
+00:02:51,330 --> 00:02:56,270
+In words: wiggle one knob, keep the
+rest still, and read the steepness.
+
+44
+00:02:56,720 --> 00:02:59,678
+This is what it is for:
+a model has many numbers,
+
+45
+00:02:59,678 --> 00:03:03,480
+and partial derivatives tell you
+how each one affects the loss.
+
+46
+00:03:03,930 --> 00:03:08,620
+Here is a trap. Each partial derivative
+assumes the other knob stays still.
+
+47
+00:03:09,070 --> 00:03:12,120
+It does not tell you what happens
+when you turn both knobs at once.
+
+48
+00:03:12,570 --> 00:03:17,566
+And neither one alone can bring the loss
+to zero. Turning only the step price,
+
+49
+00:03:17,566 --> 00:03:19,360
+the best you reach is three.
+
+50
+00:03:19,810 --> 00:03:24,250
+To combine the two readings into one
+direction, we need the next lesson.
+
+51
+00:03:24,700 --> 00:03:27,426
+In Try it, freeze one
+knob and slide the other,
+
+52
+00:03:27,426 --> 00:03:30,790
+and watch the dot move along
+a row or a column of the map.
+
+53
+00:03:31,240 --> 00:03:35,400
+Then find a starting spot where the partial
+derivative for the middle rent is zero.
+
+54
+00:03:35,850 --> 00:03:36,223
+Recap:
+
+55
+00:03:36,223 --> 00:03:41,193
+a partial derivative measures how the loss
+changes when one number moves and all
+
+56
+00:03:41,193 --> 00:03:42,560
+others are held fixed.

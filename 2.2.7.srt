@@ -1,0 +1,218 @@
+1
+00:00:00,800 --> 00:00:04,250
+You look again at the bike
+station's six dry afternoon hours.
+
+2
+00:00:04,700 --> 00:00:07,010
+The dots rise as the temperature rises.
+
+3
+00:00:07,460 --> 00:00:10,060
+How close are they to
+a straight rising line?
+
+4
+00:00:10,510 --> 00:00:14,590
+Each dot shows temperature in
+degrees Celsius and rentals in bikes.
+
+5
+00:00:15,040 --> 00:00:17,320
+Mark the mean temperature
+at twenty degrees.
+
+6
+00:00:17,770 --> 00:00:20,480
+Mark the mean rental count at forty bikes.
+
+7
+00:00:20,930 --> 00:00:25,010
+Each mean is the amount each hour would
+get if its total were shared equally.
+
+8
+00:00:25,460 --> 00:00:28,870
+The warmest hour sits ten
+degrees right of the first mark.
+
+9
+00:00:29,320 --> 00:00:31,730
+It sits twenty bikes
+above the second mark.
+
+10
+00:00:32,180 --> 00:00:33,890
+Those gaps use different units.
+
+11
+00:00:34,340 --> 00:00:38,270
+Imagine measuring both gaps with
+rulers made for this set of dots.
+
+12
+00:00:38,720 --> 00:00:42,750
+On each ruler, one step is the
+usual size of a gap from its mean.
+
+13
+00:00:43,200 --> 00:00:47,290
+We use a measure of spread called
+the standard deviation for that step.
+
+14
+00:00:47,740 --> 00:00:51,670
+These six hours form our sample,
+the small set of hours we are using.
+
+15
+00:00:52,120 --> 00:00:55,340
+The temperature step is about
+seven point four eight degrees.
+
+16
+00:00:55,790 --> 00:00:58,800
+The rental step is about
+fourteen point four nine bikes.
+
+17
+00:00:59,250 --> 00:01:02,410
+The warmest hour is a little
+over one step to the right.
+
+18
+00:01:02,860 --> 00:01:04,750
+It is also a little over one step up.
+
+19
+00:01:05,200 --> 00:01:08,900
+The coldest hour goes left and
+down by those same amounts.
+
+20
+00:01:09,350 --> 00:01:11,300
+Now the two rulers speak in steps.
+
+21
+00:01:11,750 --> 00:01:12,372
+Last time,
+
+22
+00:01:12,372 --> 00:01:17,410
+we found the covariance by multiplying
+the paired gaps and combining the results.
+
+23
+00:01:17,860 --> 00:01:22,790
+Covariance tells us the direction, but
+its size changes if we change units.
+
+24
+00:01:23,240 --> 00:01:25,830
+Our sample covariance is
+one hundred and eight.
+
+25
+00:01:26,280 --> 00:01:29,020
+First multiply the two
+ruler steps together.
+
+26
+00:01:29,470 --> 00:01:31,770
+Now divide one hundred
+and eight by that result.
+
+27
+00:01:32,220 --> 00:01:35,010
+That gives us about zero
+point nine nine six.
+
+28
+00:01:35,460 --> 00:01:37,320
+We call this number the
+Pearson correlation.
+
+29
+00:01:37,770 --> 00:01:41,100
+It measures the direction and
+strength of a straight-line pattern.
+
+30
+00:01:41,550 --> 00:01:43,520
+Here is the formula in words.
+
+31
+00:01:43,970 --> 00:01:48,937
+Pearson correlation equals covariance
+divided by the product of the two standard
+
+32
+00:01:48,937 --> 00:01:49,620
+deviations.
+
+33
+00:01:50,070 --> 00:01:53,600
+The product is what you get when
+you multiply the two steps.
+
+34
+00:01:54,050 --> 00:01:56,890
+The result is near plus
+one for these hours.
+
+35
+00:01:57,340 --> 00:02:01,250
+Plus one would mean every dot
+lies on one rising straight line.
+
+36
+00:02:01,700 --> 00:02:05,280
+Minus one would mean every dot
+lies on one falling straight line.
+
+37
+00:02:05,730 --> 00:02:09,170
+Near zero means there is little
+straight-line association.
+
+38
+00:02:09,620 --> 00:02:13,180
+An association is a pattern
+between two measured things.
+
+39
+00:02:13,630 --> 00:02:17,830
+Changing from bikes to wheels scales
+both parts of the division equally.
+
+40
+00:02:18,280 --> 00:02:19,760
+That keeps the result the same.
+
+41
+00:02:20,210 --> 00:02:24,736
+Use Pearson correlation to compare
+straight-line patterns measured in different
+
+42
+00:02:24,736 --> 00:02:25,080
+units.
+
+43
+00:02:25,530 --> 00:02:29,740
+A common trap is to think a number near
+zero means there is no pattern at all.
+
+44
+00:02:30,190 --> 00:02:33,770
+A curved pattern can hide behind
+a small number, so check the dots.
+
+45
+00:02:34,220 --> 00:02:38,597
+Pearson correlation puts a straight-line
+pattern on a scale from minus one to plus
+
+46
+00:02:38,597 --> 00:02:38,810
+one.

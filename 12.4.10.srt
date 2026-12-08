@@ -1,0 +1,350 @@
+1
+00:00:00,800 --> 00:00:05,663
+Imagine your repair team receives a warning
+that a water pump is almost certain to
+
+2
+00:00:05,663 --> 00:00:05,960
+fail.
+
+3
+00:00:06,410 --> 00:00:09,538
+Your workers spend valuable
+time preparing a replacement,
+
+4
+00:00:09,538 --> 00:00:11,020
+but the pump keeps working.
+
+5
+00:00:11,470 --> 00:00:16,650
+Should a very confident wrong prediction
+receive a much larger penalty than an
+
+6
+00:00:16,650 --> 00:00:17,580
+uncertain one?
+
+7
+00:00:18,030 --> 00:00:20,780
+Let's bring back three of
+our twelve water pump cards.
+
+8
+00:00:21,230 --> 00:00:24,860
+Pump one has a predicted failure
+chance of ninety percent.
+
+9
+00:00:25,310 --> 00:00:28,860
+Pumps two and three each
+have a sixty percent chance.
+
+10
+00:00:29,310 --> 00:00:34,090
+During the next ten hours, pump two
+fails, but pumps one and three do not.
+
+11
+00:00:34,540 --> 00:00:39,030
+We mark pump two with a red diamond
+and the other two with green circles.
+
+12
+00:00:39,480 --> 00:00:44,630
+Each pump has two possible outcomes:
+failure or no failure within ten hours.
+
+13
+00:00:45,080 --> 00:00:49,580
+Let's draw each predicted chance as a
+bar containing one hundred small blocks.
+
+14
+00:00:50,030 --> 00:00:55,760
+For pump two, sixty blocks represent failure,
+leaving forty blocks for no failure.
+
+15
+00:00:56,210 --> 00:00:57,654
+The pump actually failed,
+
+16
+00:00:57,654 --> 00:01:01,120
+so we highlight the sixty blocks
+representing what happened.
+
+17
+00:01:01,570 --> 00:01:04,670
+Pump three has the same
+prediction, but it did not fail.
+
+18
+00:01:05,120 --> 00:01:09,330
+This time, we highlight the forty
+blocks representing no failure.
+
+19
+00:01:09,780 --> 00:01:14,260
+Now look at pump one, with its predicted
+failure chance of ninety percent.
+
+20
+00:01:14,710 --> 00:01:17,860
+That leaves only ten blocks
+for the chance of no failure.
+
+21
+00:01:18,310 --> 00:01:21,530
+The pump did not fail, so we
+highlight those ten blocks.
+
+22
+00:01:21,980 --> 00:01:25,980
+Notice that the tool gave very little
+chance to what actually happened.
+
+23
+00:01:26,430 --> 00:01:30,600
+We want our penalty to grow sharply
+as that chance becomes smaller.
+
+24
+00:01:31,050 --> 00:01:34,450
+Let's draw a picture showing
+how such a penalty could work.
+
+25
+00:01:34,900 --> 00:01:39,530
+Along the horizontal line, we place the
+chance assigned to what actually happened.
+
+26
+00:01:39,980 --> 00:01:43,130
+Along the vertical line, we
+show the size of the penalty.
+
+27
+00:01:43,580 --> 00:01:44,933
+At one hundred percent,
+
+28
+00:01:44,933 --> 00:01:49,700
+the penalty is zero because the tool
+predicted the actual outcome with certainty.
+
+29
+00:01:50,150 --> 00:01:54,250
+At fifty percent, the penalty
+is about zero point six nine.
+
+30
+00:01:54,700 --> 00:01:59,087
+Halving that chance to twenty-five percent
+raises the penalty to about one point
+
+31
+00:01:59,087 --> 00:01:59,690
+three nine.
+
+32
+00:02:00,140 --> 00:02:04,855
+Halving it again to twelve and a half
+percent raises the penalty to about two point
+
+33
+00:02:04,855 --> 00:02:05,480
+zero eight.
+
+34
+00:02:05,930 --> 00:02:10,290
+Notice that each time we halve the chance,
+we add the same amount to the penalty.
+
+35
+00:02:10,740 --> 00:02:15,750
+As we approach zero percent, our penalty
+curve climbs more and more steeply.
+
+36
+00:02:16,200 --> 00:02:20,110
+This curve uses a mathematical
+calculation called the natural logarithm.
+
+37
+00:02:20,560 --> 00:02:24,853
+A logarithm turns equal multiplying
+steps into equal adding steps,
+
+38
+00:02:24,853 --> 00:02:27,520
+just as we saw with our repeated halving.
+
+39
+00:02:27,970 --> 00:02:31,630
+This way of measuring probability
+mistakes is called log loss.
+
+40
+00:02:32,080 --> 00:02:36,000
+Let's use our penalty curve to measure
+the mistakes on our three pumps.
+
+41
+00:02:36,450 --> 00:02:40,830
+For pump two, the tool assigned sixty
+percent to what actually happened.
+
+42
+00:02:41,280 --> 00:02:45,880
+Reading from our curve gives a penalty
+of about zero point five one one.
+
+43
+00:02:46,330 --> 00:02:50,880
+For pump three, the tool assigned forty
+percent to what actually happened.
+
+44
+00:02:51,330 --> 00:02:54,670
+Its penalty is about
+zero point nine one six.
+
+45
+00:02:55,120 --> 00:02:59,430
+For pump one, the tool assigned only
+ten percent to what actually happened.
+
+46
+00:02:59,880 --> 00:03:04,220
+Its penalty is much larger, at
+about two point three zero three.
+
+47
+00:03:04,670 --> 00:03:09,450
+Now let's bring back all twelve pump cards
+and calculate a penalty for each one.
+
+48
+00:03:09,900 --> 00:03:15,048
+Adding all twelve penalties using their full
+calculation results gives approximately
+
+49
+00:03:15,048 --> 00:03:16,580
+six point two seven nine.
+
+50
+00:03:17,030 --> 00:03:22,210
+Dividing this total by twelve gives
+approximately zero point five two three.
+
+51
+00:03:22,660 --> 00:03:26,000
+This is our tool's mean log
+loss across the twelve pumps.
+
+52
+00:03:26,450 --> 00:03:29,100
+Now let's write the
+calculation as a short formula.
+
+53
+00:03:29,550 --> 00:03:29,913
+First,
+
+54
+00:03:29,913 --> 00:03:34,758
+write the chance assigned to what actually
+happened as a number between zero and
+
+55
+00:03:34,758 --> 00:03:35,000
+one.
+
+56
+00:03:35,450 --> 00:03:39,210
+Sixty percent, for example,
+becomes zero point six.
+
+57
+00:03:39,660 --> 00:03:44,190
+Find its natural logarithm using
+the calculator button marked L N.
+
+58
+00:03:44,640 --> 00:03:49,430
+Change the sign of that result to turn
+it into a positive penalty, or zero.
+
+59
+00:03:49,880 --> 00:03:52,704
+Mean log loss equals the
+sum of these penalties,
+
+60
+00:03:52,704 --> 00:03:54,880
+divided by the number of predictions.
+
+61
+00:03:55,330 --> 00:04:00,566
+Use log loss to compare probability
+predictions when being confidently wrong is
+
+62
+00:04:00,566 --> 00:04:02,090
+especially undesirable.
+
+63
+00:04:02,540 --> 00:04:06,210
+Smaller scores are better, and
+zero is the best possible score.
+
+64
+00:04:06,660 --> 00:04:11,258
+But look at what happens when the tool
+gives the actual outcome only a one percent
+
+65
+00:04:11,258 --> 00:04:11,650
+chance.
+
+66
+00:04:12,100 --> 00:04:15,480
+The penalty rises to about
+four point six zero five.
+
+67
+00:04:15,930 --> 00:04:19,150
+If the tool gives what
+actually happens zero chance,
+
+68
+00:04:19,150 --> 00:04:21,750
+the penalty grows without any upper limit.
+
+69
+00:04:22,200 --> 00:04:22,892
+Be careful:
+
+70
+00:04:22,892 --> 00:04:28,055
+one extremely confident wrong prediction
+can overwhelm the results from many other
+
+71
+00:04:28,055 --> 00:04:28,810
+predictions.
+
+72
+00:04:29,260 --> 00:04:29,879
+Remember:
+
+73
+00:04:29,879 --> 00:04:35,453
+log loss rewards giving high chances to
+what really happens and heavily penalizes
+
+74
+00:04:35,453 --> 00:04:36,760
+confident mistakes.

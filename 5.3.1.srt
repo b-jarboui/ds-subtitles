@@ -1,0 +1,258 @@
+1
+00:00:00,800 --> 00:00:02,430
+Imagine you run a parcel depot.
+
+2
+00:00:02,880 --> 00:00:08,320
+Many parcels arrive on time. Others arrive
+ten, twenty or even thirty minutes late.
+
+3
+00:00:08,770 --> 00:00:13,050
+You would like to know how late a whole
+day could be, before that day happens.
+
+4
+00:00:13,500 --> 00:00:18,580
+One way is to play out many pretend days on
+a computer. This is called a simulation.
+
+5
+00:00:19,030 --> 00:00:23,950
+A simulation needs chance inside it,
+like tossing a coin or rolling a dice.
+
+6
+00:00:24,400 --> 00:00:28,630
+But a computer cannot toss a real
+coin. It only follows instructions.
+
+7
+00:00:29,080 --> 00:00:32,110
+So it uses a recipe:
+a fixed list of steps.
+
+8
+00:00:32,560 --> 00:00:35,869
+Picture a small machine. You
+put a number in, it stirs it,
+
+9
+00:00:35,869 --> 00:00:37,410
+and a new number comes out.
+
+10
+00:00:37,860 --> 00:00:43,040
+Then that new number goes back in, and
+the next one comes out. Again and again.
+
+11
+00:00:43,490 --> 00:00:46,032
+Let's ask the recipe for five numbers,
+
+12
+00:00:46,032 --> 00:00:49,110
+and place each one on a
+line from zero to one.
+
+13
+00:00:49,560 --> 00:00:50,820
+Zero point nine four.
+
+14
+00:00:51,270 --> 00:00:53,040
+Zero point three six.
+
+15
+00:00:53,490 --> 00:00:54,960
+Zero point seven eight.
+
+16
+00:00:55,410 --> 00:00:56,630
+Zero point five nine.
+
+17
+00:00:57,080 --> 00:00:58,190
+Zero point two nine.
+
+18
+00:00:58,640 --> 00:01:01,178
+Each number lies between zero and one,
+
+19
+00:01:01,178 --> 00:01:04,250
+and every spot on that
+line is equally likely.
+
+20
+00:01:04,700 --> 00:01:09,650
+They jump around, with no pattern you can
+see. They look random, like real chance.
+
+21
+00:01:10,100 --> 00:01:13,760
+But they are not truly random. The
+recipe made them, step by step.
+
+22
+00:01:14,210 --> 00:01:18,880
+So we call them pseudorandom. Pseudo
+means: it looks like it, but it is not.
+
+23
+00:01:19,330 --> 00:01:21,949
+Every recipe needs a
+first number to put in.
+
+24
+00:01:21,949 --> 00:01:24,330
+This starting number is called the seed.
+
+25
+00:01:24,780 --> 00:01:27,010
+Our seed here was one hundred and one.
+
+26
+00:01:27,460 --> 00:01:31,490
+Now the surprising part. Let's run
+the recipe again, with the same seed,
+
+27
+00:01:31,490 --> 00:01:32,610
+one hundred and one.
+
+28
+00:01:33,060 --> 00:01:38,386
+Out come zero point nine four, zero
+point three six, zero point seven eight,
+
+29
+00:01:38,386 --> 00:01:41,330
+zero point five nine, zero point two nine.
+
+30
+00:01:41,780 --> 00:01:45,650
+Exactly the same five numbers,
+in exactly the same order.
+
+31
+00:01:46,100 --> 00:01:50,305
+Think of shuffling a deck of cards
+in a way you can repeat perfectly.
+
+32
+00:01:50,305 --> 00:01:52,560
+The seed is the name of that shuffle.
+
+33
+00:01:53,010 --> 00:01:56,416
+Now change the seed to another
+number. A fresh batch comes out,
+
+34
+00:01:56,416 --> 00:01:57,660
+with different numbers.
+
+35
+00:01:58,110 --> 00:02:00,220
+Why would we ever want
+the same numbers twice?
+
+36
+00:02:00,670 --> 00:02:05,590
+In the next lesson, you will see how these
+five numbers become five parcel delays.
+
+37
+00:02:06,040 --> 00:02:11,540
+As a preview, they become thirty, zero,
+twenty, ten and zero minutes late.
+
+38
+00:02:11,990 --> 00:02:16,973
+Their total is sixty minutes, shared
+by five parcels. So your report says:
+
+39
+00:02:16,973 --> 00:02:19,060
+twelve minutes late on average.
+
+40
+00:02:19,510 --> 00:02:21,860
+A colleague asks: how did you get twelve?
+
+41
+00:02:22,310 --> 00:02:26,950
+With the seed, she can replay the
+exact same batch and check every step.
+
+42
+00:02:27,400 --> 00:02:31,070
+Without the seed, that batch is
+gone, and nobody can check it.
+
+43
+00:02:31,520 --> 00:02:34,930
+On screen, the whole
+method is two short lines.
+
+44
+00:02:35,380 --> 00:02:38,220
+Line one: seed equals one hundred and one.
+
+45
+00:02:38,670 --> 00:02:41,410
+Line two: draw five uniform numbers.
+
+46
+00:02:41,860 --> 00:02:45,878
+Uniform means every spot between
+zero and one is equally likely.
+
+47
+00:02:45,878 --> 00:02:48,640
+You met it in the lesson
+on the uniform law.
+
+48
+00:02:49,090 --> 00:02:52,722
+That is what the seed is for. It
+makes a simulation repeatable,
+
+49
+00:02:52,722 --> 00:02:55,490
+so you and others can
+check it and fix mistakes.
+
+50
+00:02:55,940 --> 00:02:59,990
+Here is a common trap. Suppose you
+want ten different pretend days.
+
+51
+00:03:00,440 --> 00:03:04,650
+If you start every day with the same
+seed, all ten days come out identical.
+
+52
+00:03:05,100 --> 00:03:09,573
+You would think you have ten days of
+evidence. In truth, you have one day,
+
+53
+00:03:09,573 --> 00:03:10,600
+copied ten times.
+
+54
+00:03:11,050 --> 00:03:15,820
+So: keep the seed to replay a run,
+and use new seeds for new runs.
+
+55
+00:03:16,270 --> 00:03:20,484
+In one sentence: a computer's
+random numbers come from a recipe,
+
+56
+00:03:20,484 --> 00:03:23,250
+and the seed lets you replay them exactly.

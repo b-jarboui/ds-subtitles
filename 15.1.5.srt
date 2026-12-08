@@ -1,0 +1,306 @@
+1
+00:00:00,800 --> 00:00:05,280
+Imagine your study app is still learning
+which prompt helps more learners return.
+
+2
+00:00:05,730 --> 00:00:09,240
+Prompt A offers a quiz, and
+prompt B offers a reminder.
+
+3
+00:00:09,690 --> 00:00:13,010
+The first learner receives
+A and returns the next day.
+
+4
+00:00:13,460 --> 00:00:16,480
+The second learner receives
+B and does not return.
+
+5
+00:00:16,930 --> 00:00:19,970
+A has an estimated return
+rate of one hundred percent.
+
+6
+00:00:20,420 --> 00:00:23,230
+B has an estimated return
+rate of zero percent.
+
+7
+00:00:23,680 --> 00:00:27,640
+But surely many other return rates
+are still possible for both prompts.
+
+8
+00:00:28,090 --> 00:00:32,295
+Imagine a bag containing cards
+marked with possible return rates,
+
+9
+00:00:32,295 --> 00:00:34,430
+from zero to one hundred percent.
+
+10
+00:00:34,880 --> 00:00:36,538
+Before we collect any results,
+
+11
+00:00:36,538 --> 00:00:39,910
+all parts of this range have an
+equal chance of being chosen.
+
+12
+00:00:40,360 --> 00:00:44,260
+As we collect returns, we add more
+cards with higher return rates.
+
+13
+00:00:44,710 --> 00:00:47,792
+As we collect results where
+learners do not return,
+
+14
+00:00:47,792 --> 00:00:50,330
+we add more cards with lower return rates.
+
+15
+00:00:50,780 --> 00:00:53,590
+Now imagine drawing one card
+from each prompt's bag.
+
+16
+00:00:54,040 --> 00:00:56,940
+We choose the prompt whose card
+shows the higher return rate.
+
+17
+00:00:57,390 --> 00:00:59,560
+This idea is called Thompson sampling.
+
+18
+00:01:00,010 --> 00:01:04,260
+In practice, the app uses a smooth
+curve instead of a bag of cards.
+
+19
+00:01:04,710 --> 00:01:07,960
+The curve shows which return rates
+have a greater chance of being drawn.
+
+20
+00:01:08,410 --> 00:01:13,100
+Where the curve is higher, nearby return
+rates have a greater chance of being drawn.
+
+21
+00:01:13,550 --> 00:01:16,740
+This particular kind of curve
+is called a Beta distribution.
+
+22
+00:01:17,190 --> 00:01:21,070
+We describe each curve using two
+numbers, both starting at one.
+
+23
+00:01:21,520 --> 00:01:24,270
+Each return adds one to the first number.
+
+24
+00:01:24,720 --> 00:01:29,070
+Each result where a learner does not
+return adds one to the second number.
+
+25
+00:01:29,520 --> 00:01:33,590
+After our first two learners,
+A has the numbers two and one.
+
+26
+00:01:34,040 --> 00:01:35,980
+B has the numbers one and two.
+
+27
+00:01:36,430 --> 00:01:39,361
+A's curve is higher towards
+larger return rates,
+
+28
+00:01:39,361 --> 00:01:42,720
+while B's curve is higher
+towards smaller return rates.
+
+29
+00:01:43,170 --> 00:01:46,040
+Now let's watch the app choose
+a prompt for the next learner.
+
+30
+00:01:46,490 --> 00:01:49,960
+We draw a possible return rate
+of seventy percent for A.
+
+31
+00:01:50,410 --> 00:01:53,630
+We draw a possible return
+rate of thirty percent for B.
+
+32
+00:01:54,080 --> 00:01:57,160
+A has the higher drawn
+rate, so the app chooses A.
+
+33
+00:01:57,610 --> 00:01:59,240
+The learner does not return.
+
+34
+00:01:59,690 --> 00:02:04,480
+A's two numbers become two and two,
+and its curve now peaks in the middle.
+
+35
+00:02:04,930 --> 00:02:08,800
+For the next learner, we draw new
+return rates from both curves.
+
+36
+00:02:09,250 --> 00:02:13,730
+This time, we draw forty percent
+for A and sixty percent for B.
+
+37
+00:02:14,180 --> 00:02:17,130
+B has the higher drawn
+rate, so the app chooses B.
+
+38
+00:02:17,580 --> 00:02:21,890
+The learner returns, and B's
+two numbers become two and two.
+
+39
+00:02:22,340 --> 00:02:24,270
+Both curves now have the same shape.
+
+40
+00:02:24,720 --> 00:02:29,890
+For our next learner, we draw thirty
+percent for A and eighty percent for B.
+
+41
+00:02:30,340 --> 00:02:33,660
+The app chooses B again because
+B has the higher drawn rate.
+
+42
+00:02:34,110 --> 00:02:38,480
+The learner returns, and B's two
+numbers become three and two.
+
+43
+00:02:38,930 --> 00:02:43,160
+B's curve now gives higher return
+rates a greater chance of being drawn.
+
+44
+00:02:43,610 --> 00:02:47,280
+Watch as the app continues making
+choices and collecting results.
+
+45
+00:02:47,730 --> 00:02:48,683
+With many results,
+
+46
+00:02:48,683 --> 00:02:52,600
+the curves tend to become narrower
+around the return rates the app learns.
+
+47
+00:02:53,050 --> 00:02:55,850
+A's curve tends to gather
+around fifty percent.
+
+48
+00:02:56,300 --> 00:02:59,390
+B's curve tends to gather
+around seventy percent.
+
+49
+00:02:59,840 --> 00:03:04,120
+B's drawn rate becomes more likely
+to be higher than A's drawn rate.
+
+50
+00:03:04,570 --> 00:03:07,840
+The app therefore chooses
+B more often as it learns.
+
+51
+00:03:08,290 --> 00:03:10,840
+Now let's write the rule
+that updates each curve.
+
+52
+00:03:11,290 --> 00:03:14,520
+The first number equals one
+plus the number of returns.
+
+53
+00:03:14,970 --> 00:03:19,040
+The second number equals one plus the
+number of learners who do not return.
+
+54
+00:03:19,490 --> 00:03:23,320
+These two numbers define the Beta
+distribution for each prompt.
+
+55
+00:03:23,770 --> 00:03:28,385
+Thompson sampling helps us earn rewards
+while exploring choices whose return rates
+
+56
+00:03:28,385 --> 00:03:29,510
+are still uncertain.
+
+57
+00:03:29,960 --> 00:03:32,106
+Unlike epsilon-greedy selection,
+
+58
+00:03:32,106 --> 00:03:37,000
+the method changes its exploration
+naturally as it collects more results.
+
+59
+00:03:37,450 --> 00:03:43,420
+But be careful: a drawn return rate is
+only one possible rate, not a known rate.
+
+60
+00:03:43,870 --> 00:03:47,470
+Even a prompt with a high drawn
+rate can receive a reward of zero.
+
+61
+00:03:47,920 --> 00:03:48,973
+In the next lesson,
+
+62
+00:03:48,973 --> 00:03:52,630
+we will use information about each
+learner to make better choices.
+
+63
+00:03:53,080 --> 00:03:58,015
+Remember: Thompson sampling draws possible
+return rates, chooses the highest,
+
+64
+00:03:58,015 --> 00:04:00,450
+and learns from every observed result.

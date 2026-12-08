@@ -1,0 +1,335 @@
+1
+00:00:00,800 --> 00:00:06,670
+Imagine the café mails coffee beans and
+asks: how consistent are our delivery times?
+
+2
+00:00:07,120 --> 00:00:10,125
+Let's look at seven
+parcels from a normal week,
+
+3
+00:00:10,125 --> 00:00:12,490
+shown as glowing dots on a days line.
+
+4
+00:00:12,940 --> 00:00:18,390
+They took three, four, four,
+five, six, six, and seven days.
+
+5
+00:00:18,840 --> 00:00:24,365
+Added together, those seven parcels took
+thirty-five days, so the mean, or average,
+
+6
+00:00:24,365 --> 00:00:25,230
+is five days.
+
+7
+00:00:25,680 --> 00:00:30,735
+Each arrow shows a parcel's gap from that
+mean of five days—how early or late it
+
+8
+00:00:30,735 --> 00:00:31,240
+arrived.
+
+9
+00:00:31,690 --> 00:00:36,570
+Starting on the left, three days is
+two days below five, giving minus two.
+
+10
+00:00:37,020 --> 00:00:41,670
+The two four-day parcels are one day
+below five, giving minus one each.
+
+11
+00:00:42,120 --> 00:00:45,700
+Five days sits right on the
+mean, so its gap is zero.
+
+12
+00:00:46,150 --> 00:00:50,960
+On the late side, the two six-day parcels
+mirror the fours at plus one each.
+
+13
+00:00:51,410 --> 00:00:53,870
+And seven days mirrors three at plus two.
+
+14
+00:00:54,320 --> 00:00:59,760
+Every early gap has a matching late gap,
+so adding all seven cancels out to zero.
+
+15
+00:01:00,210 --> 00:01:03,790
+That zero hides how spread
+out the deliveries really are.
+
+16
+00:01:04,240 --> 00:01:09,310
+To stop early and late from cancelling,
+we turn each gap into a square on screen.
+
+17
+00:01:09,760 --> 00:01:13,690
+We find each square's area by
+multiplying the gap by itself.
+
+18
+00:01:14,140 --> 00:01:16,791
+Multiplying by a minus flips the sign,
+
+19
+00:01:16,791 --> 00:01:20,280
+so a negative times itself
+flips back to positive.
+
+20
+00:01:20,730 --> 00:01:24,500
+Start on the left with three
+days, whose gap is minus two.
+
+21
+00:01:24,950 --> 00:01:30,280
+Minus two times minus two gives four,
+shown as a square two days on each side.
+
+22
+00:01:30,730 --> 00:01:33,222
+Just as feet times feet makes square feet,
+
+23
+00:01:33,222 --> 00:01:36,010
+two days times two days
+makes four square days.
+
+24
+00:01:36,460 --> 00:01:40,600
+A square day sounds odd for time,
+and we will revisit that trap soon.
+
+25
+00:01:41,050 --> 00:01:44,830
+Next, the two four-day parcels
+each have a gap of minus one.
+
+26
+00:01:45,280 --> 00:01:48,930
+Minus one times minus one
+gives one square day each.
+
+27
+00:01:49,380 --> 00:01:54,260
+Five days has zero gap, so it
+makes no square at all—area zero.
+
+28
+00:01:54,710 --> 00:01:57,940
+On the late side, the gaps
+mirror the early ones.
+
+29
+00:01:58,390 --> 00:02:01,278
+Each six-day parcel makes a square of one,
+
+30
+00:02:01,278 --> 00:02:04,510
+and seven days makes a
+matching square of four.
+
+31
+00:02:04,960 --> 00:02:10,070
+Notice that doubling a gap from one day
+to two made its square four times bigger.
+
+32
+00:02:10,520 --> 00:02:13,910
+Why do we want a two-day delay
+to count four times as much?
+
+33
+00:02:14,360 --> 00:02:18,062
+For a coffee customer, one
+day late is a small problem,
+
+34
+00:02:18,062 --> 00:02:20,620
+but a bigger delay really hurts trust.
+
+35
+00:02:21,070 --> 00:02:25,089
+Squaring makes big delays stand
+out far more than tiny ones,
+
+36
+00:02:25,089 --> 00:02:27,300
+unlike just dropping minus signs.
+
+37
+00:02:27,750 --> 00:02:30,220
+Now add all seven square areas together.
+
+38
+00:02:30,670 --> 00:02:34,180
+The two end squares give four
+plus four, making eight.
+
+39
+00:02:34,630 --> 00:02:39,900
+Adding the four small squares of one
+reaches twelve, and zero changes nothing.
+
+40
+00:02:40,350 --> 00:02:43,490
+So the seven squares
+total twelve square days.
+
+41
+00:02:43,940 --> 00:02:44,970
+Why not stop at twelve?
+
+42
+00:02:45,420 --> 00:02:48,677
+A busier week with more parcels
+would have a bigger total,
+
+43
+00:02:48,677 --> 00:02:50,250
+even with steady deliveries.
+
+44
+00:02:50,700 --> 00:02:52,350
+To compare weeks fairly,
+
+45
+00:02:52,350 --> 00:02:56,680
+imagine sharing that total area
+equally across all the parcels.
+
+46
+00:02:57,130 --> 00:03:01,110
+Sharing equally gives the
+average square area per parcel.
+
+47
+00:03:01,560 --> 00:03:04,284
+Because it measures how
+much deliveries vary,
+
+48
+00:03:04,284 --> 00:03:07,190
+that average square area
+is called the variance.
+
+49
+00:03:07,640 --> 00:03:11,590
+Let's share our twelve square days
+equally across the seven parcels.
+
+50
+00:03:12,040 --> 00:03:15,394
+Seven ones is seven, and
+seven twos is fourteen,
+
+51
+00:03:15,394 --> 00:03:18,120
+so each share sits between one and two.
+
+52
+00:03:18,570 --> 00:03:23,950
+Give each parcel one whole square first,
+using seven and leaving five left over.
+
+53
+00:03:24,400 --> 00:03:29,845
+Splitting those five leftover squares
+seven ways adds about zero point seven one,
+
+54
+00:03:29,845 --> 00:03:30,920
+shown on screen.
+
+55
+00:03:31,370 --> 00:03:36,740
+Altogether, the variance is about one
+point seven one square days—just under two.
+
+56
+00:03:37,190 --> 00:03:40,910
+On screen, this whole method
+now appears in one short line.
+
+57
+00:03:41,360 --> 00:03:44,860
+In statistics, a gap from the
+mean is called a deviation.
+
+58
+00:03:45,310 --> 00:03:49,590
+Multiply a gap by itself, and
+you get a squared deviation.
+
+59
+00:03:50,040 --> 00:03:53,361
+So variance is the total
+of all squared deviations,
+
+60
+00:03:53,361 --> 00:03:55,510
+divided by the number of parcels.
+
+61
+00:03:55,960 --> 00:03:59,400
+For our seven parcels, that
+is twelve divided by seven.
+
+62
+00:03:59,850 --> 00:04:05,106
+When two weeks both average five days,
+the larger variance means more scattered,
+
+63
+00:04:05,106 --> 00:04:06,880
+less consistent deliveries.
+
+64
+00:04:07,330 --> 00:04:13,450
+If every parcel took five days, every gap
+would be zero, giving a variance of zero.
+
+65
+00:04:13,900 --> 00:04:19,330
+Watch out for one trap: one point seven
+one is in square days, not ordinary days.
+
+66
+00:04:19,780 --> 00:04:23,710
+You can picture square feet on a
+floor, not square days on a calendar.
+
+67
+00:04:24,160 --> 00:04:27,870
+So do not read that number as a
+typical delay of almost two days.
+
+68
+00:04:28,320 --> 00:04:28,621
+Soon,
+
+69
+00:04:28,621 --> 00:04:33,500
+we will find the side length of that
+average square to get back to ordinary days.
+
+70
+00:04:33,950 --> 00:04:37,059
+Variance averages the
+squared gaps from the mean,
+
+71
+00:04:37,059 --> 00:04:39,660
+giving one number to compare consistency.

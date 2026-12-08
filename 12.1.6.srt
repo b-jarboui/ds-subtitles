@@ -1,0 +1,233 @@
+1
+00:00:00,800 --> 00:00:04,090
+Two teammates suggest different
+rules for the music app.
+
+2
+00:00:04,540 --> 00:00:07,020
+One says to guess cancel below five hours.
+
+3
+00:00:07,470 --> 00:00:10,230
+The other says to guess
+cancel below ten hours.
+
+4
+00:00:10,680 --> 00:00:12,620
+Which rule should you
+take to the final test?
+
+5
+00:00:13,070 --> 00:00:14,720
+Let’s set up the check
+again from the start.
+
+6
+00:00:15,170 --> 00:00:18,970
+Picture the five test cards locked
+away until the choice is final.
+
+7
+00:00:19,420 --> 00:00:23,140
+Spread the fifteen cards we had set
+aside for learning on the table.
+
+8
+00:00:23,590 --> 00:00:26,610
+Leave ten training cards
+in one pile for learning.
+
+9
+00:00:27,060 --> 00:00:31,270
+Move the other five into a second
+pile for choosing between rules.
+
+10
+00:00:31,710 --> 00:00:36,299
+Think of those five cards as a practice
+quiz for comparing two ways to solve a
+
+11
+00:00:36,299 --> 00:00:36,770
+problem.
+
+12
+00:00:37,220 --> 00:00:40,250
+The pile you use to choose is
+called the validation set.
+
+13
+00:00:40,700 --> 00:00:44,140
+We have ten cards for learning,
+which is half of all twenty.
+
+14
+00:00:44,590 --> 00:00:47,700
+The five cards for choosing
+are a quarter of all twenty.
+
+15
+00:00:48,150 --> 00:00:50,910
+The five locked test cards
+make up the last quarter.
+
+16
+00:00:51,360 --> 00:00:54,750
+The number where a rule changes
+its answer is called a cutoff.
+
+17
+00:00:55,200 --> 00:00:59,790
+With either rule, guess stay when the hours
+played equal the cutoff or go above it.
+
+18
+00:01:00,240 --> 00:01:04,270
+On the ten training cards, the
+five-hour rule gets all ten right.
+
+19
+00:01:04,720 --> 00:01:06,720
+The ten-hour rule gets nine right.
+
+20
+00:01:07,170 --> 00:01:10,470
+It guesses cancel for Dina’s
+April renewal, but she stayed.
+
+21
+00:01:10,920 --> 00:01:15,080
+Now draw two columns for guesses
+beside the five validation cards.
+
+22
+00:01:15,530 --> 00:01:19,080
+Bea played two hours before her
+March renewal and cancelled.
+
+23
+00:01:19,530 --> 00:01:22,400
+Both rules guess cancel,
+so both get a check.
+
+24
+00:01:22,850 --> 00:01:26,340
+Chen played seven hours before
+his March renewal and stayed.
+
+25
+00:01:26,790 --> 00:01:29,800
+The five-hour rule guesses
+stay, so it gets a check.
+
+26
+00:01:30,250 --> 00:01:33,390
+The ten-hour rule guesses
+cancel, so it misses Chen.
+
+27
+00:01:33,840 --> 00:01:37,660
+Dina played three hours before
+her March renewal and stayed.
+
+28
+00:01:38,110 --> 00:01:40,830
+Both rules guess cancel,
+so both miss Dina.
+
+29
+00:01:41,280 --> 00:01:44,920
+Ali played twenty hours before
+his June renewal and stayed.
+
+30
+00:01:45,370 --> 00:01:48,270
+Both rules guess stay,
+so both get a check.
+
+31
+00:01:48,720 --> 00:01:52,930
+Eli played eleven hours before
+his May renewal and stayed.
+
+32
+00:01:53,380 --> 00:01:56,400
+Both rules guess stay, so
+both get another check.
+
+33
+00:01:56,850 --> 00:01:59,130
+Count the checks beside
+the five-hour rule.
+
+34
+00:01:59,580 --> 00:02:01,780
+That rule gets four out
+of five guesses right.
+
+35
+00:02:02,230 --> 00:02:04,490
+Now count the checks
+beside the ten-hour rule.
+
+36
+00:02:04,940 --> 00:02:07,390
+That rule gets three out
+of five guesses right.
+
+37
+00:02:07,840 --> 00:02:11,670
+Choose the five-hour cutoff because
+it gets more validation cards right.
+
+38
+00:02:12,120 --> 00:02:14,960
+Now that the choice is
+final, open the test box.
+
+39
+00:02:15,410 --> 00:02:18,440
+Score only the chosen rule
+on the five test cards.
+
+40
+00:02:18,890 --> 00:02:20,250
+It gets four out of five right.
+
+41
+00:02:20,700 --> 00:02:24,540
+Those four checks tell us how the
+chosen rule did on unseen renewals.
+
+42
+00:02:24,990 --> 00:02:29,516
+A validation set lets you make a choice
+while saving other cards for that final
+
+43
+00:02:29,516 --> 00:02:29,860
+check.
+
+44
+00:02:30,310 --> 00:02:33,575
+Here's a trap: if you choose
+the winner using test scores,
+
+45
+00:02:33,575 --> 00:02:35,320
+the test helps make the choice.
+
+46
+00:02:35,770 --> 00:02:39,770
+You then need a fresh test to check
+how that choice works on unseen cards.
+
+47
+00:02:40,220 --> 00:02:43,283
+Learn on the training cards,
+choose on the validation cards,
+
+48
+00:02:43,283 --> 00:02:45,530
+and score the chosen
+rule on the test cards.

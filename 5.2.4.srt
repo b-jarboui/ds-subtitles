@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:02,529
+The rice factory has a rule.
+
+2
+00:00:02,529 --> 00:00:06,050
+A bag under four hundred
+ninety-six grams is underweight.
+
+3
+00:00:06,500 --> 00:00:08,744
+Underweight bags break the law on labels,
+
+4
+00:00:08,744 --> 00:00:11,480
+so the manager wants to
+know how often it happens.
+
+5
+00:00:11,930 --> 00:00:17,209
+Machine A fills with a mean of five hundred
+grams and a standard deviation of two
+
+6
+00:00:17,209 --> 00:00:17,600
+grams.
+
+7
+00:00:18,050 --> 00:00:23,470
+Machine C has the same mean, five hundred,
+but a standard deviation of four grams.
+
+8
+00:00:23,920 --> 00:00:26,880
+Which machine makes more
+underweight bags, and how many?
+
+9
+00:00:27,330 --> 00:00:32,370
+Let's look at Machine A's bell first, and
+mark the limit at four hundred ninety-six.
+
+10
+00:00:32,820 --> 00:00:36,360
+The underweight bags are the thin
+tail to the left of that mark.
+
+11
+00:00:36,810 --> 00:00:40,150
+The chance is the area of that
+tail. But how do we measure it?
+
+12
+00:00:40,600 --> 00:00:45,311
+Here is the idea. Measure the
+distance from the mean, not in grams,
+
+13
+00:00:45,311 --> 00:00:47,210
+but in standard deviations.
+
+14
+00:00:47,660 --> 00:00:51,490
+From five hundred down to four
+hundred ninety-six is four grams.
+
+15
+00:00:51,940 --> 00:00:58,070
+One standard deviation is two grams.
+Four grams is two standard deviations.
+
+16
+00:00:58,520 --> 00:01:00,930
+So the limit sits two
+steps below the mean.
+
+17
+00:01:01,380 --> 00:01:05,996
+This step count is called a z-score.
+Here, the z-score is minus two.
+
+18
+00:01:05,996 --> 00:01:08,440
+The minus sign means below the mean.
+
+19
+00:01:08,890 --> 00:01:13,810
+Now picture one special bell, with
+mean zero and standard deviation one.
+
+20
+00:01:14,260 --> 00:01:17,887
+It is called the standard normal
+curve. Its marks are the steps:
+
+21
+00:01:17,887 --> 00:01:19,360
+minus three to plus three.
+
+22
+00:01:19,810 --> 00:01:23,920
+Every normal bell becomes this
+one bell when we measure in steps.
+
+23
+00:01:24,370 --> 00:01:27,661
+It is like changing money
+into one shared currency,
+
+24
+00:01:27,661 --> 00:01:30,500
+so that every price can
+be read on one list.
+
+25
+00:01:30,950 --> 00:01:32,847
+So Machine A's question becomes:
+
+26
+00:01:32,847 --> 00:01:36,640
+what is the area to the left of
+minus two on the standard curve?
+
+27
+00:01:37,090 --> 00:01:41,251
+People have measured these areas
+once, and stored them in a table,
+
+28
+00:01:41,251 --> 00:01:43,520
+or in any spreadsheet or calculator.
+
+29
+00:01:43,970 --> 00:01:48,500
+The area to the left of minus two
+is about zero point zero two three.
+
+30
+00:01:48,950 --> 00:01:53,870
+That is about two point three percent:
+about twenty-three bags in one thousand.
+
+31
+00:01:54,320 --> 00:01:58,625
+Check with last lesson: ninety-five
+percent lie within two steps,
+
+32
+00:01:58,625 --> 00:02:00,480
+so five percent lie outside.
+
+33
+00:02:00,930 --> 00:02:05,430
+Half of that five percent is on the
+low side: about two and a half percent.
+
+34
+00:02:05,430 --> 00:02:06,630
+Close to our answer.
+
+35
+00:02:07,080 --> 00:02:09,110
+Now Machine C, step by step.
+
+36
+00:02:09,560 --> 00:02:13,580
+From five hundred down to four hundred
+ninety-six is again four grams.
+
+37
+00:02:14,030 --> 00:02:19,750
+But Machine C's standard deviation is
+four grams. Four grams is just one step.
+
+38
+00:02:20,200 --> 00:02:22,110
+So the z-score is minus one.
+
+39
+00:02:22,560 --> 00:02:28,110
+The area to the left of minus one on the
+standard curve is about zero point one six.
+
+40
+00:02:28,560 --> 00:02:33,130
+That is about sixteen percent: about one
+hundred fifty-nine bags in one thousand.
+
+41
+00:02:33,580 --> 00:02:35,042
+Same limit, same mean.
+
+42
+00:02:35,042 --> 00:02:39,230
+But Machine C makes about seven
+times as many underweight bags.
+
+43
+00:02:39,680 --> 00:02:41,730
+Now the short version, in one line.
+
+44
+00:02:42,180 --> 00:02:46,160
+z equals value minus mean,
+divided by standard deviation.
+
+45
+00:02:46,610 --> 00:02:51,580
+In everyday words: how far from the
+mean, counted in standard deviations.
+
+46
+00:02:52,030 --> 00:02:55,490
+Then read the area for z on
+the standard normal curve.
+
+47
+00:02:55,940 --> 00:03:01,870
+What is it for? It turns any tolerance,
+on any normal measurement, into a chance.
+
+48
+00:03:02,320 --> 00:03:06,358
+It also lets you compare different
+machines, or different units,
+
+49
+00:03:06,358 --> 00:03:07,620
+on one shared scale.
+
+50
+00:03:08,070 --> 00:03:11,440
+Here is a common trap.
+Watch the sign and the side.
+
+51
+00:03:11,890 --> 00:03:15,874
+The table gives the area to the
+left. For the chance above a limit,
+
+52
+00:03:15,874 --> 00:03:17,360
+take one minus that area.
+
+53
+00:03:17,810 --> 00:03:22,380
+And a z-score only gives correct chances
+when the measurement really follows a bell.
+
+54
+00:03:22,830 --> 00:03:27,310
+In the next lesson, we leave weights
+and look at how long machine parts last.
+
+55
+00:03:27,760 --> 00:03:32,334
+In one sentence: count the distance
+from the mean in standard deviations,
+
+56
+00:03:32,334 --> 00:03:34,840
+then read the area on one standard bell.

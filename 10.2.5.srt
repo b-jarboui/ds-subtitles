@@ -1,0 +1,209 @@
+1
+00:00:00,800 --> 00:00:05,120
+Imagine another Cedar listing
+arrives during your apartment search.
+
+2
+00:00:05,570 --> 00:00:09,600
+Can your rent curve reach the new
+listing while keeping its earlier fit?
+
+3
+00:00:10,050 --> 00:00:13,250
+Put age along the bottom and
+monthly rent up the side.
+
+4
+00:00:13,700 --> 00:00:17,850
+The first three cards have building
+ages of zero, ten, and twenty years.
+
+5
+00:00:18,300 --> 00:00:21,660
+The curve from the last lesson
+passes through all three dots.
+
+6
+00:00:22,110 --> 00:00:24,470
+The new listing is in a
+thirty-year-old building.
+
+7
+00:00:24,920 --> 00:00:27,710
+It asks one thousand four
+hundred and eighty dollars.
+
+8
+00:00:28,160 --> 00:00:32,630
+The old curve predicts one thousand three
+hundred and twenty dollars at age thirty.
+
+9
+00:00:33,080 --> 00:00:36,580
+The new dot sits one hundred and
+sixty dollars above the old curve.
+
+10
+00:00:37,030 --> 00:00:41,040
+Picture two roads that join with
+the same direction where they meet.
+
+11
+00:00:41,490 --> 00:00:44,310
+We want our two curve pieces
+to join like those roads.
+
+12
+00:00:44,760 --> 00:00:47,370
+Keep the old curve through age twenty.
+
+13
+00:00:47,820 --> 00:00:51,010
+After age twenty, add an
+extra bend to the old curve.
+
+14
+00:00:51,460 --> 00:00:55,450
+The extra bend starts at zero,
+then grows at older ages.
+
+15
+00:00:55,900 --> 00:00:59,470
+The two pieces meet at one
+thousand four hundred dollars.
+
+16
+00:00:59,920 --> 00:01:02,300
+At the join, the old curve slopes down.
+
+17
+00:01:02,750 --> 00:01:07,120
+The extra bend starts flat, so both
+pieces point in the same direction there.
+
+18
+00:01:07,570 --> 00:01:11,760
+At the join, both point in the direction
+of a forty-dollar fall per decade.
+
+19
+00:01:12,210 --> 00:01:14,150
+That is why the join has no sharp corner.
+
+20
+00:01:14,600 --> 00:01:17,240
+The place where two pieces
+meet is called a knot.
+
+21
+00:01:17,690 --> 00:01:20,680
+A curve made of pieces
+joined at knots is a spline.
+
+22
+00:01:21,130 --> 00:01:22,520
+Our knot is at age twenty.
+
+23
+00:01:22,970 --> 00:01:25,580
+Let's find the new
+prediction at age thirty.
+
+24
+00:01:26,030 --> 00:01:30,880
+A decade is ten years, so thirty
+years is one decade beyond the knot.
+
+25
+00:01:31,330 --> 00:01:35,130
+Multiply that distance by
+itself, which is called squaring.
+
+26
+00:01:35,580 --> 00:01:37,000
+One times one is one.
+
+27
+00:01:37,450 --> 00:01:41,813
+The old curve needs one hundred and sixty
+more dollars to reach the age-thirty
+
+28
+00:01:41,813 --> 00:01:42,260
+listing.
+
+29
+00:01:42,710 --> 00:01:45,250
+Multiply the squared
+distance by that amount.
+
+30
+00:01:45,700 --> 00:01:48,780
+The bend adds one hundred and
+sixty dollars at age thirty.
+
+31
+00:01:49,230 --> 00:01:53,740
+Add that to the old prediction of one
+thousand three hundred and twenty dollars.
+
+32
+00:01:54,190 --> 00:01:57,730
+The spline now reaches one thousand
+four hundred and eighty dollars.
+
+33
+00:01:58,180 --> 00:02:01,640
+At the knot, the distance
+past age twenty is zero.
+
+34
+00:02:02,090 --> 00:02:06,160
+Zero squared is zero, so the new
+part adds nothing at the join.
+
+35
+00:02:06,610 --> 00:02:08,780
+Now read the rule from the formula box.
+
+36
+00:02:09,230 --> 00:02:13,010
+Through age twenty, predicted
+rent equals the old curve.
+
+37
+00:02:13,460 --> 00:02:18,040
+Above age twenty, count the decades
+past twenty and square that distance.
+
+38
+00:02:18,490 --> 00:02:20,930
+Multiply by one hundred and sixty dollars,
+
+39
+00:02:20,930 --> 00:02:23,370
+then add the result to the old prediction.
+
+40
+00:02:23,820 --> 00:02:28,430
+Use a spline when a rent pattern may bend
+differently in different age ranges.
+
+41
+00:02:28,880 --> 00:02:31,660
+Each extra knot allows
+another change of shape.
+
+42
+00:02:32,110 --> 00:02:35,920
+A curve with too many knots can chase
+small accidents in the listings.
+
+43
+00:02:36,370 --> 00:02:41,488
+A spline joins curve pieces so the rent
+pattern can bend differently in different
+
+44
+00:02:41,488 --> 00:02:41,930
+places.

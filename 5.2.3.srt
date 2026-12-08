@@ -1,0 +1,259 @@
+1
+00:00:00,800 --> 00:00:05,330
+Back to the rice bags. The factory buys
+a second and a third filling machine.
+
+2
+00:00:05,780 --> 00:00:10,720
+The manager asks: how is each machine
+different, and how can one picture show it?
+
+3
+00:00:11,170 --> 00:00:14,790
+Let's look first at Machine A.
+We weigh thousands of its bags.
+
+4
+00:00:15,240 --> 00:00:19,730
+The histogram has one hump in the
+middle, and thin tails on both sides.
+
+5
+00:00:20,180 --> 00:00:25,400
+Most bags are near five hundred grams.
+Very light or very heavy bags are rare.
+
+6
+00:00:25,850 --> 00:00:30,550
+With very narrow boxes, the bar
+tops make a smooth, symmetric bell.
+
+7
+00:00:31,000 --> 00:00:34,210
+Symmetric means the left half
+is a mirror of the right half.
+
+8
+00:00:34,660 --> 00:00:38,680
+This bell-shaped density is called
+the normal law, or the normal curve.
+
+9
+00:00:39,130 --> 00:00:42,760
+Normal is just its name here. It does
+not mean that other shapes are wrong.
+
+10
+00:00:43,210 --> 00:00:45,790
+Two numbers fully describe a normal curve.
+
+11
+00:00:46,240 --> 00:00:51,003
+The first is the mean: where the centre
+of the bell sits. For Machine A,
+
+12
+00:00:51,003 --> 00:00:52,260
+five hundred grams.
+
+13
+00:00:52,710 --> 00:00:58,159
+The second is the standard deviation: the
+typical distance of a bag from the mean.
+
+14
+00:00:58,159 --> 00:00:59,820
+For Machine A, two grams.
+
+15
+00:01:00,270 --> 00:01:03,840
+You met the standard deviation
+before, as a measure of spread.
+
+16
+00:01:04,290 --> 00:01:07,620
+Now let's use these two numbers
+as steps away from the centre.
+
+17
+00:01:08,070 --> 00:01:11,150
+One standard deviation on
+each side of five hundred:
+
+18
+00:01:11,150 --> 00:01:14,170
+from four hundred ninety-eight
+to five hundred two.
+
+19
+00:01:14,620 --> 00:01:19,520
+About sixty-eight percent of the bags land
+there. That is about two bags in three.
+
+20
+00:01:19,970 --> 00:01:22,424
+Two standard deviations on each side:
+
+21
+00:01:22,424 --> 00:01:25,740
+from four hundred ninety-six
+to five hundred four.
+
+22
+00:01:26,190 --> 00:01:29,090
+About ninety-five percent
+of the bags land there.
+
+23
+00:01:29,540 --> 00:01:32,003
+Three standard deviations on each side:
+
+24
+00:01:32,003 --> 00:01:35,160
+from four hundred ninety-four
+to five hundred six.
+
+25
+00:01:35,610 --> 00:01:39,880
+About ninety-nine point seven
+percent land there. Almost all bags.
+
+26
+00:01:40,330 --> 00:01:45,110
+This is called the sixty-eight,
+ninety-five, ninety-nine point seven rule.
+
+27
+00:01:45,560 --> 00:01:48,833
+Now Machine B. Its mean is
+five hundred four grams,
+
+28
+00:01:48,833 --> 00:01:51,400
+and its standard deviation is still two.
+
+29
+00:01:51,850 --> 00:01:56,560
+Watch its bell. It has exactly the same
+shape, slid four grams to the right.
+
+30
+00:01:57,010 --> 00:02:00,450
+Changing the mean moves the bell.
+We call the mean the location.
+
+31
+00:02:00,900 --> 00:02:04,206
+Now Machine C. Its mean
+is five hundred, like A,
+
+32
+00:02:04,206 --> 00:02:07,030
+but its standard deviation is four grams.
+
+33
+00:02:07,480 --> 00:02:11,350
+Watch its bell. It is twice as
+wide, and only half as tall.
+
+34
+00:02:11,800 --> 00:02:16,930
+Why half as tall? The total area must
+stay one. A wider bell must be lower.
+
+35
+00:02:17,380 --> 00:02:20,605
+Machine A's peak is about
+zero point two per gram.
+
+36
+00:02:20,605 --> 00:02:23,250
+Machine C's peak is about zero point one.
+
+37
+00:02:23,700 --> 00:02:27,308
+Changing the standard deviation
+stretches or squeezes the bell.
+
+38
+00:02:27,308 --> 00:02:28,510
+We call it the scale.
+
+39
+00:02:28,960 --> 00:02:31,010
+Now the short version, in one line.
+
+40
+00:02:31,460 --> 00:02:35,550
+Let the letter X stand for the weight
+of one bag, before we weigh it.
+
+41
+00:02:36,000 --> 00:02:38,194
+On screen: X follows a normal law,
+
+42
+00:02:38,194 --> 00:02:41,420
+with mean five hundred and
+standard deviation two.
+
+43
+00:02:41,870 --> 00:02:47,040
+In everyday words: the mean says where,
+the standard deviation says how wide.
+
+44
+00:02:47,490 --> 00:02:51,484
+What is it for? A measurement
+pushed up and down by many small,
+
+45
+00:02:51,484 --> 00:02:54,020
+separate causes often looks like a bell.
+
+46
+00:02:54,470 --> 00:02:58,690
+Fill weights, heights of people and
+measurement errors are common examples.
+
+47
+00:02:59,140 --> 00:03:03,556
+Once you know the two numbers, you can
+find the chance of any range of weights.
+
+48
+00:03:03,556 --> 00:03:05,010
+The next lesson shows how.
+
+49
+00:03:05,460 --> 00:03:09,130
+Here is a common trap. Not
+every hump is a normal bell.
+
+50
+00:03:09,580 --> 00:03:14,111
+Lifetimes of machine parts, for example,
+often have a long tail on one side.
+
+51
+00:03:14,111 --> 00:03:15,780
+A bell would be wrong there.
+
+52
+00:03:16,230 --> 00:03:20,851
+In the next lesson, we turn any
+normal curve into one standard curve,
+
+53
+00:03:20,851 --> 00:03:22,190
+to read off chances.
+
+54
+00:03:22,640 --> 00:03:25,532
+In one sentence: the
+normal curve is a bell,
+
+55
+00:03:25,532 --> 00:03:29,410
+placed by its mean and stretched
+by its standard deviation.

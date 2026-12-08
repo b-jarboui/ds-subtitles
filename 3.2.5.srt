@@ -1,0 +1,231 @@
+1
+00:00:00,800 --> 00:00:03,850
+In the last lesson, a reading went
+missing at four in the morning.
+
+2
+00:00:04,300 --> 00:00:07,280
+Today we ask a deeper question:
+why did it go missing?
+
+3
+00:00:07,730 --> 00:00:10,850
+The answer decides whether our
+averages can still be trusted.
+
+4
+00:00:11,300 --> 00:00:14,220
+Let's look at three kinds of
+gaps in our greenhouse log.
+
+5
+00:00:14,670 --> 00:00:20,300
+We draw each log as a row of dots along a
+day. Each gap is a hollow, dashed circle.
+
+6
+00:00:20,750 --> 00:00:22,762
+The first gap. Now and then,
+
+7
+00:00:22,762 --> 00:00:26,930
+a radio glitch stops a reading
+from reaching the computer.
+
+8
+00:00:27,380 --> 00:00:30,860
+It can happen at any hour, on
+hot days and cold days alike.
+
+9
+00:00:31,310 --> 00:00:35,470
+The hollow circles are scattered
+all over the row, with no pattern.
+
+10
+00:00:35,920 --> 00:00:39,663
+Picture a coin flip before each
+reading. The coin decides,
+
+11
+00:00:39,663 --> 00:00:42,760
+and the coin knows nothing
+about the greenhouse.
+
+12
+00:00:43,210 --> 00:00:45,651
+This is called missing
+completely at random.
+
+13
+00:00:45,651 --> 00:00:47,870
+Nothing about the data explains the gap.
+
+14
+00:00:48,320 --> 00:00:52,580
+The readings we still have are like a
+fair, smaller handful of all the readings.
+
+15
+00:00:53,030 --> 00:00:57,700
+The second gap. The greenhouse Wi-Fi
+box links the sensors to the computer.
+
+16
+00:00:58,150 --> 00:01:01,720
+It is switched off every night, from
+midnight to six in the morning.
+
+17
+00:01:02,170 --> 00:01:05,890
+So the hollow circles bunch together
+at night, and the day is full.
+
+18
+00:01:06,340 --> 00:01:10,530
+The chance of a gap depends on the time.
+And the time is written in the log.
+
+19
+00:01:10,980 --> 00:01:15,480
+This is called missing at random. The name
+is confusing, so let's say it plainly.
+
+20
+00:01:15,930 --> 00:01:19,050
+It means: something we did
+record explains the gaps.
+
+21
+00:01:19,500 --> 00:01:23,420
+Once we know the time, the gap has
+nothing more to do with the temperature.
+
+22
+00:01:23,870 --> 00:01:27,272
+Because we know the time, we
+can handle it. For example,
+
+23
+00:01:27,272 --> 00:01:30,310
+we compare nights with
+nights, and days with days.
+
+24
+00:01:30,760 --> 00:01:36,210
+The third gap. Sensor C hangs under the
+roof. It is cheap, and it overheats.
+
+25
+00:01:36,660 --> 00:01:40,430
+When the air is above thirty-five
+degrees, it stops sending.
+
+26
+00:01:40,880 --> 00:01:45,010
+So its hollow circles sit exactly
+at the hottest hours, around noon.
+
+27
+00:01:45,460 --> 00:01:48,462
+The chance of a gap depends
+on the temperature itself.
+
+28
+00:01:48,462 --> 00:01:51,520
+And that temperature is the
+very value that is missing.
+
+29
+00:01:51,970 --> 00:01:53,530
+This is called missing not at random.
+
+30
+00:01:53,980 --> 00:01:57,676
+It is the hardest case. The log
+hides its own hottest moments,
+
+31
+00:01:57,676 --> 00:02:00,120
+and nothing in the log tells you how hot.
+
+32
+00:02:00,570 --> 00:02:04,380
+Together, these three kinds are
+called missingness mechanisms.
+
+33
+00:02:04,380 --> 00:02:06,900
+A mechanism is the reason behind the gap.
+
+34
+00:02:07,350 --> 00:02:09,700
+Here is a short way to sort any gap. Ask:
+
+35
+00:02:09,700 --> 00:02:12,680
+what decides the chance that
+a reading goes missing?
+
+36
+00:02:13,130 --> 00:02:15,920
+If nothing does, it is
+completely at random.
+
+37
+00:02:16,370 --> 00:02:19,800
+If something recorded does,
+like the time, it is at random.
+
+38
+00:02:20,250 --> 00:02:24,190
+If the missing value itself does,
+like the heat, it is not at random.
+
+39
+00:02:24,640 --> 00:02:29,669
+Let's practise. A battery runs flat on
+a random Tuesday. Nothing explains it:
+
+40
+00:02:29,669 --> 00:02:31,040
+completely at random.
+
+41
+00:02:31,490 --> 00:02:36,820
+Readings vanish whenever the door is
+open, and the door is recorded: at random.
+
+42
+00:02:37,270 --> 00:02:41,800
+A frost sensor freezes and stops
+below zero degrees: not at random.
+
+43
+00:02:42,250 --> 00:02:43,019
+What is it for?
+
+44
+00:02:43,019 --> 00:02:46,810
+The mechanism tells you which methods
+you can trust to deal with the gaps.
+
+45
+00:02:47,260 --> 00:02:52,000
+Here is a common trap: you usually cannot
+prove the mechanism from the data alone.
+
+46
+00:02:52,450 --> 00:02:56,590
+You must ask how the data was collected,
+and talk to people who know the sensors.
+
+47
+00:02:57,040 --> 00:03:02,020
+Next, we will see what goes wrong when
+we simply ignore the gaps from sensor C.
+
+48
+00:03:02,470 --> 00:03:06,550
+In one sentence: before you deal with
+gaps, ask what made them happen.

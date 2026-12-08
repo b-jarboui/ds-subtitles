@@ -1,0 +1,325 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:10,400
+As information travels through the network,
+the numbers inside each token change.
+
+3
+00:00:10,850 --> 00:00:15,120
+Some numbers may become very large,
+while others may become very small.
+
+4
+00:00:15,570 --> 00:00:17,800
+How can we keep these
+numbers at a useful scale?
+
+5
+00:00:18,250 --> 00:00:22,150
+Let us return to our two attention
+heads, without position information.
+
+6
+00:00:22,600 --> 00:00:25,850
+Follow the token fell through
+both attention networks.
+
+7
+00:00:26,300 --> 00:00:29,300
+Together, the two heads
+produce four numbers.
+
+8
+00:00:29,750 --> 00:00:34,835
+These are approximately zero point nine
+five one, zero point three five zero,
+
+9
+00:00:34,835 --> 00:00:39,260
+zero point three five zero, and
+negative zero point zero four nine.
+
+10
+00:00:39,710 --> 00:00:43,510
+Draw four more circles containing
+the original vector for fell.
+
+11
+00:00:43,960 --> 00:00:48,170
+Its original numbers are
+zero, zero, zero, one.
+
+12
+00:00:48,620 --> 00:00:53,450
+We add the original numbers to the attention
+output, one matching number at a time.
+
+13
+00:00:53,450 --> 00:00:55,196
+This is a residual connection,
+
+14
+00:00:55,196 --> 00:00:58,630
+the shortcut from lesson
+seventeen point three point seven.
+
+15
+00:00:59,080 --> 00:01:03,739
+The resulting vector contains
+approximately zero point nine five one,
+
+16
+00:01:03,739 --> 00:01:07,452
+zero point three five zero,
+zero point three five zero,
+
+17
+00:01:07,452 --> 00:01:09,410
+and zero point nine five one.
+
+18
+00:01:09,860 --> 00:01:13,010
+Let us place these four numbers
+as dots on a number line.
+
+19
+00:01:13,460 --> 00:01:15,990
+Notice that all four numbers
+are greater than zero.
+
+20
+00:01:16,440 --> 00:01:20,850
+Imagine moving all four dots together
+until their center sits at zero.
+
+21
+00:01:21,300 --> 00:01:25,960
+Then imagine moving the dots away from the
+center until they have a standard spread.
+
+22
+00:01:26,410 --> 00:01:30,430
+The distances change, but the
+relative pattern stays the same.
+
+23
+00:01:30,880 --> 00:01:35,090
+This process of adjusting the center
+and spread is called normalization.
+
+24
+00:01:35,540 --> 00:01:40,610
+When we do this across the numbers inside
+one token, we call it layer normalization.
+
+25
+00:01:41,060 --> 00:01:44,580
+Let us calculate the new numbers
+for fell, one step at a time.
+
+26
+00:01:45,030 --> 00:01:48,990
+Step one: find the mean, which is
+the total divided by the count.
+
+27
+00:01:49,440 --> 00:01:52,270
+Add the four numbers and
+divide the total by four.
+
+28
+00:01:52,720 --> 00:01:55,320
+The mean is approximately
+zero point six five.
+
+29
+00:01:55,770 --> 00:01:59,190
+Draw a glowing line at this
+mean to mark the center.
+
+30
+00:01:59,640 --> 00:02:03,050
+Step two: subtract the mean
+from each of the four numbers.
+
+31
+00:02:03,500 --> 00:02:08,370
+The first number becomes approximately
+positive zero point three zero zero five.
+
+32
+00:02:08,820 --> 00:02:14,000
+The second number becomes approximately
+negative zero point three zero zero five.
+
+33
+00:02:14,450 --> 00:02:16,680
+The third number becomes
+the same negative number.
+
+34
+00:02:17,130 --> 00:02:20,520
+The fourth number becomes the same
+positive number as the first.
+
+35
+00:02:20,970 --> 00:02:24,600
+Watch the four dots move together
+until their mean is zero.
+
+36
+00:02:25,050 --> 00:02:28,400
+We have changed their center, but
+we have not changed their spread.
+
+37
+00:02:28,850 --> 00:02:33,120
+Step three: measure how far the
+numbers spread around their new center.
+
+38
+00:02:33,570 --> 00:02:36,380
+Multiply each of the four
+differences by itself.
+
+39
+00:02:36,830 --> 00:02:41,210
+All four results are approximately
+zero point zero nine zero three.
+
+40
+00:02:41,660 --> 00:02:43,720
+Find the mean of these four results.
+
+41
+00:02:44,170 --> 00:02:46,220
+This mean is called the variance,
+
+42
+00:02:46,220 --> 00:02:49,700
+and it is approximately zero
+point zero nine zero three.
+
+43
+00:02:50,150 --> 00:02:54,190
+Find the square root of the variance
+to return to the original scale.
+
+44
+00:02:54,640 --> 00:02:58,617
+This gives approximately zero
+point three zero zero five,
+
+45
+00:02:58,617 --> 00:03:00,710
+called the standard deviation.
+
+46
+00:03:01,160 --> 00:03:05,800
+Step four: divide each of our four centered
+numbers by this standard deviation.
+
+47
+00:03:06,250 --> 00:03:07,660
+The first number becomes one.
+
+48
+00:03:08,110 --> 00:03:10,100
+The second number becomes negative one.
+
+49
+00:03:10,550 --> 00:03:12,870
+The third number also
+becomes negative one.
+
+50
+00:03:13,320 --> 00:03:14,790
+The fourth number becomes one.
+
+51
+00:03:15,240 --> 00:03:19,830
+Watch the four dots move away from zero
+until they reach their new positions.
+
+52
+00:03:20,280 --> 00:03:26,090
+Our normalized vector now contains
+one, negative one, negative one, one.
+
+53
+00:03:26,540 --> 00:03:29,450
+Its mean is zero, and its variance is one.
+
+54
+00:03:29,900 --> 00:03:34,200
+Draw these four new numbers inside
+the output circles of our network.
+
+55
+00:03:34,650 --> 00:03:38,160
+We can now write our calculation
+as one short formula.
+
+56
+00:03:38,610 --> 00:03:42,332
+Normalized number equals the
+original number minus the mean,
+
+57
+00:03:42,332 --> 00:03:44,690
+all divided by the standard deviation.
+
+58
+00:03:45,140 --> 00:03:49,987
+Real models add a tiny positive number to
+the variance before finding its square
+
+59
+00:03:49,987 --> 00:03:50,290
+root.
+
+60
+00:03:50,740 --> 00:03:54,870
+This prevents division by zero when
+all the original numbers are equal.
+
+61
+00:03:55,320 --> 00:04:00,030
+Real models can also learn how much to
+stretch and shift the normalized numbers.
+
+62
+00:04:00,480 --> 00:04:05,527
+Layer normalization helps keep the numbers
+at a useful scale as information travels
+
+63
+00:04:05,527 --> 00:04:07,230
+through many network layers.
+
+64
+00:04:07,680 --> 00:04:11,570
+Be careful: we normalize the
+numbers inside one token,
+
+65
+00:04:11,570 --> 00:04:17,189
+not the numbers across all four tokens.
+Batch normalization does the opposite:
+
+66
+00:04:17,189 --> 00:04:20,070
+it normalizes one neuron across a batch.
+
+67
+00:04:20,520 --> 00:04:21,137
+Remember:
+
+68
+00:04:21,137 --> 00:04:26,830
+layer normalization adjusts the center and
+spread of the numbers inside each token.

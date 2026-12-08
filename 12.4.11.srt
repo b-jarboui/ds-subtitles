@@ -1,0 +1,319 @@
+1
+00:00:00,800 --> 00:00:05,160
+Imagine your repair team receives an alert
+about a water pump that is working well.
+
+2
+00:00:05,610 --> 00:00:07,960
+Sending someone to check
+it wastes time and money.
+
+3
+00:00:08,410 --> 00:00:13,250
+But missing a real failure could mean
+emergency repairs and hours without water.
+
+4
+00:00:13,700 --> 00:00:17,170
+These two mistakes do not
+necessarily cost the same amount.
+
+5
+00:00:17,620 --> 00:00:22,380
+Can we choose an alert threshold that
+keeps the total cost as low as possible?
+
+6
+00:00:22,830 --> 00:00:24,860
+Let's bring back our
+twelve water pump cards.
+
+7
+00:00:25,310 --> 00:00:28,940
+Pump one has a predicted failure
+chance of ninety percent.
+
+8
+00:00:29,390 --> 00:00:32,940
+Pumps two and three each
+have a sixty percent chance.
+
+9
+00:00:33,390 --> 00:00:37,320
+Pumps four, five, and six each
+have a thirty percent chance.
+
+10
+00:00:37,770 --> 00:00:40,930
+The remaining six pumps each
+have a ten percent chance.
+
+11
+00:00:41,380 --> 00:00:45,640
+During the next ten hours, only
+pumps two and four actually fail.
+
+12
+00:00:46,090 --> 00:00:50,710
+We mark those two pumps with red diamonds
+and the other ten with green circles.
+
+13
+00:00:51,160 --> 00:00:55,062
+Imagine that each false alarm
+costs us one small block,
+
+14
+00:00:55,062 --> 00:00:57,190
+representing one unit of cost.
+
+15
+00:00:57,640 --> 00:01:00,640
+Missing a real failure
+costs four of these blocks.
+
+16
+00:01:01,090 --> 00:01:05,090
+In our example, correct decisions
+have no additional cost.
+
+17
+00:01:05,540 --> 00:01:08,756
+We want to choose the alert
+boundary, or threshold,
+
+18
+00:01:08,756 --> 00:01:11,720
+that produces the smallest
+pile of cost blocks.
+
+19
+00:01:12,170 --> 00:01:17,050
+Choosing a threshold by considering the
+costs of mistakes is called cost-sensitive
+
+20
+00:01:17,050 --> 00:01:18,240
+threshold selection.
+
+21
+00:01:18,690 --> 00:01:21,550
+Let's begin with a threshold
+of one hundred percent.
+
+22
+00:01:22,000 --> 00:01:25,760
+No pump receives an alert, so
+we miss both real failures.
+
+23
+00:01:26,210 --> 00:01:30,060
+Each missed failure costs four
+blocks, giving a total cost of eight.
+
+24
+00:01:30,510 --> 00:01:33,430
+Now we lower the threshold
+to ninety percent.
+
+25
+00:01:33,880 --> 00:01:36,640
+Pump one receives an alert,
+but it does not fail.
+
+26
+00:01:37,090 --> 00:01:41,240
+We still miss both failures, and our
+new false alarm adds one more block.
+
+27
+00:01:41,690 --> 00:01:43,970
+Our total cost rises to nine.
+
+28
+00:01:44,420 --> 00:01:46,980
+Now we lower the threshold
+to sixty percent.
+
+29
+00:01:47,430 --> 00:01:49,880
+Pumps two and three receive alerts too.
+
+30
+00:01:50,330 --> 00:01:54,350
+We catch one failure, leaving one
+missed failure that costs four blocks.
+
+31
+00:01:54,800 --> 00:01:59,630
+Our two false alarms add two more
+blocks, giving a total cost of six.
+
+32
+00:02:00,080 --> 00:02:02,660
+Now let's lower the
+threshold to thirty percent.
+
+33
+00:02:03,110 --> 00:02:06,300
+Pumps four, five, and
+six receive alerts too.
+
+34
+00:02:06,750 --> 00:02:10,260
+We catch both failures, so there
+are no blocks for missed failures.
+
+35
+00:02:10,710 --> 00:02:13,710
+Our four false alarms give
+us a total cost of four.
+
+36
+00:02:14,160 --> 00:02:19,160
+Finally, we lower the threshold to ten
+percent, giving every pump an alert.
+
+37
+00:02:19,610 --> 00:02:23,790
+We miss no failures, but our ten
+false alarms cost ten blocks.
+
+38
+00:02:24,240 --> 00:02:30,000
+Let's compare our five piles of cost
+blocks: eight, nine, six, four, and ten.
+
+39
+00:02:30,450 --> 00:02:35,050
+The thirty percent threshold gives us the
+smallest pile among the settings we tried.
+
+40
+00:02:35,500 --> 00:02:38,070
+We can write our calculation
+as a short formula.
+
+41
+00:02:38,520 --> 00:02:42,047
+Total cost equals four times
+the number of missed failures,
+
+42
+00:02:42,047 --> 00:02:43,960
+plus the number of false alarms.
+
+43
+00:02:44,410 --> 00:02:48,700
+But what if we want to choose a threshold
+before seeing what actually happens?
+
+44
+00:02:49,150 --> 00:02:51,126
+Imagine one hundred comparable pumps,
+
+45
+00:02:51,126 --> 00:02:54,170
+each with a trustworthy twenty
+percent chance of failure.
+
+46
+00:02:54,620 --> 00:02:58,150
+We would expect about twenty to
+fail and eighty not to fail.
+
+47
+00:02:58,600 --> 00:03:02,330
+If we raise no alerts, twenty missed
+failures would cost about eighty blocks.
+
+48
+00:03:02,780 --> 00:03:07,720
+If we alert every pump, eighty false alarms
+would also cost about eighty blocks.
+
+49
+00:03:08,170 --> 00:03:13,400
+Both choices have the same expected cost,
+meaning the cost we anticipate on average.
+
+50
+00:03:13,850 --> 00:03:18,420
+At a higher failure chance, raising
+an alert has the lower expected cost.
+
+51
+00:03:18,870 --> 00:03:23,080
+At a lower failure chance, staying
+quiet has the lower expected cost.
+
+52
+00:03:23,530 --> 00:03:26,950
+We can find this boundary directly
+from the two mistake costs.
+
+53
+00:03:27,400 --> 00:03:32,560
+The threshold equals the false alarm cost
+divided by the sum of both mistake costs.
+
+54
+00:03:33,010 --> 00:03:38,540
+Here, that is one divided by one plus
+four, giving one fifth, or twenty percent.
+
+55
+00:03:38,990 --> 00:03:43,779
+This threshold gives the same decisions
+on our twelve pumps as the thirty percent
+
+56
+00:03:43,779 --> 00:03:44,370
+threshold.
+
+57
+00:03:44,820 --> 00:03:49,514
+Use cost-sensitive thresholds when different
+prediction mistakes have different real
+
+58
+00:03:49,514 --> 00:03:50,240
+consequences.
+
+59
+00:03:50,690 --> 00:03:51,598
+But be careful:
+
+60
+00:03:51,598 --> 00:03:56,320
+our twelve pumps are too few to establish
+the best threshold for future pumps.
+
+61
+00:03:56,770 --> 00:04:01,860
+The calculated twenty percent threshold
+also depends on trustworthy probabilities
+
+62
+00:04:01,860 --> 00:04:03,620
+and accurate cost estimates.
+
+63
+00:04:04,070 --> 00:04:06,755
+If missing a failure
+becomes more expensive,
+
+64
+00:04:06,755 --> 00:04:10,050
+we should raise alerts at
+lower failure probabilities.
+
+65
+00:04:10,500 --> 00:04:15,226
+Remember: a cost-sensitive threshold
+weighs the consequences of mistakes,
+
+66
+00:04:15,226 --> 00:04:18,010
+rather than treating
+every mistake equally.

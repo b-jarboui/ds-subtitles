@@ -1,0 +1,327 @@
+1
+00:00:00,800 --> 00:00:05,900
+Imagine a customer enjoys tea A and wants
+to find another tea with a similar taste.
+
+2
+00:00:06,350 --> 00:00:09,790
+Comparing twelve tasting scores
+for every tea takes time.
+
+3
+00:00:10,240 --> 00:00:14,050
+Could we draw a small map where
+similar teas sit close together?
+
+4
+00:00:14,500 --> 00:00:18,500
+Let's begin with four of
+our teas: A, B, C and D.
+
+5
+00:00:18,950 --> 00:00:23,240
+Draw their twelve tasting scores
+as four rows of glowing bars.
+
+6
+00:00:23,690 --> 00:00:25,900
+Look closely at tea A and tea B.
+
+7
+00:00:26,350 --> 00:00:29,000
+Only their floral and
+jasmine scores differ.
+
+8
+00:00:29,450 --> 00:00:31,660
+Each of these two scores differs by two.
+
+9
+00:00:32,110 --> 00:00:34,720
+Now compare tea A with tea C.
+
+10
+00:00:35,170 --> 00:00:37,740
+Their last six scores each differ by four.
+
+11
+00:00:38,190 --> 00:00:41,400
+Tea A is much more similar
+to tea B than to tea C.
+
+12
+00:00:41,850 --> 00:00:43,303
+To measure these differences,
+
+13
+00:00:43,303 --> 00:00:46,260
+square the difference between
+each pair of matching scores.
+
+14
+00:00:46,710 --> 00:00:49,330
+Squaring means multiplying
+a number by itself.
+
+15
+00:00:49,780 --> 00:00:53,380
+For teas A and B, two times
+two makes four, twice.
+
+16
+00:00:53,830 --> 00:00:57,030
+Add these results to get a
+squared distance of eight.
+
+17
+00:00:57,480 --> 00:01:01,980
+For teas A and C, four times
+four makes sixteen, six times.
+
+18
+00:01:02,430 --> 00:01:06,700
+Adding these results gives a
+squared distance of ninety-six.
+
+19
+00:01:07,150 --> 00:01:11,670
+A smaller distance means two teas
+have more similar tasting profiles.
+
+20
+00:01:12,120 --> 00:01:15,080
+Repeat this comparison
+for every pair of teas.
+
+21
+00:01:15,530 --> 00:01:19,230
+We find that A and B are
+close, and C and D are close.
+
+22
+00:01:19,680 --> 00:01:23,270
+Draw strong glowing connections
+between these close pairs.
+
+23
+00:01:23,720 --> 00:01:26,590
+Draw much weaker connections
+between the other pairs.
+
+24
+00:01:27,040 --> 00:01:31,630
+We now give each tea just two numbers
+to mark its position on a flat map.
+
+25
+00:01:32,080 --> 00:01:35,476
+Imagine the dots pulling
+toward their close neighbors,
+
+26
+00:01:35,476 --> 00:01:37,740
+like balls joined by stretchy bands.
+
+27
+00:01:38,190 --> 00:01:42,940
+The computer also pushes dots apart when
+their closeness makes the map misleading.
+
+28
+00:01:43,390 --> 00:01:45,022
+We call this method t-SNE,
+
+29
+00:01:45,022 --> 00:01:48,850
+a method for drawing maps that
+preserve nearby relationships.
+
+30
+00:01:49,300 --> 00:01:53,040
+Start with our four dots arranged
+in a square around the center.
+
+31
+00:01:53,490 --> 00:01:56,150
+Place A at the bottom left
+and B at the top left.
+
+32
+00:01:56,600 --> 00:01:59,530
+Place C at the bottom right
+and D at the top right.
+
+33
+00:01:59,980 --> 00:02:03,400
+Each dot starts one step away from
+the center in both directions.
+
+34
+00:02:03,850 --> 00:02:07,360
+Our starting map makes every
+side of the square equally long.
+
+35
+00:02:07,810 --> 00:02:10,820
+But some of these teas are
+much more similar than others.
+
+36
+00:02:11,270 --> 00:02:15,618
+The computer measures how poorly the map
+represents these similarities using a
+
+37
+00:02:15,618 --> 00:02:16,900
+number called the loss.
+
+38
+00:02:17,350 --> 00:02:21,360
+Our starting loss is approximately
+zero point five six five.
+
+39
+00:02:21,810 --> 00:02:22,641
+At each step,
+
+40
+00:02:22,641 --> 00:02:27,370
+the computer calculates a small movement
+for every dot to reduce the loss.
+
+41
+00:02:27,820 --> 00:02:30,700
+Let's follow tea D while
+all four dots move.
+
+42
+00:02:31,150 --> 00:02:35,840
+In the first step, D moves about zero
+point one seven two steps right.
+
+43
+00:02:36,290 --> 00:02:40,900
+D also moves about zero point one
+six four steps down, toward tea C.
+
+44
+00:02:41,350 --> 00:02:46,759
+Its new position is approximately one
+point one seven two across and zero point
+
+45
+00:02:46,759 --> 00:02:48,060
+eight three six up.
+
+46
+00:02:48,510 --> 00:02:51,780
+The loss falls to approximately
+zero point three six one.
+
+47
+00:02:52,230 --> 00:02:53,480
+In the second step,
+
+48
+00:02:53,480 --> 00:02:58,480
+D moves about zero point one two six
+right and zero point one four six down.
+
+49
+00:02:58,930 --> 00:03:04,585
+Its new position is approximately one point
+two nine seven across and zero point six
+
+50
+00:03:04,585 --> 00:03:05,460
+nine zero up.
+
+51
+00:03:05,910 --> 00:03:09,540
+The loss falls to approximately
+zero point two two seven.
+
+52
+00:03:09,990 --> 00:03:11,226
+In the third step,
+
+53
+00:03:11,226 --> 00:03:16,580
+D moves about zero point zero nine two
+right and zero point one two four down.
+
+54
+00:03:17,030 --> 00:03:22,441
+Its new position is approximately one
+point three nine zero across and zero point
+
+55
+00:03:22,441 --> 00:03:23,510
+five six six up.
+
+56
+00:03:23,960 --> 00:03:27,660
+The loss falls to approximately
+zero point one four two.
+
+57
+00:03:28,110 --> 00:03:32,400
+Now repeat the steps faster and watch
+the loss curve gradually flatten.
+
+58
+00:03:32,850 --> 00:03:38,220
+Teas A and B move closer together, while
+teas C and D form another close pair.
+
+59
+00:03:38,670 --> 00:03:40,241
+Behind these movements,
+
+60
+00:03:40,241 --> 00:03:45,500
+the computer gives nearby dots stronger
+similarity weights than distant dots.
+
+61
+00:03:45,950 --> 00:03:51,490
+The map weight equals one divided by one
+plus the squared distance between two dots.
+
+62
+00:03:51,940 --> 00:03:56,461
+The computer turns these weights into
+shares and compares them with similarity
+
+63
+00:03:56,461 --> 00:03:58,780
+shares from the original tasting scores.
+
+64
+00:03:59,230 --> 00:04:04,910
+Use t-SNE to explore groups of similar
+items when each item has many attributes.
+
+65
+00:04:05,360 --> 00:04:09,460
+But be careful when comparing the space
+between separate groups on the map.
+
+66
+00:04:09,910 --> 00:04:15,062
+A gap twice as wide does not necessarily
+mean the original teas are twice as
+
+67
+00:04:15,062 --> 00:04:15,740
+different.
+
+68
+00:04:16,190 --> 00:04:20,377
+Remember: t-SNE brings similar
+items together on a smaller map,
+
+69
+00:04:20,377 --> 00:04:23,500
+but distances between
+groups can be misleading.

@@ -1,0 +1,309 @@
+1
+00:00:00,800 --> 00:00:05,330
+Imagine two students receive different
+answers from your campus writing assistant.
+
+2
+00:00:05,780 --> 00:00:09,160
+Both answers are correct, but one
+is much shorter than the other.
+
+3
+00:00:09,610 --> 00:00:12,920
+How can we teach the assistant
+which kind of answer people prefer?
+
+4
+00:00:13,370 --> 00:00:18,450
+Here is our familiar announcement: the
+library closes at six on Friday for cleaning.
+
+5
+00:00:18,900 --> 00:00:22,170
+A student asks: when does
+the library close on Friday?
+
+6
+00:00:22,620 --> 00:00:25,470
+Our assistant produces
+two possible replies.
+
+7
+00:00:25,920 --> 00:00:27,900
+Reply A says: at six.
+
+8
+00:00:28,350 --> 00:00:31,650
+Reply B is longer. It
+says: thanks for asking!
+
+9
+00:00:32,100 --> 00:00:32,812
+It goes on:
+
+10
+00:00:32,812 --> 00:00:37,670
+the newsletter says the library will
+close at six this Friday for cleaning.
+
+11
+00:00:38,120 --> 00:00:42,870
+Both replies give the correct
+closing time, but reply A is shorter.
+
+12
+00:00:43,320 --> 00:00:46,920
+Now ask two people to judge
+the quality of these replies.
+
+13
+00:00:47,370 --> 00:00:49,890
+We call each person who
+judges a reply a rater.
+
+14
+00:00:50,340 --> 00:00:53,820
+Ask each rater to give every
+reply a score out of ten.
+
+15
+00:00:54,270 --> 00:00:58,920
+The first rater gives reply A six
+points and reply B four points.
+
+16
+00:00:59,370 --> 00:01:04,130
+The second rater gives reply A nine
+points and reply B eight points.
+
+17
+00:01:04,580 --> 00:01:06,110
+Look at the points for reply A.
+
+18
+00:01:06,560 --> 00:01:09,630
+One person gives six points,
+while the other gives nine.
+
+19
+00:01:10,080 --> 00:01:12,570
+The two people use the
+scoring scale differently.
+
+20
+00:01:13,020 --> 00:01:14,730
+But notice something they both agree on.
+
+21
+00:01:15,180 --> 00:01:17,800
+Both people give reply A
+more points than reply B.
+
+22
+00:01:18,250 --> 00:01:22,930
+Imagine choosing between two meals without
+giving either meal points out of ten.
+
+23
+00:01:23,380 --> 00:01:27,380
+You can choose which meal you like more
+without saying exactly how much you like it.
+
+24
+00:01:27,830 --> 00:01:30,330
+We can ask people to judge
+replies in the same way.
+
+25
+00:01:30,780 --> 00:01:33,600
+Show two replies and ask
+which one they prefer.
+
+26
+00:01:34,050 --> 00:01:37,400
+The information we collect from these
+choices is called preference data.
+
+27
+00:01:37,850 --> 00:01:41,560
+A preference tells us which of
+two replies a person likes more.
+
+28
+00:01:42,010 --> 00:01:44,410
+Let's record our first
+comparison in a table.
+
+29
+00:01:44,860 --> 00:01:49,210
+In the first column, write the prompt, which
+contains the announcement and question.
+
+30
+00:01:49,660 --> 00:01:53,560
+In the second column, write
+reply A, the chosen reply.
+
+31
+00:01:54,010 --> 00:01:57,920
+In the third column, write
+reply B, the rejected reply.
+
+32
+00:01:58,370 --> 00:02:01,008
+Rejected does not necessarily mean wrong;
+
+33
+00:02:01,008 --> 00:02:03,840
+it means the person
+prefers the other reply.
+
+34
+00:02:04,290 --> 00:02:06,731
+But before we use this
+comparison for training,
+
+35
+00:02:06,731 --> 00:02:09,120
+let's check how the person
+makes their choice.
+
+36
+00:02:09,570 --> 00:02:12,650
+Show reply A on the left
+and reply B on the right.
+
+37
+00:02:13,100 --> 00:02:14,750
+The rater chooses reply A.
+
+38
+00:02:15,200 --> 00:02:17,560
+Now swap the positions of the two replies.
+
+39
+00:02:18,010 --> 00:02:23,130
+The rater chooses reply A again, even
+though reply A is now on the right.
+
+40
+00:02:23,580 --> 00:02:27,600
+This suggests the choice depends on the
+reply itself rather than its position.
+
+41
+00:02:28,050 --> 00:02:31,430
+Now try the same check with an
+announcement about the campus café.
+
+42
+00:02:31,880 --> 00:02:34,160
+The café opens at eight on Saturday.
+
+43
+00:02:34,610 --> 00:02:38,530
+Show two replies that communicate
+this information equally well.
+
+44
+00:02:38,980 --> 00:02:41,340
+The rater chooses the reply on the left.
+
+45
+00:02:41,790 --> 00:02:45,330
+Swap the two replies and ask
+the rater to choose again.
+
+46
+00:02:45,780 --> 00:02:50,110
+The rater again chooses the reply on the
+left, which is now a different reply.
+
+47
+00:02:50,560 --> 00:02:55,408
+Choosing a reply because of its position
+rather than its content is called position
+
+48
+00:02:55,408 --> 00:02:55,700
+bias.
+
+49
+00:02:56,150 --> 00:03:00,427
+We remove this comparison because the
+choice does not reveal a clear preference
+
+50
+00:03:00,427 --> 00:03:01,510
+between the replies.
+
+51
+00:03:01,960 --> 00:03:05,850
+Now look at another comparison, this
+time about a gym that closes on Monday.
+
+52
+00:03:06,300 --> 00:03:11,639
+The rater prefers the correct reply, closed
+on Monday, over the incorrect reply,
+
+53
+00:03:11,639 --> 00:03:12,640
+open on Monday.
+
+54
+00:03:13,090 --> 00:03:16,576
+Our small table now contains
+two comparisons we keep:
+
+55
+00:03:16,576 --> 00:03:19,470
+one about the library
+and one about the gym.
+
+56
+00:03:19,920 --> 00:03:25,690
+Each comparison follows the same format:
+prompt, chosen reply, rejected reply.
+
+57
+00:03:26,140 --> 00:03:30,920
+Unlike the points out of ten, these
+comparisons tell us which reply people prefer.
+
+58
+00:03:31,370 --> 00:03:35,318
+We can use preference data to
+teach a model to favour correct,
+
+59
+00:03:35,318 --> 00:03:36,910
+clear and useful replies.
+
+60
+00:03:37,360 --> 00:03:41,825
+But poor instructions or unfair choices
+from raters can produce misleading
+
+61
+00:03:41,825 --> 00:03:42,790
+preference data.
+
+62
+00:03:43,240 --> 00:03:44,414
+In the next lesson,
+
+63
+00:03:44,414 --> 00:03:49,050
+we will use these comparisons to teach
+a model to give each reply a reward.
+
+64
+00:03:49,500 --> 00:03:53,723
+Remember: preference data records
+which of two replies people prefer,
+
+65
+00:03:53,723 --> 00:03:56,660
+rather than how many points
+each reply deserves.

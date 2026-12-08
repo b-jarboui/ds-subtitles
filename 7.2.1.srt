@@ -1,0 +1,295 @@
+1
+00:00:00,800 --> 00:00:03,570
+Imagine a small lab that
+tests phone batteries.
+
+2
+00:00:04,020 --> 00:00:06,890
+The box says: this battery
+lasts twenty hours.
+
+3
+00:00:07,340 --> 00:00:08,970
+The lab wants to check that promise.
+
+4
+00:00:09,420 --> 00:00:13,360
+It takes four batteries from one
+factory batch, called batch A.
+
+5
+00:00:13,810 --> 00:00:18,940
+Each battery is charged fully, then run
+in the same standard test until it dies.
+
+6
+00:00:19,390 --> 00:00:22,280
+Let's place the four results
+on a line marked in hours.
+
+7
+00:00:22,730 --> 00:00:23,680
+Fifteen hours.
+
+8
+00:00:24,130 --> 00:00:24,820
+Seventeen.
+
+9
+00:00:25,270 --> 00:00:26,150
+Seventeen again.
+
+10
+00:00:26,600 --> 00:00:27,420
+And nineteen.
+
+11
+00:00:27,870 --> 00:00:30,580
+All four dots sit to the
+left of the twenty mark.
+
+12
+00:00:31,030 --> 00:00:35,550
+Their mean, the fair share we learned
+early in the course, is seventeen hours.
+
+13
+00:00:36,000 --> 00:00:39,392
+So the batch is three hours
+short of the box. Is that real,
+
+14
+00:00:39,392 --> 00:00:41,520
+or just bad luck with four batteries?
+
+15
+00:00:41,970 --> 00:00:45,390
+In the last chapter, we learned
+the plan for such a question.
+
+16
+00:00:45,840 --> 00:00:49,960
+First, a cautious starting claim,
+called the null hypothesis:
+
+17
+00:00:49,960 --> 00:00:54,080
+the batch really averages twenty,
+and the gap is just chance.
+
+18
+00:00:54,530 --> 00:00:59,050
+Then we measure how big the gap is,
+compared with the normal wobble of a mean.
+
+19
+00:00:59,500 --> 00:01:02,500
+Step one: how much do the
+four batteries spread out?
+
+20
+00:01:02,950 --> 00:01:06,827
+Their typical distance from
+seventeen, the standard deviation,
+
+21
+00:01:06,827 --> 00:01:08,640
+is about one point six hours.
+
+22
+00:01:09,090 --> 00:01:12,240
+Step two: how much does a mean
+of four batteries wobble?
+
+23
+00:01:12,690 --> 00:01:15,713
+A mean wobbles less than
+single batteries do.
+
+24
+00:01:15,713 --> 00:01:21,290
+So we divide by the square root of four:
+the number that, times itself, gives four.
+
+25
+00:01:21,740 --> 00:01:22,660
+That number is two.
+
+26
+00:01:23,110 --> 00:01:26,469
+One point six divided by two
+is about zero point eight.
+
+27
+00:01:26,469 --> 00:01:28,850
+This is the standard error of the mean.
+
+28
+00:01:29,300 --> 00:01:33,220
+Step three: count how many
+standard errors fit in the gap.
+
+29
+00:01:33,670 --> 00:01:35,170
+The gap is minus three.
+
+30
+00:01:35,170 --> 00:01:39,930
+Minus three divided by zero point
+eight is about minus three point seven.
+
+31
+00:01:40,380 --> 00:01:46,120
+This number is called the t statistic.
+Here, t is about minus three point seven.
+
+32
+00:01:46,570 --> 00:01:50,020
+Is minus three point seven far?
+We need a reference curve.
+
+33
+00:01:50,470 --> 00:01:54,574
+With only four batteries, we estimated
+the spread from the data itself,
+
+34
+00:01:54,574 --> 00:01:55,730
+so we are less sure.
+
+35
+00:01:56,180 --> 00:02:00,480
+That is why we use the t curve, from
+chapter six, instead of the normal bell.
+
+36
+00:02:00,930 --> 00:02:05,130
+The t curve has fatter tails. Big
+values happen more often by luck.
+
+37
+00:02:05,580 --> 00:02:10,548
+Its exact shape depends on a count called
+the degrees of freedom. For one group,
+
+38
+00:02:10,548 --> 00:02:13,840
+it is the number of batteries
+minus one: here, three.
+
+39
+00:02:14,290 --> 00:02:16,237
+With three degrees of freedom,
+
+40
+00:02:16,237 --> 00:02:20,910
+only five percent of t values land
+beyond plus or minus three point two.
+
+41
+00:02:21,360 --> 00:02:26,799
+Under the null hypothesis, how often is t
+at least three point seven away from zero,
+
+42
+00:02:26,799 --> 00:02:27,770
+on either side?
+
+43
+00:02:28,220 --> 00:02:32,790
+The answer is about three and a half
+percent. This chance is the p-value.
+
+44
+00:02:33,240 --> 00:02:37,610
+Three and a half percent is below
+our usual cutoff of five percent.
+
+45
+00:02:38,060 --> 00:02:40,256
+So we reject the null hypothesis:
+
+46
+00:02:40,256 --> 00:02:44,980
+the data are hard to explain if the
+batch really averaged twenty hours.
+
+47
+00:02:45,430 --> 00:02:48,120
+This whole check is called
+the one-sample t-test.
+
+48
+00:02:48,570 --> 00:02:52,920
+One sample, because we compare one
+group with a fixed number from outside.
+
+49
+00:02:52,920 --> 00:02:55,800
+A sample is the small
+group we actually measured.
+
+50
+00:02:56,250 --> 00:02:58,390
+Now the short version, the formula.
+
+51
+00:02:58,840 --> 00:03:03,450
+t equals the sample mean minus the claimed
+value, divided by the standard error.
+
+52
+00:03:03,900 --> 00:03:07,250
+In words: the gap, measured
+in standard errors.
+
+53
+00:03:07,700 --> 00:03:12,017
+What is it for? Checking one group's
+mean against a target, a promise,
+
+54
+00:03:12,017 --> 00:03:12,880
+or a standard.
+
+55
+00:03:13,330 --> 00:03:19,180
+Here is a common trap. A small p-value does
+not say the gap is large or important.
+
+56
+00:03:19,630 --> 00:03:24,274
+It only says the gap is hard to blame
+on chance. Three hours matters here;
+
+57
+00:03:24,274 --> 00:03:25,780
+three minutes would not.
+
+58
+00:03:26,230 --> 00:03:29,383
+The test also assumes the
+batteries are independent,
+
+59
+00:03:29,383 --> 00:03:32,717
+meaning one battery's result
+does not affect another's,
+
+60
+00:03:32,717 --> 00:03:37,810
+and their hours roughly follow a bell shape.
+With only four, look at the dots first.
+
+61
+00:03:38,260 --> 00:03:39,206
+In one sentence:
+
+62
+00:03:39,206 --> 00:03:43,759
+the one-sample t-test measures a group's
+gap from a claim in standard errors,
+
+63
+00:03:43,759 --> 00:03:45,770
+and asks if chance can explain it.

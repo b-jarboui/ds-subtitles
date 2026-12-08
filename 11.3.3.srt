@@ -1,0 +1,198 @@
+1
+00:00:00,800 --> 00:00:05,100
+North and East both order water, but
+East handles hundreds of cases a week.
+
+2
+00:00:05,550 --> 00:00:08,430
+The grocer wants a fair way
+to compare their forecasts.
+
+3
+00:00:08,880 --> 00:00:12,800
+Draw four short gap bars for North's
+misses in weeks nine to twelve.
+
+4
+00:00:13,250 --> 00:00:16,830
+Those misses are two,
+one, one and two cases.
+
+5
+00:00:17,280 --> 00:00:22,060
+Six cases shared across four misses
+gives one and a half cases per forecast.
+
+6
+00:00:22,510 --> 00:00:24,450
+Draw East's four gap bars beside them.
+
+7
+00:00:24,900 --> 00:00:28,760
+East missed by thirty, twenty,
+forty and thirty cases.
+
+8
+00:00:29,210 --> 00:00:33,620
+One hundred and twenty divided by
+four gives thirty cases per forecast.
+
+9
+00:00:34,070 --> 00:00:36,560
+East's average gap is twenty times as big.
+
+10
+00:00:37,010 --> 00:00:40,160
+A miss of thirty tells you
+how many cases East was off.
+
+11
+00:00:40,610 --> 00:00:42,730
+How big is that miss
+for a store like East?
+
+12
+00:00:43,180 --> 00:00:46,830
+Give each store a yardstick based on
+how it used to move from week to week.
+
+13
+00:00:47,280 --> 00:00:51,200
+Start with North's earlier record,
+from week one through week eight.
+
+14
+00:00:51,650 --> 00:00:54,400
+In week one, customers wanted forty cases.
+
+15
+00:00:54,850 --> 00:00:57,910
+The naive rule copies forty
+when guessing week two.
+
+16
+00:00:58,360 --> 00:01:01,710
+The actual count is
+forty-one, so the gap is one.
+
+17
+00:01:02,160 --> 00:01:05,220
+Move to the next pair of
+weeks and mark a gap of three.
+
+18
+00:01:05,670 --> 00:01:06,890
+The next gap is two.
+
+19
+00:01:07,340 --> 00:01:08,170
+Then two again.
+
+20
+00:01:08,620 --> 00:01:09,210
+Then one.
+
+21
+00:01:09,660 --> 00:01:10,350
+Then three.
+
+22
+00:01:10,800 --> 00:01:12,120
+The last gap is two.
+
+23
+00:01:12,570 --> 00:01:16,500
+The gaps add to fourteen cases
+across seven pairs of weeks.
+
+24
+00:01:16,950 --> 00:01:20,870
+Fourteen divided by seven
+gives a yardstick of two cases.
+
+25
+00:01:21,320 --> 00:01:25,020
+That yardstick is called a benchmark,
+a number you compare against.
+
+26
+00:01:25,470 --> 00:01:30,480
+North uses Holt's method, the rule from
+the last chapter, for its later forecasts.
+
+27
+00:01:30,930 --> 00:01:35,430
+Its average miss of one and a half cases
+is three quarters of its benchmark.
+
+28
+00:01:35,880 --> 00:01:40,160
+East's own earlier weeks give a benchmark
+of twenty cases by the same rule.
+
+29
+00:01:40,610 --> 00:01:44,840
+Its later average miss of thirty is
+one and a half times its benchmark.
+
+30
+00:01:45,290 --> 00:01:48,430
+Draw both results on a line
+with one marked in the middle.
+
+31
+00:01:48,880 --> 00:01:53,230
+North is below one, so its later misses
+are smaller than its old benchmark.
+
+32
+00:01:53,680 --> 00:01:58,040
+East is above one, so its later misses
+are larger than its old benchmark.
+
+33
+00:01:58,490 --> 00:02:02,210
+This is a scaled error, a miss
+measured in units of your yardstick.
+
+34
+00:02:02,660 --> 00:02:06,020
+The full name is mean absolute
+scaled error, or MASE.
+
+35
+00:02:06,470 --> 00:02:11,570
+In words, divide the model's later average
+miss by its old average naive miss.
+
+36
+00:02:12,020 --> 00:02:16,526
+Use it to compare forecasts across stores
+where a case count alone tells only part
+
+37
+00:02:16,526 --> 00:02:17,240
+of the story.
+
+38
+00:02:17,690 --> 00:02:22,910
+A trap is to read below one as a win against
+the naive rule on the same later weeks.
+
+39
+00:02:23,360 --> 00:02:27,650
+That head-to-head comparison requires
+testing both rules on those later weeks.
+
+40
+00:02:28,100 --> 00:02:28,453
+Recap:
+
+41
+00:02:28,453 --> 00:02:33,282
+compare each store's later average miss
+with the naive rule's earlier average miss
+
+42
+00:02:33,282 --> 00:02:34,460
+for that same store.

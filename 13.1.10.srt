@@ -1,0 +1,347 @@
+1
+00:00:00,800 --> 00:00:05,730
+Imagine our fruit sorter is struggling to
+separate two groups using a straight line.
+
+2
+00:00:06,180 --> 00:00:10,821
+Could describing the same fruits in a
+different way help the machine find a better
+
+3
+00:00:10,821 --> 00:00:11,330
+boundary?
+
+4
+00:00:11,780 --> 00:00:15,920
+Here are our twelve known fruits on
+the familiar weight and hue drawing.
+
+5
+00:00:16,370 --> 00:00:20,830
+Let's focus on our unknown fruit,
+one known plum, and one known apple.
+
+6
+00:00:21,280 --> 00:00:26,130
+First, move the starting point of our
+grid to two hundred grams and hue three.
+
+7
+00:00:26,580 --> 00:00:30,350
+The fruits have not moved; we have
+only changed where we start counting.
+
+8
+00:00:30,800 --> 00:00:36,410
+Our unknown fruit is now one space left
+and one space above this starting point.
+
+9
+00:00:36,860 --> 00:00:41,630
+We describe its position using two
+numbers: negative one and positive one.
+
+10
+00:00:42,080 --> 00:00:46,540
+Our chosen plum weighs one hundred and
+fifty grams and has a hue of three.
+
+11
+00:00:46,990 --> 00:00:49,560
+Its position is negative one and zero.
+
+12
+00:00:50,010 --> 00:00:54,320
+Our chosen apple weighs three
+hundred grams and has a hue of one.
+
+13
+00:00:54,770 --> 00:00:57,580
+Its position is positive
+two and negative two.
+
+14
+00:00:58,030 --> 00:01:03,218
+Let's compare these fruits using a calculation
+that multiplies matching numbers and
+
+15
+00:01:03,218 --> 00:01:04,280
+adds the results.
+
+16
+00:01:04,730 --> 00:01:10,206
+For the unknown fruit and the plum,
+multiply negative one by negative one,
+
+17
+00:01:10,206 --> 00:01:11,020
+giving one.
+
+18
+00:01:11,470 --> 00:01:14,760
+Multiply positive one
+by zero, giving zero.
+
+19
+00:01:15,210 --> 00:01:16,840
+Adding these results gives one.
+
+20
+00:01:17,290 --> 00:01:22,560
+For the unknown fruit and the apple,
+negative one times two gives negative two.
+
+21
+00:01:23,010 --> 00:01:26,980
+Positive one times negative
+two also gives negative two.
+
+22
+00:01:27,430 --> 00:01:29,800
+Adding these results gives negative four.
+
+23
+00:01:30,250 --> 00:01:33,800
+This way of comparing two lists of
+numbers is called the dot product.
+
+24
+00:01:34,250 --> 00:01:37,290
+Now imagine giving each fruit
+four numbers instead of two.
+
+25
+00:01:37,740 --> 00:01:41,526
+We square the first number, multiply
+the two numbers together twice,
+
+26
+00:01:41,526 --> 00:01:43,140
+and square the second number.
+
+27
+00:01:43,590 --> 00:01:47,030
+Remember, squaring means
+multiplying a number by itself.
+
+28
+00:01:47,480 --> 00:01:51,450
+For our unknown fruit, negative
+one squared gives one.
+
+29
+00:01:51,900 --> 00:01:56,810
+Negative one times positive one gives
+negative one, which we write twice.
+
+30
+00:01:57,260 --> 00:02:01,360
+Positive one squared gives
+one, completing our new list.
+
+31
+00:02:01,810 --> 00:02:07,870
+Our unknown fruit is now described by
+one, negative one, negative one, and one.
+
+32
+00:02:08,320 --> 00:02:13,490
+Repeating these steps for the plum
+gives one, zero, zero, and zero.
+
+33
+00:02:13,940 --> 00:02:18,370
+For the apple, we get four, negative
+four, negative four, and four.
+
+34
+00:02:18,820 --> 00:02:23,420
+These additional numbers give the
+machine new ways to look for patterns.
+
+35
+00:02:23,870 --> 00:02:26,159
+Let's calculate the dot products again,
+
+36
+00:02:26,159 --> 00:02:28,800
+this time using our
+four-number descriptions.
+
+37
+00:02:29,250 --> 00:02:35,330
+Comparing the unknown fruit with the plum
+gives one plus zero plus zero plus zero.
+
+38
+00:02:35,780 --> 00:02:37,140
+The result is one.
+
+39
+00:02:37,590 --> 00:02:43,020
+Comparing the unknown fruit with the apple
+gives four plus four plus four plus four.
+
+40
+00:02:43,470 --> 00:02:45,050
+The result is sixteen.
+
+41
+00:02:45,500 --> 00:02:49,330
+Now look back at our original dot
+products, one and negative four.
+
+42
+00:02:49,780 --> 00:02:53,980
+One squared gives one, and negative
+four squared gives sixteen.
+
+43
+00:02:54,430 --> 00:02:58,450
+We get exactly the same results
+without constructing the longer lists.
+
+44
+00:02:58,900 --> 00:03:02,830
+A calculation that gives us this kind
+of comparison is called a kernel.
+
+45
+00:03:03,280 --> 00:03:07,690
+Using it to avoid constructing the longer
+descriptions is called the kernel trick.
+
+46
+00:03:08,140 --> 00:03:12,034
+Our particular shortcut is called
+a degree-two polynomial kernel,
+
+47
+00:03:12,034 --> 00:03:14,670
+because it squares the
+original dot product.
+
+48
+00:03:15,120 --> 00:03:17,520
+We can write its formula
+in one short line.
+
+49
+00:03:17,970 --> 00:03:22,500
+Kernel equals the original dot
+product between two fruits, squared.
+
+50
+00:03:22,950 --> 00:03:25,850
+But how can these new descriptions
+help us draw a curved boundary?
+
+51
+00:03:26,300 --> 00:03:31,092
+Imagine a separate rule that adds the
+two squared position numbers and draws a
+
+52
+00:03:31,092 --> 00:03:33,550
+boundary wherever their sum equals four.
+
+53
+00:03:34,000 --> 00:03:37,353
+When we draw the squared
+numbers along two new axes,
+
+54
+00:03:37,353 --> 00:03:39,610
+this rule produces a straight line.
+
+55
+00:03:40,060 --> 00:03:42,203
+Return to our original drawing,
+
+56
+00:03:42,203 --> 00:03:47,320
+and the very same rule produces a circle
+with a radius of two grid spaces.
+
+57
+00:03:47,770 --> 00:03:52,187
+This illustrates how a straight boundary
+in a richer description can become curved
+
+58
+00:03:52,187 --> 00:03:53,480
+in the original drawing.
+
+59
+00:03:53,930 --> 00:03:58,612
+The kernel trick is useful for tools such
+as support vector machines that need to
+
+60
+00:03:58,612 --> 00:04:01,040
+find more complicated separating patterns.
+
+61
+00:04:01,490 --> 00:04:03,860
+But a kernel score is not a probability,
+
+62
+00:04:03,860 --> 00:04:07,000
+and squaring can make opposite
+patterns look similar.
+
+63
+00:04:07,450 --> 00:04:12,025
+In Try it, drag the fruits and watch
+both descriptions, their dot products,
+
+64
+00:04:12,025 --> 00:04:14,770
+and the shortcut
+calculation update together.
+
+65
+00:04:15,220 --> 00:04:15,592
+First,
+
+66
+00:04:15,592 --> 00:04:20,683
+restore the original positions and make
+the kernel comparison with the apple equal
+
+67
+00:04:20,683 --> 00:04:21,180
+sixteen.
+
+68
+00:04:21,630 --> 00:04:21,982
+Next,
+
+69
+00:04:21,982 --> 00:04:27,820
+find two positions giving opposite original
+dot products but equal squared results.
+
+70
+00:04:28,270 --> 00:04:33,502
+Press New data to test the shortcut on
+fresh fruit positions and explore curved
+
+71
+00:04:33,502 --> 00:04:34,230
+boundaries.
+
+72
+00:04:34,680 --> 00:04:35,186
+Remember:
+
+73
+00:04:35,186 --> 00:04:39,685
+the kernel trick lets a machine work with
+richer descriptions without explicitly
+
+74
+00:04:39,685 --> 00:04:41,710
+calculating every additional number.

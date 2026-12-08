@@ -1,0 +1,333 @@
+1
+00:00:00,800 --> 00:00:02,440
+Imagine you run a small café.
+
+2
+00:00:02,890 --> 00:00:06,440
+This morning, three customers
+waited three minutes for coffee.
+
+3
+00:00:06,890 --> 00:00:10,310
+Was that a big share of your
+customers, or hardly anyone?
+
+4
+00:00:10,760 --> 00:00:14,980
+Let's list every morning wait in
+a table, from one minute to six.
+
+5
+00:00:15,430 --> 00:00:17,130
+One customer waited one minute.
+
+6
+00:00:17,580 --> 00:00:19,460
+Two customers waited two minutes.
+
+7
+00:00:19,910 --> 00:00:22,090
+Three customers waited three minutes.
+
+8
+00:00:22,540 --> 00:00:24,190
+One customer waited four minutes.
+
+9
+00:00:24,640 --> 00:00:26,180
+Nobody waited five minutes.
+
+10
+00:00:26,630 --> 00:00:28,310
+One customer waited six minutes.
+
+11
+00:00:28,760 --> 00:00:31,390
+Add those customers up:
+eight people in all.
+
+12
+00:00:31,840 --> 00:00:35,570
+Line up all eight customers
+as equal blocks in one bar.
+
+13
+00:00:36,020 --> 00:00:37,420
+Four blocks make half the bar.
+
+14
+00:00:37,870 --> 00:00:41,580
+The three-minute wait takes three
+blocks: nearly half the bar.
+
+15
+00:00:42,030 --> 00:00:44,620
+Now imagine three customers
+out of one hundred.
+
+16
+00:00:45,070 --> 00:00:48,900
+The same three blocks would fill
+only a tiny sliver of that bar.
+
+17
+00:00:49,350 --> 00:00:52,000
+How many times a wait
+happened is its frequency.
+
+18
+00:00:52,450 --> 00:00:55,500
+Its share of the whole group
+is its relative frequency.
+
+19
+00:00:55,950 --> 00:00:57,910
+Relative means compared to the whole.
+
+20
+00:00:58,360 --> 00:01:01,460
+Let's write shares as percents,
+meaning out of one hundred.
+
+21
+00:01:01,910 --> 00:01:05,100
+All eight customers fill the
+bar: one hundred percent.
+
+22
+00:01:05,550 --> 00:01:08,620
+Half of eight is four
+customers: fifty percent.
+
+23
+00:01:09,070 --> 00:01:12,400
+Half of four is two customers:
+twenty-five percent.
+
+24
+00:01:12,850 --> 00:01:14,490
+One customer is half of two.
+
+25
+00:01:14,940 --> 00:01:18,620
+Half of twenty-four is twelve,
+with one percent left to split.
+
+26
+00:01:19,070 --> 00:01:21,760
+That gives twelve and a half
+percent for one customer.
+
+27
+00:01:22,210 --> 00:01:25,510
+The three-minute wait has
+three customers: two plus one.
+
+28
+00:01:25,960 --> 00:01:28,500
+Twenty-five plus twelve is thirty-seven.
+
+29
+00:01:28,950 --> 00:01:32,170
+Add the half for thirty-seven
+and a half percent.
+
+30
+00:01:32,620 --> 00:01:36,290
+Every single-customer wait
+takes twelve and a half percent.
+
+31
+00:01:36,740 --> 00:01:41,400
+The two-minute wait takes twenty-five
+percent, and five minutes takes zero.
+
+32
+00:01:41,850 --> 00:01:45,500
+Together, all the pieces fill the
+whole bar: one hundred percent.
+
+33
+00:01:45,950 --> 00:01:47,650
+Halving worked nicely for eight.
+
+34
+00:01:48,100 --> 00:01:52,000
+For seven customers, or
+thirteen, division does the job.
+
+35
+00:01:52,450 --> 00:01:55,480
+Division asks how many full
+bars your count can fill.
+
+36
+00:01:55,930 --> 00:02:00,710
+All eight customers fill one full
+bar: eight divided by eight is one.
+
+37
+00:02:01,160 --> 00:02:05,070
+To see how much of that bar two
+customers fill, divide two by eight.
+
+38
+00:02:05,520 --> 00:02:08,740
+Two is smaller than eight, so
+the answer will be less than one.
+
+39
+00:02:09,190 --> 00:02:13,030
+On a calculator, type the
+count, two, and press divide.
+
+40
+00:02:13,480 --> 00:02:16,340
+Type the total, eight, and press equals.
+
+41
+00:02:16,790 --> 00:02:19,220
+The screen shows zero point two five.
+
+42
+00:02:19,670 --> 00:02:21,140
+The dot is a decimal point.
+
+43
+00:02:21,590 --> 00:02:26,250
+Numbers to the left count full bars;
+numbers to the right count part of one bar.
+
+44
+00:02:26,700 --> 00:02:29,760
+The zero on the left means zero full bars.
+
+45
+00:02:30,210 --> 00:02:35,156
+Decimals split one bar into ten
+strips, and each strip into ten pieces:
+
+46
+00:02:35,156 --> 00:02:36,480
+one hundred in all.
+
+47
+00:02:36,930 --> 00:02:42,420
+Zero point two five means two strips and
+five pieces: twenty-five of those hundred.
+
+48
+00:02:42,870 --> 00:02:45,410
+One full bar times one
+hundred is one hundred pieces.
+
+49
+00:02:45,860 --> 00:02:50,690
+So multiplying any decimal share by
+one hundred counts the pieces it fills.
+
+50
+00:02:51,140 --> 00:02:54,350
+Press times, type one
+hundred, and press equals.
+
+51
+00:02:54,800 --> 00:02:59,330
+The screen shows twenty-five: twenty-five
+percent, just like halving gave.
+
+52
+00:02:59,780 --> 00:03:03,600
+Check the three-minute wait the
+same way: three divided by eight.
+
+53
+00:03:04,050 --> 00:03:07,890
+The calculator shows zero
+point three seven five.
+
+54
+00:03:08,340 --> 00:03:13,290
+Times one hundred gives thirty-seven point
+five: thirty-seven and a half percent.
+
+55
+00:03:13,740 --> 00:03:17,800
+That decimal and that percent
+name the same relative frequency.
+
+56
+00:03:18,250 --> 00:03:22,510
+In short: relative frequency
+equals count, divided by total.
+
+57
+00:03:22,960 --> 00:03:25,110
+Times one hundred writes it as a percent.
+
+58
+00:03:25,560 --> 00:03:28,390
+Now picture a busy lunch
+with sixteen customers.
+
+59
+00:03:28,840 --> 00:03:30,150
+Four wait three minutes.
+
+60
+00:03:30,600 --> 00:03:33,190
+By count, four looks bigger
+than the morning's three.
+
+61
+00:03:33,640 --> 00:03:38,030
+On a calculator, four divided by
+sixteen is zero point two five.
+
+62
+00:03:38,480 --> 00:03:42,620
+Times one hundred gives twenty-five
+percent: a quarter of the lunch group.
+
+63
+00:03:43,070 --> 00:03:46,550
+The morning's three of eight was
+thirty-seven and a half percent.
+
+64
+00:03:47,000 --> 00:03:49,800
+So lunch has a smaller
+share of three-minute waits.
+
+65
+00:03:50,250 --> 00:03:54,720
+Relative frequency lets you compare
+groups of different sizes fairly.
+
+66
+00:03:55,170 --> 00:03:57,700
+One trap: a share hides the group size.
+
+67
+00:03:58,150 --> 00:04:00,790
+Picture a rainy morning
+with two customers.
+
+68
+00:04:01,240 --> 00:04:02,420
+One waits six minutes.
+
+69
+00:04:02,870 --> 00:04:06,610
+One of two is fifty percent:
+half the group, from one person.
+
+70
+00:04:07,060 --> 00:04:10,130
+Never read a share alone;
+always check the total.
+
+71
+00:04:10,580 --> 00:04:14,900
+Relative frequency compares a count
+to its whole group as a fair share.

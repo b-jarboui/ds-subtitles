@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:04,470
+Our bakery's sales keep climbing,
+so they are not stationary.
+
+2
+00:00:04,920 --> 00:00:08,320
+Today's question: can we turn a
+climbing series into a calm one?
+
+3
+00:00:08,770 --> 00:00:11,779
+Here is an idea. Instead of
+asking how much was sold,
+
+4
+00:00:11,779 --> 00:00:14,050
+ask how much it changed since yesterday.
+
+5
+00:00:14,500 --> 00:00:16,320
+Let's take week one, day by day.
+
+6
+00:00:16,770 --> 00:00:20,860
+Monday sold thirty-seven.
+Tuesday sold thirty-nine.
+
+7
+00:00:21,310 --> 00:00:24,890
+The change is thirty-nine
+minus thirty-seven: plus two.
+
+8
+00:00:25,340 --> 00:00:29,710
+Tuesday to Wednesday: thirty-nine
+to forty-three. Plus four.
+
+9
+00:00:30,160 --> 00:00:34,570
+Wednesday to Thursday: forty-three
+to fifty-two. Plus nine.
+
+10
+00:00:35,020 --> 00:00:37,130
+Thursday to Friday: plus two.
+
+11
+00:00:37,580 --> 00:00:42,380
+Friday to Saturday: fifty-four
+to sixty-seven. Plus thirteen.
+
+12
+00:00:42,830 --> 00:00:47,500
+Saturday to Sunday: sixty-seven
+to fifty-eight. Minus nine.
+
+13
+00:00:47,950 --> 00:00:52,650
+Sunday to the next Monday: fifty-eight
+to forty-four. Minus fourteen.
+
+14
+00:00:53,100 --> 00:00:56,630
+Plus means more than yesterday.
+Minus means fewer than yesterday.
+
+15
+00:00:57,080 --> 00:01:00,720
+Let's do this for every day and
+draw the changes as a new line.
+
+16
+00:01:01,170 --> 00:01:06,540
+Twenty-eight days give twenty-seven changes.
+The very first day has no yesterday.
+
+17
+00:01:06,990 --> 00:01:10,010
+The old line climbed from
+the thirties to the eighties.
+
+18
+00:01:10,460 --> 00:01:15,846
+The new line does not climb. It stays
+between minus fourteen and plus thirteen,
+
+19
+00:01:15,846 --> 00:01:16,800
+in every week.
+
+20
+00:01:17,250 --> 00:01:20,470
+Turning levels into changes like
+this is called differencing.
+
+21
+00:01:20,920 --> 00:01:24,430
+Each new value is a difference:
+today minus yesterday.
+
+22
+00:01:24,880 --> 00:01:28,047
+Think of climbing stairs.
+Your height keeps growing,
+
+23
+00:01:28,047 --> 00:01:30,300
+but each step is about the same size.
+
+24
+00:01:30,750 --> 00:01:33,260
+Differencing looks at the
+steps, not the height.
+
+25
+00:01:33,710 --> 00:01:38,840
+Where did the trend go? It is hiding inside
+the changes, as a small push upward.
+
+26
+00:01:39,290 --> 00:01:41,547
+Let's add up one full week of changes,
+
+27
+00:01:41,547 --> 00:01:44,280
+from Monday of week one
+to Monday of week two.
+
+28
+00:01:44,730 --> 00:01:51,842
+Plus two, plus four, plus nine, plus two,
+plus thirteen, minus nine, minus fourteen.
+
+29
+00:01:51,842 --> 00:01:53,620
+Together: plus seven.
+
+30
+00:01:54,070 --> 00:01:57,030
+That is just the jump from
+thirty-seven to forty-four.
+
+31
+00:01:57,480 --> 00:02:03,083
+Every full week of changes adds up to
+exactly seven: one loaf a day on average.
+
+32
+00:02:03,083 --> 00:02:04,360
+That is the trend.
+
+33
+00:02:04,810 --> 00:02:09,820
+As a short line: change today equals
+sales today, minus sales yesterday.
+
+34
+00:02:10,270 --> 00:02:14,870
+But look again. Sunday to Monday is
+minus fourteen every single week.
+
+35
+00:02:15,320 --> 00:02:20,095
+The weekly pattern is still there.
+Day-to-day changes remove the trend,
+
+36
+00:02:20,095 --> 00:02:21,440
+not the seasonality.
+
+37
+00:02:21,890 --> 00:02:24,787
+For that, we can difference
+with a longer step:
+
+38
+00:02:24,787 --> 00:02:27,190
+today minus the same weekday last week.
+
+39
+00:02:27,640 --> 00:02:29,705
+That is the lag seven from before.
+
+40
+00:02:29,705 --> 00:02:34,200
+These seven-day changes all stay between
+four and nine, and average seven.
+
+41
+00:02:34,650 --> 00:02:38,320
+That line is calm, like the
+stationary series in the last lesson.
+
+42
+00:02:38,770 --> 00:02:42,748
+This is what differencing is
+for: it removes a moving level,
+
+43
+00:02:42,748 --> 00:02:46,130
+so tools that need a
+stationary series can be used.
+
+44
+00:02:46,580 --> 00:02:50,990
+And you can always go back: start from a
+known day and add the changes one by one.
+
+45
+00:02:51,440 --> 00:02:54,330
+Here is a common trap:
+differencing too much.
+
+46
+00:02:54,780 --> 00:02:57,682
+If you take changes of
+changes when there is no need,
+
+47
+00:02:57,682 --> 00:02:59,380
+the numbers get harder to read.
+
+48
+00:02:59,830 --> 00:03:03,730
+You add random wiggles, which we call
+noise, and you learn nothing new.
+
+49
+00:03:04,180 --> 00:03:09,040
+Difference once, check if the result looks
+stationary, and stop there if it does.
+
+50
+00:03:09,490 --> 00:03:14,049
+Next, we split the sales into their
+three parts: trend, weekly pattern,
+
+51
+00:03:14,049 --> 00:03:15,140
+and what is left.
+
+52
+00:03:15,590 --> 00:03:19,667
+In one sentence: differencing
+replaces each value by its change,
+
+53
+00:03:19,667 --> 00:03:23,170
+which removes a trend and
+can make a series stationary.

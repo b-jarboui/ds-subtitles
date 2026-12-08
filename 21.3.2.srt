@@ -1,0 +1,318 @@
+1
+00:00:00,800 --> 00:00:04,880
+In the last lesson, the campus
+guide cut the map into patches.
+
+2
+00:00:05,330 --> 00:00:09,460
+Now let's take one piece of the map,
+a crop, the square with the library.
+
+3
+00:00:09,910 --> 00:00:14,761
+Here are three short descriptions, called
+captions: the library, the lab building,
+
+4
+00:00:14,761 --> 00:00:15,530
+and the pond.
+
+5
+00:00:15,980 --> 00:00:19,444
+Which caption fits this crop
+best? You can tell at a glance.
+
+6
+00:00:19,444 --> 00:00:20,830
+How can a computer tell?
+
+7
+00:00:21,280 --> 00:00:24,912
+A picture is made of pixels,
+and a caption is made of words.
+
+8
+00:00:24,912 --> 00:00:26,910
+They cannot be compared directly.
+
+9
+00:00:27,360 --> 00:00:31,810
+The idea is to turn both into
+the same kind of thing: an arrow.
+
+10
+00:00:32,260 --> 00:00:36,620
+Let's draw a flat board with a centre
+point. Every arrow starts from the centre.
+
+11
+00:00:37,070 --> 00:00:42,680
+An arrow is written as two numbers: how
+far it goes right, and how far it goes up.
+
+12
+00:00:43,130 --> 00:00:46,080
+A minus sign means it goes
+left instead of right.
+
+13
+00:00:46,530 --> 00:00:51,630
+On our board, every arrow has the same
+length, one. So only the direction matters.
+
+14
+00:00:52,080 --> 00:00:55,273
+A part of the model looks at
+the crop and draws its arrow.
+
+15
+00:00:55,273 --> 00:00:57,310
+This part is called an image encoder.
+
+16
+00:00:57,760 --> 00:01:02,950
+Another part reads each caption and draws
+its arrow. This is the text encoder.
+
+17
+00:01:03,400 --> 00:01:06,860
+Both draw on the same board. This
+board is called a shared space.
+
+18
+00:01:07,310 --> 00:01:09,974
+Real models use arrows
+with hundreds of numbers.
+
+19
+00:01:09,974 --> 00:01:12,250
+Two numbers let us draw it on the screen.
+
+20
+00:01:12,700 --> 00:01:17,270
+The library crop becomes the arrow zero
+point eight right, zero point six up.
+
+21
+00:01:17,720 --> 00:01:22,750
+The caption "the library" becomes zero
+point six right, zero point eight up.
+
+22
+00:01:23,200 --> 00:01:27,990
+"The lab building" becomes one right,
+zero up: it points flat to the right.
+
+23
+00:01:28,440 --> 00:01:32,130
+"The pond" becomes zero point
+six left, zero point eight up.
+
+24
+00:01:32,580 --> 00:01:36,930
+Look at the board. The library caption
+points almost the same way as the crop.
+
+25
+00:01:37,380 --> 00:01:41,390
+The lab building is turned a little
+further away. The pond is turned well away.
+
+26
+00:01:41,840 --> 00:01:44,463
+Think of a group of people
+pointing at something.
+
+27
+00:01:44,463 --> 00:01:46,550
+Pointing the same way means they agree.
+
+28
+00:01:47,000 --> 00:01:49,900
+Now we need a number for
+how much two arrows agree.
+
+29
+00:01:50,350 --> 00:01:55,581
+Here is the recipe: multiply the two right
+numbers, multiply the two up numbers,
+
+30
+00:01:55,581 --> 00:01:56,170
+then add.
+
+31
+00:01:56,620 --> 00:02:01,810
+Library first. Zero point eight times
+zero point six is zero point four eight.
+
+32
+00:02:02,260 --> 00:02:06,760
+Zero point six times zero point
+eight is also zero point four eight.
+
+33
+00:02:07,210 --> 00:02:09,530
+Add them: zero point nine six.
+
+34
+00:02:09,980 --> 00:02:14,120
+Lab building. Zero point eight
+times one is zero point eight.
+
+35
+00:02:14,570 --> 00:02:19,730
+Zero point six times zero is
+zero. Add them: zero point eight.
+
+36
+00:02:20,180 --> 00:02:25,830
+Pond. Zero point eight times minus zero
+point six is minus zero point four eight.
+
+37
+00:02:26,280 --> 00:02:31,970
+Zero point six times zero point eight is
+zero point four eight. Add them: zero.
+
+38
+00:02:32,420 --> 00:02:36,790
+So the scores are zero point nine
+six, zero point eight, and zero.
+
+39
+00:02:37,240 --> 00:02:42,280
+The highest score, zero point nine six,
+goes to the library. The match is right.
+
+40
+00:02:42,730 --> 00:02:47,374
+This score is called cosine similarity.
+Cosine is a word from geometry;
+
+41
+00:02:47,374 --> 00:02:49,990
+here it just names this agreement score.
+
+42
+00:02:50,440 --> 00:02:54,310
+A score of one means the two
+arrows point exactly the same way.
+
+43
+00:02:54,760 --> 00:02:59,226
+A score of zero means they are at a
+right angle, like the corner of a page:
+
+44
+00:02:59,226 --> 00:03:00,000
+no agreement.
+
+45
+00:03:00,450 --> 00:03:04,650
+Arrows that point in opposite
+directions would even score below zero.
+
+46
+00:03:05,100 --> 00:03:09,898
+Training the encoders so that pictures
+and their matching captions land close
+
+47
+00:03:09,898 --> 00:03:12,390
+together is called image–text alignment.
+
+48
+00:03:12,840 --> 00:03:17,560
+In short: for two arrows of length one,
+the score equals right times right,
+
+49
+00:03:17,560 --> 00:03:18,630
+plus up times up.
+
+50
+00:03:19,080 --> 00:03:21,284
+How do the encoders learn where to draw?
+
+51
+00:03:21,284 --> 00:03:24,260
+They are trained on many
+pictures with their captions.
+
+52
+00:03:24,710 --> 00:03:27,935
+Each time, the arrows of a
+true pair are pulled closer,
+
+53
+00:03:27,935 --> 00:03:30,690
+and the arrows of wrong
+pairs are pushed apart.
+
+54
+00:03:31,140 --> 00:03:34,519
+What is this for? You can search
+pictures by typing words,
+
+55
+00:03:34,519 --> 00:03:36,850
+and pick the best caption for a picture.
+
+56
+00:03:37,300 --> 00:03:40,644
+It also teaches the image
+encoder what a patch shows,
+
+57
+00:03:40,644 --> 00:03:43,610
+before a language model
+uses its vision tokens.
+
+58
+00:03:44,060 --> 00:03:45,262
+Here is a common trap.
+
+59
+00:03:45,262 --> 00:03:48,650
+Look at two captions with the
+same words in a different order.
+
+60
+00:03:49,100 --> 00:03:52,536
+"The library is left of the
+lab" is true on our map.
+
+61
+00:03:52,536 --> 00:03:54,650
+It scores zero point nine three.
+
+62
+00:03:55,100 --> 00:03:59,820
+"The lab is left of the library" is
+false. It scores zero point nine two.
+
+63
+00:04:00,270 --> 00:04:03,630
+Almost the same score, for
+a true and a false caption.
+
+64
+00:04:04,080 --> 00:04:07,920
+The score is good at what is named,
+and weak at how things are arranged.
+
+65
+00:04:08,370 --> 00:04:12,260
+So a high score does not prove that
+every detail of a caption is right.
+
+66
+00:04:12,710 --> 00:04:17,462
+In one sentence: alignment draws pictures
+and captions as arrows on one board,
+
+67
+00:04:17,462 --> 00:04:21,240
+and the match score measures how
+much they point the same way.

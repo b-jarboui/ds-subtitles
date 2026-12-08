@@ -1,0 +1,232 @@
+1
+00:00:00,800 --> 00:00:02,940
+Imagine you are looking
+for an apartment to rent.
+
+2
+00:00:03,390 --> 00:00:06,950
+You wonder: how much more rent
+should I expect for a bigger place?
+
+3
+00:00:07,400 --> 00:00:09,770
+You collect twelve apartments
+from one neighbourhood.
+
+4
+00:00:10,220 --> 00:00:15,040
+For each one, you write down two numbers:
+its floor area and its monthly rent.
+
+5
+00:00:15,490 --> 00:00:19,370
+Floor area is the size of the
+floor, measured in square metres.
+
+6
+00:00:19,820 --> 00:00:24,160
+Let's place each apartment as a dot.
+Area goes across, rent goes up.
+
+7
+00:00:24,610 --> 00:00:28,750
+This picture is called a scatter
+plot: one dot for each apartment.
+
+8
+00:00:29,200 --> 00:00:35,010
+The areas come in four sizes: forty, sixty,
+eighty and one hundred square metres.
+
+9
+00:00:35,460 --> 00:00:40,090
+Three apartments have each size, so
+the dots stand in four small columns.
+
+10
+00:00:40,540 --> 00:00:42,950
+Look at the column at forty square metres.
+
+11
+00:00:43,400 --> 00:00:47,530
+Its three rents are eight hundred
+and sixty, seven hundred and seventy,
+
+12
+00:00:47,530 --> 00:00:49,740
+and seven hundred and seventy dollars.
+
+13
+00:00:50,190 --> 00:00:54,910
+Same size, but not the same rent.
+Apartments differ in many small ways.
+
+14
+00:00:55,360 --> 00:00:59,300
+So one area does not give one rent.
+It gives a small spread of rents.
+
+15
+00:00:59,750 --> 00:01:03,510
+A fair question is: what is
+the typical rent at this size?
+
+16
+00:01:03,960 --> 00:01:06,390
+Let's take the mean of the
+column, its fair share.
+
+17
+00:01:06,840 --> 00:01:10,980
+Remember the mean: add up the
+values, then share the total equally.
+
+18
+00:01:11,430 --> 00:01:14,700
+The three rents add up to two
+thousand four hundred dollars.
+
+19
+00:01:15,150 --> 00:01:18,830
+Shared between three apartments,
+that is eight hundred dollars each.
+
+20
+00:01:19,280 --> 00:01:21,580
+Mark eight hundred with a
+bright star on the column.
+
+21
+00:01:22,030 --> 00:01:23,790
+Now do the same for the other columns.
+
+22
+00:01:24,240 --> 00:01:28,530
+At sixty square metres, the mean
+rent is one thousand dollars.
+
+23
+00:01:28,980 --> 00:01:31,570
+At eighty, it is one thousand two hundred.
+
+24
+00:01:32,020 --> 00:01:34,920
+At one hundred, it is one
+thousand four hundred.
+
+25
+00:01:35,370 --> 00:01:36,910
+Look at the four stars together.
+
+26
+00:01:37,360 --> 00:01:41,090
+Each step of twenty square
+metres adds two hundred dollars.
+
+27
+00:01:41,540 --> 00:01:44,420
+So the stars sit exactly
+on one straight line.
+
+28
+00:01:44,870 --> 00:01:49,685
+A mean taken only inside one group, like
+the apartments of eighty square metres,
+
+29
+00:01:49,685 --> 00:01:51,430
+is called a conditional mean.
+
+30
+00:01:51,880 --> 00:01:56,500
+Conditional means "under a condition".
+Here, the condition is the area.
+
+31
+00:01:56,950 --> 00:01:59,209
+Now imagine a rule. You give it an area,
+
+32
+00:01:59,209 --> 00:02:01,750
+and it gives back the
+mean rent at that area.
+
+33
+00:02:02,200 --> 00:02:05,480
+A rule that turns one number into
+another is called a function.
+
+34
+00:02:05,930 --> 00:02:08,558
+This particular rule is
+the thing we want to learn,
+
+35
+00:02:08,558 --> 00:02:10,310
+so we call it the target function.
+
+36
+00:02:10,760 --> 00:02:14,460
+The dots scatter around it. The target
+sits in the middle of each column.
+
+37
+00:02:14,910 --> 00:02:18,632
+Strictly, the target belongs to all
+apartments in the neighbourhood.
+
+38
+00:02:18,632 --> 00:02:21,040
+Our four stars are our
+best estimates of it.
+
+39
+00:02:21,490 --> 00:02:26,520
+In words: the mean rent at one area
+equals the total rent in that column,
+
+40
+00:02:26,970 --> 00:02:29,260
+divided by the number of
+apartments in that column.
+
+41
+00:02:29,710 --> 00:02:34,178
+What is it for? It answers the question:
+what rent should I expect, on average,
+
+42
+00:02:34,178 --> 00:02:34,970
+for this size?
+
+43
+00:02:35,420 --> 00:02:40,160
+Here is the trap. The line describes
+the mean rent, not each apartment.
+
+44
+00:02:40,610 --> 00:02:45,022
+A forty square metre apartment can still
+cost eight hundred and sixty dollars,
+
+45
+00:02:45,022 --> 00:02:46,210
+sixty above its star.
+
+46
+00:02:46,660 --> 00:02:50,463
+In this chapter, we will draw the
+target function as a straight line,
+
+47
+00:02:50,463 --> 00:02:51,620
+and learn to read it.
+
+48
+00:02:52,070 --> 00:02:53,146
+In one sentence:
+
+49
+00:02:53,146 --> 00:02:57,720
+a conditional mean is the average
+rent among apartments of one size.

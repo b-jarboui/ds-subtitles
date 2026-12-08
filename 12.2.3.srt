@@ -1,0 +1,362 @@
+1
+00:00:00,800 --> 00:00:03,070
+Imagine you are selling
+your old bike on a website.
+
+2
+00:00:03,520 --> 00:00:08,560
+The listing asks you to pick its
+condition: Poor, Fair, Good or Excellent.
+
+3
+00:00:09,010 --> 00:00:13,490
+You would expect a better condition to mean
+a higher price. Can a computer use that?
+
+4
+00:00:13,940 --> 00:00:16,752
+Let's look at our eight
+training bikes from last year.
+
+5
+00:00:16,752 --> 00:00:19,720
+Training bikes are the examples
+the computer learns from.
+
+6
+00:00:20,170 --> 00:00:23,550
+Each bike card shows its condition
+grade and the price it sold for.
+
+7
+00:00:24,000 --> 00:00:27,050
+Bike six is Poor. It sold
+for two hundred dollars.
+
+8
+00:00:27,500 --> 00:00:31,680
+Bikes five and eight are Fair. They
+sold for two hundred and three hundred.
+
+9
+00:00:32,130 --> 00:00:36,649
+Bikes two, three, four and seven are
+Good. They sold for four hundred,
+
+10
+00:00:36,649 --> 00:00:39,490
+three hundred, five
+hundred and six hundred.
+
+11
+00:00:39,940 --> 00:00:42,860
+Bike one is Excellent. It
+sold for seven hundred.
+
+12
+00:00:43,310 --> 00:00:45,850
+Let's find the typical
+price in each group.
+
+13
+00:00:45,850 --> 00:00:49,630
+We add the prices and share the
+total equally. This is the mean.
+
+14
+00:00:50,080 --> 00:00:52,630
+Poor: one bike, so the
+mean is two hundred.
+
+15
+00:00:53,080 --> 00:00:57,777
+Fair: two hundred plus three hundred is
+five hundred. Shared between two bikes,
+
+16
+00:00:57,777 --> 00:00:59,560
+that is two hundred and fifty.
+
+17
+00:01:00,010 --> 00:01:03,409
+Good: the four prices add up
+to one thousand eight hundred.
+
+18
+00:01:03,409 --> 00:01:06,750
+Shared between four bikes, that
+is four hundred and fifty.
+
+19
+00:01:07,200 --> 00:01:09,920
+Excellent: one bike, so
+the mean is seven hundred.
+
+20
+00:01:10,370 --> 00:01:14,480
+Look at the dots climb. The better the
+grade, the higher the typical price.
+
+21
+00:01:14,930 --> 00:01:19,583
+Remember, a model is the part
+that learns to predict the price.
+
+22
+00:01:19,583 --> 00:01:22,390
+A model only reads numbers, not words.
+
+23
+00:01:22,840 --> 00:01:27,440
+In the last lesson, we turned brands
+into numbers with one-hot encoding:
+
+24
+00:01:27,440 --> 00:01:29,420
+one yes-or-no column per brand.
+
+25
+00:01:29,870 --> 00:01:32,875
+Brands have no order. No
+brand comes before another,
+
+26
+00:01:32,875 --> 00:01:34,840
+so switches were the right choice.
+
+27
+00:01:35,290 --> 00:01:38,690
+But grades are different. They line
+up like the steps of a staircase.
+
+28
+00:01:39,140 --> 00:01:43,890
+Poor is the bottom step. Then Fair,
+then Good. Excellent is the top step.
+
+29
+00:01:44,340 --> 00:01:47,080
+Four separate switches
+would forget this staircase.
+
+30
+00:01:47,530 --> 00:01:50,830
+So instead, we give each
+grade the number of its step.
+
+31
+00:01:51,280 --> 00:01:55,590
+Poor is one. Fair is two. Good
+is three. Excellent is four.
+
+32
+00:01:56,040 --> 00:01:58,681
+Now a bigger number
+means a better condition,
+
+33
+00:01:58,681 --> 00:02:00,970
+just as a higher step means further up.
+
+34
+00:02:01,420 --> 00:02:05,900
+A category is a label that sorts things
+into groups, like a brand or a grade.
+
+35
+00:02:06,350 --> 00:02:11,013
+A category with a real order, like these
+grades, is called an ordinal category.
+
+36
+00:02:11,013 --> 00:02:13,020
+Ordinal comes from the word order.
+
+37
+00:02:13,470 --> 00:02:17,310
+Turning it into numbers that follow
+that order is called ordinal encoding.
+
+38
+00:02:17,760 --> 00:02:22,130
+Let's encode our eight bikes, one at
+a time, from bike one to bike eight.
+
+39
+00:02:22,580 --> 00:02:24,860
+Bike one is Excellent, so it gets four.
+
+40
+00:02:25,310 --> 00:02:28,620
+Bikes two, three and four
+are Good, so each gets three.
+
+41
+00:02:29,070 --> 00:02:31,150
+Bike five is Fair, so it gets two.
+
+42
+00:02:31,600 --> 00:02:33,690
+Bike six is Poor, so it gets one.
+
+43
+00:02:34,140 --> 00:02:36,410
+Bike seven is Good, so it gets three.
+
+44
+00:02:36,860 --> 00:02:39,260
+Bike eight is Fair, so it gets two.
+
+45
+00:02:39,710 --> 00:02:44,660
+The column reads: four, three,
+three, three, two, one, three, two.
+
+46
+00:02:45,110 --> 00:02:48,810
+That is one column instead of four,
+and the model can see the order.
+
+47
+00:02:49,260 --> 00:02:52,060
+Here is the short version,
+in the formula box.
+
+48
+00:02:52,510 --> 00:02:56,790
+The code of a grade equals its position
+in the order, counting from the worst.
+
+49
+00:02:57,240 --> 00:03:01,930
+Poor gives one, Fair gives two, Good
+gives three, Excellent gives four.
+
+50
+00:03:02,380 --> 00:03:05,660
+One rule matters here. The order
+must come from what the grades mean.
+
+51
+00:03:06,110 --> 00:03:11,447
+A person writes it down once, before
+training, and uses it for every bike,
+
+52
+00:03:11,447 --> 00:03:12,240
+old or new.
+
+53
+00:03:12,690 --> 00:03:18,550
+What is it for? Use ordinal encoding for
+labels with a natural order, like sizes,
+
+54
+00:03:18,550 --> 00:03:19,780
+grades or levels.
+
+55
+00:03:20,230 --> 00:03:23,750
+It answers the question: is this
+one better or bigger than that one?
+
+56
+00:03:24,200 --> 00:03:28,726
+Now a careless mistake. Many tools
+number words in alphabetical order,
+
+57
+00:03:28,726 --> 00:03:29,890
+like a dictionary.
+
+58
+00:03:30,340 --> 00:03:35,580
+Alphabetically, Excellent comes first,
+then Fair, then Good, then Poor.
+
+59
+00:03:36,030 --> 00:03:38,390
+That gives Excellent one and Poor four.
+
+60
+00:03:38,840 --> 00:03:41,620
+The best and the worst
+grades have swapped places.
+
+61
+00:03:42,070 --> 00:03:45,770
+The price dots no longer climb. The
+model would learn a mixed-up pattern.
+
+62
+00:03:46,220 --> 00:03:50,840
+And here is the deeper trap. Our
+codes go up in equal steps of one.
+
+63
+00:03:51,290 --> 00:03:52,740
+But look at the mean prices again.
+
+64
+00:03:53,190 --> 00:03:57,010
+From Poor to Fair, the price
+rises by fifty dollars.
+
+65
+00:03:57,460 --> 00:04:00,320
+From Fair to Good, it
+rises by two hundred.
+
+66
+00:04:00,770 --> 00:04:04,570
+From Good to Excellent, it
+rises by two hundred and fifty.
+
+67
+00:04:05,020 --> 00:04:10,180
+The real steps are not equal, like a
+staircase with a tiny step and two tall ones.
+
+68
+00:04:10,630 --> 00:04:15,610
+Ordinal encoding keeps the order,
+but not the real size of each step.
+
+69
+00:04:16,060 --> 00:04:20,680
+Some models treat every step as the
+same size, so they can be misled.
+
+70
+00:04:21,130 --> 00:04:23,156
+When the steps are very uneven,
+
+71
+00:04:23,156 --> 00:04:26,750
+it is worth also trying
+one-hot encoding and comparing.
+
+72
+00:04:27,200 --> 00:04:29,940
+In Try it, drag the four
+grades into an order,
+
+73
+00:04:29,940 --> 00:04:32,680
+and watch the codes and
+the price dots change.
+
+74
+00:04:33,130 --> 00:04:36,780
+Then try the alphabetical order,
+and see the climbing pattern break.
+
+75
+00:04:37,230 --> 00:04:41,254
+Recap: ordinal encoding numbers
+a category in its real order,
+
+76
+00:04:41,254 --> 00:04:44,750
+which keeps the order but
+treats every step as equal.

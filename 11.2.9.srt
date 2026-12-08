@@ -1,0 +1,226 @@
+1
+00:00:00,800 --> 00:00:05,261
+You’re choosing how many earlier Saturdays
+to use for the hotel’s next staffing
+
+2
+00:00:05,261 --> 00:00:05,600
+guess.
+
+3
+00:00:06,050 --> 00:00:09,610
+Could two weeks back tell you anything
+extra once you've seen last week?
+
+4
+00:00:10,060 --> 00:00:13,780
+Draw three room-count cards in a
+row, with this week at the right.
+
+5
+00:00:14,230 --> 00:00:16,380
+Join the neighboring pairs with lines.
+
+6
+00:00:16,830 --> 00:00:20,420
+Add a line between the outside cards
+to mark the link you want to test.
+
+7
+00:00:20,870 --> 00:00:24,330
+Could the first card seem linked to
+the last through the middle card alone?
+
+8
+00:00:24,780 --> 00:00:26,890
+The cards show which weeks to compare.
+
+9
+00:00:27,340 --> 00:00:32,230
+The links come from our hotel model and
+describe comparisons made across many weeks.
+
+10
+00:00:32,680 --> 00:00:36,460
+A positive link means busy weeks
+tend to go with busy weeks.
+
+11
+00:00:36,910 --> 00:00:40,960
+We measure how closely the counts go
+together on a scale from minus one to one.
+
+12
+00:00:41,410 --> 00:00:43,150
+That measure is called a correlation.
+
+13
+00:00:43,600 --> 00:00:46,650
+A value near zero means there
+is little straight-line link.
+
+14
+00:00:47,100 --> 00:00:51,318
+A correlation between the same hotel’s
+counts at different times is called
+
+15
+00:00:51,318 --> 00:00:52,230
+autocorrelation.
+
+16
+00:00:52,680 --> 00:00:54,590
+A lag is how many weeks we step back.
+
+17
+00:00:55,040 --> 00:00:56,195
+In our hotel model,
+
+18
+00:00:56,195 --> 00:01:00,270
+one week back has an autocorrelation
+of about zero point six seven.
+
+19
+00:01:00,720 --> 00:01:03,240
+Two weeks back has about
+zero point five eight.
+
+20
+00:01:03,690 --> 00:01:06,440
+Three weeks back has
+about zero point four six.
+
+21
+00:01:06,890 --> 00:01:11,050
+We want to know how much of the two-week
+link remains after allowing for last week.
+
+22
+00:01:11,500 --> 00:01:15,814
+Picture using the middle count to predict
+each outside count with a straight-line
+
+23
+00:01:15,814 --> 00:01:16,080
+rule.
+
+24
+00:01:16,530 --> 00:01:20,740
+On each outside card, keep the gap
+between the real count and its prediction.
+
+25
+00:01:21,190 --> 00:01:24,740
+Compare those pairs of gaps
+across many sets of three weeks.
+
+26
+00:01:25,190 --> 00:01:28,870
+Their correlation is called
+partial autocorrelation at lag two.
+
+27
+00:01:29,320 --> 00:01:31,390
+Here's how the numbers work in this model.
+
+28
+00:01:31,840 --> 00:01:34,830
+Both neighbors have a link of
+two thirds with the middle week.
+
+29
+00:01:35,280 --> 00:01:39,930
+Multiply those two links to get four
+ninths, or about zero point four four.
+
+30
+00:01:40,380 --> 00:01:44,600
+Take that away from the full two-week
+link of about zero point five eight.
+
+31
+00:01:45,050 --> 00:01:48,670
+That leaves about zero point one
+four before we adjust the scale.
+
+32
+00:01:49,120 --> 00:01:52,860
+The gaps on each outside card vary
+less than the original counts.
+
+33
+00:01:53,310 --> 00:01:56,530
+Both sides lose the same share
+of their original spread.
+
+34
+00:01:56,980 --> 00:02:02,470
+The share left on each side is one minus
+four ninths, or about zero point five six.
+
+35
+00:02:02,920 --> 00:02:07,090
+Divide by that share to compare the
+gaps on the usual correlation scale.
+
+36
+00:02:07,540 --> 00:02:11,910
+Zero point one four divided by zero
+point five six gives about a quarter.
+
+37
+00:02:12,360 --> 00:02:12,836
+In words,
+
+38
+00:02:12,836 --> 00:02:16,960
+subtract the product of the two neighboring
+links from the full two-week link.
+
+39
+00:02:17,410 --> 00:02:19,860
+Divide the result by
+one minus that product.
+
+40
+00:02:20,310 --> 00:02:23,980
+In this model the quarter matches
+the weight for two weeks back.
+
+41
+00:02:24,430 --> 00:02:27,940
+Now try three weeks back and
+allow for both weeks in between.
+
+42
+00:02:28,390 --> 00:02:30,970
+The original three-week link is positive.
+
+43
+00:02:31,420 --> 00:02:36,270
+After using both middle weeks, the link
+between the leftover gaps is zero.
+
+44
+00:02:36,720 --> 00:02:38,990
+Here, two past counts
+are enough for the model.
+
+45
+00:02:39,440 --> 00:02:43,382
+The trap is to add another week just because
+its link looks strong before you check
+
+46
+00:02:43,382 --> 00:02:44,190
+the middle weeks.
+
+47
+00:02:44,640 --> 00:02:49,304
+Partial autocorrelation measures the link
+at a chosen gap after allowing for the
+
+48
+00:02:49,304 --> 00:02:50,120
+weeks between.

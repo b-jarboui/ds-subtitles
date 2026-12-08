@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:05,634
+Imagine you have started grouping your six
+bicycle stations by their departures and
+
+2
+00:00:05,634 --> 00:00:06,100
+returns.
+
+3
+00:00:06,550 --> 00:00:10,450
+You want to decide whether two existing
+groups are similar enough to join.
+
+4
+00:00:10,900 --> 00:00:14,030
+Let's bring back our grid with
+the same six station dots.
+
+5
+00:00:14,480 --> 00:00:17,420
+Colour stations A, B and C blue.
+
+6
+00:00:17,870 --> 00:00:22,530
+Colour stations D and E orange,
+and leave F white for now.
+
+7
+00:00:22,980 --> 00:00:25,650
+How far apart are the
+blue and orange groups?
+
+8
+00:00:26,100 --> 00:00:30,100
+Measuring the distance between
+two individual stations is easy.
+
+9
+00:00:30,550 --> 00:00:33,120
+We stretch a straight line
+between their two dots.
+
+10
+00:00:33,570 --> 00:00:38,630
+But our blue group contains three stations,
+and our orange group contains two.
+
+11
+00:00:39,080 --> 00:00:41,850
+There are several possible
+lines connecting these groups.
+
+12
+00:00:42,300 --> 00:00:46,090
+Imagine two families standing on
+opposite sides of a playground.
+
+13
+00:00:46,540 --> 00:00:49,380
+We could measure the distance
+between their two closest people.
+
+14
+00:00:49,830 --> 00:00:53,070
+Or we could measure the distance
+between their two farthest people.
+
+15
+00:00:53,520 --> 00:00:57,900
+Both measurements describe the distance
+between the families, but in different ways.
+
+16
+00:00:58,350 --> 00:01:02,540
+A rule for measuring the distance between
+two groups is called a linkage rule.
+
+17
+00:01:02,990 --> 00:01:07,640
+Let's draw every possible connection
+between our blue and orange stations.
+
+18
+00:01:08,090 --> 00:01:11,360
+From A to D, the distance is six units.
+
+19
+00:01:11,810 --> 00:01:15,570
+From A to E, it is about
+seven point zero seven.
+
+20
+00:01:16,020 --> 00:01:19,060
+From B to D, it is about
+five point one zero.
+
+21
+00:01:19,510 --> 00:01:21,820
+From B to E, it is six.
+
+22
+00:01:22,270 --> 00:01:25,440
+From C to D, it is about
+four point four seven.
+
+23
+00:01:25,890 --> 00:01:29,170
+From C to E, it is about
+five point one zero.
+
+24
+00:01:29,620 --> 00:01:33,140
+We now have six different distances
+connecting our two groups.
+
+25
+00:01:33,590 --> 00:01:37,310
+Highlight the shortest line,
+which connects C and D.
+
+26
+00:01:37,760 --> 00:01:41,795
+Using only this shortest distance
+is the rule we learned last time,
+
+27
+00:01:41,795 --> 00:01:43,120
+called single linkage.
+
+28
+00:01:43,570 --> 00:01:47,850
+Under this rule, our two groups are
+about four point four seven units apart.
+
+29
+00:01:48,300 --> 00:01:52,460
+Now highlight the longest
+line, which connects A and E.
+
+30
+00:01:52,910 --> 00:01:56,590
+Using the longest distance instead
+is called complete linkage.
+
+31
+00:01:57,040 --> 00:02:02,020
+Under this rule, our two groups are
+about seven point zero seven units apart.
+
+32
+00:02:02,470 --> 00:02:08,050
+Let's allow groups to join only when their
+measured distance is five units or less.
+
+33
+00:02:08,500 --> 00:02:13,357
+Single linkage allows these groups to join
+because their closest stations are less
+
+34
+00:02:13,357 --> 00:02:14,660
+than five units apart.
+
+35
+00:02:15,110 --> 00:02:19,657
+Complete linkage keeps them separate because
+their farthest stations are more than
+
+36
+00:02:19,657 --> 00:02:20,600
+five units apart.
+
+37
+00:02:21,050 --> 00:02:25,882
+Now let's see how complete linkage builds
+an entire tree from our six separate
+
+38
+00:02:25,882 --> 00:02:26,440
+stations.
+
+39
+00:02:26,890 --> 00:02:31,310
+In round one, A and B join at
+about one point four one units.
+
+40
+00:02:31,760 --> 00:02:35,490
+In round two, D and E join
+at that same distance.
+
+41
+00:02:35,940 --> 00:02:38,620
+Notice that C has not yet joined A and B.
+
+42
+00:02:39,070 --> 00:02:42,000
+Although C is close to
+B, it is farther from A.
+
+43
+00:02:42,450 --> 00:02:43,481
+In round three,
+
+44
+00:02:43,481 --> 00:02:48,910
+C joins A and B at their farthest connecting
+distance of two point eight three.
+
+45
+00:02:49,360 --> 00:02:53,970
+In round four, F joins D and E
+at about five point three nine.
+
+46
+00:02:54,420 --> 00:02:57,980
+That is the distance between
+F and the farther station, D.
+
+47
+00:02:58,430 --> 00:03:03,350
+In round five, our two remaining groups
+join at about nine point four three.
+
+48
+00:03:03,800 --> 00:03:07,380
+That is the distance between
+their farthest stations, A and F.
+
+49
+00:03:07,830 --> 00:03:12,350
+Place this finished tree beside the single
+linkage tree from our previous lesson.
+
+50
+00:03:12,800 --> 00:03:16,300
+Draw a cutting line across both
+trees at a height of five.
+
+51
+00:03:16,750 --> 00:03:21,170
+Single linkage gives us one large
+group containing all six stations.
+
+52
+00:03:21,620 --> 00:03:28,718
+Complete linkage gives us three groups:
+A, B and C together, D and E together,
+
+53
+00:03:28,718 --> 00:03:29,810
+and F alone.
+
+54
+00:03:30,260 --> 00:03:33,670
+We can now write our two
+rules as short formulas.
+
+55
+00:03:34,120 --> 00:03:38,813
+Single linkage distance equals the smallest
+distance between a station in one group
+
+56
+00:03:38,813 --> 00:03:40,340
+and a station in the other.
+
+57
+00:03:40,790 --> 00:03:45,474
+Complete linkage distance equals the largest
+distance between a station in one group
+
+58
+00:03:45,474 --> 00:03:46,980
+and a station in the other.
+
+59
+00:03:47,430 --> 00:03:51,374
+Use single linkage when you want groups
+connected through a series of short
+
+60
+00:03:51,374 --> 00:03:51,900
+distances.
+
+61
+00:03:52,350 --> 00:03:57,046
+Use complete linkage when you want every
+station in a group to remain reasonably
+
+62
+00:03:57,046 --> 00:03:58,220
+close to the others.
+
+63
+00:03:58,670 --> 00:03:59,335
+Be careful:
+
+64
+00:03:59,335 --> 00:04:03,870
+single linkage can build long chains
+whose end stations are very different.
+
+65
+00:04:04,320 --> 00:04:09,245
+Complete linkage can also keep otherwise
+similar groups apart because of one
+
+66
+00:04:09,245 --> 00:04:10,930
+unusually distant station.
+
+67
+00:04:11,380 --> 00:04:14,876
+Remember: single linkage
+measures the closest connection,
+
+68
+00:04:14,876 --> 00:04:18,310
+while complete linkage measures
+the farthest connection.

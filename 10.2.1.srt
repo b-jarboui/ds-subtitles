@@ -1,0 +1,211 @@
+1
+00:00:00,800 --> 00:00:03,990
+Imagine you are choosing an
+apartment in Cedar or Station.
+
+2
+00:00:04,440 --> 00:00:07,840
+How much more rent might
+ten extra square metres add?
+
+3
+00:00:08,290 --> 00:00:10,610
+Look at four listing cards in two rows.
+
+4
+00:00:11,060 --> 00:00:14,660
+Cedar is the top row, and
+Station is the bottom row.
+
+5
+00:00:15,110 --> 00:00:18,700
+Each row has forty square metres on
+the left and fifty on the right.
+
+6
+00:00:19,150 --> 00:00:20,900
+All four buildings are ten years old.
+
+7
+00:00:21,350 --> 00:00:24,500
+Each apartment is an eight-minute
+walk from public transport.
+
+8
+00:00:24,950 --> 00:00:28,150
+Small Cedar asks nine hundred
+and eighty dollars a month.
+
+9
+00:00:28,600 --> 00:00:31,710
+Large Cedar asks one
+thousand and sixty dollars.
+
+10
+00:00:32,160 --> 00:00:34,990
+Small Station asks one
+thousand and twenty dollars.
+
+11
+00:00:35,440 --> 00:00:39,410
+Large Station asks one thousand
+one hundred and forty dollars.
+
+12
+00:00:39,860 --> 00:00:43,430
+We want a rule that shows the
+overall pattern in the four rents.
+
+13
+00:00:43,880 --> 00:00:47,140
+A rule that predicts rent from
+apartment details is a model.
+
+14
+00:00:47,590 --> 00:00:51,520
+The details a model uses to make
+predictions are called predictors.
+
+15
+00:00:51,970 --> 00:00:54,600
+Here the predictors are
+area and neighborhood.
+
+16
+00:00:55,050 --> 00:00:58,030
+Building age and walking
+time match on these cards.
+
+17
+00:00:58,480 --> 00:01:03,006
+We chose a rule that follows the four
+asking rents with the same rise in each
+
+18
+00:01:03,006 --> 00:01:03,770
+neighborhood.
+
+19
+00:01:04,220 --> 00:01:07,990
+A rule chosen to match known
+listings is called a fitted rule.
+
+20
+00:01:08,440 --> 00:01:11,400
+Put the predicted rents
+beside the asking rents.
+
+21
+00:01:11,850 --> 00:01:12,461
+For Cedar,
+
+22
+00:01:12,461 --> 00:01:16,980
+the prediction at forty square metres
+is nine hundred and seventy dollars.
+
+23
+00:01:17,430 --> 00:01:21,310
+At fifty square metres, it is
+one thousand and seventy dollars.
+
+24
+00:01:21,760 --> 00:01:26,400
+Draw an arrow between the predictions
+to show a rise of one hundred dollars.
+
+25
+00:01:26,850 --> 00:01:28,310
+Now read the Station row.
+
+26
+00:01:28,760 --> 00:01:32,890
+The prediction at forty square metres
+is one thousand and thirty dollars.
+
+27
+00:01:33,340 --> 00:01:37,320
+At fifty square metres, it is one
+thousand one hundred and thirty dollars.
+
+28
+00:01:37,770 --> 00:01:40,740
+The second arrow also rises
+by one hundred dollars.
+
+29
+00:01:41,190 --> 00:01:45,130
+In either row, the neighborhood stays
+the same while the area changes.
+
+30
+00:01:45,580 --> 00:01:49,820
+Think of moving one slider on a panel
+while the other slider stays still.
+
+31
+00:01:50,270 --> 00:01:53,670
+A slope tells you how much the
+prediction changes for one step.
+
+32
+00:01:54,120 --> 00:01:57,180
+Here one step is ten extra square metres.
+
+33
+00:01:57,630 --> 00:02:01,950
+A slope for one predictor while the
+others stay fixed is a partial slope.
+
+34
+00:02:02,400 --> 00:02:06,540
+The partial slope for area is one
+hundred dollars per ten square metres.
+
+35
+00:02:06,990 --> 00:02:10,600
+In this rule the slope stays
+the same as area changes.
+
+36
+00:02:11,050 --> 00:02:14,590
+Rent change equals slope times
+the number of area steps.
+
+37
+00:02:15,040 --> 00:02:18,080
+For one step, that is one
+hundred dollars times one.
+
+38
+00:02:18,530 --> 00:02:23,460
+Use a partial slope to compare predicted
+rents when only one detail changes.
+
+39
+00:02:23,910 --> 00:02:28,769
+Compare small Cedar with large Station
+and the predicted gap is one hundred and
+
+40
+00:02:28,769 --> 00:02:29,630
+sixty dollars.
+
+41
+00:02:30,080 --> 00:02:33,940
+That gap includes a change of
+neighborhood as well as a change of area.
+
+42
+00:02:34,390 --> 00:02:38,802
+These listings cannot tell what would
+happen if you added space to the same
+
+43
+00:02:38,802 --> 00:02:39,390
+apartment.
+
+44
+00:02:39,840 --> 00:02:44,820
+A partial slope compares predictions
+while the model's other inputs stay fixed.

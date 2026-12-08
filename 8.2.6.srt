@@ -1,0 +1,233 @@
+1
+00:00:00,800 --> 00:00:04,600
+The city wants to pair commuters who
+had a similar chance of getting a pass.
+
+2
+00:00:05,050 --> 00:00:07,150
+Could that make the
+commute comparison fairer?
+
+3
+00:00:07,600 --> 00:00:10,140
+Lay out the Central and
+Hill commuter dots again.
+
+4
+00:00:10,590 --> 00:00:13,730
+At Central, six of eight
+people received a pass.
+
+5
+00:00:14,180 --> 00:00:16,320
+At Hill, two of eight received one.
+
+6
+00:00:16,770 --> 00:00:21,575
+Picture an envelope for each person that
+holds a clue about their chance of getting
+
+7
+00:00:21,575 --> 00:00:21,980
+a pass.
+
+8
+00:00:22,430 --> 00:00:26,910
+Here we use just one piece of information
+about each person: where they work.
+
+9
+00:00:27,360 --> 00:00:30,330
+At Central, six out of
+eight is three out of four.
+
+10
+00:00:30,780 --> 00:00:33,910
+Write three out of four on
+every Central envelope.
+
+11
+00:00:34,360 --> 00:00:37,000
+At Hill, two out of
+eight is one out of four.
+
+12
+00:00:37,450 --> 00:00:40,020
+Write one out of four
+on every Hill envelope.
+
+13
+00:00:40,470 --> 00:00:44,010
+Even someone who ended up without a pass
+gets the number for their workplace.
+
+14
+00:00:44,460 --> 00:00:47,737
+The number tells us how likely a
+pass was for someone like them,
+
+15
+00:00:47,737 --> 00:00:49,120
+not what actually happened.
+
+16
+00:00:49,570 --> 00:00:51,660
+This number is called a propensity score.
+
+17
+00:00:52,110 --> 00:00:54,760
+Propensity is an older word for tendency.
+
+18
+00:00:55,210 --> 00:00:58,220
+A propensity score is the
+chance of getting a pass,
+
+19
+00:00:58,220 --> 00:01:01,290
+given the recorded information
+we use about someone.
+
+20
+00:01:01,740 --> 00:01:06,374
+Here we estimate that chance from the share
+of commuters at each workplace who got a
+
+21
+00:01:06,374 --> 00:01:06,650
+pass.
+
+22
+00:01:07,100 --> 00:01:11,424
+Read the score rule as the number with
+passes divided by the number at that
+
+23
+00:01:11,424 --> 00:01:12,000
+workplace.
+
+24
+00:01:12,450 --> 00:01:14,450
+Now take a Central commuter with a pass.
+
+25
+00:01:14,900 --> 00:01:17,590
+Pair them with a Central
+commuter without a pass.
+
+26
+00:01:18,040 --> 00:01:20,200
+Their envelopes show the same chance.
+
+27
+00:01:20,650 --> 00:01:24,310
+Make a second pair using Central's
+other commuter without a pass.
+
+28
+00:01:24,760 --> 00:01:27,950
+Four Central commuters with
+a pass have no partner left.
+
+29
+00:01:28,400 --> 00:01:32,420
+At Hill, pair each of the two people
+with a pass with someone without one.
+
+30
+00:01:32,870 --> 00:01:35,960
+Four Hill commuters without
+a pass have no partner left.
+
+31
+00:01:36,410 --> 00:01:39,960
+We have two pairs at each
+workplace, so four pairs in all.
+
+32
+00:01:40,410 --> 00:01:44,890
+Pairing people from opposite pass groups
+whose scores are close is called matching.
+
+33
+00:01:45,340 --> 00:01:48,310
+We compare commute times
+only inside the pairs.
+
+34
+00:01:48,760 --> 00:01:53,050
+So the answer describes the eight people
+who found partners, not all sixteen.
+
+35
+00:01:53,500 --> 00:01:57,080
+Why bother with a score here, when
+we could just pair by workplace?
+
+36
+00:01:57,530 --> 00:02:03,060
+Real records often hold many details,
+such as distance, working hours and age.
+
+37
+00:02:03,510 --> 00:02:07,670
+Finding partners who match on every
+detail at once gets very hard.
+
+38
+00:02:08,120 --> 00:02:11,124
+The score squeezes those
+details into one number,
+
+39
+00:02:11,124 --> 00:02:13,270
+so close scores are easier to find.
+
+40
+00:02:13,720 --> 00:02:17,450
+The details should be ones recorded
+before people got their passes.
+
+41
+00:02:17,900 --> 00:02:22,320
+A common trap is thinking equal
+scores guarantee a fair comparison.
+
+42
+00:02:22,770 --> 00:02:27,090
+Check that the recorded details look
+similar across the matched groups.
+
+43
+00:02:27,540 --> 00:02:30,880
+A shared cause missing from the
+records could still explain a gap.
+
+44
+00:02:31,330 --> 00:02:35,630
+In Try it, drag a commuter toward a
+partner and see their scores side by side.
+
+45
+00:02:36,080 --> 00:02:39,080
+Pair someone with a pass at
+Central with someone without one.
+
+46
+00:02:39,530 --> 00:02:43,040
+Then make all the Hill pairs and
+see who remains without a match.
+
+47
+00:02:43,490 --> 00:02:47,430
+Tap New data to get fresh pass
+counts and try pairing again.
+
+48
+00:02:47,880 --> 00:02:52,360
+A propensity score helps you find people
+who had a similar chance of receiving a
+
+49
+00:02:52,360 --> 00:02:52,640
+pass.

@@ -1,0 +1,327 @@
+1
+00:00:00,800 --> 00:00:04,330
+Imagine a café that mails
+coffee beans to its customers.
+
+2
+00:00:04,780 --> 00:00:08,460
+You compare two delivery
+weeks of seven parcels each.
+
+3
+00:00:08,910 --> 00:00:13,060
+What happens to your numbers when
+one parcel is very, very late?
+
+4
+00:00:13,510 --> 00:00:18,650
+First, see a normal week as glowing
+cyan dots on a line marked in days.
+
+5
+00:00:19,100 --> 00:00:22,730
+In order, one parcel takes
+three days, two take four,
+
+6
+00:00:22,730 --> 00:00:24,990
+and the middle parcel takes five.
+
+7
+00:00:25,440 --> 00:00:28,660
+Then two take six days, and
+the slowest takes seven.
+
+8
+00:00:29,110 --> 00:00:32,680
+Now imagine a late week: the
+first six parcels stay the same.
+
+9
+00:00:33,130 --> 00:00:36,720
+Only the seventh parcel gets
+lost and takes twenty-one days.
+
+10
+00:00:37,170 --> 00:00:40,630
+Watch that last dot turn pink
+and slide far to the right.
+
+11
+00:00:41,080 --> 00:00:44,470
+A number sitting far from the
+rest is called an extreme value.
+
+12
+00:00:44,920 --> 00:00:47,770
+Here, twenty-one days is an extreme value.
+
+13
+00:00:48,220 --> 00:00:50,650
+First, check our two ways
+of finding the center.
+
+14
+00:00:51,100 --> 00:00:56,075
+Adding all the days and sharing them
+equally across all seven parcels gives the
+
+15
+00:00:56,075 --> 00:00:56,390
+mean.
+
+16
+00:00:56,840 --> 00:01:00,840
+In the normal week, the seven
+times add up to thirty-five days.
+
+17
+00:01:01,290 --> 00:01:05,440
+Split equally across seven
+parcels, the mean is five days.
+
+18
+00:01:05,890 --> 00:01:11,170
+In the late week, changing seven days
+to twenty-one adds fourteen extra days.
+
+19
+00:01:11,620 --> 00:01:15,080
+The total climbs from
+thirty-five to forty-nine days.
+
+20
+00:01:15,530 --> 00:01:18,549
+Shared equally across all seven parcels,
+
+21
+00:01:18,549 --> 00:01:21,870
+fourteen extra days add
+two days per parcel.
+
+22
+00:01:22,320 --> 00:01:25,340
+So the mean climbs from
+five days to seven days.
+
+23
+00:01:25,790 --> 00:01:29,530
+Next, look at the middle parcel in
+the sorted line, called the median.
+
+24
+00:01:29,980 --> 00:01:33,400
+In the normal week, the fourth
+parcel sits at five days.
+
+25
+00:01:33,850 --> 00:01:38,180
+In the late week, only the last dot moves,
+so the fourth parcel does not move.
+
+26
+00:01:38,630 --> 00:01:40,500
+The median is still five days.
+
+27
+00:01:40,950 --> 00:01:44,830
+Now watch our tools for spread, meaning
+how stretched out the times are.
+
+28
+00:01:45,280 --> 00:01:48,770
+The full span from shortest
+to longest is the range.
+
+29
+00:01:49,220 --> 00:01:52,630
+In the normal week, seven
+minus three gives four days.
+
+30
+00:01:53,080 --> 00:01:57,750
+In the late week, twenty-one minus three
+stretches the range to eighteen days.
+
+31
+00:01:58,200 --> 00:02:03,480
+Next, the width of just the middle half
+is the interquartile range, or I Q R.
+
+32
+00:02:03,930 --> 00:02:08,890
+The middle half runs from four to six
+days, so six minus four gives two days.
+
+33
+00:02:09,340 --> 00:02:13,750
+The pink dot sits outside that middle
+half, so the I Q R stays at two days.
+
+34
+00:02:14,200 --> 00:02:17,430
+Now check our two tools for a
+typical distance from the center.
+
+35
+00:02:17,880 --> 00:02:22,670
+The first is the standard deviation. It
+starts from each parcel's gap to the mean.
+
+36
+00:02:23,120 --> 00:02:27,250
+It squares each gap, which means
+it multiplies the gap by itself.
+
+37
+00:02:27,700 --> 00:02:32,930
+Then it averages those squares and undoes
+the squaring, as you saw two lessons ago.
+
+38
+00:02:33,380 --> 00:02:37,500
+In the normal week, the standard
+deviation is one point four one days,
+
+39
+00:02:37,500 --> 00:02:39,030
+about one and a half days.
+
+40
+00:02:39,480 --> 00:02:44,420
+In the late week, the pink parcel sits
+fourteen days above the new mean of seven.
+
+41
+00:02:44,870 --> 00:02:50,220
+Fourteen times fourteen is one hundred
+and ninety-six. That one square is huge.
+
+42
+00:02:50,670 --> 00:02:54,700
+So the standard deviation jumps
+to six point two seven days.
+
+43
+00:02:55,150 --> 00:02:59,426
+The other tool lines up each parcel's
+distance from the median and picks the middle
+
+44
+00:02:59,426 --> 00:02:59,890
+distance.
+
+45
+00:03:00,340 --> 00:03:04,350
+That is the median absolute
+deviation, or M A D.
+
+46
+00:03:04,800 --> 00:03:08,900
+In the normal week, that middle
+distance from five days is one day.
+
+47
+00:03:09,350 --> 00:03:14,460
+In the late week, only the farthest
+distance jumps, from two to sixteen days.
+
+48
+00:03:14,910 --> 00:03:19,490
+The middle distance never moves,
+so the M A D stays at one day.
+
+49
+00:03:19,940 --> 00:03:24,860
+Now a small table on screen: each tool,
+its normal week, and its late week.
+
+50
+00:03:25,310 --> 00:03:28,210
+Read it row by row, and
+two clear groups appear.
+
+51
+00:03:28,660 --> 00:03:33,550
+The mean, range, and standard deviation
+all jumped when the pink parcel went late.
+
+52
+00:03:34,000 --> 00:03:40,150
+The mean and standard deviation use every
+number. The range uses only the two ends.
+
+53
+00:03:40,600 --> 00:03:42,880
+So one far-off parcel reaches all three.
+
+54
+00:03:43,330 --> 00:03:47,800
+A tool that shifts a lot because of
+one extreme value is called sensitive.
+
+55
+00:03:48,250 --> 00:03:53,680
+Meanwhile, the median, I Q R,
+and M A D did not move at all.
+
+56
+00:03:54,130 --> 00:03:58,160
+They depend on middle positions,
+which one far-off dot cannot reach.
+
+57
+00:03:58,610 --> 00:04:03,124
+A tool that changes little, or
+not at all, is called resistant.
+
+58
+00:04:03,124 --> 00:04:04,700
+Some books say robust.
+
+59
+00:04:05,150 --> 00:04:08,590
+Neither kind is better, because
+each answers a different question.
+
+60
+00:04:09,040 --> 00:04:13,970
+Use resistant tools for a typical picture,
+like how long a usual parcel takes.
+
+61
+00:04:14,420 --> 00:04:17,362
+Use sensitive tools when
+every extreme counts,
+
+62
+00:04:17,362 --> 00:04:19,920
+like spotting delivery breakdowns early.
+
+63
+00:04:20,370 --> 00:04:25,990
+They also fit totals, like weekly sales,
+where one huge order changes your budget.
+
+64
+00:04:26,440 --> 00:04:27,449
+One common trap:
+
+65
+00:04:27,449 --> 00:04:31,990
+a calm resistant tool does not mean
+you should ignore the extreme value.
+
+66
+00:04:32,440 --> 00:04:37,190
+The median stayed at five days, yet one
+customer still waited twenty-one days.
+
+67
+00:04:37,640 --> 00:04:40,236
+Sensitive tools react to extreme values,
+
+68
+00:04:40,236 --> 00:04:43,870
+while resistant tools shield
+the middle from their pull.

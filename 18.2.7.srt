@@ -1,0 +1,307 @@
+1
+00:00:00,800 --> 00:00:05,690
+Imagine our pottery studio wants to generate
+shapes with many different rim widths.
+
+2
+00:00:06,140 --> 00:00:09,200
+Look at this bowl with measurements
+of one, three and four.
+
+3
+00:00:09,650 --> 00:00:12,940
+We want to change the rim while
+keeping the bottom and middle fixed.
+
+4
+00:00:13,390 --> 00:00:18,490
+Look at a line of possible values for the
+latent variable, from negative one to one.
+
+5
+00:00:18,940 --> 00:00:21,850
+Imagine sampling a value
+at random from this line.
+
+6
+00:00:22,300 --> 00:00:26,553
+Every part of the line with the same
+length has the same probability of being
+
+7
+00:00:26,553 --> 00:00:26,940
+chosen.
+
+8
+00:00:27,390 --> 00:00:29,120
+We call this a uniform distribution.
+
+9
+00:00:29,570 --> 00:00:34,340
+Now imagine that our line is a rubber
+band covered with equally spaced dots.
+
+10
+00:00:34,790 --> 00:00:37,300
+Each dot represents a
+possible latent value.
+
+11
+00:00:37,750 --> 00:00:41,500
+What happens if we stretch the rubber
+band to twice its original length?
+
+12
+00:00:41,950 --> 00:00:45,840
+The dots move further apart, but
+we never add or remove a dot.
+
+13
+00:00:46,290 --> 00:00:49,480
+The same dots now cover
+twice the distance.
+
+14
+00:00:49,930 --> 00:00:55,146
+A new generator uses this idea to stretch
+the line and turn latent values into
+
+15
+00:00:55,146 --> 00:00:56,550
+pottery measurements.
+
+16
+00:00:57,000 --> 00:01:00,170
+First, multiply every latent value by two.
+
+17
+00:01:00,620 --> 00:01:03,850
+The number line now extends
+from negative two to two.
+
+18
+00:01:04,300 --> 00:01:06,880
+Next, add three to every number.
+
+19
+00:01:07,330 --> 00:01:10,280
+Our number line now
+extends from one to five.
+
+20
+00:01:10,730 --> 00:01:13,580
+Each new number represents
+a possible rim measurement.
+
+21
+00:01:14,030 --> 00:01:17,460
+Changing numbers using a fixed
+rule is called a transformation.
+
+22
+00:01:17,910 --> 00:01:21,980
+Watch the latent value negative one
+become a rim measurement of one.
+
+23
+00:01:22,430 --> 00:01:26,210
+Negative zero point five becomes
+a rim measurement of two.
+
+24
+00:01:26,660 --> 00:01:28,960
+Zero becomes a rim measurement of three.
+
+25
+00:01:29,410 --> 00:01:32,490
+Zero point five becomes a
+rim measurement of four.
+
+26
+00:01:32,940 --> 00:01:35,180
+One becomes a rim measurement of five.
+
+27
+00:01:35,630 --> 00:01:39,010
+Watch our pottery change as we
+move along the new number line.
+
+28
+00:01:39,460 --> 00:01:41,860
+The original number line
+has a length of two.
+
+29
+00:01:42,310 --> 00:01:44,480
+The new number line has a length of four.
+
+30
+00:01:44,930 --> 00:01:49,650
+Now we need to describe how the
+probability spreads along each line.
+
+31
+00:01:50,100 --> 00:01:52,720
+We draw a flat bar above
+the original number line.
+
+32
+00:01:53,170 --> 00:01:58,239
+The height of this bar shows how much
+probability is packed into each unit of
+
+33
+00:01:58,239 --> 00:01:58,700
+length.
+
+34
+00:01:59,150 --> 00:02:01,510
+We call this height the
+probability density.
+
+35
+00:02:01,960 --> 00:02:06,950
+The total probability is one, spread
+equally across two units of length.
+
+36
+00:02:07,400 --> 00:02:11,090
+Dividing one by two gives a
+density of zero point five.
+
+37
+00:02:11,540 --> 00:02:16,980
+After stretching, the same total probability
+spreads across four units of length.
+
+38
+00:02:17,430 --> 00:02:21,910
+Dividing one by four gives a new
+density of zero point two five.
+
+39
+00:02:22,360 --> 00:02:26,510
+The line becomes twice as long, so
+the density becomes half as high.
+
+40
+00:02:26,960 --> 00:02:31,620
+Look at the original section between negative
+zero point five and zero point five.
+
+41
+00:02:32,070 --> 00:02:36,250
+This section has a length of one
+and a density of zero point five.
+
+42
+00:02:36,700 --> 00:02:41,480
+Its probability is the length times
+the density, giving zero point five.
+
+43
+00:02:41,930 --> 00:02:45,940
+After the transformation, the same
+section extends from two to four.
+
+44
+00:02:46,390 --> 00:02:50,920
+Its new length is two, and its
+density is zero point two five.
+
+45
+00:02:51,370 --> 00:02:56,000
+Multiply these numbers, and the
+probability is still zero point five.
+
+46
+00:02:56,450 --> 00:03:00,470
+We changed the positions of the
+numbers without losing any probability.
+
+47
+00:03:00,920 --> 00:03:04,950
+We can also reverse our transformation
+to recover the original latent value.
+
+48
+00:03:05,400 --> 00:03:07,030
+Start with a rim measurement of four.
+
+49
+00:03:07,480 --> 00:03:09,420
+Subtract three, giving one.
+
+50
+00:03:09,870 --> 00:03:14,460
+Divide by two, giving our original
+latent value of zero point five.
+
+51
+00:03:14,910 --> 00:03:18,794
+A transformation that allows us to
+recover the original number is called an
+
+52
+00:03:18,794 --> 00:03:20,140
+invertible transformation.
+
+53
+00:03:20,590 --> 00:03:25,233
+A method that uses such transformations
+to change probability distributions is
+
+54
+00:03:25,233 --> 00:03:29,757
+called a normalizing flow, because it
+can also turn data back into a simple,
+
+55
+00:03:29,757 --> 00:03:30,650
+standard shape.
+
+56
+00:03:31,100 --> 00:03:34,820
+Our density calculation can
+now be written as one formula.
+
+57
+00:03:35,270 --> 00:03:40,530
+New density equals old density divided
+by the positive size of the stretch.
+
+58
+00:03:40,980 --> 00:03:46,433
+Normalizing flows help us turn simple
+distributions into more complex ones while
+
+59
+00:03:46,433 --> 00:03:49,160
+calculating their probability densities.
+
+60
+00:03:49,610 --> 00:03:53,650
+But imagine changing every latent
+value into the same rim measurement.
+
+61
+00:03:54,100 --> 00:03:57,070
+We could no longer recover
+the original latent value,
+
+62
+00:03:57,070 --> 00:03:59,200
+so this transformation would not work.
+
+63
+00:03:59,650 --> 00:04:00,253
+Remember:
+
+64
+00:04:00,253 --> 00:04:05,350
+normalizing flows change distributions
+using invertible transformations that
+
+65
+00:04:05,350 --> 00:04:07,160
+preserve total probability.

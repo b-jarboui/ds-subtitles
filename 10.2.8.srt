@@ -1,0 +1,219 @@
+1
+00:00:00,800 --> 00:00:05,150
+Imagine you want one straight line
+to predict rent from apartment size.
+
+2
+00:00:05,600 --> 00:00:07,860
+How can you see where
+the line tends to miss?
+
+3
+00:00:08,310 --> 00:00:10,470
+Place twelve apartment dots on a chart.
+
+4
+00:00:10,920 --> 00:00:14,910
+Floor area goes along the bottom
+and monthly rent goes up the side.
+
+5
+00:00:15,360 --> 00:00:18,880
+The dots form three groups,
+with four apartments in each.
+
+6
+00:00:19,330 --> 00:00:24,000
+At forty square metres, the average
+monthly rent is one thousand dollars.
+
+7
+00:00:24,450 --> 00:00:28,050
+At fifty square metres, it is
+one thousand one hundred dollars.
+
+8
+00:00:28,500 --> 00:00:32,480
+At sixty square metres, it is one
+thousand four hundred dollars.
+
+9
+00:00:32,930 --> 00:00:36,030
+Draw the straight line
+fitted to all twelve rents.
+
+10
+00:00:36,480 --> 00:00:39,940
+The line's predicted rent at a
+card's area is its fitted rent.
+
+11
+00:00:40,390 --> 00:00:45,010
+Small apartments have a fitted rent of
+about nine hundred and sixty-seven dollars.
+
+12
+00:00:45,460 --> 00:00:49,420
+Medium apartments have a fitted rent
+of about one thousand one hundred and
+
+13
+00:00:49,420 --> 00:00:50,490
+sixty-seven dollars.
+
+14
+00:00:50,940 --> 00:00:55,140
+Large apartments have a fitted rent of
+about one thousand three hundred and
+
+15
+00:00:55,140 --> 00:00:56,260
+sixty-seven dollars.
+
+16
+00:00:56,710 --> 00:01:00,830
+Choose a small apartment with an
+asking rent of one thousand dollars.
+
+17
+00:01:01,280 --> 00:01:03,910
+Its dot is about thirty-three
+dollars above the line.
+
+18
+00:01:04,360 --> 00:01:06,210
+Draw the gap from the line to the dot.
+
+19
+00:01:06,660 --> 00:01:10,750
+A signed gap gives a plus sign above
+the line and a minus sign below.
+
+20
+00:01:11,200 --> 00:01:15,080
+The signed gap from fitted rent to
+asking rent is called a residual.
+
+21
+00:01:15,530 --> 00:01:18,360
+Draw a new chart and mark
+a horizontal zero line.
+
+22
+00:01:18,810 --> 00:01:23,180
+On the new chart, zero means the
+asking rent matches the fitted rent.
+
+23
+00:01:23,630 --> 00:01:27,020
+Along the bottom, use the
+fitted rent for each dot.
+
+24
+00:01:27,470 --> 00:01:30,620
+Up the side, use the
+residual for each dot.
+
+25
+00:01:31,070 --> 00:01:35,450
+Place our example dot about thirty-three
+dollars above zero at its fitted rent.
+
+26
+00:01:35,900 --> 00:01:38,220
+This new picture is
+called a residual plot.
+
+27
+00:01:38,670 --> 00:01:41,530
+At the left, all four
+dots stand above zero.
+
+28
+00:01:41,980 --> 00:01:45,390
+In the middle, all four
+dots stand below zero.
+
+29
+00:01:45,840 --> 00:01:48,620
+At the right, consider
+the four dots as a group.
+
+30
+00:01:49,070 --> 00:01:53,748
+The listing at one thousand three hundred
+and twenty dollars falls below its fitted
+
+31
+00:01:53,748 --> 00:01:54,030
+rent.
+
+32
+00:01:54,480 --> 00:01:56,500
+The other three dots are above zero.
+
+33
+00:01:56,950 --> 00:02:00,510
+Mark the average residual in
+each group with a larger dot.
+
+34
+00:02:00,960 --> 00:02:05,340
+Those marks go above zero, below
+zero, then above zero again.
+
+35
+00:02:05,790 --> 00:02:07,830
+They make a U shape, like a shallow bowl.
+
+36
+00:02:08,280 --> 00:02:12,020
+That pattern tells us the straight
+line misses a bend in these rents.
+
+37
+00:02:12,470 --> 00:02:15,170
+Now the formula says
+what each dot measures.
+
+38
+00:02:15,620 --> 00:02:18,450
+Residual equals asking
+rent minus fitted rent.
+
+39
+00:02:18,900 --> 00:02:19,933
+For our first dot,
+
+40
+00:02:19,933 --> 00:02:24,411
+one thousand minus about nine hundred
+and sixty-seven gives about thirty-three
+
+41
+00:02:24,411 --> 00:02:24,870
+dollars.
+
+42
+00:02:25,320 --> 00:02:29,070
+Checking these plots for patterns
+is called residual diagnostics.
+
+43
+00:02:29,520 --> 00:02:33,690
+Use a residual plot to decide where
+a rent rule may need a change.
+
+44
+00:02:34,140 --> 00:02:39,092
+Positive and negative residuals can cancel
+in the overall average while the groups
+
+45
+00:02:39,092 --> 00:02:40,360
+still form a pattern.
+
+46
+00:02:40,810 --> 00:02:45,370
+A residual plot shows a missed bend
+when the group gaps trace a U shape.

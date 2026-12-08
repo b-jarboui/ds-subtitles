@@ -1,0 +1,254 @@
+1
+00:00:00,800 --> 00:00:05,760
+Imagine our bakery sends its sales tickets
+from each shop to the main computer.
+
+2
+00:00:06,210 --> 00:00:10,277
+Sometimes a shop sends a ticket again
+because it is unsure whether the ticket
+
+3
+00:00:10,277 --> 00:00:10,700
+arrived.
+
+4
+00:00:11,150 --> 00:00:14,850
+How can the computer make sure
+it counts each sale only once?
+
+5
+00:00:15,300 --> 00:00:18,820
+Let's return to our bakery
+at six on Tuesday morning.
+
+6
+00:00:19,270 --> 00:00:21,840
+The main computer has saved
+four tickets for Monday.
+
+7
+00:00:22,290 --> 00:00:24,500
+Ticket A is worth four dollars.
+
+8
+00:00:24,950 --> 00:00:27,110
+Ticket C is worth six dollars.
+
+9
+00:00:27,560 --> 00:00:29,640
+Ticket D is worth ten dollars.
+
+10
+00:00:30,090 --> 00:00:32,640
+Ticket E is worth fourteen dollars.
+
+11
+00:00:33,090 --> 00:00:36,430
+Together, these four tickets
+give us thirty-four dollars.
+
+12
+00:00:36,880 --> 00:00:41,730
+At eight on Tuesday morning, ticket B
+arrives from North, worth eight dollars.
+
+13
+00:00:42,180 --> 00:00:46,430
+The computer saves ticket B and adds
+eight dollars to Monday's total.
+
+14
+00:00:46,880 --> 00:00:49,360
+Thirty-four plus eight
+makes forty-two dollars.
+
+15
+00:00:49,810 --> 00:00:51,950
+We now have five saved tickets.
+
+16
+00:00:52,400 --> 00:00:54,190
+But North sends ticket B again.
+
+17
+00:00:54,640 --> 00:00:57,340
+Look at the two copies of
+ticket B beside each other.
+
+18
+00:00:57,790 --> 00:01:00,780
+Both describe the same sale
+of eight dollars on Monday.
+
+19
+00:01:01,230 --> 00:01:03,330
+The bakery has not made another sale.
+
+20
+00:01:03,780 --> 00:01:07,910
+Imagine a teacher who marks each student
+present when they enter the classroom.
+
+21
+00:01:08,360 --> 00:01:12,920
+If a student leaves and returns, the
+teacher does not count another student.
+
+22
+00:01:13,370 --> 00:01:15,840
+Our computer needs to
+follow the same idea.
+
+23
+00:01:16,290 --> 00:01:19,410
+Each sale has its own unique
+name, called a ticket ID.
+
+24
+00:01:19,860 --> 00:01:23,110
+Unique means that no other
+sale has the same ticket ID.
+
+25
+00:01:23,560 --> 00:01:27,640
+When a shop sends a ticket again,
+its ticket ID stays the same.
+
+26
+00:01:28,090 --> 00:01:31,470
+Saving incoming records in a
+computer is called loading.
+
+27
+00:01:31,920 --> 00:01:36,942
+A load is called idempotent when repeating
+the same load leaves the saved result
+
+28
+00:01:36,942 --> 00:01:37,570
+unchanged.
+
+29
+00:01:38,020 --> 00:01:41,690
+Let's return to our four original
+tickets and watch how this works.
+
+30
+00:01:42,140 --> 00:01:48,170
+We start with tickets A, C, D and
+E, totaling thirty-four dollars.
+
+31
+00:01:48,620 --> 00:01:50,450
+Ticket B arrives for the first time.
+
+32
+00:01:50,900 --> 00:01:55,420
+The computer checks whether ticket ID
+B already exists in its saved list.
+
+33
+00:01:55,870 --> 00:01:59,150
+There is no ticket B, so the
+computer saves the ticket.
+
+34
+00:01:59,600 --> 00:02:02,500
+The number of saved tickets
+increases from four to five.
+
+35
+00:02:02,950 --> 00:02:05,430
+Thirty-four plus eight
+makes forty-two dollars.
+
+36
+00:02:05,880 --> 00:02:08,240
+Now a second copy of ticket B arrives.
+
+37
+00:02:08,690 --> 00:02:10,760
+The computer checks the saved list again.
+
+38
+00:02:11,210 --> 00:02:14,240
+This time, ticket ID B already exists.
+
+39
+00:02:14,690 --> 00:02:16,880
+The computer does not save another copy.
+
+40
+00:02:17,330 --> 00:02:19,890
+The number of saved tickets stays at five.
+
+41
+00:02:20,340 --> 00:02:22,600
+The total stays at forty-two dollars.
+
+42
+00:02:23,050 --> 00:02:25,720
+We can write our rule in two short lines.
+
+43
+00:02:26,170 --> 00:02:29,830
+If the ticket ID is new, save
+the ticket and add its amount.
+
+44
+00:02:30,280 --> 00:02:34,770
+If the ticket ID already exists, do
+not add another copy or its amount.
+
+45
+00:02:35,220 --> 00:02:39,740
+The saved sales table must allow
+each ticket ID to appear only once.
+
+46
+00:02:40,190 --> 00:02:42,535
+This is what idempotent loads are for:
+
+47
+00:02:42,535 --> 00:02:46,300
+receiving the same records again
+without counting them twice.
+
+48
+00:02:46,750 --> 00:02:51,260
+But imagine the computer saves both
+copies of ticket B without checking.
+
+49
+00:02:51,710 --> 00:02:54,340
+We would have six saved
+records instead of five.
+
+50
+00:02:54,790 --> 00:02:57,420
+Forty-two plus eight makes fifty dollars.
+
+51
+00:02:57,870 --> 00:03:01,730
+The total would be eight dollars too
+high, even though no new sale happened.
+
+52
+00:03:02,180 --> 00:03:06,720
+We must not check the amount alone, because
+different sales can have the same price.
+
+53
+00:03:07,170 --> 00:03:10,480
+The ticket ID tells us which
+sale the ticket describes.
+
+54
+00:03:10,930 --> 00:03:13,025
+Remember: with idempotent loads,
+
+55
+00:03:13,025 --> 00:03:17,280
+receiving the same ticket again
+does not change the saved result.

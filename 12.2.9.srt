@@ -1,0 +1,320 @@
+1
+00:00:00,800 --> 00:00:03,170
+Imagine you want to predict
+the price of a used bike.
+
+2
+00:00:03,620 --> 00:00:06,640
+You know its age, mileage,
+brand and condition.
+
+3
+00:00:07,090 --> 00:00:11,000
+But would knowing whether the seller wears
+a blue shirt help you predict the price?
+
+4
+00:00:11,450 --> 00:00:13,950
+Let's draw our eight sold
+bike cards with their prices.
+
+5
+00:00:14,400 --> 00:00:17,400
+Now let's add twenty extra
+columns to our table.
+
+6
+00:00:17,850 --> 00:00:20,870
+Each column contains a
+yes or a no for each bike.
+
+7
+00:00:21,320 --> 00:00:23,610
+We decide each answer by tossing a coin.
+
+8
+00:00:24,060 --> 00:00:27,580
+One side of the coin means yes,
+and the other side means no.
+
+9
+00:00:28,030 --> 00:00:31,580
+These answers have nothing to do
+with the bikes or their prices.
+
+10
+00:00:32,030 --> 00:00:35,250
+But can one of these columns
+appear useful just by chance?
+
+11
+00:00:35,700 --> 00:00:38,070
+Let's separate our bikes
+into two groups again.
+
+12
+00:00:38,520 --> 00:00:43,100
+Fold A contains bikes one to four, and
+fold B contains bikes five to eight.
+
+13
+00:00:43,550 --> 00:00:46,940
+We will first learn from
+fold A and test on fold B.
+
+14
+00:00:47,390 --> 00:00:52,080
+Imagine the first coin column gives
+yes to bikes one and four in fold A.
+
+15
+00:00:52,530 --> 00:00:55,600
+Their prices are seven hundred
+and five hundred dollars.
+
+16
+00:00:56,050 --> 00:00:58,160
+Add these prices and divide by two.
+
+17
+00:00:58,610 --> 00:01:01,660
+The mean price of the yes
+group is six hundred dollars.
+
+18
+00:01:02,110 --> 00:01:03,996
+Bikes two and three receive no,
+
+19
+00:01:03,996 --> 00:01:07,280
+with prices of four hundred
+and three hundred dollars.
+
+20
+00:01:07,730 --> 00:01:10,560
+Their mean price is three
+hundred and fifty dollars.
+
+21
+00:01:11,010 --> 00:01:15,650
+Our model now predicts six hundred dollars
+for yes and three hundred and fifty for
+
+22
+00:01:15,650 --> 00:01:15,820
+no.
+
+23
+00:01:16,270 --> 00:01:20,130
+Let's compare these predictions with the
+real prices of our four training bikes.
+
+24
+00:01:20,580 --> 00:01:25,020
+For bike one, our prediction misses
+the real price by one hundred dollars.
+
+25
+00:01:25,470 --> 00:01:29,520
+For bike four, the prediction also
+misses by one hundred dollars.
+
+26
+00:01:29,970 --> 00:01:35,030
+For bikes two and three, each
+prediction misses by fifty dollars.
+
+27
+00:01:35,480 --> 00:01:38,480
+Add the four misses, and we
+get three hundred dollars.
+
+28
+00:01:38,930 --> 00:01:43,060
+Divide by four, and our average
+miss is seventy-five dollars.
+
+29
+00:01:43,510 --> 00:01:46,990
+Imagine another coin column
+gives yes to bikes one and two.
+
+30
+00:01:47,440 --> 00:01:50,730
+Its yes group has a mean price of
+five hundred and fifty dollars.
+
+31
+00:01:51,180 --> 00:01:54,210
+Its no group has a mean price
+of four hundred dollars.
+
+32
+00:01:54,660 --> 00:01:58,778
+This time, the four misses are one
+hundred and fifty, one hundred and fifty,
+
+33
+00:01:58,778 --> 00:02:00,350
+one hundred, and one hundred.
+
+34
+00:02:00,800 --> 00:02:03,740
+The average miss is one hundred
+and twenty-five dollars.
+
+35
+00:02:04,190 --> 00:02:07,810
+The first column fits our training
+prices better than the second column.
+
+36
+00:02:08,260 --> 00:02:12,460
+We check the remaining columns and keep
+the one that fits our training prices best.
+
+37
+00:02:12,910 --> 00:02:16,540
+Choosing which features to give our
+model is called feature selection.
+
+38
+00:02:16,990 --> 00:02:20,880
+But remember, every one of these
+twenty columns comes from coin tosses.
+
+39
+00:02:21,330 --> 00:02:24,360
+A column that fits our training
+bikes well may just be lucky.
+
+40
+00:02:24,810 --> 00:02:28,840
+To find out, we test our chosen
+column on the four bikes in fold B.
+
+41
+00:02:29,290 --> 00:02:33,140
+We predict their prices using the
+group means we learned from fold A.
+
+42
+00:02:33,590 --> 00:02:38,340
+Our score equals the total of the price
+misses, divided by the number of test bikes.
+
+43
+00:02:38,790 --> 00:02:43,440
+Now we change roles and choose the
+best column again, using only fold B.
+
+44
+00:02:43,890 --> 00:02:47,130
+We learn its group means and
+test the predictions on fold A.
+
+45
+00:02:47,580 --> 00:02:51,860
+Let's compare this method with a model
+that ignores all twenty coin columns.
+
+46
+00:02:52,310 --> 00:02:53,712
+When we train on fold A,
+
+47
+00:02:53,712 --> 00:02:58,560
+that model always predicts its mean price
+of four hundred and seventy-five dollars.
+
+48
+00:02:59,010 --> 00:03:00,364
+When we train on fold B,
+
+49
+00:03:00,364 --> 00:03:04,030
+that model always predicts three
+hundred and twenty-five dollars.
+
+50
+00:03:04,480 --> 00:03:09,650
+Across both tests, its eight misses
+total one thousand five hundred dollars.
+
+51
+00:03:10,100 --> 00:03:14,390
+Divide by eight, and its average miss is
+about one hundred and ninety dollars.
+
+52
+00:03:14,840 --> 00:03:19,670
+Now imagine we choose the best coin column
+using all eight bikes before testing.
+
+53
+00:03:20,120 --> 00:03:22,593
+Even if we learn the
+group means separately,
+
+54
+00:03:22,593 --> 00:03:25,740
+our choice already uses
+information from the test bikes.
+
+55
+00:03:26,190 --> 00:03:31,240
+Let's repeat our experiment two thousand
+times, with fresh coin tosses each time.
+
+56
+00:03:31,690 --> 00:03:33,708
+When we choose using all eight bikes,
+
+57
+00:03:33,708 --> 00:03:36,980
+the average miss settles near
+one hundred and forty dollars.
+
+58
+00:03:37,430 --> 00:03:39,524
+It looks like the coin columns help,
+
+59
+00:03:39,524 --> 00:03:42,490
+but the test is misleading
+because of data leakage.
+
+60
+00:03:42,940 --> 00:03:45,364
+When we choose using
+only the training fold,
+
+61
+00:03:45,364 --> 00:03:48,670
+the average miss settles near
+two hundred and forty dollars.
+
+62
+00:03:49,120 --> 00:03:53,160
+Our model performs worse than the
+model that ignores the coin columns.
+
+63
+00:03:53,610 --> 00:03:56,428
+Feature selection helps us
+keep useful information,
+
+64
+00:03:56,428 --> 00:04:00,240
+but only separate test bikes can
+reveal whether it helps predictions.
+
+65
+00:04:00,690 --> 00:04:03,577
+Remember: choose features
+using training bikes,
+
+66
+00:04:03,577 --> 00:04:07,630
+and use separate bikes to test
+whether those features really help.

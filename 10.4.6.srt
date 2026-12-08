@@ -1,0 +1,280 @@
+1
+00:00:00,800 --> 00:00:04,717
+Can the clinic's model match how missed
+appointments are shared between the two
+
+2
+00:00:04,717 --> 00:00:05,510
+reminder groups?
+
+3
+00:00:05,960 --> 00:00:10,010
+Look at the top two rows, with twenty
+appointments that got a text reminder.
+
+4
+00:00:10,460 --> 00:00:13,490
+Two red dots mark missed
+appointments in those rows.
+
+5
+00:00:13,940 --> 00:00:17,480
+The bottom two rows show twenty
+appointments without a reminder.
+
+6
+00:00:17,930 --> 00:00:20,560
+Eight red dots mark misses in those rows.
+
+7
+00:00:21,010 --> 00:00:23,200
+Altogether the clinic saw ten misses.
+
+8
+00:00:23,650 --> 00:00:27,450
+Subtract the two misses with reminders
+from the eight without reminders.
+
+9
+00:00:27,900 --> 00:00:29,740
+The gap the clinic saw is six.
+
+10
+00:00:30,190 --> 00:00:33,960
+Model A uses one shared miss
+chance for both groups.
+
+11
+00:00:34,410 --> 00:00:38,570
+Picture a new set of forty empty
+dots with the same reminder groups.
+
+12
+00:00:39,020 --> 00:00:42,690
+To fill the dots, start by
+drawing one possible miss chance.
+
+13
+00:00:43,140 --> 00:00:45,670
+Start with a line of
+chances from zero to one.
+
+14
+00:00:46,120 --> 00:00:47,748
+Before seeing the record,
+
+15
+00:00:47,748 --> 00:00:51,590
+give stretches of the same
+length the same starting weight.
+
+16
+00:00:52,040 --> 00:00:54,650
+This level starting line
+is called a flat prior.
+
+17
+00:00:55,100 --> 00:00:58,140
+The posterior is the updated
+curve after seeing the record.
+
+18
+00:00:58,590 --> 00:01:02,540
+For Model A, the updated curve
+peaks near one miss in four.
+
+19
+00:01:02,990 --> 00:01:07,460
+A range of chances with more weight
+is more likely to contain the draw.
+
+20
+00:01:07,910 --> 00:01:11,370
+In the first replay, imagine
+drawing a chance of one in four.
+
+21
+00:01:11,820 --> 00:01:16,750
+Use that chance for a fresh random
+decision at each dot, missed or kept.
+
+22
+00:01:17,200 --> 00:01:20,960
+Suppose we get five misses with
+reminders and five without.
+
+23
+00:01:21,410 --> 00:01:23,880
+Put a mark at ten on a
+line for the total missed.
+
+24
+00:01:24,330 --> 00:01:26,990
+Switch to the gap line
+and put a mark at zero.
+
+25
+00:01:27,440 --> 00:01:30,540
+For the next replay, suppose we
+draw a chance of one in five.
+
+26
+00:01:30,990 --> 00:01:35,330
+This time, suppose two miss with
+reminders and eight miss without.
+
+27
+00:01:35,780 --> 00:01:37,410
+Mark ten on the total line.
+
+28
+00:01:37,860 --> 00:01:40,150
+Switch to the gap line and mark six.
+
+29
+00:01:40,600 --> 00:01:44,090
+In another replay, suppose we
+draw a chance of three in ten.
+
+30
+00:01:44,540 --> 00:01:47,990
+Suppose three miss with
+reminders and five miss without.
+
+31
+00:01:48,440 --> 00:01:49,940
+Mark eight on the total line.
+
+32
+00:01:50,390 --> 00:01:52,120
+Then mark two on the gap line.
+
+33
+00:01:52,570 --> 00:01:56,820
+Each replay gives a fresh pretend
+record, called a replicated record.
+
+34
+00:01:57,270 --> 00:02:00,560
+Now let the computer make
+two hundred thousand replays.
+
+35
+00:02:01,010 --> 00:02:04,360
+Watch the piles of marks
+grow as more replays finish.
+
+36
+00:02:04,810 --> 00:02:09,540
+As more replays finish, the share of
+gaps reaching six or more settles.
+
+37
+00:02:09,990 --> 00:02:13,500
+The totals for Model A
+gather around ten or eleven.
+
+38
+00:02:13,950 --> 00:02:16,470
+The ten misses we actually
+saw sit near the middle.
+
+39
+00:02:16,920 --> 00:02:20,510
+That's expected because Model A learned
+its shared chance from the total.
+
+40
+00:02:20,960 --> 00:02:25,320
+Switch to the gap plot and see the
+Model A gaps gather around zero.
+
+41
+00:02:25,770 --> 00:02:30,310
+A gap is below zero when more appointments
+are missed in the reminder group.
+
+42
+00:02:30,760 --> 00:02:35,920
+Only about two in a hundred Model A
+replays reach a gap of six or more.
+
+43
+00:02:36,370 --> 00:02:40,480
+Now try Model B, which gives each
+reminder group its own chance.
+
+44
+00:02:40,930 --> 00:02:42,663
+Use a flat prior for each group,
+
+45
+00:02:42,663 --> 00:02:45,480
+then update each curve with
+that group's own record.
+
+46
+00:02:45,930 --> 00:02:50,790
+Draw one chance from each updated curve
+and replay that group's appointments.
+
+47
+00:02:51,240 --> 00:02:54,280
+The Model B gaps gather
+around five or six.
+
+48
+00:02:54,730 --> 00:02:57,660
+About half its replays reach six or more.
+
+49
+00:02:58,110 --> 00:03:02,430
+The clinic's gap of six now sits near
+the middle of Model B's results.
+
+50
+00:03:02,880 --> 00:03:05,220
+This is called a posterior
+predictive check.
+
+51
+00:03:05,670 --> 00:03:07,764
+Draw a chance from the updated curve,
+
+52
+00:03:07,764 --> 00:03:10,990
+or one for each group if the
+model uses separate chances.
+
+53
+00:03:11,440 --> 00:03:13,408
+Compare a number, such as the gap,
+
+54
+00:03:13,408 --> 00:03:16,360
+across the pretend records
+and the clinic's record.
+
+55
+00:03:16,810 --> 00:03:21,030
+A rare gap tells the clinic where
+its model may need a better rule.
+
+56
+00:03:21,480 --> 00:03:24,140
+The trap is to stop once
+the total looks typical.
+
+57
+00:03:24,590 --> 00:03:29,270
+The total can look typical even when the
+split between reminder groups is unusual.
+
+58
+00:03:29,720 --> 00:03:34,431
+A posterior predictive check asks whether
+the real pattern looks typical among the
+
+59
+00:03:34,431 --> 00:03:35,810
+model's pretend records.

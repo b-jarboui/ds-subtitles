@@ -1,0 +1,232 @@
+1
+00:00:00,800 --> 00:00:05,480
+A tile with a blue left corner and an
+orange right corner arrives at our network.
+
+2
+00:00:05,930 --> 00:00:09,840
+How does the network turn this
+one tile into one output number?
+
+3
+00:00:10,290 --> 00:00:14,240
+Draw the left corner's circle on top
+and the right corner's circle below it.
+
+4
+00:00:14,690 --> 00:00:17,570
+Write one in the left input
+and zero in the right input.
+
+5
+00:00:18,020 --> 00:00:21,930
+Draw the two hidden neurons, one
+above the other, in the next column.
+
+6
+00:00:22,380 --> 00:00:26,280
+A column of neurons that work at
+the same stage is called a layer.
+
+7
+00:00:26,730 --> 00:00:30,540
+The left-only neuron takes the
+left input minus the right input.
+
+8
+00:00:30,990 --> 00:00:34,980
+The right-only neuron takes the
+right input minus the left input.
+
+9
+00:00:35,430 --> 00:00:38,090
+Both neurons read the same two inputs.
+
+10
+00:00:38,540 --> 00:00:41,820
+In the left-only neuron,
+one minus zero makes one.
+
+11
+00:00:42,270 --> 00:00:46,450
+In the right-only neuron, zero
+minus one makes negative one.
+
+12
+00:00:46,900 --> 00:00:51,970
+Each hidden neuron uses ReLU, which
+turns a negative total into zero.
+
+13
+00:00:52,420 --> 00:00:54,500
+The left-only neuron sends out one.
+
+14
+00:00:54,950 --> 00:00:57,260
+The right-only neuron sends out zero.
+
+15
+00:00:57,710 --> 00:01:02,520
+Draw a connection from each hidden neuron
+to one last neuron in the next column.
+
+16
+00:01:02,970 --> 00:01:06,967
+That last neuron makes the
+network's answer: one for a match,
+
+17
+00:01:06,967 --> 00:01:08,670
+zero for different colors.
+
+18
+00:01:09,120 --> 00:01:12,952
+The inputs form the input layer,
+the two neurons the hidden layer,
+
+19
+00:01:12,952 --> 00:01:15,100
+and the last neuron the output layer.
+
+20
+00:01:15,550 --> 00:01:19,530
+The output neuron starts from
+a bias of one for any tile.
+
+21
+00:01:19,980 --> 00:01:23,260
+Both of its connections have
+a weight of negative one.
+
+22
+00:01:23,710 --> 00:01:28,880
+The left-only activation is one, and
+one times negative one takes away one.
+
+23
+00:01:29,330 --> 00:01:32,940
+The right-only activation is
+zero, so it takes away nothing.
+
+24
+00:01:33,390 --> 00:01:35,480
+One minus one leaves zero.
+
+25
+00:01:35,930 --> 00:01:38,820
+The number that leaves the output
+layer is called the output.
+
+26
+00:01:39,270 --> 00:01:43,530
+The output neuron has no ReLU,
+so its total goes straight out.
+
+27
+00:01:43,980 --> 00:01:47,190
+We can now say that neuron's
+calculation in one line.
+
+28
+00:01:47,640 --> 00:01:52,750
+The output equals one minus the
+left-only activation minus the right-only
+
+29
+00:01:52,750 --> 00:01:53,520
+activation.
+
+30
+00:01:53,970 --> 00:01:58,080
+For this tile that is one minus
+one minus zero, which is zero.
+
+31
+00:01:58,530 --> 00:02:01,150
+Remember, the corner
+numbers are the inputs.
+
+32
+00:02:01,600 --> 00:02:05,791
+Carrying the inputs through the layers to
+calculate the output is called forward
+
+33
+00:02:05,791 --> 00:02:06,420
+propagation.
+
+34
+00:02:06,870 --> 00:02:09,160
+Let's do it once more
+with two blue corners.
+
+35
+00:02:09,610 --> 00:02:11,240
+Both inputs are now one.
+
+36
+00:02:11,690 --> 00:02:15,050
+The left-only neuron gets
+one minus one and sends zero.
+
+37
+00:02:15,500 --> 00:02:19,130
+The right-only neuron also gets
+one minus one and sends zero.
+
+38
+00:02:19,580 --> 00:02:23,970
+The output neuron keeps its bias
+of one, so the output is one.
+
+39
+00:02:24,420 --> 00:02:28,450
+One trip of the numbers from the inputs
+to the output is called a forward pass.
+
+40
+00:02:28,900 --> 00:02:32,810
+Use a forward pass whenever you need
+the network's output for one tile.
+
+41
+00:02:33,260 --> 00:02:37,690
+Take care to pass along the
+activations, the numbers after ReLU.
+
+42
+00:02:38,140 --> 00:02:39,272
+On our first tile,
+
+43
+00:02:39,272 --> 00:02:43,800
+the right-only neuron sends zero even
+though its total was negative one.
+
+44
+00:02:44,250 --> 00:02:47,470
+In Try it, put blue on the
+left and orange on the right.
+
+45
+00:02:47,920 --> 00:02:50,450
+Find the activation of
+the right-only neuron.
+
+46
+00:02:50,900 --> 00:02:55,217
+Then turn the orange corner blue and predict
+the output before you run the forward
+
+47
+00:02:55,217 --> 00:02:55,480
+pass.
+
+48
+00:02:55,930 --> 00:03:00,720
+Forward propagation carries the inputs
+through each layer, from left to right,
+
+49
+00:03:00,720 --> 00:03:01,580
+to the output.

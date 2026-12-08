@@ -1,0 +1,302 @@
+1
+00:00:00,800 --> 00:00:05,085
+Imagine you want to build a computer
+program that helps students find information
+
+2
+00:00:05,085 --> 00:00:06,090
+about their campus.
+
+3
+00:00:06,540 --> 00:00:10,105
+You want the program to understand
+questions about the library,
+
+4
+00:00:10,105 --> 00:00:11,690
+student clubs and cafeteria.
+
+5
+00:00:12,140 --> 00:00:14,550
+Where should the program
+learn about campus life?
+
+6
+00:00:15,000 --> 00:00:17,700
+Let's collect written pages
+from the campus website.
+
+7
+00:00:18,150 --> 00:00:21,280
+Place the collected pages into
+four groups on the screen.
+
+8
+00:00:21,730 --> 00:00:24,600
+Campus newsletters contain
+forty thousand words.
+
+9
+00:00:25,050 --> 00:00:28,310
+Student club notices contain
+twenty thousand words.
+
+10
+00:00:28,760 --> 00:00:31,840
+Cafeteria menus contain
+twenty thousand words.
+
+11
+00:00:32,290 --> 00:00:35,950
+Advertising pages contain
+another twenty thousand words.
+
+12
+00:00:36,400 --> 00:00:38,740
+Together, we have one
+hundred thousand words.
+
+13
+00:00:39,190 --> 00:00:41,660
+This collection of text
+is called a corpus.
+
+14
+00:00:42,110 --> 00:00:42,684
+Remember:
+
+15
+00:00:42,684 --> 00:00:47,850
+a language model is a model that gives a
+probability to each possible next token.
+
+16
+00:00:48,300 --> 00:00:54,070
+During learning, the model reads examples
+of text and practices predicting words.
+
+17
+00:00:54,520 --> 00:00:58,890
+This first stage of learning from a large
+collection of text is called pretraining.
+
+18
+00:00:59,340 --> 00:01:03,691
+Remember our neural network:
+neurons drawn as circles in layers,
+
+19
+00:01:03,691 --> 00:01:06,070
+joined by lines that carry weights.
+
+20
+00:01:06,520 --> 00:01:09,660
+The words of our corpus
+enter the network as numbers.
+
+21
+00:01:10,110 --> 00:01:13,680
+Watch these numbers travel through
+the layers, from left to right.
+
+22
+00:01:14,130 --> 00:01:18,000
+The text we choose influences
+the patterns the network learns.
+
+23
+00:01:18,450 --> 00:01:22,580
+Imagine filling a bookshelf for a student
+who wants to learn about campus life.
+
+24
+00:01:23,030 --> 00:01:25,674
+If we fill the bookshelf
+with advertisements,
+
+25
+00:01:25,674 --> 00:01:28,730
+the student spends more time
+reading advertisements.
+
+26
+00:01:29,180 --> 00:01:32,760
+Something similar happens when we
+choose text for a language model.
+
+27
+00:01:33,210 --> 00:01:36,170
+We want to select useful text
+before the model begins learning.
+
+28
+00:01:36,620 --> 00:01:41,258
+This process of selecting and preparing
+a collection of text is called corpus
+
+29
+00:01:41,258 --> 00:01:41,800
+curation.
+
+30
+00:01:42,250 --> 00:01:44,710
+Let's draw our four groups
+as stacks of blocks.
+
+31
+00:01:45,160 --> 00:01:47,970
+Each block represents ten thousand words.
+
+32
+00:01:48,420 --> 00:01:51,070
+Newsletters occupy four blocks out of ten.
+
+33
+00:01:51,520 --> 00:01:53,810
+That is forty percent of our collection.
+
+34
+00:01:54,260 --> 00:01:58,260
+Each remaining group occupies
+two blocks, or twenty percent.
+
+35
+00:01:58,710 --> 00:02:03,550
+Suppose we decide that advertising pages
+are not useful for our campus program.
+
+36
+00:02:04,000 --> 00:02:06,700
+Remove the two advertising
+blocks from the picture.
+
+37
+00:02:07,150 --> 00:02:10,880
+We now have eight blocks,
+representing eighty thousand words.
+
+38
+00:02:11,330 --> 00:02:15,240
+Notice that the newsletter stack
+still contains forty thousand words.
+
+39
+00:02:15,690 --> 00:02:19,810
+But newsletters now occupy four
+of the eight remaining blocks.
+
+40
+00:02:20,260 --> 00:02:22,500
+Four divided by eight gives one half.
+
+41
+00:02:22,950 --> 00:02:26,730
+Newsletters now form fifty
+percent of our collection.
+
+42
+00:02:27,180 --> 00:02:30,170
+The club notices occupy
+two of the eight blocks.
+
+43
+00:02:30,620 --> 00:02:34,360
+Two divided by eight gives one
+quarter, or twenty-five percent.
+
+44
+00:02:34,810 --> 00:02:39,280
+Cafeteria menus also form twenty-five
+percent of the collection.
+
+45
+00:02:39,730 --> 00:02:42,810
+We have not added a single
+word to the newsletters.
+
+46
+00:02:43,260 --> 00:02:47,450
+Yet newsletters now represent a
+larger share of what the model reads.
+
+47
+00:02:47,900 --> 00:02:51,480
+We can describe each group's
+share using one short formula.
+
+48
+00:02:51,930 --> 00:02:54,818
+Percentage equals the number
+of words in the group,
+
+49
+00:02:54,818 --> 00:02:57,990
+divided by the total number
+of words, times one hundred.
+
+50
+00:02:58,440 --> 00:03:02,540
+Use this calculation to check the mixture
+of text before the model begins learning.
+
+51
+00:03:02,990 --> 00:03:05,790
+But removing unwanted text requires care.
+
+52
+00:03:06,240 --> 00:03:11,075
+Imagine you remove every page containing
+the word free because many advertisements
+
+53
+00:03:11,075 --> 00:03:11,900
+use that word.
+
+54
+00:03:12,350 --> 00:03:16,050
+Now look at a club notice that
+offers free tutoring to students.
+
+55
+00:03:16,500 --> 00:03:18,990
+Our rule removes that
+useful notice as well.
+
+56
+00:03:19,440 --> 00:03:23,740
+Suppose this rule removes four
+thousand words from the club notices.
+
+57
+00:03:24,190 --> 00:03:27,570
+Four thousand divided by twenty
+thousand gives one fifth.
+
+58
+00:03:28,020 --> 00:03:31,390
+We have accidentally removed
+twenty percent of our club text.
+
+59
+00:03:31,840 --> 00:03:35,570
+The model now has fewer examples
+of useful student services.
+
+60
+00:03:36,020 --> 00:03:39,330
+A smaller collection is not
+necessarily a better collection.
+
+61
+00:03:39,780 --> 00:03:44,640
+Always check which useful information
+disappears when you remove unwanted text.
+
+62
+00:03:45,090 --> 00:03:45,675
+Remember:
+
+63
+00:03:45,675 --> 00:03:51,000
+corpus curation shapes what a language
+model learns by choosing the text it reads.

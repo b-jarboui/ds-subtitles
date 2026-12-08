@@ -1,0 +1,282 @@
+1
+00:00:00,800 --> 00:00:04,900
+Imagine you manage our water company's
+visits across two parts of a town.
+
+2
+00:00:05,350 --> 00:00:08,480
+These two parts, called
+districts, are North and South.
+
+3
+00:00:08,930 --> 00:00:11,910
+You want homes in both districts
+to receive good service.
+
+4
+00:00:12,360 --> 00:00:16,730
+Does your model miss more urgent requests
+in one district than in the other?
+
+5
+00:00:17,180 --> 00:00:19,270
+Let's look at our four
+requests from the past.
+
+6
+00:00:19,720 --> 00:00:22,000
+Homes A and B are in the North district.
+
+7
+00:00:22,450 --> 00:00:24,850
+Homes C and D are in the South district.
+
+8
+00:00:25,300 --> 00:00:28,520
+Home A has a predicted
+risk of ninety percent.
+
+9
+00:00:28,970 --> 00:00:30,520
+Home B has ten percent.
+
+10
+00:00:30,970 --> 00:00:32,680
+Home C has fifty percent.
+
+11
+00:00:33,130 --> 00:00:34,740
+Home D has thirty percent.
+
+12
+00:00:35,190 --> 00:00:40,260
+Remember, our rule puts homes with a risk
+of fifty percent or more on today's list.
+
+13
+00:00:40,710 --> 00:00:43,450
+So homes A and C join today's list.
+
+14
+00:00:43,900 --> 00:00:46,440
+Homes B and D stay off today's list.
+
+15
+00:00:46,890 --> 00:00:50,040
+Let's add what the crews later
+discover during their visits.
+
+16
+00:00:50,490 --> 00:00:54,220
+Homes A, C and D really
+need urgent visits.
+
+17
+00:00:54,670 --> 00:00:56,780
+Home B does not need an urgent visit.
+
+18
+00:00:57,230 --> 00:01:02,110
+A missed urgent visit is an urgent request
+that the model leaves off today's list.
+
+19
+00:01:02,560 --> 00:01:06,180
+Imagine two separate baskets,
+one for each district.
+
+20
+00:01:06,630 --> 00:01:11,050
+We place a copy of each confirmed urgent
+request in its district's basket.
+
+21
+00:01:11,500 --> 00:01:13,470
+The North basket contains Home A.
+
+22
+00:01:13,920 --> 00:01:16,900
+The South basket contains homes C and D.
+
+23
+00:01:17,350 --> 00:01:21,170
+We mark each urgent request that
+the model misses with a red ring.
+
+24
+00:01:21,620 --> 00:01:25,876
+Comparing how well the model works
+across smaller groups is called subgroup
+
+25
+00:01:25,876 --> 00:01:26,500
+evaluation.
+
+26
+00:01:26,950 --> 00:01:28,410
+Let's start with the North district.
+
+27
+00:01:28,850 --> 00:01:34,150
+The model puts Home A on today's list,
+so there are zero missed urgent visits.
+
+28
+00:01:34,600 --> 00:01:39,120
+Zero missed visits out of one
+urgent visit gives us zero percent.
+
+29
+00:01:39,570 --> 00:01:41,270
+Now let's look at the South district.
+
+30
+00:01:41,720 --> 00:01:44,660
+Home C joins today's
+list, but Home D does not.
+
+31
+00:01:45,110 --> 00:01:49,290
+One missed visit out of two urgent
+visits gives us fifty percent.
+
+32
+00:01:49,740 --> 00:01:52,080
+We call this percentage
+the missed-visit rate.
+
+33
+00:01:52,530 --> 00:01:55,110
+Let's write our calculation
+as a short formula.
+
+34
+00:01:55,560 --> 00:02:00,514
+Missed-visit rate equals the number of missed
+urgent visits divided by the number of
+
+35
+00:02:00,514 --> 00:02:01,930
+confirmed urgent visits.
+
+36
+00:02:02,380 --> 00:02:06,950
+We multiply the result by one hundred
+to express the rate as a percentage.
+
+37
+00:02:07,400 --> 00:02:12,630
+Look at our two bars: North has zero
+percent, while South has fifty percent.
+
+38
+00:02:13,080 --> 00:02:15,630
+Does this mean the model always
+works better in the North?
+
+39
+00:02:16,080 --> 00:02:20,610
+Let's imagine one more confirmed urgent
+request arrives from each district.
+
+40
+00:02:21,060 --> 00:02:25,030
+First, suppose the model puts both
+new requests on today's list.
+
+41
+00:02:25,480 --> 00:02:30,200
+North now misses zero out of two
+urgent visits, giving zero percent.
+
+42
+00:02:30,650 --> 00:02:35,820
+South now misses one out of three urgent
+visits, giving about thirty-three percent.
+
+43
+00:02:36,270 --> 00:02:40,390
+Now return to our original four requests
+and imagine a different result.
+
+44
+00:02:40,840 --> 00:02:44,680
+This time, suppose the model
+misses both new urgent requests.
+
+45
+00:02:45,130 --> 00:02:49,560
+North now misses one out of two
+urgent visits, giving fifty percent.
+
+46
+00:02:50,010 --> 00:02:55,930
+South now misses two out of three urgent
+visits, giving about sixty-seven percent.
+
+47
+00:02:56,380 --> 00:03:01,300
+Look how much our rates can change with
+just one extra request in each district.
+
+48
+00:03:01,750 --> 00:03:06,430
+We have too few requests to know how well
+these rates describe future requests.
+
+49
+00:03:06,880 --> 00:03:10,800
+This lack of certainty about the
+true rates is called uncertainty.
+
+50
+00:03:11,250 --> 00:03:16,110
+Our two imagined results show why small
+groups can give rates that change greatly.
+
+51
+00:03:16,560 --> 00:03:21,100
+These examples do not tell us the full
+range of rates we might see in the future.
+
+52
+00:03:21,550 --> 00:03:26,248
+Subgroup evaluation helps you find
+groups where the model may need closer
+
+53
+00:03:26,248 --> 00:03:27,020
+examination.
+
+54
+00:03:27,470 --> 00:03:32,360
+A problem in one district can remain hidden
+when you measure all districts together.
+
+55
+00:03:32,810 --> 00:03:33,517
+Be careful:
+
+56
+00:03:33,517 --> 00:03:38,592
+a difference between two small groups
+does not prove that the model treats them
+
+57
+00:03:38,592 --> 00:03:39,170
+unfairly.
+
+58
+00:03:39,620 --> 00:03:43,350
+Collect more requests and check
+whether the difference continues.
+
+59
+00:03:43,800 --> 00:03:48,189
+Remember: subgroup evaluation compares
+model performance across groups,
+
+60
+00:03:48,189 --> 00:03:51,280
+while small groups require
+careful interpretation.

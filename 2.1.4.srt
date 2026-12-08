@@ -1,0 +1,265 @@
+1
+00:00:00,800 --> 00:00:04,990
+The librarian looks at her histogram,
+a chart of twenty-four visit times.
+
+2
+00:00:05,440 --> 00:00:09,950
+On the right, long visits
+leave tiny bars and empty gaps.
+
+3
+00:00:10,400 --> 00:00:14,930
+She asks: can we group long visits
+and still show how common they are?
+
+4
+00:00:15,380 --> 00:00:18,900
+Each dot is one visit, placed
+by how long it lasted.
+
+5
+00:00:19,350 --> 00:00:22,520
+She sets three unequal
+time ranges, called bins.
+
+6
+00:00:22,970 --> 00:00:25,890
+First, zero to twenty:
+twenty minutes wide.
+
+7
+00:00:26,340 --> 00:00:29,240
+Next, twenty to sixty: forty minutes wide.
+
+8
+00:00:29,690 --> 00:00:31,990
+Last, sixty to one hundred and eighty.
+
+9
+00:00:32,440 --> 00:00:35,860
+That stretch is two full hours:
+one hundred and twenty minutes.
+
+10
+00:00:36,310 --> 00:00:41,090
+Drop the dots in: seven, nine, and
+eight. Twenty-four visits in all.
+
+11
+00:00:41,540 --> 00:00:43,220
+Draw each bar as tall as its count.
+
+12
+00:00:43,670 --> 00:00:46,970
+The last bar is eight visits
+tall and two hours wide.
+
+13
+00:00:47,420 --> 00:00:50,090
+It covers more space than
+the other two combined.
+
+14
+00:00:50,540 --> 00:00:53,390
+It looks like most visits
+are long. That is not true.
+
+15
+00:00:53,840 --> 00:00:58,160
+Three eights make twenty-four, so
+eight visits is only one third.
+
+16
+00:00:58,610 --> 00:01:03,150
+Your eye judges a bar by its area,
+the shaded space, not height alone.
+
+17
+00:01:03,600 --> 00:01:07,340
+So each bar's area should match its
+share of the twenty-four visits.
+
+18
+00:01:07,790 --> 00:01:12,000
+Pour the same sand into a wider
+box, and the pile sits lower.
+
+19
+00:01:12,450 --> 00:01:16,990
+To be fair, spread each share
+evenly across its bin's minutes.
+
+20
+00:01:17,440 --> 00:01:21,390
+Start with the middle bin: twenty
+to sixty, forty minutes wide.
+
+21
+00:01:21,840 --> 00:01:23,910
+It holds nine of the twenty-four visits.
+
+22
+00:01:24,360 --> 00:01:26,140
+Percent means out of one hundred.
+
+23
+00:01:26,590 --> 00:01:31,790
+Four sixes make twenty-four, so six
+visits is a quarter: twenty-five percent.
+
+24
+00:01:32,240 --> 00:01:35,230
+Three more is half that:
+twelve and a half percent.
+
+25
+00:01:35,680 --> 00:01:39,690
+Together, nine visits is
+thirty-seven and a half percent.
+
+26
+00:01:40,140 --> 00:01:43,150
+Slice this bin into
+forty one-minute strips.
+
+27
+00:01:43,600 --> 00:01:47,340
+Spread thirty-seven and a half
+percent evenly across them.
+
+28
+00:01:47,790 --> 00:01:50,582
+Thirty-seven and a half
+is just under forty,
+
+29
+00:01:50,582 --> 00:01:53,310
+so each minute gets
+just under one percent.
+
+30
+00:01:53,760 --> 00:01:55,940
+Check area: height times width.
+
+31
+00:01:56,390 --> 00:01:59,950
+Just under one percent, forty
+times, is just under forty.
+
+32
+00:02:00,400 --> 00:02:05,315
+Putting all forty strips back together
+restores the exact thirty-seven and a half
+
+33
+00:02:05,315 --> 00:02:05,800
+percent.
+
+34
+00:02:06,250 --> 00:02:11,380
+Now the narrow bin, zero to twenty:
+half as wide, with seven visits.
+
+35
+00:02:11,830 --> 00:02:15,480
+Nearly as much sand in half
+the width makes a taller bar.
+
+36
+00:02:15,930 --> 00:02:20,310
+Last, sixty to one hundred and eighty:
+three times wider than the middle bin.
+
+37
+00:02:20,760 --> 00:02:24,800
+Spread across those minutes,
+eight visits sink into a flat bar.
+
+38
+00:02:25,250 --> 00:02:31,170
+Each area matches its true share, so all
+three total one hundred percent: one whole.
+
+39
+00:02:31,620 --> 00:02:35,990
+This fair height is called density:
+how crowded visits are in a bin.
+
+40
+00:02:36,440 --> 00:02:39,410
+It measures the average
+share of visits per minute.
+
+41
+00:02:39,860 --> 00:02:44,100
+Written short: density equals
+share, divided by bin width.
+
+42
+00:02:44,550 --> 00:02:47,940
+Now the chart tells the truth:
+short visits are most crowded.
+
+43
+00:02:48,390 --> 00:02:53,270
+Compare the first and last bars:
+tall and thin, versus flat and wide.
+
+44
+00:02:53,720 --> 00:02:57,490
+With seven and eight visits,
+their shaded areas nearly match.
+
+45
+00:02:57,940 --> 00:03:01,920
+Ask: what share lasted sixty to
+one hundred and eighty minutes?
+
+46
+00:03:02,370 --> 00:03:07,010
+That is a whole bin, so its area
+gives the exact share: one third.
+
+47
+00:03:07,460 --> 00:03:10,250
+What if you take only part of
+a bin, like its first half?
+
+48
+00:03:10,700 --> 00:03:14,510
+We smoothed the visits like sand,
+hiding where each one landed.
+
+49
+00:03:14,960 --> 00:03:18,350
+So part of a bar gives an
+estimate, not an exact share.
+
+50
+00:03:18,800 --> 00:03:22,240
+One trap: a density height
+is not a count of visits.
+
+51
+00:03:22,690 --> 00:03:25,921
+Just under one percent per
+minute does not mean one visit:
+
+52
+00:03:25,921 --> 00:03:27,370
+the middle bin holds nine.
+
+53
+00:03:27,820 --> 00:03:32,340
+Next, we add areas from the left to see
+what share finished by a given time.
+
+54
+00:03:32,790 --> 00:03:37,483
+Recap: with unequal bins, density
+is share divided by width,
+
+55
+00:03:37,483 --> 00:03:39,830
+so area shows each true share.

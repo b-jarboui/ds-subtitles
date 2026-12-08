@@ -1,0 +1,376 @@
+1
+00:00:00,800 --> 00:00:05,476
+Imagine our small lender is using gradient
+boosting to predict how much a new
+
+2
+00:00:05,476 --> 00:00:06,690
+borrower will repay.
+
+3
+00:00:07,140 --> 00:00:09,780
+Let's bring back our eight
+past loan applications.
+
+4
+00:00:10,230 --> 00:00:13,670
+The first four borrowers each
+repaid ten units of money.
+
+5
+00:00:14,120 --> 00:00:16,110
+The other four each repaid two.
+
+6
+00:00:16,560 --> 00:00:21,260
+We begin by predicting the mean
+repayment amount for everyone: six.
+
+7
+00:00:21,710 --> 00:00:26,300
+Remember how each new tree suggests a
+correction to our current predictions?
+
+8
+00:00:26,750 --> 00:00:31,530
+In our previous lesson, we applied the
+whole correction suggested by each tree.
+
+9
+00:00:31,980 --> 00:00:34,610
+But what if we applied only
+part of each correction?
+
+10
+00:00:35,060 --> 00:00:38,690
+Imagine adjusting the temperature
+of a room that feels too cold.
+
+11
+00:00:39,140 --> 00:00:43,610
+Instead of making one large adjustment,
+you could make several smaller adjustments.
+
+12
+00:00:44,060 --> 00:00:45,214
+After each adjustment,
+
+13
+00:00:45,214 --> 00:00:48,570
+you check the temperature again
+before deciding what to do next.
+
+14
+00:00:49,020 --> 00:00:51,940
+We can use the same idea when
+improving our predictions.
+
+15
+00:00:52,390 --> 00:00:57,010
+Let's draw a correction arrow that suggests
+increasing a prediction by two units.
+
+16
+00:00:57,460 --> 00:01:02,610
+Now shorten that arrow by half, so the
+prediction increases by only one unit.
+
+17
+00:01:03,060 --> 00:01:07,280
+Reducing each new tree's contribution
+in this way is called shrinkage.
+
+18
+00:01:07,730 --> 00:01:11,775
+The fraction of the suggested correction
+that we actually apply is called the
+
+19
+00:01:11,775 --> 00:01:12,510
+learning rate.
+
+20
+00:01:12,960 --> 00:01:16,571
+A learning rate of one
+applies the entire correction,
+
+21
+00:01:16,571 --> 00:01:18,820
+while one half applies only half.
+
+22
+00:01:19,270 --> 00:01:23,390
+Let's build our model again, this time
+using a learning rate of one half.
+
+23
+00:01:23,840 --> 00:01:26,371
+Our starting mean
+squared error is sixteen,
+
+24
+00:01:26,371 --> 00:01:30,020
+found by squaring each prediction
+error and taking their mean.
+
+25
+00:01:30,470 --> 00:01:35,452
+Our first tree learns from the differences
+between actual repayments and current
+
+26
+00:01:35,452 --> 00:01:37,320
+predictions, called residuals.
+
+27
+00:01:37,770 --> 00:01:40,640
+It chooses to ask whether the
+borrower has a steady income.
+
+28
+00:01:41,090 --> 00:01:45,705
+The tree suggests adding two for borrowers
+with steady income and subtracting two
+
+29
+00:01:45,705 --> 00:01:46,560
+for the others.
+
+30
+00:01:47,010 --> 00:01:49,873
+Multiply each suggested
+correction by one half,
+
+31
+00:01:49,873 --> 00:01:53,040
+giving corrections of positive
+one and negative one.
+
+32
+00:01:53,490 --> 00:02:00,040
+Our predictions become five, seven,
+seven, seven, seven, five, five and five.
+
+33
+00:02:00,490 --> 00:02:03,760
+Our mean squared error falls
+from sixteen to thirteen.
+
+34
+00:02:04,210 --> 00:02:08,240
+Now calculate fresh residuals
+using these updated predictions.
+
+35
+00:02:08,690 --> 00:02:12,630
+Our second tree chooses to ask
+whether the borrower has savings.
+
+36
+00:02:13,080 --> 00:02:17,243
+The savings group has residuals
+of positive five, positive three,
+
+37
+00:02:17,243 --> 00:02:19,420
+positive three and negative three.
+
+38
+00:02:19,870 --> 00:02:24,490
+Their mean is positive two, while the other
+group's mean residual is negative two.
+
+39
+00:02:24,940 --> 00:02:30,550
+Again, apply only half of each suggested
+correction, adding or subtracting one.
+
+40
+00:02:31,000 --> 00:02:36,940
+Our predictions become six, six,
+eight, eight, six, six, four and four.
+
+41
+00:02:37,390 --> 00:02:40,210
+Our mean squared error
+falls from thirteen to ten.
+
+42
+00:02:40,660 --> 00:02:44,530
+Calculate fresh residuals again
+before building our third tree.
+
+43
+00:02:44,980 --> 00:02:49,270
+This tree chooses to ask whether
+the borrower repaid a previous loan.
+
+44
+00:02:49,720 --> 00:02:54,280
+Its suggested corrections are positive
+two and negative two for the two groups.
+
+45
+00:02:54,730 --> 00:03:01,549
+Apply half of each correction, giving
+predictions of seven, seven, seven, nine,
+
+46
+00:03:01,549 --> 00:03:03,880
+five, five, five and three.
+
+47
+00:03:04,330 --> 00:03:07,070
+Our mean squared error
+falls from ten to seven.
+
+48
+00:03:07,520 --> 00:03:10,810
+Let's continue building trees
+and watch our error curve grow.
+
+49
+00:03:11,260 --> 00:03:15,160
+With the next two trees, our
+error falls to six point two five,
+
+50
+00:03:15,160 --> 00:03:16,460
+then five point five.
+
+51
+00:03:16,910 --> 00:03:19,808
+Compare this with our
+earlier learning rate of one,
+
+52
+00:03:19,808 --> 00:03:22,650
+which reduced the error to
+four after three trees.
+
+53
+00:03:23,100 --> 00:03:28,012
+Smaller corrections usually require
+more trees to reach a similar level of
+
+54
+00:03:28,012 --> 00:03:29,140
+historical error.
+
+55
+00:03:29,590 --> 00:03:32,768
+Now let's deliberately try
+a learning rate of three,
+
+56
+00:03:32,768 --> 00:03:35,640
+applying three times each
+suggested correction.
+
+57
+00:03:36,090 --> 00:03:39,798
+Our first tree suggests
+positive two and negative two,
+
+58
+00:03:39,798 --> 00:03:42,750
+but we apply positive
+six and negative six.
+
+59
+00:03:43,200 --> 00:03:46,243
+Our predictions jump from
+six to twelve or zero,
+
+60
+00:03:46,243 --> 00:03:49,350
+and our error rises from
+sixteen to twenty-eight.
+
+61
+00:03:49,800 --> 00:03:54,701
+The second tree suggests corrections of
+negative four and positive four to repair
+
+62
+00:03:54,701 --> 00:03:55,790
+these predictions.
+
+63
+00:03:56,240 --> 00:04:00,971
+Tripling these corrections makes the
+predictions swing to zero or twelve,
+
+64
+00:04:00,971 --> 00:04:03,110
+raising our error to seventy-six.
+
+65
+00:04:03,560 --> 00:04:08,840
+After another oversized correction, our
+error rises to two hundred and sixty-eight.
+
+66
+00:04:09,290 --> 00:04:14,680
+Instead of settling toward better predictions,
+our model is moving further away.
+
+67
+00:04:15,130 --> 00:04:17,980
+We can now write our updating
+rule as a short formula.
+
+68
+00:04:18,430 --> 00:04:22,954
+New prediction equals current prediction
+plus the learning rate multiplied by the
+
+69
+00:04:22,954 --> 00:04:25,020
+correction suggested by the new tree.
+
+70
+00:04:25,470 --> 00:04:30,576
+Shrinkage is useful because smaller
+adjustments can help boosting build predictions
+
+71
+00:04:30,576 --> 00:04:31,560
+more cautiously.
+
+72
+00:04:32,010 --> 00:04:35,351
+But a very small learning
+rate may require many trees,
+
+73
+00:04:35,351 --> 00:04:38,940
+while an excessively large one
+can make learning unstable.
+
+74
+00:04:39,390 --> 00:04:44,420
+Smaller steps do not automatically guarantee
+better predictions for new borrowers.
+
+75
+00:04:44,870 --> 00:04:49,137
+We should choose both the learning rate
+and the number of trees using examples kept
+
+76
+00:04:49,137 --> 00:04:50,320
+separate from learning.
+
+77
+00:04:50,770 --> 00:04:51,326
+Remember:
+
+78
+00:04:51,326 --> 00:04:56,331
+the learning rate controls how much of
+each new tree's correction we apply before
+
+79
+00:04:56,331 --> 00:04:57,690
+learning the next one.

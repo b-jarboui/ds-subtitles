@@ -1,0 +1,330 @@
+1
+00:00:00,800 --> 00:00:05,539
+Imagine our small lender is preparing
+to use its decision tree for new loan
+
+2
+00:00:05,539 --> 00:00:06,360
+applications.
+
+3
+00:00:06,810 --> 00:00:11,130
+Let's bring back our eight past applications
+and the completed decision tree.
+
+4
+00:00:11,580 --> 00:00:16,440
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+5
+00:00:16,890 --> 00:00:21,060
+Our tree separates these applications
+using questions about income,
+
+6
+00:00:21,060 --> 00:00:22,990
+savings and previous repayment.
+
+7
+00:00:23,440 --> 00:00:27,250
+At the ends of its branches, we have
+six final groups, called leaves.
+
+8
+00:00:27,700 --> 00:00:32,270
+Every historical application receives
+the correct repayment prediction.
+
+9
+00:00:32,720 --> 00:00:34,045
+That sounds promising,
+
+10
+00:00:34,045 --> 00:00:38,080
+but will every question help us
+predict what new borrowers will do?
+
+11
+00:00:38,530 --> 00:00:42,470
+Look at the two leaves containing
+applications two and five.
+
+12
+00:00:42,920 --> 00:00:46,040
+Each leaf contains information
+from just one borrower.
+
+13
+00:00:46,490 --> 00:00:49,830
+A new borrower following the same
+path might behave differently.
+
+14
+00:00:50,280 --> 00:00:55,018
+Our tree may have learned details that
+happen to describe these eight people
+
+15
+00:00:55,018 --> 00:00:56,140
+particularly well.
+
+16
+00:00:56,590 --> 00:01:01,120
+Learning the details of past examples
+too closely is called overfitting.
+
+17
+00:01:01,570 --> 00:01:05,310
+Imagine our decision tree as a
+garden tree with many branches.
+
+18
+00:01:05,760 --> 00:01:09,450
+We could remove some branches while
+keeping the parts that are most useful.
+
+19
+00:01:09,900 --> 00:01:14,220
+Removing parts of a decision tree to make
+it less complicated is called pruning.
+
+20
+00:01:14,670 --> 00:01:17,270
+But how do we decide which
+branches are worth keeping?
+
+21
+00:01:17,720 --> 00:01:22,570
+Let's give our tree a cost based on
+two things: its mistakes and its size.
+
+22
+00:01:23,020 --> 00:01:27,640
+Every incorrect historical
+prediction adds one to the cost.
+
+23
+00:01:28,090 --> 00:01:32,330
+Every leaf adds another
+zero point six to the cost.
+
+24
+00:01:32,780 --> 00:01:37,310
+This extra cost for having more leaves
+is called a complexity penalty.
+
+25
+00:01:37,760 --> 00:01:42,320
+We chose this penalty for our example;
+it is not a rule for every tree.
+
+26
+00:01:42,770 --> 00:01:46,050
+Our goal is to find a tree
+with a lower total cost.
+
+27
+00:01:46,500 --> 00:01:51,160
+Let's begin with our complete tree, which
+has six leaves and makes no mistakes.
+
+28
+00:01:51,610 --> 00:01:55,820
+Six times zero point six gives
+a total cost of three point six.
+
+29
+00:01:56,270 --> 00:01:59,850
+Now look at the branch containing
+borrowers with a steady income.
+
+30
+00:02:00,300 --> 00:02:04,940
+Let's remove its smaller questions and
+replace its three leaves with one leaf.
+
+31
+00:02:05,390 --> 00:02:08,409
+Three of its four borrowers
+repaid everything,
+
+32
+00:02:08,409 --> 00:02:11,100
+so this new leaf predicts full repayment.
+
+33
+00:02:11,550 --> 00:02:15,790
+Application five now receives
+an incorrect prediction.
+
+34
+00:02:16,240 --> 00:02:20,680
+Our tree has four leaves and makes one
+mistake across the eight applications.
+
+35
+00:02:21,130 --> 00:02:23,740
+Four times zero point
+six gives two point four.
+
+36
+00:02:24,190 --> 00:02:28,030
+Add one for the mistake, giving
+a total cost of three point four.
+
+37
+00:02:28,480 --> 00:02:31,210
+The cost has fallen, so
+we keep this change.
+
+38
+00:02:31,660 --> 00:02:35,170
+Now look at the branch containing
+borrowers without a steady income.
+
+39
+00:02:35,620 --> 00:02:39,762
+Replace its three leaves with one
+leaf predicting partial repayment,
+
+40
+00:02:39,762 --> 00:02:41,590
+the more common outcome there.
+
+41
+00:02:42,040 --> 00:02:46,060
+Application one now receives
+an incorrect prediction.
+
+42
+00:02:46,510 --> 00:02:49,320
+Our tree has two leaves
+and makes two mistakes.
+
+43
+00:02:49,770 --> 00:02:52,750
+Two times zero point
+six gives one point two.
+
+44
+00:02:53,200 --> 00:02:57,180
+Add two for the mistakes, giving
+a total cost of three point two.
+
+45
+00:02:57,630 --> 00:03:01,120
+Again, the total cost has
+fallen, so we keep this change.
+
+46
+00:03:01,570 --> 00:03:05,790
+What happens if we remove our last
+remaining question about steady income?
+
+47
+00:03:06,240 --> 00:03:10,500
+All eight applications would return to
+one group with equally mixed outcomes.
+
+48
+00:03:10,950 --> 00:03:15,684
+Following our agreed rule, we would
+predict partial repayment for everyone,
+
+49
+00:03:15,684 --> 00:03:17,010
+making four mistakes.
+
+50
+00:03:17,460 --> 00:03:21,790
+Four plus zero point six gives
+a total cost of four point six.
+
+51
+00:03:22,240 --> 00:03:26,490
+This cost is higher, so we reject
+the change and keep our two leaves.
+
+52
+00:03:26,940 --> 00:03:31,730
+Watch the cost fall from three point six,
+to three point four, to three point two.
+
+53
+00:03:32,180 --> 00:03:35,230
+We can now write our
+calculation as a short formula.
+
+54
+00:03:35,680 --> 00:03:40,990
+Total cost equals the number of mistakes
+plus the penalty per leaf times the number
+
+55
+00:03:40,990 --> 00:03:41,630
+of leaves.
+
+56
+00:03:42,080 --> 00:03:45,767
+This way of balancing prediction
+mistakes against tree size is called
+
+57
+00:03:45,767 --> 00:03:47,050
+cost-complexity pruning.
+
+58
+00:03:47,500 --> 00:03:51,955
+Pruning is useful when we want to remove
+details that may not help us predict new
+
+59
+00:03:51,955 --> 00:03:52,450
+outcomes.
+
+60
+00:03:52,900 --> 00:03:57,410
+But a penalty that is too large can remove
+questions that are genuinely useful.
+
+61
+00:03:57,860 --> 00:04:00,504
+With a smaller penalty of zero point four,
+
+62
+00:04:00,504 --> 00:04:04,280
+our complete tree would be
+preferred over our two-leaf tree.
+
+63
+00:04:04,730 --> 00:04:09,316
+We should choose the penalty by checking
+predictions on examples that were not used
+
+64
+00:04:09,316 --> 00:04:10,310
+to build the tree.
+
+65
+00:04:10,760 --> 00:04:13,345
+A smaller tree is not
+automatically better,
+
+66
+00:04:13,345 --> 00:04:16,350
+just as a larger tree is
+not automatically better.
+
+67
+00:04:16,800 --> 00:04:17,337
+Remember:
+
+68
+00:04:17,337 --> 00:04:22,110
+pruning removes branches when their
+improvement in historical predictions is not
+
+69
+00:04:22,110 --> 00:04:23,840
+worth their added complexity.

@@ -1,0 +1,292 @@
+1
+00:00:00,800 --> 00:00:05,310
+Imagine our water company wants to
+improve its model for urgent visits.
+
+2
+00:00:05,760 --> 00:00:10,770
+Someone suggests adding the address of each
+home to the information the model uses.
+
+3
+00:00:11,220 --> 00:00:15,570
+An address may help the model learn
+where water problems often occur.
+
+4
+00:00:16,020 --> 00:00:19,990
+But could an address also reveal
+something about the people living there?
+
+5
+00:00:20,440 --> 00:00:22,500
+Let's look again at our four homes.
+
+6
+00:00:22,950 --> 00:00:26,840
+This time, we add two new pieces
+of information beside each home.
+
+7
+00:00:27,290 --> 00:00:31,620
+The first is the address block,
+meaning a small group of nearby homes.
+
+8
+00:00:32,070 --> 00:00:36,627
+The second tells us whether the person
+named on the water account is sixty-five or
+
+9
+00:00:36,627 --> 00:00:36,960
+older.
+
+10
+00:00:37,410 --> 00:00:42,370
+Home A is in Cedar block, and its
+account holder is sixty-five or older.
+
+11
+00:00:42,820 --> 00:00:48,130
+Home B is also in Cedar block, and its
+account holder is sixty-five or older.
+
+12
+00:00:48,580 --> 00:00:53,340
+Home C is in Park block, and its account
+holder is younger than sixty-five.
+
+13
+00:00:53,790 --> 00:00:59,180
+Home D is also in Park block, and its
+account holder is younger than sixty-five.
+
+14
+00:00:59,630 --> 00:01:04,130
+Let's use a purple mark for account
+holders aged sixty-five or older.
+
+15
+00:01:04,580 --> 00:01:07,040
+We use a yellow mark for
+younger account holders.
+
+16
+00:01:07,490 --> 00:01:09,830
+Both homes in Cedar
+block have purple marks.
+
+17
+00:01:10,280 --> 00:01:12,340
+Both homes in Park
+block have yellow marks.
+
+18
+00:01:12,790 --> 00:01:15,940
+Now imagine we cover the
+age information with a card.
+
+19
+00:01:16,390 --> 00:01:18,970
+We can still see the
+address block of each home.
+
+20
+00:01:19,420 --> 00:01:23,000
+When we see Cedar block, we can
+guess that the hidden mark is purple.
+
+21
+00:01:23,450 --> 00:01:26,800
+When we see Park block, we can guess
+that the hidden mark is yellow.
+
+22
+00:01:27,250 --> 00:01:29,610
+Let's remove the cards
+and check our guesses.
+
+23
+00:01:30,060 --> 00:01:31,320
+All four guesses are correct.
+
+24
+00:01:31,770 --> 00:01:36,190
+Look: one piece of information helps
+us guess another piece of information.
+
+25
+00:01:36,640 --> 00:01:41,571
+A piece of information that reveals or
+stands in for another is called a proxy
+
+26
+00:01:41,571 --> 00:01:42,140
+variable.
+
+27
+00:01:42,590 --> 00:01:46,580
+In our example, the address block
+acts as a proxy for the age group.
+
+28
+00:01:47,030 --> 00:01:50,720
+Let's measure how closely the
+address block matches the age group.
+
+29
+00:01:51,170 --> 00:01:53,450
+We start with the two
+homes in Cedar block.
+
+30
+00:01:53,900 --> 00:01:56,870
+Both account holders
+are sixty-five or older.
+
+31
+00:01:57,320 --> 00:01:59,670
+Two out of two gives us
+one hundred percent.
+
+32
+00:02:00,120 --> 00:02:03,650
+Let's draw a bar that reaches one
+hundred percent for Cedar block.
+
+33
+00:02:04,100 --> 00:02:06,180
+Now we look at the two
+homes in Park block.
+
+34
+00:02:06,630 --> 00:02:09,970
+Neither account holder
+is sixty-five or older.
+
+35
+00:02:10,420 --> 00:02:13,040
+Zero out of two gives us zero percent.
+
+36
+00:02:13,490 --> 00:02:16,300
+We draw a bar with a height
+of zero for Park block.
+
+37
+00:02:16,750 --> 00:02:19,520
+Now we can write our
+calculation as a short formula.
+
+38
+00:02:19,970 --> 00:02:25,300
+Share equals the number of account holders
+aged sixty-five or older divided by all
+
+39
+00:02:25,300 --> 00:02:27,250
+account holders in that block.
+
+40
+00:02:27,700 --> 00:02:32,610
+We multiply the result by one hundred
+to express the share as a percentage.
+
+41
+00:02:33,060 --> 00:02:38,000
+In these four requests, the address
+block reveals the age group perfectly.
+
+42
+00:02:38,450 --> 00:02:42,260
+Our original model uses only the
+number of calls and the type of pipe.
+
+43
+00:02:42,710 --> 00:02:46,920
+The original model uses neither the
+address block nor the age group.
+
+44
+00:02:47,370 --> 00:02:52,220
+Now imagine we train a new model using
+the address block but not the age group.
+
+45
+00:02:52,670 --> 00:02:56,660
+This new model could learn to treat
+the two address blocks differently.
+
+46
+00:02:57,110 --> 00:03:02,430
+By doing so, the new model could indirectly
+treat the two age groups differently.
+
+47
+00:03:02,880 --> 00:03:08,000
+Age is an example of sensitive information
+because using age in decisions can raise
+
+48
+00:03:08,000 --> 00:03:09,480
+concerns about fairness.
+
+49
+00:03:09,930 --> 00:03:14,332
+Removing sensitive information from a model
+does not always prevent the model from
+
+50
+00:03:14,332 --> 00:03:16,050
+learning about that information.
+
+51
+00:03:16,500 --> 00:03:20,971
+Checking for proxy variables helps you
+find features that may reveal sensitive
+
+52
+00:03:20,971 --> 00:03:22,290
+information indirectly.
+
+53
+00:03:22,740 --> 00:03:27,090
+You can then examine whether using those
+features leads to unfair decisions.
+
+54
+00:03:27,540 --> 00:03:33,110
+Be careful: finding a proxy does not prove
+that a model uses the proxy unfairly.
+
+55
+00:03:33,560 --> 00:03:37,890
+An address may also contain useful
+information about the local water pipes.
+
+56
+00:03:38,340 --> 00:03:43,100
+And four homes are too few to know whether
+this pattern continues across the whole
+
+57
+00:03:43,100 --> 00:03:43,390
+town.
+
+58
+00:03:43,840 --> 00:03:48,298
+We need more data to check how closely
+the address block and age group are
+
+59
+00:03:48,298 --> 00:03:48,900
+connected.
+
+60
+00:03:49,350 --> 00:03:49,955
+Remember:
+
+61
+00:03:49,955 --> 00:03:55,400
+a proxy variable can reveal information
+that we never give directly to the model.

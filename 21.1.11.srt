@@ -1,0 +1,284 @@
+1
+00:00:00,800 --> 00:00:05,070
+A visitor asks: is book two of the
+Moon Garden series on the shelf?
+
+2
+00:00:05,520 --> 00:00:08,340
+Moon Garden is a series
+of four children's books.
+
+3
+00:00:08,790 --> 00:00:10,844
+One catalog lookup will not be enough.
+
+4
+00:00:10,844 --> 00:00:13,330
+We do not even know the
+title of book two yet.
+
+5
+00:00:13,780 --> 00:00:16,858
+So the assistant will make
+several tool calls in a row,
+
+6
+00:00:16,858 --> 00:00:19,040
+each one using what the last one found.
+
+7
+00:00:19,490 --> 00:00:24,238
+This time there are two tools: check
+catalog, as before, and check series,
+
+8
+00:00:24,238 --> 00:00:26,420
+which lists the books of a series.
+
+9
+00:00:26,870 --> 00:00:31,243
+Before it starts, the app sets
+a limit: at most five steps.
+
+10
+00:00:31,243 --> 00:00:33,170
+One step is one tool call.
+
+11
+00:00:33,620 --> 00:00:37,190
+Step one: check catalog,
+title Moon Garden book two.
+
+12
+00:00:37,640 --> 00:00:41,190
+Result: no match. No book
+has that exact title.
+
+13
+00:00:41,640 --> 00:00:44,440
+The model reads the result
+and tries something else.
+
+14
+00:00:44,890 --> 00:00:47,480
+Step two: check series, Moon Garden.
+
+15
+00:00:47,930 --> 00:00:50,640
+Result: book two is
+called The Silver Gate.
+
+16
+00:00:51,090 --> 00:00:54,020
+Step three: check
+catalog, The Silver Gate.
+
+17
+00:00:54,470 --> 00:00:56,895
+Result: two copies. None on the shelf.
+
+18
+00:00:56,895 --> 00:01:00,150
+The first one is due back
+on the third of December.
+
+19
+00:01:00,600 --> 00:01:02,480
+Now the model has everything it needs.
+
+20
+00:01:02,930 --> 00:01:06,137
+But before it answers,
+the app asks one question:
+
+21
+00:01:06,137 --> 00:01:09,540
+is every fact in the answer
+backed by a tool result?
+
+22
+00:01:09,990 --> 00:01:12,930
+Book two is The Silver
+Gate: from step two.
+
+23
+00:01:13,380 --> 00:01:17,577
+Both copies are out, and the first is
+due back on the third of December:
+
+24
+00:01:17,577 --> 00:01:18,510
+from step three.
+
+25
+00:01:18,960 --> 00:01:22,600
+Every fact is backed. We call
+such an answer verified.
+
+26
+00:01:23,050 --> 00:01:26,090
+So the loop stops, after
+three of the five steps.
+
+27
+00:01:26,540 --> 00:01:31,850
+The answer: no, both copies are out. The
+first is due back on the third of December.
+
+28
+00:01:32,300 --> 00:01:35,860
+Now a harder question: is book
+nine of Moon Garden on the shelf?
+
+29
+00:01:36,310 --> 00:01:39,600
+The series only has four
+books. There is no book nine.
+
+30
+00:01:40,050 --> 00:01:46,260
+Step one: the catalog has no match. Step
+two: the series lists only four books.
+
+31
+00:01:46,710 --> 00:01:52,048
+Steps three, four and five: the model
+tries other spellings and other words.
+
+32
+00:01:52,048 --> 00:01:52,610
+Nothing.
+
+33
+00:01:53,060 --> 00:01:56,211
+Without a limit, it could keep
+trying for a very long time,
+
+34
+00:01:56,211 --> 00:01:58,080
+and the visitor would keep waiting.
+
+35
+00:01:58,530 --> 00:02:00,900
+After step five, the budget runs out.
+
+36
+00:02:01,350 --> 00:02:03,540
+The loop stops, even with no answer.
+
+37
+00:02:03,990 --> 00:02:08,257
+The assistant does not guess. It
+says honestly: I could not find it.
+
+38
+00:02:08,257 --> 00:02:09,700
+Please ask at the desk.
+
+39
+00:02:10,150 --> 00:02:15,020
+Repeating tool calls, each one guided by
+the last result, is called a tool loop.
+
+40
+00:02:15,470 --> 00:02:19,743
+A loop with a limit on its number of
+steps is called a bounded tool loop.
+
+41
+00:02:19,743 --> 00:02:21,440
+Bounded means it has a limit.
+
+42
+00:02:21,890 --> 00:02:23,470
+The limit is called the step budget.
+
+43
+00:02:23,920 --> 00:02:27,537
+Think of searching for your keys.
+You check a few likely places.
+
+44
+00:02:27,537 --> 00:02:30,250
+If they are not there,
+you stop and ask someone.
+
+45
+00:02:30,700 --> 00:02:32,550
+So the loop has two ways to stop.
+
+46
+00:02:33,000 --> 00:02:37,810
+Stop one: the answer is verified,
+every fact backed by a tool result.
+
+47
+00:02:38,260 --> 00:02:40,650
+Stop two: the step budget is used up.
+
+48
+00:02:41,100 --> 00:02:44,828
+In words: keep calling tools
+until the answer is verified,
+
+49
+00:02:44,828 --> 00:02:48,620
+or until the step budget is
+used up, whichever comes first.
+
+50
+00:02:49,070 --> 00:02:51,247
+This is what a bounded loop is for:
+
+51
+00:02:51,247 --> 00:02:55,600
+letting the assistant solve multi-step
+questions without running away.
+
+52
+00:02:56,050 --> 00:03:00,180
+Each step costs time and money, so a
+limit also keeps costs predictable.
+
+53
+00:03:00,630 --> 00:03:03,750
+Here is a common trap: setting
+the budget by guesswork.
+
+54
+00:03:04,200 --> 00:03:08,030
+Too small, and good questions like book
+two get cut off before the answer.
+
+55
+00:03:08,480 --> 00:03:12,970
+Too big, and impossible questions
+like book nine waste many steps.
+
+56
+00:03:13,420 --> 00:03:16,440
+Choose it by looking at how
+many steps real questions need.
+
+57
+00:03:16,890 --> 00:03:21,105
+That closes this chapter: prompts,
+retrieval and tools. Next,
+
+58
+00:03:21,105 --> 00:03:24,560
+we will learn to measure
+how good the answers are.
+
+59
+00:03:25,010 --> 00:03:25,993
+In one sentence:
+
+60
+00:03:25,993 --> 00:03:30,907
+a bounded tool loop keeps calling tools
+until its answer is verified or its step
+
+61
+00:03:30,907 --> 00:03:31,890
+budget runs out.

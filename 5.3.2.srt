@@ -1,0 +1,294 @@
+1
+00:00:00,800 --> 00:00:04,770
+Last time, our seed gave us five
+numbers between zero and one.
+
+2
+00:00:05,220 --> 00:00:09,850
+But the depot needs parcel delays,
+not numbers between zero and one.
+
+3
+00:00:10,300 --> 00:00:13,480
+First, let's recall how late
+parcels are in our depot.
+
+4
+00:00:13,930 --> 00:00:17,450
+Four parcels in ten arrive
+on time: zero minutes late.
+
+5
+00:00:17,900 --> 00:00:20,380
+Three in ten arrive ten minutes late.
+
+6
+00:00:20,830 --> 00:00:23,310
+Two in ten arrive twenty minutes late.
+
+7
+00:00:23,760 --> 00:00:26,230
+And one in ten arrives
+thirty minutes late.
+
+8
+00:00:26,680 --> 00:00:30,840
+Here they are as four bars, one per
+delay. The tallest bar is on time.
+
+9
+00:00:31,290 --> 00:00:36,080
+Our question: how do we turn a number
+like zero point nine four into a delay?
+
+10
+00:00:36,530 --> 00:00:39,020
+And each delay must come
+up with its right chance.
+
+11
+00:00:39,470 --> 00:00:43,897
+Picture a ruler from zero to one.
+Our draws can land anywhere on it,
+
+12
+00:00:43,897 --> 00:00:45,590
+every spot equally likely.
+
+13
+00:00:46,040 --> 00:00:49,720
+Let's cut the ruler into four
+pieces, one piece per delay.
+
+14
+00:00:50,170 --> 00:00:54,131
+The first piece, for zero
+minutes, is four tenths long:
+
+15
+00:00:54,131 --> 00:00:56,220
+from zero to zero point four.
+
+16
+00:00:56,670 --> 00:01:00,183
+The next piece, for ten
+minutes, is three tenths long:
+
+17
+00:01:00,183 --> 00:01:02,850
+from zero point four to zero point seven.
+
+18
+00:01:03,300 --> 00:01:08,170
+Then twenty minutes gets two tenths: from
+zero point seven to zero point nine.
+
+19
+00:01:08,620 --> 00:01:12,870
+And thirty minutes gets the last
+tenth: from zero point nine to one.
+
+20
+00:01:13,320 --> 00:01:15,880
+Each piece is as long
+as its delay's chance.
+
+21
+00:01:16,330 --> 00:01:21,450
+Think of each draw as a dart thrown at the
+ruler. A longer piece catches more darts.
+
+22
+00:01:21,900 --> 00:01:25,168
+A piece four tenths long
+catches about four darts in ten.
+
+23
+00:01:25,168 --> 00:01:27,290
+That is exactly the chance we wanted.
+
+24
+00:01:27,740 --> 00:01:29,350
+Now let's read our five draws.
+
+25
+00:01:29,800 --> 00:01:33,930
+Zero point nine four is just under
+one, near the right end of the ruler.
+
+26
+00:01:34,380 --> 00:01:37,150
+So it lands in the last
+piece. Thirty minutes.
+
+27
+00:01:37,600 --> 00:01:41,750
+Zero point three six lands in
+the first piece. Zero minutes.
+
+28
+00:01:42,200 --> 00:01:46,370
+Zero point seven eight lands in
+the third piece. Twenty minutes.
+
+29
+00:01:46,820 --> 00:01:50,810
+Zero point five nine lands in
+the second piece. Ten minutes.
+
+30
+00:01:51,260 --> 00:01:55,190
+Zero point two nine lands in
+the first piece. Zero minutes.
+
+31
+00:01:55,640 --> 00:02:01,136
+Our batch is thirty, zero, twenty,
+ten and zero. The total is sixty,
+
+32
+00:02:01,136 --> 00:02:03,560
+so the mean is twelve minutes.
+
+33
+00:02:04,010 --> 00:02:09,404
+Now look at the cut points: zero point
+four, zero point seven, zero point nine,
+
+34
+00:02:09,404 --> 00:02:09,950
+and one.
+
+35
+00:02:10,400 --> 00:02:15,809
+They are the chances, added up as we
+go. Four tenths, plus three makes seven,
+
+36
+00:02:15,809 --> 00:02:19,110
+plus two makes nine, plus
+one makes ten tenths.
+
+37
+00:02:19,560 --> 00:02:24,815
+You met this running total in the unit on
+chance. It is the cumulative distribution:
+
+38
+00:02:24,815 --> 00:02:26,880
+the chance of this delay or less.
+
+39
+00:02:27,330 --> 00:02:31,700
+Usually, we start from a delay and
+read off its cumulative chance.
+
+40
+00:02:32,150 --> 00:02:36,467
+Here, we go backwards. We start from
+a chance and read off the delay.
+
+41
+00:02:36,467 --> 00:02:38,720
+Going backwards is called inverting.
+
+42
+00:02:39,170 --> 00:02:44,403
+So this method is called inverse transform
+sampling. Transform means change:
+
+43
+00:02:44,403 --> 00:02:47,020
+we change a uniform draw into a delay.
+
+44
+00:02:47,470 --> 00:02:48,611
+The rule in words:
+
+45
+00:02:48,611 --> 00:02:53,300
+the delay is the smallest delay whose
+cumulative chance is above the draw.
+
+46
+00:02:53,750 --> 00:02:55,914
+Let's check with zero point five nine.
+
+47
+00:02:55,914 --> 00:03:00,470
+The cumulative chance for zero minutes is
+zero point four. That is not above it.
+
+48
+00:03:00,920 --> 00:03:04,702
+For ten minutes it is zero
+point seven. That is above it.
+
+49
+00:03:04,702 --> 00:03:06,560
+So the delay is ten minutes.
+
+50
+00:03:07,010 --> 00:03:10,053
+Now the short version. We
+call the uniform draw U,
+
+51
+00:03:10,053 --> 00:03:12,610
+and we call the cumulative distribution F.
+
+52
+00:03:13,060 --> 00:03:18,523
+Delay equals F inverse of U. Read it:
+the delay is the cumulative distribution,
+
+53
+00:03:18,523 --> 00:03:20,390
+read backwards at the draw.
+
+54
+00:03:20,840 --> 00:03:26,720
+What is it for? One uniform recipe can make
+draws from any model of chance: delays,
+
+55
+00:03:26,720 --> 00:03:28,350
+waiting times, weights.
+
+56
+00:03:28,800 --> 00:03:31,190
+All you need are the cumulative chances.
+
+57
+00:03:31,640 --> 00:03:36,590
+Here is a common trap. The pieces must
+follow the chances, not be equal.
+
+58
+00:03:37,040 --> 00:03:39,654
+If you cut the ruler
+into four equal pieces,
+
+59
+00:03:39,654 --> 00:03:42,150
+each delay would come up one time in four.
+
+60
+00:03:42,600 --> 00:03:46,320
+Thirty-minute delays would appear
+two and a half times too often,
+
+61
+00:03:46,320 --> 00:03:49,010
+and your depot would look
+far worse than it is.
+
+62
+00:03:49,460 --> 00:03:53,962
+In one sentence: cut a zero-to-one
+ruler by the cumulative chances,
+
+63
+00:03:53,962 --> 00:03:58,060
+and every uniform draw becomes
+a delay with the right chance.

@@ -1,0 +1,319 @@
+1
+00:00:00,800 --> 00:00:05,127
+Imagine you want to teach a computer to
+read the digits people draw on parcel
+
+2
+00:00:05,127 --> 00:00:05,520
+labels.
+
+3
+00:00:05,970 --> 00:00:09,880
+Here are ten cards, each with a
+picture of a hand-drawn digit.
+
+4
+00:00:10,330 --> 00:00:13,940
+The back of each card shows the
+correct answer, from zero to nine.
+
+5
+00:00:14,390 --> 00:00:18,750
+These cards are our training data,
+and each card is one training example.
+
+6
+00:00:19,200 --> 00:00:23,100
+Look at our neural network, with
+its neurons arranged in layers.
+
+7
+00:00:23,550 --> 00:00:25,835
+Remember: each circle is a neuron,
+
+8
+00:00:25,835 --> 00:00:29,330
+a small part of the network
+that works with numbers.
+
+9
+00:00:29,780 --> 00:00:34,190
+The lines are connections, and they carry
+numbers from one neuron to the next.
+
+10
+00:00:34,640 --> 00:00:39,410
+Each connection has a weight, a number that
+multiplies the number passing along it.
+
+11
+00:00:39,860 --> 00:00:43,250
+Let us watch one connection,
+and we call its weight weight A.
+
+12
+00:00:43,700 --> 00:00:45,050
+Weight A starts at one.
+
+13
+00:00:45,500 --> 00:00:49,400
+We send the picture of zero through the
+network and watch the numbers travel
+
+14
+00:00:49,400 --> 00:00:49,810
+forward.
+
+15
+00:00:50,260 --> 00:00:51,954
+The network makes a prediction,
+
+16
+00:00:51,954 --> 00:00:54,960
+and we compare that prediction
+with the correct answer.
+
+17
+00:00:55,410 --> 00:00:59,230
+We measure how wrong the prediction
+is using a number called the loss.
+
+18
+00:00:59,690 --> 00:01:02,030
+A smaller loss means a better prediction.
+
+19
+00:01:02,480 --> 00:01:07,170
+Now we work backwards through the network
+to find how each weight affects the loss.
+
+20
+00:01:07,620 --> 00:01:12,250
+For weight A, the picture of zero
+gives us a gradient of positive two.
+
+21
+00:01:12,700 --> 00:01:17,690
+Remember: a gradient tells us how quickly
+the loss changes when we change a weight.
+
+22
+00:01:18,140 --> 00:01:23,200
+A positive gradient tells us to
+decrease the weight to reduce the loss.
+
+23
+00:01:23,650 --> 00:01:27,110
+A negative gradient tells
+us to increase the weight.
+
+24
+00:01:27,560 --> 00:01:30,640
+The picture of one gives us
+a gradient of positive four.
+
+25
+00:01:31,090 --> 00:01:34,550
+Different pictures can suggest
+different changes to the same weight.
+
+26
+00:01:35,000 --> 00:01:37,968
+We could study every card
+before making a change,
+
+27
+00:01:37,968 --> 00:01:40,210
+but imagine having millions of cards.
+
+28
+00:01:40,660 --> 00:01:45,120
+Instead, imagine mixing the cards and
+choosing just two without looking.
+
+29
+00:01:45,570 --> 00:01:49,400
+We use these two cards to estimate
+which change might help the network.
+
+30
+00:01:49,850 --> 00:01:54,150
+A small random group of training examples
+like this is called a mini-batch.
+
+31
+00:01:54,600 --> 00:01:58,730
+Our first random pair contains
+the pictures of zero and one.
+
+32
+00:01:59,180 --> 00:02:00,990
+Their gradients are two and four.
+
+33
+00:02:01,440 --> 00:02:03,820
+We add two and four to get six.
+
+34
+00:02:04,270 --> 00:02:07,290
+We divide six by two,
+because we have two cards.
+
+35
+00:02:07,740 --> 00:02:09,720
+This gives us a mean gradient of three.
+
+36
+00:02:10,170 --> 00:02:13,550
+We want to move against this gradient,
+but we do not want to move too far.
+
+37
+00:02:14,000 --> 00:02:16,537
+We choose a learning
+rate of zero point one,
+
+38
+00:02:16,537 --> 00:02:19,190
+a small number that sets
+the size of our step.
+
+39
+00:02:19,640 --> 00:02:22,760
+Three times zero point one
+gives zero point three.
+
+40
+00:02:23,210 --> 00:02:25,361
+Because the gradient is positive,
+
+41
+00:02:25,361 --> 00:02:28,880
+we subtract zero point three
+from our starting weight.
+
+42
+00:02:29,330 --> 00:02:31,900
+Weight A moves from one
+to zero point seven.
+
+43
+00:02:32,350 --> 00:02:36,090
+Let us return the weight to one and
+see what a different pair suggests.
+
+44
+00:02:36,540 --> 00:02:39,420
+This time, we choose the
+pictures of two and three.
+
+45
+00:02:39,870 --> 00:02:45,330
+Their gradients are negative two and zero,
+giving a mean gradient of negative one.
+
+46
+00:02:45,780 --> 00:02:49,620
+With the same learning rate, the
+weight increases by zero point one.
+
+47
+00:02:50,070 --> 00:02:52,490
+Weight A moves from one to one point one.
+
+48
+00:02:52,940 --> 00:02:56,460
+Let us return to one again and choose
+the pictures of four and five.
+
+49
+00:02:56,910 --> 00:03:01,920
+Their gradients are positive two and negative
+two, giving a mean gradient of zero.
+
+50
+00:03:02,370 --> 00:03:03,970
+This time, weight A stays at one.
+
+51
+00:03:04,420 --> 00:03:08,380
+These are three separate tests, each
+using the same starting weight.
+
+52
+00:03:08,830 --> 00:03:09,926
+In real training,
+
+53
+00:03:09,926 --> 00:03:14,440
+we keep each new weight and find
+fresh gradients before the next step.
+
+54
+00:03:14,890 --> 00:03:19,462
+This way of learning with small random
+groups is called mini-batch stochastic
+
+55
+00:03:19,462 --> 00:03:21,600
+gradient descent, or mini-batch SGD.
+
+56
+00:03:22,050 --> 00:03:25,680
+Stochastic means that chance plays
+a part in which cards we choose.
+
+57
+00:03:26,130 --> 00:03:31,790
+Gradient descent means changing each weight
+against its gradient to reduce the loss.
+
+58
+00:03:32,240 --> 00:03:34,370
+We can write our steps in one formula.
+
+59
+00:03:34,820 --> 00:03:40,120
+New weight equals old weight minus learning
+rate times mean gradient of the batch.
+
+60
+00:03:40,570 --> 00:03:45,606
+Mini-batch SGD lets us make many training
+steps without studying every training
+
+61
+00:03:45,606 --> 00:03:47,200
+example before each step.
+
+62
+00:03:47,650 --> 00:03:50,490
+But look at all ten cards at
+our original starting weight.
+
+63
+00:03:50,940 --> 00:03:54,810
+Their gradients cancel each other,
+giving a mean gradient of zero.
+
+64
+00:03:55,260 --> 00:03:59,929
+A small random group can therefore suggest
+a change that the whole group does not
+
+65
+00:03:59,929 --> 00:04:00,390
+suggest.
+
+66
+00:04:00,840 --> 00:04:01,428
+Remember:
+
+67
+00:04:01,428 --> 00:04:06,852
+mini-batch SGD learns through small steps
+guided by small random groups of training
+
+68
+00:04:06,852 --> 00:04:07,440
+examples.

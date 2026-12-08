@@ -1,0 +1,245 @@
+1
+00:00:00,800 --> 00:00:03,380
+Imagine you check clay
+tiles at a workshop.
+
+2
+00:00:03,830 --> 00:00:07,520
+You have only two example
+tiles: one clean, one chipped.
+
+3
+00:00:07,970 --> 00:00:10,740
+Can you borrow a tool that
+learned from earlier images?
+
+4
+00:00:11,190 --> 00:00:14,590
+Each tile has four rows and
+four columns of squares.
+
+5
+00:00:15,040 --> 00:00:18,300
+Shiny glaze shows four.
+A dark chip shows one.
+
+6
+00:00:18,750 --> 00:00:21,270
+The clean tile shows four everywhere.
+
+7
+00:00:21,720 --> 00:00:25,180
+The chipped tile has a chip on
+the right, in rows two and three.
+
+8
+00:00:25,630 --> 00:00:28,730
+Those four dark squares show
+one; the rest show four.
+
+9
+00:00:29,190 --> 00:00:31,410
+Think of someone who
+already drives a small car.
+
+10
+00:00:31,860 --> 00:00:35,570
+You reuse your steering skills.
+You only learn the van's size.
+
+11
+00:00:36,020 --> 00:00:39,540
+Reusing earlier learning for a
+new job is transfer learning.
+
+12
+00:00:39,990 --> 00:00:44,450
+Beside the tile, columns of circles
+and lines form a neural network.
+
+13
+00:00:44,900 --> 00:00:48,310
+Circles hold numbers. Signals
+flow from left to right.
+
+14
+00:00:48,760 --> 00:00:53,560
+Light blue lines add, and pink lines
+subtract. Thicker lines pull harder.
+
+15
+00:00:54,010 --> 00:00:58,370
+On neighboring squares, light blue
+and pink measure brightness jumps.
+
+16
+00:00:58,820 --> 00:01:02,540
+On plain pottery, these middle columns
+learned to find the biggest jump.
+
+17
+00:01:02,990 --> 00:01:05,970
+A drop or rise of three both give three.
+
+18
+00:01:06,420 --> 00:01:11,160
+This part is an image encoder. Ours
+gives one score, but real ones give many.
+
+19
+00:01:11,610 --> 00:01:15,720
+Because it learned earlier, it is
+pretrained, so we lock it unchanged.
+
+20
+00:01:16,170 --> 00:01:18,920
+Send the clean tile through
+the locked image encoder.
+
+21
+00:01:19,370 --> 00:01:23,310
+Every square shows four, so
+four minus four gives zero.
+
+22
+00:01:23,760 --> 00:01:26,430
+Now send the chipped tile
+through the image encoder.
+
+23
+00:01:26,880 --> 00:01:30,760
+On row two, four minus one
+gives three, the biggest jump.
+
+24
+00:01:31,210 --> 00:01:35,250
+Put both scores on a number line:
+clean at zero, chipped at three.
+
+25
+00:01:35,700 --> 00:01:38,900
+Add one circle on the right
+to pick clean or chipped.
+
+26
+00:01:39,350 --> 00:01:43,600
+This decision circle is a
+classifier, using one cutoff number.
+
+27
+00:01:44,050 --> 00:01:48,150
+Scores above the cutoff pick chipped.
+Scores at or below it pick clean.
+
+28
+00:01:48,600 --> 00:01:52,540
+Train the classifier step by step,
+starting at three and a half.
+
+29
+00:01:52,990 --> 00:01:57,880
+Chipped scores three, below that cutoff,
+so the classifier wrongly picks clean.
+
+30
+00:01:58,330 --> 00:02:03,060
+That error flows right to left on
+orange arrows into the classifier only.
+
+31
+00:02:03,510 --> 00:02:06,840
+Step one lowers the cutoff
+by one, to two and a half.
+
+32
+00:02:07,290 --> 00:02:11,760
+Both answers are right now, but the
+cutoff sits closer to three than to zero.
+
+33
+00:02:12,210 --> 00:02:14,909
+Step two lowers the
+cutoff by half, to two.
+
+34
+00:02:14,909 --> 00:02:20,120
+Each step moves the cutoff toward the middle
+of the two scores, for a safer margin.
+
+35
+00:02:20,570 --> 00:02:25,474
+With more steps, the error curve drops,
+and the cutoff settles at one and a half,
+
+36
+00:02:25,474 --> 00:02:26,140
+the middle.
+
+37
+00:02:26,590 --> 00:02:29,450
+Now zero picks clean
+and three picks chipped.
+
+38
+00:02:29,900 --> 00:02:34,100
+For just these two tiles, add both
+scores and take half for the middle.
+
+39
+00:02:34,550 --> 00:02:38,600
+In the formula box, zero
+plus three gives three.
+
+40
+00:02:39,050 --> 00:02:41,810
+Half is one and a half,
+written one point five.
+
+41
+00:02:42,260 --> 00:02:45,450
+Use transfer learning when
+you have few example images.
+
+42
+00:02:45,900 --> 00:02:50,480
+You save time: train only the small
+classifier, not the whole network.
+
+43
+00:02:50,930 --> 00:02:54,160
+Be careful: these two example
+tiles built the cutoff.
+
+44
+00:02:54,610 --> 00:02:58,850
+Getting them right does not prove
+the classifier works on fresh tiles.
+
+45
+00:02:59,300 --> 00:03:03,770
+Dark paint on a clean tile also makes
+a big jump, misleading the classifier.
+
+46
+00:03:04,220 --> 00:03:07,650
+Always test on fresh tiles
+outside your example tiles.
+
+47
+00:03:08,100 --> 00:03:12,854
+Transfer learning locks a pretrained
+image encoder and trains a small new
+
+48
+00:03:12,854 --> 00:03:13,570
+classifier.
+
+49
+00:03:14,020 --> 00:03:18,420
+In Try it, press Step to watch the
+cutoff move and error curve fall.
+
+50
+00:03:18,870 --> 00:03:22,310
+Then test fresh tiles,
+including a painted clean tile.

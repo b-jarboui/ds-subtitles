@@ -1,0 +1,198 @@
+1
+00:00:00,800 --> 00:00:03,740
+You look at warmer and cooler
+hours at the bike station.
+
+2
+00:00:04,190 --> 00:00:08,740
+Do rentals keep rising with temperature
+even when they rise more slowly?
+
+3
+00:00:09,190 --> 00:00:13,070
+Each dot shows one hour, with
+temperature across and rentals up.
+
+4
+00:00:13,520 --> 00:00:16,300
+At zero degrees Celsius,
+there are two rentals.
+
+5
+00:00:16,750 --> 00:00:18,290
+At five degrees, there are ten.
+
+6
+00:00:18,740 --> 00:00:20,480
+At ten degrees, there are thirty.
+
+7
+00:00:20,930 --> 00:00:23,500
+At fifteen degrees, there are forty-five.
+
+8
+00:00:23,950 --> 00:00:26,320
+At twenty degrees, there are fifty-two.
+
+9
+00:00:26,770 --> 00:00:29,510
+At twenty-five degrees,
+there are fifty-five.
+
+10
+00:00:29,960 --> 00:00:32,530
+At thirty degrees, there are fifty-six.
+
+11
+00:00:32,980 --> 00:00:35,860
+The dots rise, then
+flatten toward the right.
+
+12
+00:00:36,310 --> 00:00:39,950
+Early in the picture one jump
+is from ten to thirty rentals.
+
+13
+00:00:40,400 --> 00:00:44,890
+Late in the picture one jump is
+only from fifty-five to fifty-six.
+
+14
+00:00:45,340 --> 00:00:47,820
+Think of two lists that
+place the hours in order.
+
+15
+00:00:48,270 --> 00:00:52,830
+In one list, order the hours by
+temperature, from coldest to warmest.
+
+16
+00:00:53,280 --> 00:00:56,750
+In the other, order them by
+rentals, from fewest to most.
+
+17
+00:00:57,200 --> 00:00:59,890
+The coldest hour comes first
+on the temperature list.
+
+18
+00:01:00,340 --> 00:01:03,590
+Its two rentals also put it
+first on the rentals list.
+
+19
+00:01:04,040 --> 00:01:07,050
+The hour at five degrees
+comes second on both lists.
+
+20
+00:01:07,500 --> 00:01:10,540
+The hour at ten degrees
+comes third on both lists.
+
+21
+00:01:10,990 --> 00:01:15,280
+Keep going until the hour at thirty
+degrees comes seventh on both lists.
+
+22
+00:01:15,730 --> 00:01:18,280
+A place in an ordered
+list is called a rank.
+
+23
+00:01:18,730 --> 00:01:23,299
+Keep each hour together as you match its
+place on one list to its place on the
+
+24
+00:01:23,299 --> 00:01:23,650
+other.
+
+25
+00:01:24,100 --> 00:01:27,450
+Draw a new dot for each
+hour using its two ranks.
+
+26
+00:01:27,900 --> 00:01:31,270
+The coldest hour sits at rank
+one across and rank one up.
+
+27
+00:01:31,720 --> 00:01:35,560
+The warmest hour sits at rank
+seven across and rank seven up.
+
+28
+00:01:36,010 --> 00:01:38,690
+All the new dots lie on
+a rising straight line.
+
+29
+00:01:39,140 --> 00:01:43,682
+We can now use Pearson correlation,
+our measure of a straight-line pattern,
+
+30
+00:01:43,682 --> 00:01:44,590
+on these ranks.
+
+31
+00:01:45,040 --> 00:01:47,190
+The result is exactly plus one.
+
+32
+00:01:47,640 --> 00:01:51,060
+This way to compare order is
+called Spearman rank correlation.
+
+33
+00:01:51,510 --> 00:01:53,160
+The formula in words is short.
+
+34
+00:01:53,610 --> 00:01:58,120
+Spearman rank correlation equals Pearson
+correlation of the two sets of ranks.
+
+35
+00:01:58,570 --> 00:02:03,200
+On the original dots, Pearson correlation
+is about zero point nine five.
+
+36
+00:02:03,650 --> 00:02:08,260
+On the ranks, even a small rise keeps
+the order just as well as a big rise.
+
+37
+00:02:08,710 --> 00:02:13,650
+Use ranks to see whether one number
+tends to rise, or tends to fall,
+
+38
+00:02:13,650 --> 00:02:15,030
+as the other rises.
+
+39
+00:02:15,480 --> 00:02:19,640
+A common trap is to treat plus
+one as a promise of equal jumps.
+
+40
+00:02:20,090 --> 00:02:22,880
+The original picture shows how
+different the jumps can be.
+
+41
+00:02:23,330 --> 00:02:27,667
+Spearman rank correlation compares the
+order of the numbers so it can capture a
+
+42
+00:02:27,667 --> 00:02:28,710
+steady curved rise.

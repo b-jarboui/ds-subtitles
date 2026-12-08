@@ -1,0 +1,321 @@
+1
+00:00:00,800 --> 00:00:05,880
+Imagine your repair team is deciding when
+its prediction tool should raise an alert.
+
+2
+00:00:06,330 --> 00:00:11,047
+You want to catch as many failures as
+possible without creating too many false
+
+3
+00:00:11,047 --> 00:00:11,470
+alarms.
+
+4
+00:00:11,920 --> 00:00:14,760
+But where should you set the
+boundary for raising an alert?
+
+5
+00:00:15,210 --> 00:00:17,240
+Let's bring back our
+twelve water pump cards.
+
+6
+00:00:17,690 --> 00:00:21,320
+Pump one has a predicted failure
+chance of ninety percent.
+
+7
+00:00:21,770 --> 00:00:25,320
+Pumps two and three each
+have a sixty percent chance.
+
+8
+00:00:25,770 --> 00:00:29,700
+Pumps four, five, and six each
+have a thirty percent chance.
+
+9
+00:00:30,150 --> 00:00:33,310
+The remaining six pumps each
+have a ten percent chance.
+
+10
+00:00:33,760 --> 00:00:38,020
+During the next ten hours, only
+pumps two and four actually fail.
+
+11
+00:00:38,470 --> 00:00:43,090
+We mark those two pumps with red diamonds
+and the other ten with green circles.
+
+12
+00:00:43,540 --> 00:00:47,060
+Let's arrange the cards from the
+highest predicted chance to the lowest.
+
+13
+00:00:47,510 --> 00:00:51,774
+Imagine a sliding gate that lets more
+alerts through as we lower our alert
+
+14
+00:00:51,774 --> 00:00:52,350
+threshold.
+
+15
+00:00:52,800 --> 00:00:55,450
+We begin with a threshold
+of one hundred percent.
+
+16
+00:00:55,900 --> 00:00:59,400
+No pump reaches this threshold,
+so none receives a bell.
+
+17
+00:00:59,850 --> 00:01:02,380
+We catch zero out of two real failures.
+
+18
+00:01:02,830 --> 00:01:06,820
+We also raise zero false alarms
+among the ten pumps that do not fail.
+
+19
+00:01:07,270 --> 00:01:10,260
+Let's draw a picture that records
+these two results together.
+
+20
+00:01:10,710 --> 00:01:15,482
+The horizontal line shows the percentage
+of non-failing pumps that receive false
+
+21
+00:01:15,482 --> 00:01:15,900
+alarms.
+
+22
+00:01:16,350 --> 00:01:20,640
+The vertical line shows the percentage
+of real failures that we catch.
+
+23
+00:01:21,090 --> 00:01:25,850
+Both percentages start at zero, so we place
+our first dot in the bottom-left corner.
+
+24
+00:01:26,300 --> 00:01:28,920
+Now let's lower the
+threshold to ninety percent.
+
+25
+00:01:29,370 --> 00:01:32,550
+Pump one receives a bell,
+but it did not actually fail.
+
+26
+00:01:33,000 --> 00:01:35,550
+We still catch zero
+percent of the failures.
+
+27
+00:01:36,000 --> 00:01:41,110
+But one out of ten non-failing pumps
+receives a false alarm, giving ten percent.
+
+28
+00:01:41,560 --> 00:01:45,980
+Our next dot moves right to ten
+percent and stays at zero height.
+
+29
+00:01:46,430 --> 00:01:48,990
+Now we lower the threshold
+to sixty percent.
+
+30
+00:01:49,440 --> 00:01:51,810
+Pumps two and three receive bells too.
+
+31
+00:01:52,260 --> 00:01:55,800
+We catch one out of two
+failures, giving fifty percent.
+
+32
+00:01:56,250 --> 00:02:01,350
+Two out of ten non-failing pumps receive
+false alarms, giving twenty percent.
+
+33
+00:02:01,800 --> 00:02:05,840
+Our next dot sits at twenty percent
+across and fifty percent up.
+
+34
+00:02:06,290 --> 00:02:08,870
+Now let's lower the
+threshold to thirty percent.
+
+35
+00:02:09,320 --> 00:02:12,280
+Pumps four, five, and
+six receive bells too.
+
+36
+00:02:12,730 --> 00:02:15,390
+We catch both failures,
+giving one hundred percent.
+
+37
+00:02:15,840 --> 00:02:21,310
+Four out of ten non-failing pumps receive
+false alarms, giving forty percent.
+
+38
+00:02:21,760 --> 00:02:25,340
+Our next dot sits at forty percent
+across and one hundred percent up.
+
+39
+00:02:25,790 --> 00:02:30,290
+Finally, we lower the threshold to
+ten percent, giving every pump a bell.
+
+40
+00:02:30,740 --> 00:02:36,220
+We catch every failure, but every
+non-failing pump also receives a false alarm.
+
+41
+00:02:36,670 --> 00:02:39,402
+Our last dot sits in
+the upper-right corner,
+
+42
+00:02:39,402 --> 00:02:42,010
+at one hundred percent in both directions.
+
+43
+00:02:42,460 --> 00:02:45,220
+Let's connect our five dots
+in the order we placed them.
+
+44
+00:02:45,670 --> 00:02:47,870
+This picture is called an R O C curve.
+
+45
+00:02:48,320 --> 00:02:53,498
+It shows how catching failures and
+raising false alarms change as we move the
+
+46
+00:02:53,498 --> 00:02:54,170
+threshold.
+
+47
+00:02:54,620 --> 00:02:58,550
+The percentage of real failures we
+catch is called the true positive rate.
+
+48
+00:02:59,000 --> 00:03:03,561
+The percentage of non-failing pumps
+receiving false alarms is called the false
+
+49
+00:03:03,561 --> 00:03:04,380
+positive rate.
+
+50
+00:03:04,830 --> 00:03:07,750
+Now we can write the two
+formulas behind our picture.
+
+51
+00:03:08,200 --> 00:03:11,488
+True positive rate equals the
+number of caught failures,
+
+52
+00:03:11,488 --> 00:03:14,130
+divided by the total
+number of real failures.
+
+53
+00:03:14,580 --> 00:03:17,857
+False positive rate equals
+the number of false alarms,
+
+54
+00:03:17,857 --> 00:03:20,830
+divided by the total number
+of non-failing pumps.
+
+55
+00:03:21,280 --> 00:03:23,250
+Look at the upper-left
+corner of our picture.
+
+56
+00:03:23,700 --> 00:03:28,980
+That corner represents catching every
+failure without raising a single false alarm.
+
+57
+00:03:29,430 --> 00:03:33,730
+Our tool does not reach that corner
+at any of the thresholds we tried.
+
+58
+00:03:34,180 --> 00:03:38,816
+But a tool whose curve stays closer to that
+corner generally separates failures from
+
+59
+00:03:38,816 --> 00:03:39,920
+non-failures better.
+
+60
+00:03:40,370 --> 00:03:45,600
+Use an R O C curve to compare prediction
+tools across different alert thresholds.
+
+61
+00:03:46,050 --> 00:03:48,440
+But be careful when
+real failures are rare.
+
+62
+00:03:48,890 --> 00:03:53,321
+Even a small false positive rate can mean
+many false alarms when there are many
+
+63
+00:03:53,321 --> 00:03:54,330
+non-failing pumps.
+
+64
+00:03:54,780 --> 00:03:58,290
+The curve does not directly tell us
+what share of our alerts are correct.
+
+65
+00:03:58,740 --> 00:03:59,355
+Remember:
+
+66
+00:03:59,355 --> 00:04:04,887
+an R O C curve shows how catching failures
+and raising false alarms change as the
+
+67
+00:04:04,887 --> 00:04:06,390
+alert threshold moves.

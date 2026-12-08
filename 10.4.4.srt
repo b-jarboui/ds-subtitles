@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:06,116
+Look at the clinic's forty appointment
+dots and the three bars for Models A, B,
+
+2
+00:00:06,116 --> 00:00:06,520
+and C.
+
+3
+00:00:06,970 --> 00:00:11,480
+Would you charge the same fee for each
+adjustable chance if the clinic had a whole
+
+4
+00:00:11,480 --> 00:00:12,580
+year's appointments?
+
+5
+00:00:13,030 --> 00:00:17,890
+Picture one fee block on the fit bar for
+each adjustable chance, or parameter.
+
+6
+00:00:18,340 --> 00:00:24,340
+Akaike information criterion, or
+AIC, puts two units in every block.
+
+7
+00:00:24,790 --> 00:00:28,460
+Another rule uses the size of the
+record to set the block height.
+
+8
+00:00:28,910 --> 00:00:32,250
+The number of recorded appointments
+is called the sample size.
+
+9
+00:00:32,700 --> 00:00:37,590
+Try the log button from the deviance
+lesson to see how slowly the fee grows.
+
+10
+00:00:38,040 --> 00:00:41,870
+With eight appointments, both rules
+charge about two points per parameter.
+
+11
+00:00:42,320 --> 00:00:46,090
+With forty appointments, the
+log is about three point seven.
+
+12
+00:00:46,540 --> 00:00:49,070
+With four hundred, the log is about six.
+
+13
+00:00:49,520 --> 00:00:53,040
+Compare those block heights
+with AIC's fixed height of two.
+
+14
+00:00:53,490 --> 00:00:57,480
+For forty appointments, the block is
+about three point seven units tall.
+
+15
+00:00:57,930 --> 00:01:00,660
+Model A's deviance bar
+starts at forty-five.
+
+16
+00:01:01,110 --> 00:01:04,150
+Add one block to get about
+forty-eight point seven.
+
+17
+00:01:04,600 --> 00:01:07,980
+Model B's deviance bar starts
+at thirty-nine point nine.
+
+18
+00:01:08,430 --> 00:01:12,820
+Two blocks add about seven point
+four, giving forty-seven point three.
+
+19
+00:01:13,270 --> 00:01:16,050
+Model C's bar starts at
+about thirty-nine point one.
+
+20
+00:01:16,500 --> 00:01:19,150
+C's four blocks add about
+fourteen point eight.
+
+21
+00:01:19,600 --> 00:01:24,390
+C's full bar is about fifty-three point
+eight, using the numbers before rounding.
+
+22
+00:01:24,840 --> 00:01:26,350
+B has the shortest full bar.
+
+23
+00:01:26,800 --> 00:01:31,190
+This score is called the Bayesian
+information criterion, or BIC for short.
+
+24
+00:01:31,640 --> 00:01:33,274
+Each fit bar shows deviance,
+
+25
+00:01:33,274 --> 00:01:36,600
+which is twice the log-likelihood
+gap from a perfect fit.
+
+26
+00:01:37,050 --> 00:01:40,520
+Multiply the log of the sample
+size by the number of parameters.
+
+27
+00:01:40,970 --> 00:01:44,990
+For these appointments, BIC equals
+deviance plus that total fee.
+
+28
+00:01:45,440 --> 00:01:48,580
+Now imagine a year's record
+with four hundred appointments.
+
+29
+00:01:49,030 --> 00:01:53,110
+In each group, both the kept and
+missed counts are ten times as large.
+
+30
+00:01:53,560 --> 00:01:57,350
+Ten misses out of forty become one
+hundred misses out of four hundred.
+
+31
+00:01:57,800 --> 00:02:02,970
+In each model's fit score, the same
+log contributions now count ten times.
+
+32
+00:02:03,420 --> 00:02:05,700
+The fit bars become ten times as tall.
+
+33
+00:02:06,150 --> 00:02:11,130
+For B and C, use the gap before
+rounding and make it ten times larger.
+
+34
+00:02:11,580 --> 00:02:13,740
+The new gap is about eight point four.
+
+35
+00:02:14,190 --> 00:02:18,410
+With AIC, C pays four more than
+B for its two extra blocks.
+
+36
+00:02:18,860 --> 00:02:21,860
+The fit gain of eight point
+four is larger than that fee.
+
+37
+00:02:22,310 --> 00:02:25,490
+So with four hundred
+appointments, AIC picks C.
+
+38
+00:02:25,940 --> 00:02:30,660
+With BIC, C pays about twelve more
+than B for its two extra blocks.
+
+39
+00:02:31,110 --> 00:02:34,130
+The fit gain of eight point
+four is smaller than that fee.
+
+40
+00:02:34,580 --> 00:02:36,360
+So BIC still picks B.
+
+41
+00:02:36,810 --> 00:02:39,900
+The BIC score for B is about
+four hundred and eleven.
+
+42
+00:02:40,350 --> 00:02:42,340
+For C it is about four
+hundred and fifteen.
+
+43
+00:02:42,790 --> 00:02:45,460
+The two rules can rank the
+same models differently.
+
+44
+00:02:45,910 --> 00:02:50,908
+Use BIC to rank models with a fee for extra
+settings that grows with the number of
+
+45
+00:02:50,908 --> 00:02:51,700
+appointments.
+
+46
+00:02:52,150 --> 00:02:57,790
+The common trap is to compare one model's
+AIC directly with another model's BIC.
+
+47
+00:02:58,240 --> 00:03:02,230
+Keep the rule and the set of appointments
+the same when comparing scores.
+
+48
+00:03:02,680 --> 00:03:07,280
+BIC adds a fee for each parameter that
+grows with the number of recorded
+
+49
+00:03:07,280 --> 00:03:08,110
+appointments.

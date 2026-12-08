@@ -1,0 +1,246 @@
+1
+00:00:00,800 --> 00:00:03,580
+Now the lab compares
+two different batches.
+
+2
+00:00:04,030 --> 00:00:09,310
+Batch A, from before, and a new batch,
+batch C, from another production line.
+
+3
+00:00:09,760 --> 00:00:14,720
+These are different batteries. No battery
+is in both groups, so there are no pairs.
+
+4
+00:00:15,170 --> 00:00:20,030
+Batch A lasted fifteen, seventeen,
+seventeen and nineteen hours.
+
+5
+00:00:20,480 --> 00:00:25,210
+Batch C lasted twenty, twenty-two,
+twenty-four and twenty-six hours.
+
+6
+00:00:25,660 --> 00:00:30,470
+Let's put both on the same hours line:
+batch A in blue, batch C in pink.
+
+7
+00:00:30,920 --> 00:00:35,505
+The pink dots sit further right.
+Their mean is twenty-three hours.
+
+8
+00:00:35,505 --> 00:00:37,450
+Batch A's mean is seventeen.
+
+9
+00:00:37,900 --> 00:00:40,470
+The gap between the
+two means is six hours.
+
+10
+00:00:40,920 --> 00:00:45,030
+Notice something else. The pink dots
+are more spread out than the blue ones.
+
+11
+00:00:45,480 --> 00:00:46,777
+Is a six-hour gap real,
+
+12
+00:00:46,777 --> 00:00:50,500
+or could two batches that are truly
+equal give such a gap by luck?
+
+13
+00:00:50,950 --> 00:00:54,290
+The null hypothesis: both
+batches have the same true mean.
+
+14
+00:00:54,740 --> 00:01:00,010
+As always, we compare the gap with the
+wobble. But now two means wobble, not one.
+
+15
+00:01:00,460 --> 00:01:03,230
+Step one: the wobble of batch A's mean.
+
+16
+00:01:03,680 --> 00:01:06,439
+Batch A's variance is
+about two point seven.
+
+17
+00:01:06,439 --> 00:01:09,637
+Variance means the squared
+distances from the mean,
+
+18
+00:01:09,637 --> 00:01:13,400
+added up and divided by one less
+than the count, here three.
+
+19
+00:01:13,850 --> 00:01:17,135
+Divide by four batteries:
+about zero point seven.
+
+20
+00:01:17,135 --> 00:01:22,364
+This measures how much A's mean wobbles.
+It is the standard error of A's mean,
+
+21
+00:01:22,364 --> 00:01:22,900
+squared.
+
+22
+00:01:23,350 --> 00:01:25,570
+Step two: the same for batch C.
+
+23
+00:01:26,020 --> 00:01:29,700
+Batch C spreads more. Its variance
+is about six point seven.
+
+24
+00:01:30,150 --> 00:01:32,830
+Divide by four: about one point seven.
+
+25
+00:01:33,280 --> 00:01:36,720
+Step three: the gap wobbles
+because both means wobble.
+
+26
+00:01:37,170 --> 00:01:38,905
+So we add the two wobbles:
+
+27
+00:01:38,905 --> 00:01:43,110
+zero point seven plus one point
+seven is about two point three.
+
+28
+00:01:43,560 --> 00:01:48,418
+Step four: take the square root, to undo
+the squaring and get back to hours.
+
+29
+00:01:48,418 --> 00:01:52,190
+The square root of two point
+three is about one point five.
+
+30
+00:01:52,640 --> 00:01:56,080
+That is the standard error of the
+gap: about one and a half hours.
+
+31
+00:01:56,530 --> 00:02:02,670
+Step five: six hours divided by one point
+five is about three point nine. That is t.
+
+32
+00:02:03,120 --> 00:02:06,960
+Each batch kept its own spread. We
+never forced them to share one.
+
+33
+00:02:07,410 --> 00:02:11,480
+This is called Welch's t-test, after
+the statistician who worked it out.
+
+34
+00:02:11,930 --> 00:02:16,027
+Because the spreads differ, Welch
+also adjusts the degrees of freedom,
+
+35
+00:02:16,027 --> 00:02:20,300
+the count that sets the t curve's
+shape. Here it comes out at about five.
+
+36
+00:02:20,750 --> 00:02:24,615
+With t near three point nine and
+about five degrees of freedom,
+
+37
+00:02:24,615 --> 00:02:26,640
+the p-value is about one percent.
+
+38
+00:02:27,090 --> 00:02:32,040
+So we reject the null: the true batch
+means very likely differ, with C higher.
+
+39
+00:02:32,490 --> 00:02:35,431
+The formula: t equals the
+gap between the two means,
+
+40
+00:02:35,431 --> 00:02:37,750
+divided by the standard error of the gap.
+
+41
+00:02:38,200 --> 00:02:42,919
+That standard error is the square root
+of each variance over its group size,
+
+42
+00:02:42,919 --> 00:02:43,850
+added together.
+
+43
+00:02:44,300 --> 00:02:48,600
+In words: the gap, measured in the
+combined wobble of the two means.
+
+44
+00:02:49,050 --> 00:02:52,524
+What is it for? Comparing the
+means of two separate groups,
+
+45
+00:02:52,524 --> 00:02:54,350
+even when their spreads differ.
+
+46
+00:02:54,800 --> 00:02:59,500
+Most software now uses it as the
+standard first choice for two groups.
+
+47
+00:02:59,950 --> 00:03:03,250
+Here is the trap. Welch is
+for separate groups only.
+
+48
+00:03:03,700 --> 00:03:05,988
+If the same batteries were measured twice,
+
+49
+00:03:05,988 --> 00:03:08,930
+we would use the paired test
+from last lesson instead.
+
+50
+00:03:09,380 --> 00:03:14,020
+Using Welch on paired data throws away
+the pairs, and hides real effects.
+
+51
+00:03:14,470 --> 00:03:18,996
+In one sentence: Welch's t-test
+compares two separate group means,
+
+52
+00:03:18,996 --> 00:03:21,670
+letting each group keep its own spread.

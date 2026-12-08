@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:05,390
+Finding ten students spread across
+a whole university takes time.
+
+2
+00:00:05,840 --> 00:00:09,420
+You walk from building to building,
+chasing one student at a time.
+
+3
+00:00:09,870 --> 00:00:10,810
+Is there a cheaper way?
+
+4
+00:00:11,260 --> 00:00:14,910
+Our university already sorts
+its students into small groups.
+
+5
+00:00:15,360 --> 00:00:18,185
+Each student belongs
+to one tutorial group:
+
+6
+00:00:18,185 --> 00:00:21,010
+a small class of ten
+that meets every week.
+
+7
+00:00:21,460 --> 00:00:23,597
+There are one hundred tutorial groups.
+
+8
+00:00:23,597 --> 00:00:26,240
+One hundred times ten is
+one thousand students.
+
+9
+00:00:26,690 --> 00:00:30,060
+Let's draw each group as a
+little box holding ten dots.
+
+10
+00:00:30,510 --> 00:00:32,330
+Now pick three boxes at random.
+
+11
+00:00:32,780 --> 00:00:36,680
+Walk into those three rooms,
+and ask every student inside.
+
+12
+00:00:37,130 --> 00:00:40,220
+Three rooms, thirty students.
+Very little walking.
+
+13
+00:00:40,670 --> 00:00:42,760
+Each ready-made group is called a cluster.
+
+14
+00:00:43,210 --> 00:00:47,004
+Picking whole clusters at random,
+then asking everyone in them,
+
+15
+00:00:47,004 --> 00:00:48,630
+is called cluster sampling.
+
+16
+00:00:49,080 --> 00:00:50,950
+Let's hear the results, room by room.
+
+17
+00:00:51,400 --> 00:00:56,550
+In room one, trips go from fifteen to
+twenty-one minutes. The mean is eighteen.
+
+18
+00:00:57,000 --> 00:01:01,540
+In room two, trips go from nineteen to
+twenty-five. The mean is twenty-two.
+
+19
+00:01:01,990 --> 00:01:07,550
+In room three, trips go from forty-three
+to fifty-one. The mean is forty-seven.
+
+20
+00:01:08,000 --> 00:01:12,060
+Every room has ten students, so we
+can average the three room means.
+
+21
+00:01:12,510 --> 00:01:16,400
+Eighteen plus twenty-two plus
+forty-seven is eighty-seven.
+
+22
+00:01:16,850 --> 00:01:19,620
+Eighty-seven divided by
+three is twenty-nine.
+
+23
+00:01:20,070 --> 00:01:25,460
+Our estimate is twenty-nine minutes.
+The truth line is at thirty. Not bad.
+
+24
+00:01:25,910 --> 00:01:28,170
+But look closely at the
+dots inside each room.
+
+25
+00:01:28,620 --> 00:01:32,030
+Inside one room, the trips
+are very close to each other.
+
+26
+00:01:32,480 --> 00:01:38,000
+Why? Students in one tutorial group often
+share a campus, and even a bus line.
+
+27
+00:01:38,450 --> 00:01:43,240
+They are like members of one family: when
+you know one, you can guess the others.
+
+28
+00:01:43,690 --> 00:01:47,020
+So asking the tenth student in a
+room tells you little that is new.
+
+29
+00:01:47,470 --> 00:01:49,983
+When the members of a
+group are alike like this,
+
+30
+00:01:49,983 --> 00:01:51,920
+statisticians say they are dependent.
+
+31
+00:01:52,370 --> 00:01:57,030
+Dependent means one answer gives a hint
+about the next answer in the same group.
+
+32
+00:01:57,480 --> 00:02:00,766
+Compare ten students drawn
+one by one from the roster.
+
+33
+00:02:00,766 --> 00:02:03,140
+They come from all over the university.
+
+34
+00:02:03,590 --> 00:02:07,620
+Thirty students from three rooms are
+not worth thirty separate students.
+
+35
+00:02:08,070 --> 00:02:12,830
+They behave more like three pieces of
+news, one per room, than like thirty.
+
+36
+00:02:13,280 --> 00:02:15,852
+With only three pieces,
+luck plays a big part.
+
+37
+00:02:15,852 --> 00:02:19,040
+Three different rooms could
+give a very different answer.
+
+38
+00:02:19,490 --> 00:02:21,590
+Here is the idea in one line.
+
+39
+00:02:22,040 --> 00:02:26,060
+Cluster sample: choose groups at
+random, then ask everyone in them.
+
+40
+00:02:26,510 --> 00:02:31,330
+In everyday words: visit a few
+places, and ask everybody there.
+
+41
+00:02:31,780 --> 00:02:33,917
+This is what cluster sampling is for:
+
+42
+00:02:33,917 --> 00:02:37,210
+it saves time and money when
+people are spread far apart.
+
+43
+00:02:37,660 --> 00:02:42,120
+It is also useful when there is no list
+of people, but there is a list of groups.
+
+44
+00:02:42,570 --> 00:02:46,930
+Here is a common trap. Counting the
+people, and forgetting the groups.
+
+45
+00:02:47,380 --> 00:02:52,102
+Thirty answers from three rooms can feel
+as solid as thirty random students.
+
+46
+00:02:52,102 --> 00:02:52,910
+They are not.
+
+47
+00:02:53,360 --> 00:02:57,630
+To learn more, pick more rooms, not
+more students from the same rooms.
+
+48
+00:02:58,080 --> 00:03:02,750
+So far, everyone we chose answered us. In
+the next lesson, some of them will not.
+
+49
+00:03:03,200 --> 00:03:07,668
+In one sentence: cluster sampling is
+cheap, but people in one group are alike,
+
+50
+00:03:07,668 --> 00:03:10,360
+so you learn less than
+the head count suggests.

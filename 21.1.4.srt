@@ -1,0 +1,302 @@
+1
+00:00:00,800 --> 00:00:05,150
+A visitor asks: what happens if I
+bring a novel back after the deadline?
+
+2
+00:00:05,600 --> 00:00:08,530
+The right page is page
+four, about late fees.
+
+3
+00:00:08,980 --> 00:00:12,270
+But page four never says
+novel, deadline or bring.
+
+4
+00:00:12,720 --> 00:00:17,392
+Last lesson's word matching ranks page
+two first, because page two says:
+
+5
+00:00:17,392 --> 00:00:18,430
+bring your card.
+
+6
+00:00:18,880 --> 00:00:20,930
+Page four comes only fifth out of six.
+
+7
+00:00:21,380 --> 00:00:23,470
+We need to match meaning, not words.
+
+8
+00:00:23,920 --> 00:00:27,170
+You met the tool for this in
+unit nineteen: an embedding.
+
+9
+00:00:27,620 --> 00:00:30,586
+An embedding turns a text
+into a list of numbers.
+
+10
+00:00:30,586 --> 00:00:33,310
+Texts with similar
+meaning get similar lists.
+
+11
+00:00:33,760 --> 00:00:37,378
+The question and every page go
+through the same embedding model,
+
+12
+00:00:37,378 --> 00:00:39,130
+so their lists can be compared.
+
+13
+00:00:39,580 --> 00:00:41,480
+Let's draw such a list as an arrow.
+
+14
+00:00:41,930 --> 00:00:46,120
+Real embeddings have hundreds of
+numbers. Here, we use only two,
+
+15
+00:00:46,120 --> 00:00:47,430
+so we can draw them.
+
+16
+00:00:47,880 --> 00:00:52,690
+The first number says how far the arrow
+points across. In our toy picture,
+
+17
+00:00:52,690 --> 00:00:54,640
+across means: about borrowing.
+
+18
+00:00:55,090 --> 00:01:00,090
+The second number says how far it points
+up. Up means: about time and being late.
+
+19
+00:01:00,540 --> 00:01:05,560
+Real directions have no simple names like
+these. This is only a picture to help us.
+
+20
+00:01:06,010 --> 00:01:09,820
+Every arrow has the same length,
+one. Only its direction matters.
+
+21
+00:01:10,270 --> 00:01:14,780
+Page two, borrowing, points straight
+across: one across, zero up.
+
+22
+00:01:15,230 --> 00:01:20,218
+Page one, opening hours, is all about
+time. It points straight up: zero across,
+
+23
+00:01:20,218 --> 00:01:20,660
+one up.
+
+24
+00:01:21,110 --> 00:01:25,284
+Page four, late fees, is about
+both borrowing and lateness.
+
+25
+00:01:25,284 --> 00:01:28,750
+It is zero point eight
+across, zero point six up.
+
+26
+00:01:29,200 --> 00:01:34,240
+Now the question gets its own arrow: zero
+point six across, zero point eight up.
+
+27
+00:01:34,690 --> 00:01:39,390
+Look at the picture. The question's arrow
+points almost the same way as page four.
+
+28
+00:01:39,840 --> 00:01:44,331
+So the idea is: compare directions.
+The closer the directions,
+
+29
+00:01:44,331 --> 00:01:46,070
+the closer the meanings.
+
+30
+00:01:46,520 --> 00:01:52,467
+How do we measure it? Multiply the two
+across numbers, multiply the two up numbers,
+
+31
+00:01:52,467 --> 00:01:53,040
+and add.
+
+32
+00:01:53,490 --> 00:01:55,004
+Question and page four:
+
+33
+00:01:55,004 --> 00:01:59,150
+zero point six times zero point
+eight is zero point four eight.
+
+34
+00:01:59,600 --> 00:02:04,040
+Zero point eight times zero point
+six is also zero point four eight.
+
+35
+00:02:04,490 --> 00:02:07,290
+Added together: zero point nine six.
+
+36
+00:02:07,740 --> 00:02:12,260
+Question and page one: zero
+times zero point six is zero.
+
+37
+00:02:12,710 --> 00:02:17,690
+One times zero point eight is zero
+point eight. Total: zero point eight.
+
+38
+00:02:18,140 --> 00:02:25,412
+Question and page two: one times zero point
+six is zero point six, plus zero. Total:
+
+39
+00:02:25,412 --> 00:02:26,710
+zero point six.
+
+40
+00:02:27,160 --> 00:02:32,740
+The biggest score wins. Page four comes
+first, then page one, then page two.
+
+41
+00:02:33,190 --> 00:02:37,956
+This score is called cosine similarity.
+Cosine is a word from geometry,
+
+42
+00:02:37,956 --> 00:02:41,380
+but you only need the
+multiply and add we just did.
+
+43
+00:02:41,830 --> 00:02:45,270
+It works this simply because
+all our arrows have length one.
+
+44
+00:02:45,720 --> 00:02:48,713
+The score is one when two
+arrows point the same way,
+
+45
+00:02:48,713 --> 00:02:52,570
+and zero when they are at a right
+angle, like the corner of a page.
+
+46
+00:02:53,020 --> 00:02:57,934
+Ranking pages by how similar their embeddings
+are to the query's embedding is called
+
+47
+00:02:57,934 --> 00:02:58,870
+dense retrieval.
+
+48
+00:02:59,320 --> 00:03:02,660
+Dense, because almost none
+of the numbers are zero.
+
+49
+00:03:02,660 --> 00:03:07,180
+The word count lists of unit nineteen,
+by contrast, are mostly zeros.
+
+50
+00:03:07,630 --> 00:03:10,695
+The pages' arrows are
+computed once, in advance.
+
+51
+00:03:10,695 --> 00:03:13,440
+Only the question's
+arrow is new each time.
+
+52
+00:03:13,890 --> 00:03:17,343
+In words: similarity is the
+sum, over all directions,
+
+53
+00:03:17,343 --> 00:03:20,340
+of the query's number
+times the page's number.
+
+54
+00:03:20,790 --> 00:03:22,883
+This is what dense retrieval is for:
+
+55
+00:03:22,883 --> 00:03:26,430
+finding the right page when the
+visitor uses different words.
+
+56
+00:03:26,880 --> 00:03:30,710
+Novel and book, deadline and
+late, land close together.
+
+57
+00:03:31,160 --> 00:03:36,480
+Here is a common trap. Meaning arrows
+are blurry about exact codes and names.
+
+58
+00:03:36,930 --> 00:03:41,177
+Imagine a visitor asks about
+room R twelve. To the embedding,
+
+59
+00:03:41,177 --> 00:03:44,310
+R twelve and R fourteen
+look almost the same.
+
+60
+00:03:44,760 --> 00:03:47,420
+Lexical retrieval would
+catch that code at once.
+
+61
+00:03:47,870 --> 00:03:51,390
+Later in this chapter, we will
+combine both kinds of search.
+
+62
+00:03:51,840 --> 00:03:52,831
+In one sentence:
+
+63
+00:03:52,831 --> 00:03:57,846
+dense retrieval turns texts into arrows
+of meaning and picks the pages that point
+
+64
+00:03:57,846 --> 00:03:59,270
+most like the question.

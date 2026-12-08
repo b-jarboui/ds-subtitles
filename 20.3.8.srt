@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:06,220
+In the first lesson, the assistant
+wrote three tokens: at, ten, full stop.
+
+2
+00:00:06,670 --> 00:00:10,210
+Each new token needed a new
+prediction from the whole prefix.
+
+3
+00:00:10,660 --> 00:00:14,020
+Does the model really redo
+all the work every time?
+
+4
+00:00:14,470 --> 00:00:18,590
+Let's remember how a model reads a
+prefix, from the lessons on attention.
+
+5
+00:00:19,040 --> 00:00:21,900
+Each token is turned
+into a key and a value.
+
+6
+00:00:22,350 --> 00:00:24,350
+A key describes what the token offers.
+
+7
+00:00:24,800 --> 00:00:27,590
+A value is the information
+the token passes on.
+
+8
+00:00:28,040 --> 00:00:32,440
+The newest token also gets a query: a
+description of what it is looking for.
+
+9
+00:00:32,890 --> 00:00:37,630
+It compares its query with every key,
+to find which earlier tokens matter.
+
+10
+00:00:38,080 --> 00:00:41,860
+Then it mixes their values, taking
+more from the ones that match best.
+
+11
+00:00:42,310 --> 00:00:45,870
+Let's draw each key and value pair
+as a small card under its token.
+
+12
+00:00:46,320 --> 00:00:51,170
+Step one. The prefix is: The
+library will open. Four tokens.
+
+13
+00:00:51,620 --> 00:00:55,600
+The model computes four key-value
+cards. Then it predicts "at".
+
+14
+00:00:56,050 --> 00:00:59,650
+Step two. The prefix is five tokens long.
+
+15
+00:01:00,100 --> 00:01:04,750
+A model with no shortcut computes
+all five cards again, from scratch.
+
+16
+00:01:05,200 --> 00:01:08,390
+Step three. Six tokens,
+so six cards again.
+
+17
+00:01:08,840 --> 00:01:14,070
+Let's count the cards computed:
+four, plus five, plus six. Fifteen.
+
+18
+00:01:14,520 --> 00:01:15,564
+But look closely.
+
+19
+00:01:15,564 --> 00:01:20,110
+The cards for "The library will open"
+came out exactly the same each time.
+
+20
+00:01:20,560 --> 00:01:23,390
+Why? Remember the mask from
+the attention lessons.
+
+21
+00:01:23,840 --> 00:01:28,880
+The mask is a rule: a token may only
+look at tokens before it, never after.
+
+22
+00:01:29,330 --> 00:01:33,870
+So adding a new token at the end never
+changes the earlier tokens' cards.
+
+23
+00:01:34,320 --> 00:01:36,910
+Then why compute them again?
+Let's keep them in a box.
+
+24
+00:01:37,360 --> 00:01:40,660
+Step one: compute four cards
+and put them in the box.
+
+25
+00:01:41,110 --> 00:01:45,690
+Step two: compute only the card
+for "at", and add it to the box.
+
+26
+00:01:46,140 --> 00:01:49,990
+Step three: compute only the
+card for "ten", and add it.
+
+27
+00:01:50,440 --> 00:01:56,220
+Now count: four, plus one, plus one.
+Six cards computed instead of fifteen.
+
+28
+00:01:56,670 --> 00:02:00,190
+That is nine fewer, and the
+answer is exactly the same.
+
+29
+00:02:00,640 --> 00:02:04,936
+This box of stored keys and
+values is called the KV cache.
+
+30
+00:02:04,936 --> 00:02:07,380
+K stands for key and V for value.
+
+31
+00:02:07,830 --> 00:02:10,480
+A cache is a store of
+results kept for reuse.
+
+32
+00:02:10,930 --> 00:02:12,920
+Using it is called KV caching.
+
+33
+00:02:13,370 --> 00:02:17,688
+In words: compute each token's
+key and value once, store them,
+
+34
+00:02:17,688 --> 00:02:21,310
+and at every step compute
+only the new token's pair.
+
+35
+00:02:21,760 --> 00:02:23,480
+The saving grows with length.
+
+36
+00:02:23,930 --> 00:02:29,200
+Without a cache, every step redoes the
+whole prefix, and the prefix keeps growing.
+
+37
+00:02:29,650 --> 00:02:32,770
+With a cache, every step
+adds just one card.
+
+38
+00:02:33,220 --> 00:02:33,940
+What is it for?
+
+39
+00:02:34,390 --> 00:02:37,320
+It makes writing long answers much faster.
+
+40
+00:02:37,770 --> 00:02:41,000
+Chat models use it almost
+every time they write text.
+
+41
+00:02:41,450 --> 00:02:43,770
+Now the trap: the cache is not free.
+
+42
+00:02:44,220 --> 00:02:47,210
+It costs memory, the
+computer's working storage.
+
+43
+00:02:47,660 --> 00:02:51,260
+After three steps, the box
+already holds six cards.
+
+44
+00:02:51,710 --> 00:02:54,910
+It grows by one card for
+every token in the chat.
+
+45
+00:02:55,360 --> 00:02:59,368
+And real models stack many
+attention steps, called layers,
+
+46
+00:02:59,368 --> 00:03:02,270
+with a card for each token in every layer.
+
+47
+00:03:02,720 --> 00:03:07,630
+With long chats and many users at once,
+the cache can fill the machine's memory.
+
+48
+00:03:08,080 --> 00:03:10,790
+So KV caching trades memory for speed.
+
+49
+00:03:11,240 --> 00:03:15,378
+Recap: KV caching stores each
+token's key and value once,
+
+50
+00:03:15,378 --> 00:03:19,370
+so each new step computes
+only the newest token's pair.

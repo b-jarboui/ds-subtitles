@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:03,020
+Imagine you work at a recycling facility.
+
+2
+00:00:03,470 --> 00:00:07,190
+You want a computer to look at
+photographs and tell plastic from metal.
+
+3
+00:00:07,640 --> 00:00:12,557
+A worker has already checked twelve
+photographs and written the material beneath
+
+4
+00:00:12,557 --> 00:00:13,110
+each one.
+
+5
+00:00:13,560 --> 00:00:15,510
+These written answers are called labels.
+
+6
+00:00:15,960 --> 00:00:18,410
+Let's arrange the
+photographs into two groups.
+
+7
+00:00:18,860 --> 00:00:20,430
+Here are nine plastic items.
+
+8
+00:00:20,880 --> 00:00:22,670
+And here are three metal items.
+
+9
+00:00:23,120 --> 00:00:26,310
+Each group of items with the
+same material is called a class.
+
+10
+00:00:26,760 --> 00:00:31,610
+Notice that the plastic class is three
+times as large as the metal class.
+
+11
+00:00:32,060 --> 00:00:35,480
+This difference in group sizes
+is called class imbalance.
+
+12
+00:00:35,930 --> 00:00:38,540
+Why might this be a problem
+when the computer learns?
+
+13
+00:00:38,990 --> 00:00:42,250
+Imagine a computer that
+calls every item plastic.
+
+14
+00:00:42,700 --> 00:00:45,460
+It gets nine answers right
+and only three wrong.
+
+15
+00:00:45,910 --> 00:00:47,930
+But it has missed every metal item.
+
+16
+00:00:48,380 --> 00:00:53,570
+Getting most answers right does not mean it
+has learned to recognise both materials.
+
+17
+00:00:54,020 --> 00:00:57,230
+What if mistakes on metal items
+mattered more during learning?
+
+18
+00:00:57,680 --> 00:01:00,900
+Let's give every plastic
+photograph one voting token.
+
+19
+00:01:01,350 --> 00:01:05,030
+Now let's give every metal
+photograph three voting tokens.
+
+20
+00:01:05,480 --> 00:01:08,530
+The plastic group has
+nine tokens altogether.
+
+21
+00:01:08,980 --> 00:01:12,000
+The metal group also has
+nine tokens altogether.
+
+22
+00:01:12,450 --> 00:01:17,290
+Both groups now have an equally strong voice,
+even though their sizes are different.
+
+23
+00:01:17,740 --> 00:01:20,250
+These numbers of tokens
+are called class weights.
+
+24
+00:01:20,700 --> 00:01:22,970
+Let's see how they change
+the way a computer learns.
+
+25
+00:01:23,420 --> 00:01:24,886
+For this small example,
+
+26
+00:01:24,886 --> 00:01:29,220
+our computer makes one shared
+prediction for all twelve photographs.
+
+27
+00:01:29,670 --> 00:01:32,790
+It begins by predicting a
+fifty percent chance of metal.
+
+28
+00:01:33,240 --> 00:01:36,060
+We represent plastic with
+zero and metal with one.
+
+29
+00:01:36,510 --> 00:01:40,340
+The computer's prediction is halfway
+between the two correct answers.
+
+30
+00:01:40,790 --> 00:01:42,014
+For every photograph,
+
+31
+00:01:42,014 --> 00:01:45,920
+the distance between its prediction
+and the correct answer is half.
+
+32
+00:01:46,370 --> 00:01:49,730
+We multiply that distance by
+itself to get one quarter.
+
+33
+00:01:50,180 --> 00:01:54,290
+This number measures how wrong the
+prediction is, and we call it the loss.
+
+34
+00:01:54,740 --> 00:01:56,049
+Before adding weights,
+
+35
+00:01:56,049 --> 00:02:00,570
+the nine plastic photographs contribute
+two and a quarter to the total loss.
+
+36
+00:02:01,020 --> 00:02:05,360
+The three metal photographs
+contribute only three quarters.
+
+37
+00:02:05,810 --> 00:02:09,250
+Now multiply each photograph's
+loss by its class weight.
+
+38
+00:02:09,700 --> 00:02:14,650
+Each plastic photograph keeps its
+original loss because its weight is one.
+
+39
+00:02:15,100 --> 00:02:20,317
+Each metal photograph contributes three
+times its original loss because its weight
+
+40
+00:02:20,317 --> 00:02:20,890
+is three.
+
+41
+00:02:21,340 --> 00:02:24,680
+Look: both groups now
+contribute two and a quarter.
+
+42
+00:02:25,130 --> 00:02:30,160
+Together, they contribute four and a half,
+with eighteen voting tokens in total.
+
+43
+00:02:30,610 --> 00:02:35,470
+Dividing four and a half by eighteen
+gives one quarter, our weighted mean loss.
+
+44
+00:02:35,920 --> 00:02:40,659
+Here is the formula: weighted mean loss
+equals the sum of weighted losses,
+
+45
+00:02:40,659 --> 00:02:42,580
+divided by the sum of weights.
+
+46
+00:02:43,030 --> 00:02:47,368
+Now let's watch our small computer search
+for a prediction with a lower weighted
+
+47
+00:02:47,368 --> 00:02:47,910
+mean loss.
+
+48
+00:02:48,360 --> 00:02:53,570
+We reset its prediction to zero percent
+metal, where the loss is zero point five.
+
+49
+00:02:54,020 --> 00:02:57,250
+In the first step, it tries
+twenty-five percent metal,
+
+50
+00:02:57,250 --> 00:03:00,360
+and the loss falls to zero
+point three one two five.
+
+51
+00:03:00,810 --> 00:03:04,820
+The loss is smaller, so the
+computer keeps this new prediction.
+
+52
+00:03:05,270 --> 00:03:10,000
+In the second step, it tries fifty
+percent metal, and the loss falls again,
+
+53
+00:03:10,000 --> 00:03:11,450
+to zero point two five.
+
+54
+00:03:11,900 --> 00:03:15,693
+In the third step, it tries
+seventy-five percent metal,
+
+55
+00:03:15,693 --> 00:03:19,280
+but the loss rises to zero
+point three one two five.
+
+56
+00:03:19,730 --> 00:03:23,690
+The computer rejects that change
+and returns to fifty percent.
+
+57
+00:03:24,140 --> 00:03:29,219
+Testing smaller changes confirms that
+fifty percent is the best shared prediction
+
+58
+00:03:29,219 --> 00:03:30,410
+with these weights.
+
+59
+00:03:30,860 --> 00:03:35,020
+Without the weights, the best shared prediction
+would have been twenty-five percent.
+
+60
+00:03:35,470 --> 00:03:40,273
+Class weights help a computer pay more
+attention to rare or important groups while
+
+61
+00:03:40,273 --> 00:03:40,800
+learning.
+
+62
+00:03:41,250 --> 00:03:45,990
+But giving metal more weight does not mean
+there are now more metal photographs.
+
+63
+00:03:46,440 --> 00:03:51,118
+And giving metal too much weight could make
+the computer mistake plastic items for
+
+64
+00:03:51,118 --> 00:03:51,460
+metal.
+
+65
+00:03:51,910 --> 00:03:56,449
+We still need to check how well it recognises
+both materials on photographs it has
+
+66
+00:03:56,449 --> 00:03:57,390
+not learned from.
+
+67
+00:03:57,840 --> 00:04:02,383
+Remember: class weights change how
+much mistakes matter during learning,
+
+68
+00:04:02,383 --> 00:04:05,160
+without changing the
+photographs themselves.

@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:04,290
+In the last lesson, the assistant
+drew each token at random.
+
+2
+00:00:04,740 --> 00:00:07,130
+So the same question could get
+a different answer each time.
+
+3
+00:00:07,580 --> 00:00:10,540
+Sometimes you want the same
+answer every time. How?
+
+4
+00:00:10,990 --> 00:00:14,130
+Let's start again from the
+prefix: The library will open.
+
+5
+00:00:14,580 --> 00:00:17,330
+Here are the five
+probabilities again, as bars.
+
+6
+00:00:17,780 --> 00:00:24,390
+At, forty-five percent. On, thirty.
+Soon, fifteen. Late, six. Purple, four.
+
+7
+00:00:24,840 --> 00:00:27,840
+Instead of drawing, take
+the tallest bar: "at".
+
+8
+00:00:28,290 --> 00:00:31,280
+Add it to the prefix and look
+at the new probabilities.
+
+9
+00:00:31,730 --> 00:00:35,510
+Nine, forty percent. Ten,
+thirty. Noon, thirty.
+
+10
+00:00:35,960 --> 00:00:38,020
+Take the tallest bar again: "nine".
+
+11
+00:00:38,470 --> 00:00:42,770
+After "at nine", the full stop
+has seventy percent. Take it.
+
+12
+00:00:43,220 --> 00:00:46,090
+The answer reads: The
+library will open at nine.
+
+13
+00:00:46,540 --> 00:00:50,940
+Always taking the single most likely
+token is called greedy decoding.
+
+14
+00:00:51,390 --> 00:00:55,175
+Greedy, because at each step it
+grabs the best thing in front of it,
+
+15
+00:00:55,175 --> 00:00:56,400
+without looking ahead.
+
+16
+00:00:56,850 --> 00:01:00,330
+Ask it the same question twice,
+and you get the same answer twice.
+
+17
+00:01:00,780 --> 00:01:02,510
+Now let's draw the choices as a tree.
+
+18
+00:01:02,960 --> 00:01:07,300
+The tree starts at "open" and branches
+to the right, one column per step.
+
+19
+00:01:07,750 --> 00:01:11,790
+Each branch is one token, with
+its probability written on it.
+
+20
+00:01:12,240 --> 00:01:15,370
+A path is a route through the
+tree, one branch per step.
+
+21
+00:01:15,820 --> 00:01:17,720
+How likely is a whole
+path, like "at nine"?
+
+22
+00:01:18,170 --> 00:01:21,970
+Imagine the model answering one
+hundred times, drawing at random.
+
+23
+00:01:22,420 --> 00:01:25,640
+About forty-five times out of
+one hundred, it starts with "at".
+
+24
+00:01:26,090 --> 00:01:29,830
+Of those forty-five, about forty
+percent continue with "nine".
+
+25
+00:01:30,280 --> 00:01:33,270
+Forty percent of forty-five is eighteen.
+
+26
+00:01:33,720 --> 00:01:38,480
+So "at nine" happens about eighteen times
+out of one hundred: eighteen percent.
+
+27
+00:01:38,930 --> 00:01:43,301
+In words: the probability of a path
+is the probabilities of its steps,
+
+28
+00:01:43,301 --> 00:01:44,550
+multiplied together.
+
+29
+00:01:45,000 --> 00:01:49,334
+Written as decimals, forty-five
+percent is zero point four five,
+
+30
+00:01:49,334 --> 00:01:51,840
+and forty percent is zero point four.
+
+31
+00:01:52,290 --> 00:01:56,922
+Zero point four five times zero
+point four is zero point one eight,
+
+32
+00:01:56,922 --> 00:01:58,720
+which is eighteen percent.
+
+33
+00:01:59,170 --> 00:02:01,990
+Now look at the branch
+greedy skipped: "on".
+
+34
+00:02:02,440 --> 00:02:04,810
+"On" had thirty percent, less than "at".
+
+35
+00:02:05,260 --> 00:02:10,486
+But after "on", the next probabilities
+are: Monday, eighty percent; time,
+
+36
+00:02:10,486 --> 00:02:11,560
+twenty percent.
+
+37
+00:02:12,010 --> 00:02:14,400
+Eighty percent of thirty is twenty-four.
+
+38
+00:02:14,850 --> 00:02:18,710
+So "on Monday" happens about
+twenty-four times out of one hundred.
+
+39
+00:02:19,160 --> 00:02:21,650
+Twenty-four percent
+beats eighteen percent.
+
+40
+00:02:22,100 --> 00:02:26,110
+So the path "on Monday" is more
+likely than the path greedy chose.
+
+41
+00:02:26,560 --> 00:02:29,750
+Greedy never saw it, because
+"on" lost the very first step.
+
+42
+00:02:30,200 --> 00:02:31,810
+What is greedy decoding for?
+
+43
+00:02:32,260 --> 00:02:36,160
+It is fast, because it makes one
+choice per step and never goes back.
+
+44
+00:02:36,610 --> 00:02:40,810
+And it is repeatable: the same
+prefix always gives the same answer.
+
+45
+00:02:41,260 --> 00:02:45,180
+That suits short answers about
+facts, like a date or a yes or no.
+
+46
+00:02:45,630 --> 00:02:46,250
+Now the trap.
+
+47
+00:02:46,700 --> 00:02:50,520
+The best single step does not
+always lead to the best whole path.
+
+48
+00:02:50,970 --> 00:02:55,800
+A slightly weaker first token can open
+the way to a much stronger second one.
+
+49
+00:02:56,250 --> 00:03:00,720
+Greedy cannot notice this, because it
+never goes back to the branches it dropped.
+
+50
+00:03:01,170 --> 00:03:04,551
+In the next lesson, we keep
+more than one path alive,
+
+51
+00:03:04,551 --> 00:03:06,720
+to catch answers like "on Monday".
+
+52
+00:03:07,170 --> 00:03:11,439
+Recap: greedy decoding always
+takes the most likely next token,
+
+53
+00:03:11,439 --> 00:03:16,250
+which is fast and repeatable but can
+miss the most likely whole answer.

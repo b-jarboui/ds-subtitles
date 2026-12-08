@@ -1,0 +1,249 @@
+1
+00:00:00,800 --> 00:00:03,283
+There is an older version
+of the two-group test.
+
+2
+00:00:03,283 --> 00:00:05,300
+You will still meet it in many reports.
+
+3
+00:00:05,750 --> 00:00:09,830
+It is called the pooled t-test. Let's
+see how it differs from Welch's test.
+
+4
+00:00:10,280 --> 00:00:13,050
+We use the same two
+batches as last lesson.
+
+5
+00:00:13,500 --> 00:00:19,180
+Batch A: fifteen, seventeen,
+seventeen, nineteen. Mean seventeen.
+
+6
+00:00:19,630 --> 00:00:25,550
+Batch C: twenty, twenty-two, twenty-four,
+twenty-six. Mean twenty-three.
+
+7
+00:00:26,000 --> 00:00:28,070
+The gap is six hours, as before.
+
+8
+00:00:28,520 --> 00:00:30,580
+Welch let each batch keep its own spread.
+
+9
+00:00:31,030 --> 00:00:36,330
+The pooled test makes one extra assumption:
+both batches share the same true spread.
+
+10
+00:00:36,780 --> 00:00:37,753
+If that is true,
+
+11
+00:00:37,753 --> 00:00:42,434
+we can mix all eight batteries' information
+into one steadier estimate of the
+
+12
+00:00:42,434 --> 00:00:42,860
+spread.
+
+13
+00:00:43,310 --> 00:00:47,160
+Pooling means putting it all together,
+like pooling money into one pot.
+
+14
+00:00:47,610 --> 00:00:53,144
+Step one: in each batch, measure each
+battery's distance from its own batch mean,
+
+15
+00:00:53,144 --> 00:00:54,100
+and square it.
+
+16
+00:00:54,550 --> 00:01:01,000
+In batch A, the squared distances are
+four, zero, zero and four. Together: eight.
+
+17
+00:01:01,450 --> 00:01:05,830
+In batch C, they are nine, one,
+one and nine. Together: twenty.
+
+18
+00:01:06,280 --> 00:01:10,830
+Step two: pour both into one pot.
+Eight plus twenty makes twenty-eight.
+
+19
+00:01:11,280 --> 00:01:15,926
+Step three: divide by the degrees
+of freedom. Each batch gives three:
+
+20
+00:01:15,926 --> 00:01:17,610
+four batteries minus one.
+
+21
+00:01:18,060 --> 00:01:23,480
+Three plus three is six. Twenty-eight
+divided by six is about four point seven.
+
+22
+00:01:23,930 --> 00:01:28,090
+This is the pooled variance: one
+shared spread for both batches.
+
+23
+00:01:28,540 --> 00:01:32,070
+This is the only change from
+Welch: the spread under the gap.
+
+24
+00:01:32,520 --> 00:01:38,040
+Notice: it sits between batch A's two
+point seven and batch C's six point seven.
+
+25
+00:01:38,490 --> 00:01:42,770
+Step four: here is where the
+shared spread enters the test.
+
+26
+00:01:43,220 --> 00:01:47,694
+For batch A's mean: four point
+seven divided by its four batteries,
+
+27
+00:01:47,694 --> 00:01:49,030
+about one point two.
+
+28
+00:01:49,480 --> 00:01:54,241
+For batch C's mean: the same pooled
+four point seven, divided by four,
+
+29
+00:01:54,241 --> 00:01:56,010
+again about one point two.
+
+30
+00:01:56,460 --> 00:01:59,326
+Added together, that is
+about two point three.
+
+31
+00:01:59,326 --> 00:02:03,190
+The square root brings us back
+to hours: about one point five.
+
+32
+00:02:03,640 --> 00:02:08,680
+Step five: six divided by one point
+five gives t of about three point nine.
+
+33
+00:02:09,130 --> 00:02:12,310
+That is the same t as Welch's test. Why?
+
+34
+00:02:12,760 --> 00:02:17,033
+Because both batches have the same
+size, four. With equal sizes,
+
+35
+00:02:17,033 --> 00:02:19,170
+the two methods give the same t.
+
+36
+00:02:19,620 --> 00:02:24,030
+What changes are the degrees of freedom:
+six here, about five for Welch.
+
+37
+00:02:24,480 --> 00:02:28,010
+So the pooled p-value is a bit
+smaller: under one percent.
+
+38
+00:02:28,460 --> 00:02:32,450
+The formula: t equals the gap,
+divided by its standard error.
+
+39
+00:02:32,900 --> 00:02:37,103
+Here that standard error uses the
+pooled variance, once for each group,
+
+40
+00:02:37,103 --> 00:02:38,820
+divided by that group's size.
+
+41
+00:02:39,270 --> 00:02:42,860
+In words: the gap, measured
+with one shared spread.
+
+42
+00:02:43,310 --> 00:02:44,233
+What is it for?
+
+43
+00:02:44,233 --> 00:02:48,910
+Two separate groups whose spreads you
+have good reason to believe are equal.
+
+44
+00:02:49,360 --> 00:02:52,790
+It is also the key idea
+behind analysis of variance,
+
+45
+00:02:52,790 --> 00:02:55,890
+a way to compare many
+groups that we meet soon.
+
+46
+00:02:56,340 --> 00:03:01,198
+Here is the trap. When the groups have
+different sizes and different spreads,
+
+47
+00:03:01,198 --> 00:03:02,460
+pooling can mislead.
+
+48
+00:03:02,910 --> 00:03:06,359
+The small group's spread can
+be swamped by the big group's,
+
+49
+00:03:06,359 --> 00:03:09,340
+and the p-value can be far
+too small, or too large.
+
+50
+00:03:09,790 --> 00:03:13,530
+Welch's test does not need
+the equal-spread assumption,
+
+51
+00:03:13,530 --> 00:03:15,910
+so it is the safer everyday choice.
+
+52
+00:03:16,360 --> 00:03:20,365
+In one sentence: the pooled
+t-test assumes one shared spread,
+
+53
+00:03:20,365 --> 00:03:24,960
+builds it from both groups, and uses
+it in place of two separate ones.

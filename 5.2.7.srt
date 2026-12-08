@@ -1,0 +1,249 @@
+1
+00:00:00,800 --> 00:00:04,710
+On the packaging line, every batch
+of bags has some faulty seals.
+
+2
+00:00:05,160 --> 00:00:08,480
+A faulty seal is a bag that
+is not closed properly.
+
+3
+00:00:08,930 --> 00:00:12,050
+The share of faulty seals
+changes from batch to batch.
+
+4
+00:00:12,500 --> 00:00:16,632
+A share is a part of the whole,
+written between zero and one.
+
+5
+00:00:16,632 --> 00:00:18,800
+Zero point two means two in ten.
+
+6
+00:00:19,250 --> 00:00:24,400
+The manager asks: how often will a batch
+have more than four in ten faulty seals?
+
+7
+00:00:24,850 --> 00:00:27,900
+Let's look first. Draw
+a line from zero to one.
+
+8
+00:00:28,350 --> 00:00:32,780
+Each batch is one glowing dot,
+placed at its share of faulty seals.
+
+9
+00:00:33,230 --> 00:00:38,747
+The dots pile up near zero point one and
+zero point two. A few batches sit higher,
+
+10
+00:00:38,747 --> 00:00:40,160
+near zero point four.
+
+11
+00:00:40,610 --> 00:00:43,169
+Nothing can fall below zero or above one.
+
+12
+00:00:43,169 --> 00:00:46,290
+A share cannot be negative
+or more than the whole.
+
+13
+00:00:46,740 --> 00:00:51,120
+So we need a density that lives
+only on the line from zero to one.
+
+14
+00:00:51,570 --> 00:00:54,230
+This family of densities
+is called the beta law.
+
+15
+00:00:54,680 --> 00:00:58,460
+A beta curve is set by two
+shape numbers, called a and b.
+
+16
+00:00:58,910 --> 00:01:02,067
+Think of a as pulling the
+curve to the right, toward one,
+
+17
+00:01:02,067 --> 00:01:04,560
+and b as pulling it to
+the left, toward zero.
+
+18
+00:01:05,010 --> 00:01:07,310
+Let's try different pairs,
+and watch the curve.
+
+19
+00:01:07,760 --> 00:01:13,180
+With a equal to one and b equal to one,
+nobody pulls harder. The curve is flat.
+
+20
+00:01:13,630 --> 00:01:18,420
+That is the uniform law from an earlier
+lesson: every share equally likely.
+
+21
+00:01:18,870 --> 00:01:22,495
+Now a equal to two, and b
+equal to eight. B pulls harder,
+
+22
+00:01:22,495 --> 00:01:24,340
+so the hump sits on the left.
+
+23
+00:01:24,790 --> 00:01:29,050
+Its peak is a little above zero point
+one. Its mean is zero point two.
+
+24
+00:01:29,500 --> 00:01:35,000
+The mean is a divided by a plus b: two
+divided by ten, which is zero point two.
+
+25
+00:01:35,450 --> 00:01:39,156
+Now swap them: a equal to
+eight, and b equal to two.
+
+26
+00:01:39,156 --> 00:01:41,650
+The curve becomes its mirror image.
+
+27
+00:01:42,100 --> 00:01:45,471
+Its mean is eight divided
+by ten: zero point eight.
+
+28
+00:01:45,471 --> 00:01:49,040
+That would describe good
+seals instead of faulty ones.
+
+29
+00:01:49,490 --> 00:01:53,620
+Now double both: a equal to
+four and b equal to sixteen.
+
+30
+00:01:54,070 --> 00:01:57,640
+The mean is four divided by
+twenty: still zero point two.
+
+31
+00:01:58,090 --> 00:02:00,409
+But the curve is narrower and taller.
+
+32
+00:02:00,409 --> 00:02:03,730
+Bigger a plus b means less
+variation between batches.
+
+33
+00:02:04,180 --> 00:02:05,817
+Now the manager's question.
+
+34
+00:02:05,817 --> 00:02:10,060
+Suppose the factory's records fit a
+equal to two and b equal to eight.
+
+35
+00:02:10,510 --> 00:02:13,120
+Shade the area to the
+right of zero point four.
+
+36
+00:02:13,570 --> 00:02:18,760
+That area is about zero point zero seven:
+about seven batches in one hundred.
+
+37
+00:02:19,210 --> 00:02:22,418
+For a equal to four
+and b equal to sixteen,
+
+38
+00:02:22,418 --> 00:02:26,000
+the same area is only
+about zero point zero two.
+
+39
+00:02:26,450 --> 00:02:30,130
+Same mean, but fewer bad batches,
+because the curve is narrower.
+
+40
+00:02:30,580 --> 00:02:32,620
+Now the short version, in one line.
+
+41
+00:02:33,070 --> 00:02:37,692
+On screen: the share follows
+beta, with shape a and shape b.
+
+42
+00:02:37,692 --> 00:02:40,620
+Its mean equals a divided by a plus b.
+
+43
+00:02:41,070 --> 00:02:44,640
+In everyday words: a and
+b set where the hump sits,
+
+44
+00:02:44,640 --> 00:02:47,300
+and their total sets how narrow it is.
+
+45
+00:02:47,750 --> 00:02:52,720
+What is it for? Use it for anything that
+is a share or a rate between zero and one.
+
+46
+00:02:53,170 --> 00:02:57,340
+Defect shares, the share of customers
+who click, or a success rate.
+
+47
+00:02:57,790 --> 00:03:02,570
+Later in the course, it will also describe
+how sure we are about an unknown share.
+
+48
+00:03:03,020 --> 00:03:07,930
+Here is a common trap. Do not use a
+normal bell for shares near zero or one.
+
+49
+00:03:08,380 --> 00:03:13,320
+A bell would spill below zero, and give
+chances to impossible negative shares.
+
+50
+00:03:13,770 --> 00:03:17,700
+In the next lesson, we see a curve
+made by multiplying, not adding.
+
+51
+00:03:18,150 --> 00:03:22,719
+In one sentence: the beta law
+describes shares between zero and one,
+
+52
+00:03:22,719 --> 00:03:25,810
+with two numbers setting
+where and how narrow.

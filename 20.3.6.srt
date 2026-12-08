@@ -1,0 +1,267 @@
+1
+00:00:00,800 --> 00:00:03,810
+Top-k sampling keeps a
+fixed number of tokens.
+
+2
+00:00:04,260 --> 00:00:09,220
+But after "The library will open at", it
+dropped noon, which was as likely as ten.
+
+3
+00:00:09,670 --> 00:00:12,740
+Can the number of kept tokens
+adapt to the situation?
+
+4
+00:00:13,190 --> 00:00:18,870
+Here is the idea: keep the top tokens
+until their probabilities add up to enough.
+
+5
+00:00:19,320 --> 00:00:21,910
+Let's choose a target:
+seventy-five percent.
+
+6
+00:00:22,360 --> 00:00:25,190
+First step, after: The library will open.
+
+7
+00:00:25,640 --> 00:00:27,800
+Sort the bars from tallest to shortest.
+
+8
+00:00:28,250 --> 00:00:34,870
+At, forty-five percent. On, thirty.
+Soon, fifteen. Late, six. Purple, four.
+
+9
+00:00:35,320 --> 00:00:39,080
+Now add them up from the top, one at
+a time, and keep a running total.
+
+10
+00:00:39,530 --> 00:00:43,780
+At: the total is forty-five.
+Not yet seventy-five.
+
+11
+00:00:44,230 --> 00:00:49,020
+Add on: forty-five plus thirty makes
+seventy-five. We reached the target.
+
+12
+00:00:49,470 --> 00:00:54,060
+Stop here. Keep at and on. Soon,
+late and purple are removed.
+
+13
+00:00:54,510 --> 00:00:58,183
+Share the kept probabilities
+again, as in the last lesson:
+
+14
+00:00:58,183 --> 00:01:00,210
+sixty percent and forty percent.
+
+15
+00:01:00,660 --> 00:01:05,380
+Now the step that went wrong for top-k,
+after: The library will open at.
+
+16
+00:01:05,830 --> 00:01:09,620
+Nine, forty percent. Ten,
+thirty. Noon, thirty.
+
+17
+00:01:10,070 --> 00:01:13,020
+Nine: the total is forty. Not yet.
+
+18
+00:01:13,470 --> 00:01:16,850
+Add ten: seventy. Still not seventy-five.
+
+19
+00:01:17,300 --> 00:01:19,130
+Add noon: one hundred. Reached.
+
+20
+00:01:19,580 --> 00:01:22,650
+So all three are kept.
+This time noon survives.
+
+21
+00:01:23,100 --> 00:01:27,805
+Their total is already one hundred,
+so the probabilities stay forty,
+
+22
+00:01:27,805 --> 00:01:29,050
+thirty and thirty.
+
+23
+00:01:29,500 --> 00:01:30,710
+Now the step after "on".
+
+24
+00:01:31,160 --> 00:01:33,750
+Monday, eighty percent. Time, twenty.
+
+25
+00:01:34,200 --> 00:01:37,120
+Monday alone already reaches seventy-five.
+
+26
+00:01:37,570 --> 00:01:41,260
+So only Monday is kept, and
+the weaker choice is removed.
+
+27
+00:01:41,710 --> 00:01:44,480
+Shared again, Monday now
+has one hundred percent.
+
+28
+00:01:44,930 --> 00:01:50,190
+Look at the three steps side by side:
+two tokens kept, then three, then one.
+
+29
+00:01:50,640 --> 00:01:54,194
+The kept set grows when the
+probabilities are spread out,
+
+30
+00:01:54,194 --> 00:01:56,750
+and shrinks when one token clearly leads.
+
+31
+00:01:57,200 --> 00:02:02,500
+This kept set is called the nucleus.
+Nucleus means core: the heart of the list.
+
+32
+00:02:02,950 --> 00:02:07,850
+Drawing from it is called nucleus
+sampling. It is also called top-p sampling.
+
+33
+00:02:08,300 --> 00:02:11,840
+The target, here seventy-five
+percent, is called p.
+
+34
+00:02:12,290 --> 00:02:13,831
+In words: from the top,
+
+35
+00:02:13,831 --> 00:02:18,120
+keep the fewest tokens whose
+probabilities add up to at least p.
+
+36
+00:02:18,570 --> 00:02:20,970
+Then share their
+probabilities again, and draw.
+
+37
+00:02:21,420 --> 00:02:25,110
+Fewest means we stop as soon as
+the running total reaches p.
+
+38
+00:02:25,560 --> 00:02:26,620
+Compare with top-k.
+
+39
+00:02:27,070 --> 00:02:29,220
+Top-k fixes how many tokens to keep.
+
+40
+00:02:29,670 --> 00:02:33,610
+Nucleus sampling fixes how
+much probability to keep.
+
+41
+00:02:34,060 --> 00:02:34,780
+What is it for?
+
+42
+00:02:35,230 --> 00:02:40,070
+It gives variety where the model is
+unsure, and focus where it is sure.
+
+43
+00:02:40,520 --> 00:02:43,289
+That is why it is a common
+setting for chat assistants,
+
+44
+00:02:43,289 --> 00:02:44,900
+often together with temperature.
+
+45
+00:02:45,350 --> 00:02:48,251
+A p of one hundred
+percent keeps every token.
+
+46
+00:02:48,251 --> 00:02:50,830
+A small p keeps only the top one or two.
+
+47
+00:02:51,280 --> 00:02:51,910
+Now the trap.
+
+48
+00:02:52,360 --> 00:02:54,090
+The target p still needs care.
+
+49
+00:02:54,540 --> 00:02:59,440
+If p is too high, the long tail of
+unlikely tokens creeps back in.
+
+50
+00:02:59,890 --> 00:03:02,484
+With p at ninety-nine
+percent on the first step,
+
+51
+00:03:02,484 --> 00:03:05,240
+the running total is still
+ninety-six after "late".
+
+52
+00:03:05,690 --> 00:03:09,300
+So "purple" is needed too, and it is kept.
+
+53
+00:03:09,750 --> 00:03:13,346
+And if the model gives a high
+probability to a wrong token,
+
+54
+00:03:13,346 --> 00:03:15,480
+the nucleus is small but wrong too.
+
+55
+00:03:15,930 --> 00:03:20,400
+Nucleus sampling chooses among the
+model's probabilities. It cannot fix them.
+
+56
+00:03:20,850 --> 00:03:21,226
+Recap:
+
+57
+00:03:21,226 --> 00:03:26,296
+nucleus sampling keeps the smallest set
+of top tokens whose probabilities reach a
+
+58
+00:03:26,296 --> 00:03:29,300
+target total, so the choice
+adapts to each step.

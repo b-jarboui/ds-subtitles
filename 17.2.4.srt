@@ -1,0 +1,307 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine our neural network is learning
+to read the digits on parcel labels.
+
+2
+00:00:05,430 --> 00:00:10,130
+Here are our training cards and our network,
+with neurons joined by connections.
+
+3
+00:00:10,580 --> 00:00:13,970
+Let us watch one connection,
+and we call its weight weight A.
+
+4
+00:00:14,420 --> 00:00:17,890
+Each mini-batch of cards helps us
+decide how to change weight A.
+
+5
+00:00:18,340 --> 00:00:22,590
+We measure the loss and work backwards
+through the network to find the gradient.
+
+6
+00:00:23,040 --> 00:00:27,140
+Look at these three gradients,
+from three mini-batches in a row.
+
+7
+00:00:27,590 --> 00:00:29,780
+The first gradient is positive two.
+
+8
+00:00:30,230 --> 00:00:33,020
+The second gradient is also positive two.
+
+9
+00:00:33,470 --> 00:00:35,430
+The third gradient is negative one.
+
+10
+00:00:35,880 --> 00:00:39,140
+The first two gradients tell
+us to decrease the weight.
+
+11
+00:00:39,590 --> 00:00:42,960
+But the third gradient tells
+us to increase the weight.
+
+12
+00:00:43,410 --> 00:00:46,970
+Different mini-batches can tell us
+to move in different directions.
+
+13
+00:00:47,420 --> 00:00:50,410
+These changes in direction
+can make training less smooth.
+
+14
+00:00:50,860 --> 00:00:53,560
+Imagine pushing a heavy
+shopping cart along a path.
+
+15
+00:00:54,010 --> 00:00:56,197
+After several pushes in one direction,
+
+16
+00:00:56,197 --> 00:00:58,960
+a small push backwards
+may not reverse the cart.
+
+17
+00:00:59,410 --> 00:01:02,650
+What if our training method could
+also remember recent directions?
+
+18
+00:01:03,100 --> 00:01:05,340
+Let us place a small box beside weight A.
+
+19
+00:01:05,790 --> 00:01:08,780
+This box holds a number that
+we call the stored gradient.
+
+20
+00:01:09,230 --> 00:01:12,910
+Before training begins, the
+stored gradient is zero.
+
+21
+00:01:13,360 --> 00:01:17,240
+At each step, we mix the previous
+stored gradient with the new gradient.
+
+22
+00:01:17,690 --> 00:01:21,650
+We use half of each number,
+giving both numbers equal shares.
+
+23
+00:01:22,100 --> 00:01:25,290
+This way of remembering recent
+gradients is called momentum.
+
+24
+00:01:25,740 --> 00:01:28,790
+Let us watch momentum work,
+one training step at a time.
+
+25
+00:01:29,240 --> 00:01:31,700
+We choose a learning
+rate of zero point two.
+
+26
+00:01:32,150 --> 00:01:35,690
+Our first mini-batch gives us
+a gradient of positive two.
+
+27
+00:01:36,140 --> 00:01:39,570
+Half of the stored gradient,
+zero, is still zero.
+
+28
+00:01:40,020 --> 00:01:42,340
+Half of the new gradient, two, is one.
+
+29
+00:01:42,790 --> 00:01:47,020
+We add zero and one, so our
+new stored gradient is one.
+
+30
+00:01:47,470 --> 00:01:50,300
+One times our learning
+rate gives zero point two.
+
+31
+00:01:50,750 --> 00:01:55,810
+The stored gradient is positive, so we
+decrease weight A by zero point two.
+
+32
+00:01:56,260 --> 00:01:59,990
+Our second mini-batch also gives
+us a gradient of positive two.
+
+33
+00:02:00,440 --> 00:02:04,300
+Half of our stored gradient,
+one, is zero point five.
+
+34
+00:02:04,750 --> 00:02:06,930
+Half of our new gradient, two, is one.
+
+35
+00:02:07,380 --> 00:02:10,790
+Adding these gives a new stored
+gradient of one point five.
+
+36
+00:02:11,240 --> 00:02:14,760
+One point five times our learning
+rate gives zero point three.
+
+37
+00:02:15,210 --> 00:02:18,160
+We decrease weight A by zero point three.
+
+38
+00:02:18,610 --> 00:02:23,151
+The second step is larger mainly because
+the stored gradient started at zero,
+
+39
+00:02:23,151 --> 00:02:26,040
+so the first step used
+only half of the gradient.
+
+40
+00:02:26,490 --> 00:02:29,900
+Now our third mini-batch gives
+us a gradient of negative one.
+
+41
+00:02:30,350 --> 00:02:35,030
+Half of our stored gradient, one
+point five, is zero point seven five.
+
+42
+00:02:35,480 --> 00:02:39,980
+Half of our new gradient, negative
+one, is negative zero point five.
+
+43
+00:02:40,430 --> 00:02:44,820
+Adding these gives a new stored gradient
+of positive zero point two five.
+
+44
+00:02:45,270 --> 00:02:49,230
+Multiplying by our learning rate
+gives zero point zero five.
+
+45
+00:02:49,680 --> 00:02:52,780
+We decrease weight A by
+zero point zero five.
+
+46
+00:02:53,230 --> 00:02:54,292
+Without momentum,
+
+47
+00:02:54,292 --> 00:02:58,600
+the third gradient would make us
+increase weight A by zero point two.
+
+48
+00:02:59,050 --> 00:03:03,769
+With momentum, we still move in the previous
+direction, but we take a smaller step,
+
+49
+00:03:03,769 --> 00:03:05,190
+just like the heavy cart.
+
+50
+00:03:05,640 --> 00:03:07,032
+During longer training,
+
+51
+00:03:07,032 --> 00:03:11,690
+repeated gradients in the opposite
+direction can slowly reverse our movement.
+
+52
+00:03:12,140 --> 00:03:14,185
+Watch the network continue learning,
+
+53
+00:03:14,185 --> 00:03:17,310
+measuring fresh losses and
+gradients after each update.
+
+54
+00:03:17,760 --> 00:03:20,340
+Now we can write our
+two steps as formulas.
+
+55
+00:03:20,790 --> 00:03:25,748
+New stored gradient equals half the
+previous stored gradient plus half the new
+
+56
+00:03:25,748 --> 00:03:26,320
+gradient.
+
+57
+00:03:26,770 --> 00:03:31,570
+New weight equals old weight minus
+learning rate times new stored gradient.
+
+58
+00:03:32,020 --> 00:03:36,874
+Momentum helps training when gradients from
+different mini-batches point in changing
+
+59
+00:03:36,874 --> 00:03:37,510
+directions.
+
+60
+00:03:37,960 --> 00:03:42,783
+But remembering too much of the past can
+make the network move past a good weight
+
+61
+00:03:42,783 --> 00:03:43,140
+value.
+
+62
+00:03:43,590 --> 00:03:46,930
+We still need to watch the loss to
+check whether our changes help.
+
+63
+00:03:47,380 --> 00:03:47,974
+Remember:
+
+64
+00:03:47,974 --> 00:03:53,254
+momentum uses recent gradients to make
+training steps smoother and reduce sudden
+
+65
+00:03:53,254 --> 00:03:54,640
+changes in direction.

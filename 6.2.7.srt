@@ -1,0 +1,237 @@
+1
+00:00:00,800 --> 00:00:03,890
+Sami's manager prefers
+the median delivery time.
+
+2
+00:00:04,340 --> 00:00:07,568
+The median is the middle value
+when the times are sorted.
+
+3
+00:00:07,568 --> 00:00:10,060
+Half the deliveries are
+faster, half slower.
+
+4
+00:00:10,510 --> 00:00:14,764
+Sami's sorted times have two middle
+values, the eighth and the ninth.
+
+5
+00:00:14,764 --> 00:00:15,750
+Both are thirty.
+
+6
+00:00:16,200 --> 00:00:18,210
+So the median is thirty minutes.
+
+7
+00:00:18,660 --> 00:00:20,830
+Now Sami wants a net around this median.
+
+8
+00:00:21,280 --> 00:00:25,370
+There is no simple standard error
+formula here. So let's use the bootstrap.
+
+9
+00:00:25,820 --> 00:00:30,140
+Step one: draw a resample of
+sixteen cards, with replacement.
+
+10
+00:00:30,590 --> 00:00:33,180
+Step two: sort it and find its median.
+
+11
+00:00:33,630 --> 00:00:37,510
+In the resample from last lesson,
+the median was thirty-one.
+
+12
+00:00:37,960 --> 00:00:40,960
+Step three: repeat ten thousand times.
+
+13
+00:00:41,410 --> 00:00:45,500
+Now we have ten thousand medians.
+Let's stack them as a histogram.
+
+14
+00:00:45,950 --> 00:00:49,040
+Notice the pile is lumpy,
+with gaps between the bars.
+
+15
+00:00:49,490 --> 00:00:52,895
+Why? Each median is the average
+of the two middle times,
+
+16
+00:00:52,895 --> 00:00:54,840
+and the times are whole minutes.
+
+17
+00:00:55,290 --> 00:00:57,930
+So a median can only be a
+whole minute or a half minute.
+
+18
+00:00:58,380 --> 00:01:02,580
+And thirty alone appears in about
+twenty-four resamples out of a hundred.
+
+19
+00:01:03,030 --> 00:01:03,790
+Now, the net.
+
+20
+00:01:04,240 --> 00:01:06,600
+We want the middle ninety-five
+percent of the pile.
+
+21
+00:01:07,050 --> 00:01:09,704
+So we cut off the lowest
+two and a half percent,
+
+22
+00:01:09,704 --> 00:01:11,860
+and the highest two and a half percent.
+
+23
+00:01:12,310 --> 00:01:15,730
+Two and a half percent of ten
+thousand is two hundred and fifty.
+
+24
+00:01:16,180 --> 00:01:17,542
+Count up from the bottom:
+
+25
+00:01:17,542 --> 00:01:20,810
+the two hundred and fiftieth
+median is twenty-seven minutes.
+
+26
+00:01:21,260 --> 00:01:22,614
+Count down from the top:
+
+27
+00:01:22,614 --> 00:01:26,000
+the two hundred and fiftieth
+median is thirty-three minutes.
+
+28
+00:01:26,450 --> 00:01:29,550
+So the interval runs from
+twenty-seven to thirty-three minutes.
+
+29
+00:01:30,000 --> 00:01:34,090
+A value that cuts off a set percent
+of the pile is called a percentile.
+
+30
+00:01:34,540 --> 00:01:37,502
+Twenty-seven is the two
+point five percentile,
+
+31
+00:01:37,502 --> 00:01:41,300
+and thirty-three is the
+ninety-seven point five percentile.
+
+32
+00:01:41,750 --> 00:01:45,430
+That is why this net is called
+a percentile bootstrap interval.
+
+33
+00:01:45,880 --> 00:01:46,465
+In short:
+
+34
+00:01:46,465 --> 00:01:51,790
+read the two ends of the net straight from
+the sorted pile of resampled estimates.
+
+35
+00:01:52,240 --> 00:01:56,180
+No bell curve, no t cut-off,
+no formula for the spread.
+
+36
+00:01:56,630 --> 00:02:00,310
+Compare with the mean's t interval:
+about twenty-eight to thirty-two.
+
+37
+00:02:00,760 --> 00:02:02,903
+The median's net is wider here.
+
+38
+00:02:02,903 --> 00:02:07,120
+A median of sixteen values jumps
+around more than their mean.
+
+39
+00:02:07,570 --> 00:02:11,738
+What is it for? It gives a range
+for any estimate you can compute,
+
+40
+00:02:11,738 --> 00:02:13,380
+even ones with no formula.
+
+41
+00:02:13,830 --> 00:02:18,690
+Medians, percentiles of waiting
+time, ratios: all work the same way.
+
+42
+00:02:19,140 --> 00:02:20,650
+Here is the common trap.
+
+43
+00:02:21,100 --> 00:02:24,359
+With a small sample, the pile
+can be lumpy and lopsided,
+
+44
+00:02:24,359 --> 00:02:26,280
+and the ends can be a little off.
+
+45
+00:02:26,730 --> 00:02:29,823
+So treat twenty-seven to
+thirty-three as approximate,
+
+46
+00:02:29,823 --> 00:02:32,800
+and collect more data if
+the decision is important.
+
+47
+00:02:33,250 --> 00:02:38,410
+Also run enough resamples. A few hundred
+give shaky ends. Thousands are better.
+
+48
+00:02:38,860 --> 00:02:43,080
+In the next lesson, we see what goes
+wrong when deliveries are not independent.
+
+49
+00:02:43,530 --> 00:02:44,610
+In one sentence:
+
+50
+00:02:44,610 --> 00:02:50,075
+a percentile bootstrap interval reads the
+middle ninety-five percent of resampled
+
+51
+00:02:50,075 --> 00:02:50,750
+estimates.

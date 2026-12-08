@@ -1,0 +1,246 @@
+1
+00:00:00,800 --> 00:00:04,070
+Last lesson, eight agents
+changed their minutes per ticket.
+
+2
+00:00:04,520 --> 00:00:09,260
+Six got faster and two got slower.
+The sign test said: could be luck.
+
+3
+00:00:09,710 --> 00:00:14,750
+But it ignored something. The two slower
+agents changed by only one and two minutes.
+
+4
+00:00:15,200 --> 00:00:17,670
+Let's use the sizes too, but carefully.
+
+5
+00:00:18,120 --> 00:00:23,630
+Step one: line up the changes by size,
+ignoring the sign. Smallest on the left.
+
+6
+00:00:24,080 --> 00:00:27,600
+One, two, three, four, five,
+six, seven, eight minutes.
+
+7
+00:00:28,050 --> 00:00:33,130
+Step two: replace each size by its place in
+the line. This place is called its rank.
+
+8
+00:00:33,580 --> 00:00:37,340
+The smallest change gets rank
+one. The biggest gets rank eight.
+
+9
+00:00:37,790 --> 00:00:43,190
+Here, by coincidence, each rank equals the
+number of minutes. Usually they differ.
+
+10
+00:00:43,640 --> 00:00:46,862
+Why ranks? Because a rank
+is safe from wild values.
+
+11
+00:00:46,862 --> 00:00:52,170
+If agent H had saved eighty minutes instead
+of eight, the rank would still be eight.
+
+12
+00:00:52,620 --> 00:00:55,300
+Step three: give each rank back its sign.
+
+13
+00:00:55,750 --> 00:01:00,160
+The minus changes, minus one and
+minus two, have ranks one and two.
+
+14
+00:01:00,610 --> 00:01:05,670
+The plus changes have ranks three,
+four, five, six, seven and eight.
+
+15
+00:01:06,120 --> 00:01:10,870
+Step four: add up the minus
+ranks. One plus two makes three.
+
+16
+00:01:11,320 --> 00:01:12,520
+And the plus ranks:
+
+17
+00:01:12,520 --> 00:01:17,320
+three plus four plus five plus six plus
+seven plus eight makes thirty-three.
+
+18
+00:01:17,770 --> 00:01:22,790
+All ranks together make thirty-six. So a
+fair split would be about eighteen each.
+
+19
+00:01:23,240 --> 00:01:26,910
+Our minus side has only
+three. That is very lopsided.
+
+20
+00:01:27,360 --> 00:01:32,870
+The null hypothesis says: the changes are
+spread evenly around zero, like a mirror.
+
+21
+00:01:32,870 --> 00:01:35,260
+Then the script makes no difference.
+
+22
+00:01:35,710 --> 00:01:40,710
+Then each rank is equally likely to
+be plus or minus, like a coin flip.
+
+23
+00:01:41,160 --> 00:01:45,750
+Eight coins give two hundred and fifty-six
+sign patterns, all equally likely.
+
+24
+00:01:46,200 --> 00:01:49,890
+How many give a minus sum of
+three or less? Let's list them.
+
+25
+00:01:50,340 --> 00:01:55,890
+No minus at all: one pattern. Only rank
+one minus: one. Only rank two: one.
+
+26
+00:01:56,340 --> 00:02:02,520
+Only rank three: one. Ranks one and two
+together: one more. That is five patterns.
+
+27
+00:02:02,970 --> 00:02:04,810
+Five out of two hundred and fifty-six.
+
+28
+00:02:05,260 --> 00:02:07,657
+We had not fixed a direction in advance.
+
+29
+00:02:07,657 --> 00:02:12,452
+A plus sum of three or less would be just
+as extreme, so we count that side too:
+
+30
+00:02:12,452 --> 00:02:14,670
+ten out of two hundred and fifty-six.
+
+31
+00:02:15,120 --> 00:02:20,250
+The p-value is about zero point zero
+three nine. Below five in a hundred.
+
+32
+00:02:20,700 --> 00:02:25,230
+So this time we reject the null. The new
+script does seem to make agents faster.
+
+33
+00:02:25,680 --> 00:02:29,176
+Same data, different answer.
+The sign test missed it,
+
+34
+00:02:29,176 --> 00:02:32,540
+because a tiny minus counted
+as much as a big plus.
+
+35
+00:02:32,990 --> 00:02:35,660
+This is called the
+Wilcoxon signed-rank test,
+
+36
+00:02:35,660 --> 00:02:38,270
+after the chemist and
+statistician Wilcoxon.
+
+37
+00:02:38,720 --> 00:02:42,940
+The formula: W equals the sum of
+the ranks of the minus changes.
+
+38
+00:02:42,940 --> 00:02:46,500
+Some books use the plus side.
+It tells the same story.
+
+39
+00:02:46,950 --> 00:02:50,120
+Read it: how much of the total
+rank sits on the minus side.
+
+40
+00:02:50,570 --> 00:02:55,589
+What is it for? Paired measurements, when
+you trust that bigger changes are bigger,
+
+41
+00:02:55,589 --> 00:02:57,040
+but not the exact sizes.
+
+42
+00:02:57,490 --> 00:03:01,544
+It is the rank version of the paired
+t-test you met in the last chapter,
+
+43
+00:03:01,544 --> 00:03:03,740
+and it is not fooled by one wild value.
+
+44
+00:03:04,190 --> 00:03:05,182
+Here is the trap:
+
+45
+00:03:05,182 --> 00:03:09,500
+the test assumes the changes are spread
+like a mirror around their centre.
+
+46
+00:03:09,950 --> 00:03:14,540
+This shape is called symmetric: the left
+side is a mirror of the right side.
+
+47
+00:03:14,990 --> 00:03:19,876
+If the changes are very lopsided in
+shape, the result is harder to explain.
+
+48
+00:03:19,876 --> 00:03:21,700
+The sign test is safer then.
+
+49
+00:03:22,150 --> 00:03:27,190
+Also, zero changes are set aside, and
+equal sizes share an average rank.
+
+50
+00:03:27,640 --> 00:03:28,703
+In one sentence:
+
+51
+00:03:28,703 --> 00:03:33,953
+the Wilcoxon signed-rank test ranks the
+sizes of paired changes and asks if the
+
+52
+00:03:33,953 --> 00:03:36,080
+minus ranks are too few by luck.

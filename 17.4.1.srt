@@ -1,0 +1,274 @@
+1
+00:00:00,800 --> 00:00:04,340
+Imagine you watch platform
+temperatures at Central train station.
+
+2
+00:00:04,790 --> 00:00:07,560
+A sensor sends a new
+reading every ten minutes.
+
+3
+00:00:08,010 --> 00:00:11,120
+One reading alone cannot show
+what happened just before.
+
+4
+00:00:11,570 --> 00:00:13,630
+How can a system remember recent readings?
+
+5
+00:00:14,080 --> 00:00:17,080
+Look at the first three
+Central readings in time order.
+
+6
+00:00:17,530 --> 00:00:20,210
+Nine o'clock reads
+twenty-one degrees Celsius.
+
+7
+00:00:20,660 --> 00:00:24,850
+Nine ten reads twenty-two, and nine
+twenty reads twenty-one again.
+
+8
+00:00:25,300 --> 00:00:28,330
+Ordered readings like
+these form a sequence.
+
+9
+00:00:28,780 --> 00:00:31,320
+All three sit just above twenty degrees.
+
+10
+00:00:31,770 --> 00:00:37,500
+Subtract twenty so the numbers stay
+small and easy: one, two, and one.
+
+11
+00:00:37,950 --> 00:00:41,510
+Imagine keeping a memory note
+as each reading arrives.
+
+12
+00:00:41,960 --> 00:00:46,230
+Keep half of your old note so older
+readings fade, then add the new reading.
+
+13
+00:00:46,680 --> 00:00:50,180
+Picture a small neural network
+with three circles in a row.
+
+14
+00:00:50,630 --> 00:00:53,400
+Each circle is a neuron
+holding one number.
+
+15
+00:00:53,850 --> 00:00:56,210
+The left input neuron
+receives the reading.
+
+16
+00:00:56,660 --> 00:01:00,290
+The middle hidden neuron sits
+inside and holds our memory.
+
+17
+00:01:00,740 --> 00:01:02,860
+We call that memory
+number the hidden state.
+
+18
+00:01:03,310 --> 00:01:07,480
+The right output neuron gives a
+prediction about the future, a forecast.
+
+19
+00:01:07,930 --> 00:01:12,510
+Each line multiplies its number by a weight,
+and thicker lines mean bigger weights.
+
+20
+00:01:12,960 --> 00:01:17,080
+Weight one passes each reading
+unchanged to the hidden neuron.
+
+21
+00:01:17,530 --> 00:01:22,420
+A thin loop back to the hidden neuron
+has weight zero point five, or half.
+
+22
+00:01:22,870 --> 00:01:26,677
+Real networks also pass this total
+through an activation function,
+
+23
+00:01:26,677 --> 00:01:27,830
+but here we skip it.
+
+24
+00:01:28,280 --> 00:01:32,860
+The output line has weight one, so the
+prediction equals the hidden state.
+
+25
+00:01:33,310 --> 00:01:37,740
+With no earlier readings before nine
+o'clock, the hidden state starts at zero.
+
+26
+00:01:38,190 --> 00:01:42,130
+At nine o'clock, input
+one enters unchanged.
+
+27
+00:01:42,580 --> 00:01:46,190
+Half of zero is zero, plus
+one gives hidden state one.
+
+28
+00:01:46,640 --> 00:01:49,900
+At nine ten, input two enters unchanged.
+
+29
+00:01:50,350 --> 00:01:52,480
+Half of one is zero point five.
+
+30
+00:01:52,930 --> 00:01:56,360
+Add two, and the hidden
+state becomes two point five.
+
+31
+00:01:56,810 --> 00:02:00,710
+Now the output line passes two
+point five through unchanged.
+
+32
+00:02:01,160 --> 00:02:03,960
+One times two point five
+is still two point five.
+
+33
+00:02:04,410 --> 00:02:07,740
+So the prediction is two
+point five above twenty.
+
+34
+00:02:08,190 --> 00:02:11,890
+Add twenty to predict twenty-two
+point five degrees Celsius.
+
+35
+00:02:12,340 --> 00:02:16,010
+At nine twenty, input
+one enters unchanged.
+
+36
+00:02:16,460 --> 00:02:19,950
+We already know half of two
+point five is one point two five.
+
+37
+00:02:20,400 --> 00:02:23,050
+Add one to get hidden
+state two point two five.
+
+38
+00:02:23,500 --> 00:02:27,570
+At the output, one times two point
+two five is two point two five.
+
+39
+00:02:28,020 --> 00:02:33,170
+Add twenty to predict twenty-two point
+two five degrees Celsius for nine thirty.
+
+40
+00:02:33,620 --> 00:02:37,330
+Nine o'clock and nine twenty
+both read twenty-one degrees.
+
+41
+00:02:37,780 --> 00:02:40,980
+But their hidden states are
+one and two point two five.
+
+42
+00:02:41,430 --> 00:02:45,050
+The nine twenty state still holds
+part of the warmer nine ten reading.
+
+43
+00:02:45,500 --> 00:02:50,480
+A network that loops its hidden state with
+one shared rule is a recurrent network.
+
+44
+00:02:50,930 --> 00:02:53,560
+Here is the hidden state rule in one line.
+
+45
+00:02:54,010 --> 00:02:58,133
+New hidden state equals zero
+point five times old hidden state,
+
+46
+00:02:58,133 --> 00:02:59,900
+plus one times new reading.
+
+47
+00:03:00,350 --> 00:03:04,540
+Output weight one turns that state
+into the prediction above twenty.
+
+48
+00:03:04,990 --> 00:03:09,950
+Use a recurrent network whenever order
+matters and recent steps shape what comes
+
+49
+00:03:09,950 --> 00:03:10,260
+next.
+
+50
+00:03:10,710 --> 00:03:13,440
+It works for weather trends
+and sensor readings.
+
+51
+00:03:13,890 --> 00:03:18,180
+It also works for sentences, where
+earlier words shape the next word.
+
+52
+00:03:18,630 --> 00:03:20,840
+This simple loop has one real limit.
+
+53
+00:03:21,290 --> 00:03:24,860
+Taking half at each step makes
+older readings fade fast.
+
+54
+00:03:25,310 --> 00:03:29,530
+So a simple recurrent network cannot
+remember much from many steps ago.
+
+55
+00:03:29,980 --> 00:03:31,660
+Here we choose the weights ourselves.
+
+56
+00:03:32,110 --> 00:03:36,500
+Next, you see how the network uses its
+prediction error to learn all its weights.
+
+57
+00:03:36,950 --> 00:03:42,650
+A recurrent network carries a hidden state
+forward, reusing one rule at every step.

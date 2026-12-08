@@ -1,0 +1,327 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine our neural network is learning
+to read the digits on parcel labels.
+
+2
+00:00:05,430 --> 00:00:08,870
+Look at our network, with
+its neurons and connections.
+
+3
+00:00:09,320 --> 00:00:13,590
+Let us watch two connections, with
+weights we call weight A and weight B.
+
+4
+00:00:14,040 --> 00:00:17,160
+We send a mini-batch of digit
+pictures through the network.
+
+5
+00:00:17,610 --> 00:00:21,170
+We measure the loss and work
+backwards to find the gradients.
+
+6
+00:00:21,620 --> 00:00:24,420
+Weight A receives a
+gradient of positive two.
+
+7
+00:00:24,870 --> 00:00:27,600
+Weight B receives a
+gradient of positive four.
+
+8
+00:00:28,050 --> 00:00:32,180
+If we use the same learning rate, weight
+B moves twice as far as weight A.
+
+9
+00:00:32,630 --> 00:00:36,720
+But a larger gradient does not
+always mean a larger step is better.
+
+10
+00:00:37,170 --> 00:00:41,560
+Imagine walking down two hills,
+one much steeper than the other.
+
+11
+00:00:42,010 --> 00:00:45,320
+We may need smaller steps on the
+steeper hill to stay in control.
+
+12
+00:00:45,770 --> 00:00:50,210
+What if each weight could adjust its step
+using the gradients it usually receives?
+
+13
+00:00:50,660 --> 00:00:54,020
+Let us place two small
+boxes beside each weight.
+
+14
+00:00:54,470 --> 00:00:58,440
+The first box remembers recent gradients,
+just as we learned with momentum.
+
+15
+00:00:58,890 --> 00:01:03,360
+The second box remembers how large those
+gradients are, whatever their direction.
+
+16
+00:01:03,810 --> 00:01:06,980
+To do this, we multiply
+each gradient by itself.
+
+17
+00:01:07,430 --> 00:01:10,520
+Multiplying a number by
+itself is called squaring.
+
+18
+00:01:10,970 --> 00:01:14,550
+Two squared is four, and
+four squared is sixteen.
+
+19
+00:01:15,000 --> 00:01:19,820
+Even a negative gradient gives a positive
+square, unless the gradient is zero.
+
+20
+00:01:20,270 --> 00:01:24,170
+We call these two stored numbers the
+first moment and the second moment.
+
+21
+00:01:24,620 --> 00:01:26,793
+The first remembers recent gradients,
+
+22
+00:01:26,793 --> 00:01:29,730
+and the second remembers
+recent squared gradients.
+
+23
+00:01:30,180 --> 00:01:34,970
+A training method that uses both moments
+to adjust each weight is called Adam.
+
+24
+00:01:35,420 --> 00:01:37,790
+Let us start with zero in all four boxes.
+
+25
+00:01:38,240 --> 00:01:42,252
+At each step, we keep half the old
+number and add half the new number;
+
+26
+00:01:42,252 --> 00:01:44,487
+real Adam keeps more of the old number,
+
+27
+00:01:44,487 --> 00:01:47,180
+but we use one half to
+keep the numbers simple.
+
+28
+00:01:47,630 --> 00:01:50,140
+We choose a learning
+rate of zero point one.
+
+29
+00:01:50,590 --> 00:01:51,791
+At the first step,
+
+30
+00:01:51,791 --> 00:01:56,260
+weight A receives a gradient of
+two and a squared gradient of four.
+
+31
+00:01:56,710 --> 00:01:59,120
+Its boxes now contain one and two.
+
+32
+00:01:59,570 --> 00:02:04,110
+Weight B receives a gradient of four
+and a squared gradient of sixteen.
+
+33
+00:02:04,560 --> 00:02:07,190
+Its boxes now contain two and eight.
+
+34
+00:02:07,640 --> 00:02:12,620
+Because we started from zero, only half
+of each new number appears in the boxes.
+
+35
+00:02:13,070 --> 00:02:13,970
+For this step,
+
+36
+00:02:13,970 --> 00:02:18,730
+we divide each stored number by zero
+point five to correct the zero start.
+
+37
+00:02:19,180 --> 00:02:22,290
+Weight A now has corrected
+moments of two and four.
+
+38
+00:02:22,740 --> 00:02:25,920
+Weight B has corrected
+moments of four and sixteen.
+
+39
+00:02:26,370 --> 00:02:30,013
+To turn the squared gradient
+size back into a gradient size,
+
+40
+00:02:30,013 --> 00:02:31,470
+we find its square root.
+
+41
+00:02:31,920 --> 00:02:36,476
+A square root is the number that gives
+the original number when multiplied by
+
+42
+00:02:36,476 --> 00:02:36,890
+itself.
+
+43
+00:02:37,340 --> 00:02:41,570
+The square root of four is two, and
+the square root of sixteen is four.
+
+44
+00:02:42,020 --> 00:02:46,380
+For weight A, we divide its
+corrected first moment, two, by two.
+
+45
+00:02:46,830 --> 00:02:51,230
+For weight B, we divide its corrected
+first moment, four, by four.
+
+46
+00:02:51,680 --> 00:02:55,890
+Both results are one, so both weights
+decrease by about zero point one.
+
+47
+00:02:56,340 --> 00:03:00,610
+At the second step, our two weights
+receive the same gradients again.
+
+48
+00:03:01,060 --> 00:03:05,510
+For weight A, half of one plus
+half of two gives one point five.
+
+49
+00:03:05,960 --> 00:03:10,600
+Its second box receives half of two
+plus half of four, giving three.
+
+50
+00:03:11,050 --> 00:03:14,550
+For weight B, half of two plus
+half of four gives three.
+
+51
+00:03:15,000 --> 00:03:20,100
+Its second box receives half of eight
+plus half of sixteen, giving twelve.
+
+52
+00:03:20,550 --> 00:03:25,792
+After two steps, the boxes hold only
+three quarters, or zero point seven five,
+
+53
+00:03:25,792 --> 00:03:28,950
+of the full size, because
+they started at zero.
+
+54
+00:03:29,400 --> 00:03:34,250
+We divide the stored numbers by zero point
+seven five to correct the zero start.
+
+55
+00:03:34,700 --> 00:03:37,670
+Weight A again has corrected
+moments of two and four.
+
+56
+00:03:38,120 --> 00:03:41,670
+Weight B again has corrected
+moments of four and sixteen.
+
+57
+00:03:42,120 --> 00:03:44,567
+After taking square roots and dividing,
+
+58
+00:03:44,567 --> 00:03:47,830
+both weights again decrease
+by about zero point one.
+
+59
+00:03:48,280 --> 00:03:51,400
+We can now write the rule
+for each weight as a formula.
+
+60
+00:03:51,850 --> 00:03:56,559
+New weight equals old weight minus learning
+rate times the corrected first moment,
+
+61
+00:03:56,559 --> 00:03:59,890
+divided by the square root of
+the corrected second moment.
+
+62
+00:04:00,340 --> 00:04:04,670
+We add a tiny positive number to the
+square root so we never divide by zero.
+
+63
+00:04:05,120 --> 00:04:10,380
+Adam helps train networks whose weights
+receive gradients of very different sizes.
+
+64
+00:04:10,830 --> 00:04:13,362
+But Adam does not
+guarantee smaller losses,
+
+65
+00:04:13,362 --> 00:04:16,130
+especially when the
+learning rate is too large.
+
+66
+00:04:16,580 --> 00:04:17,169
+Remember:
+
+67
+00:04:17,169 --> 00:04:22,342
+Adam uses recent gradients and their
+sizes to adjust the training step for each
+
+68
+00:04:22,342 --> 00:04:23,520
+weight separately.

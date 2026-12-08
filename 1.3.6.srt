@@ -1,0 +1,290 @@
+1
+00:00:00,800 --> 00:00:03,128
+When you order coffee
+beans from this café,
+
+2
+00:00:03,128 --> 00:00:06,160
+how much do delivery times
+change from parcel to parcel?
+
+3
+00:00:06,610 --> 00:00:10,060
+Here are last week's seven
+parcels, measured in days.
+
+4
+00:00:10,510 --> 00:00:17,130
+From fastest to slowest, they took three,
+four, four, five, six, six, and seven.
+
+5
+00:00:17,580 --> 00:00:19,880
+All seven add up to thirty-five days.
+
+6
+00:00:20,330 --> 00:00:25,030
+Share thirty-five equally across
+seven parcels, and each takes five.
+
+7
+00:00:25,480 --> 00:00:28,650
+That equal share is the
+average, also called the mean.
+
+8
+00:00:29,100 --> 00:00:31,630
+Now see how far each
+parcel sits from five.
+
+9
+00:00:32,080 --> 00:00:36,060
+Early parcels sit below five, so
+their gaps are minus numbers.
+
+10
+00:00:36,510 --> 00:00:40,400
+Late parcels sit above five, so
+their gaps are plus numbers.
+
+11
+00:00:40,850 --> 00:00:45,410
+Added together, those minus and
+plus gaps cancel out to zero.
+
+12
+00:00:45,860 --> 00:00:49,410
+To stop them canceling, we
+multiply each gap by itself.
+
+13
+00:00:49,860 --> 00:00:53,360
+A minus number times itself
+turns into a plus number.
+
+14
+00:00:53,810 --> 00:00:59,430
+Picture each multiplied gap as a
+square—bigger gaps make much larger squares.
+
+15
+00:00:59,880 --> 00:01:04,959
+Metres times metres make square metres,
+so days times days make square days,
+
+16
+00:01:04,959 --> 00:01:06,830
+even if that sounds strange.
+
+17
+00:01:07,280 --> 00:01:10,930
+Three is two days early,
+and seven is two days late.
+
+18
+00:01:11,380 --> 00:01:16,020
+Each gives a square two days wide,
+with an area of four square days.
+
+19
+00:01:16,470 --> 00:01:20,770
+Both four-day parcels are one day
+early, making two squares of one.
+
+20
+00:01:21,220 --> 00:01:25,590
+Both six-day parcels are one day
+late, making two more squares of one.
+
+21
+00:01:26,040 --> 00:01:29,020
+The five-day parcel sits
+on five, adding zero.
+
+22
+00:01:29,470 --> 00:01:33,830
+The two larger squares make eight, and
+the smaller ones add two on each side.
+
+23
+00:01:34,280 --> 00:01:37,970
+Altogether, the seven squares
+total twelve square days.
+
+24
+00:01:38,420 --> 00:01:41,910
+Next, we want one typical
+square area from that twelve.
+
+25
+00:01:42,360 --> 00:01:45,920
+These seven parcels are just a
+slice of all orders—a sample.
+
+26
+00:01:46,370 --> 00:01:51,180
+Since we found the average from this
+sample, only six parcels are free to vary.
+
+27
+00:01:51,630 --> 00:01:55,930
+The seventh is locked in so early
+and late gaps still balance.
+
+28
+00:01:56,380 --> 00:02:01,090
+Sharing twelve across all seven would
+make the spread look slightly too small.
+
+29
+00:02:01,540 --> 00:02:04,990
+So we share those twelve square
+days across six instead.
+
+30
+00:02:05,440 --> 00:02:08,200
+Twelve divided by six is two square days.
+
+31
+00:02:08,650 --> 00:02:13,140
+That typical square area is the sample
+variance, or variance for short.
+
+32
+00:02:13,590 --> 00:02:19,130
+Variance shows how much parcels vary, yet
+nobody plans deliveries in square days.
+
+33
+00:02:19,580 --> 00:02:21,680
+You want spread in ordinary days.
+
+34
+00:02:22,130 --> 00:02:25,570
+Imagine a square with an
+area of two square days.
+
+35
+00:02:26,020 --> 00:02:27,300
+How long is one side?
+
+36
+00:02:27,750 --> 00:02:30,830
+We need a length that,
+times itself, makes two.
+
+37
+00:02:31,280 --> 00:02:33,360
+One times one is one, too small.
+
+38
+00:02:33,810 --> 00:02:35,790
+Two times two is four, too big.
+
+39
+00:02:36,240 --> 00:02:38,310
+So the side lies between one and two.
+
+40
+00:02:38,760 --> 00:02:43,040
+A calculator gives about one point
+four one—just under a day and a half.
+
+41
+00:02:43,490 --> 00:02:48,310
+Check it: multiplied by itself,
+that lands very close to two.
+
+42
+00:02:48,760 --> 00:02:52,040
+Finding the side from the area is
+called taking the square root.
+
+43
+00:02:52,490 --> 00:02:56,370
+That brings us back from square
+days to one point four one days.
+
+44
+00:02:56,820 --> 00:02:59,280
+A gap from the average
+is called a deviation.
+
+45
+00:02:59,730 --> 00:03:03,000
+So this spread in days is
+called the standard deviation.
+
+46
+00:03:03,450 --> 00:03:07,160
+To get here from our square area
+of two, we just found its side.
+
+47
+00:03:07,610 --> 00:03:11,960
+In short, standard deviation is
+the square root of variance.
+
+48
+00:03:12,410 --> 00:03:16,380
+To picture that around five, round
+one point four one to one point four.
+
+49
+00:03:16,830 --> 00:03:21,390
+Step down one point four from five
+to reach three point six days.
+
+50
+00:03:21,840 --> 00:03:25,320
+Step up one point four from five
+to reach six point four days.
+
+51
+00:03:25,770 --> 00:03:30,341
+Five of our seven parcels fall inside
+that band: both fours, the five,
+
+52
+00:03:30,341 --> 00:03:31,320
+and both sixes.
+
+53
+00:03:31,770 --> 00:03:36,040
+Standard deviation also compares
+two cafés with the same average.
+
+54
+00:03:36,490 --> 00:03:42,340
+Suppose another café averages five days,
+with a standard deviation of half a day.
+
+55
+00:03:42,790 --> 00:03:46,570
+Its smaller standard deviation
+means more consistent deliveries.
+
+56
+00:03:47,020 --> 00:03:50,290
+A larger one means more
+widely scattered deliveries.
+
+57
+00:03:50,740 --> 00:03:56,280
+Watch out for one trap: one standard
+deviation shows typical spread, not a limit.
+
+58
+00:03:56,730 --> 00:04:02,180
+A parcel can still fall farther away, as
+our three-day and seven-day parcels did.
+
+59
+00:04:02,630 --> 00:04:06,524
+Standard deviation turns variance
+back into everyday units,
+
+60
+00:04:06,524 --> 00:04:10,550
+showing how far deliveries
+typically fall from their average.

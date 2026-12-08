@@ -1,0 +1,370 @@
+1
+00:00:00,800 --> 00:00:05,852
+Imagine two workers at our recycling
+facility are asked to label the same twelve
+
+2
+00:00:05,852 --> 00:00:06,610
+photographs.
+
+3
+00:00:07,060 --> 00:00:12,306
+Each worker decides whether every item is
+plastic or metal without seeing the other
+
+4
+00:00:12,306 --> 00:00:13,380
+worker's answers.
+
+5
+00:00:13,830 --> 00:00:16,281
+Before using their labels
+to teach our computer,
+
+6
+00:00:16,281 --> 00:00:18,120
+we want to know how much they agree.
+
+7
+00:00:18,570 --> 00:00:22,900
+Let's arrange the twelve photographs in
+a row and place both workers' answers
+
+8
+00:00:22,900 --> 00:00:24,250
+beneath each photograph.
+
+9
+00:00:24,700 --> 00:00:27,680
+On eight photographs,
+both workers say Plastic.
+
+10
+00:00:28,130 --> 00:00:30,910
+On two photographs,
+both workers say Metal.
+
+11
+00:00:31,360 --> 00:00:36,680
+On one photograph, the first worker says
+Plastic, while the second says Metal.
+
+12
+00:00:37,130 --> 00:00:42,580
+On another photograph, the first worker
+says Metal, while the second says Plastic.
+
+13
+00:00:43,030 --> 00:00:47,020
+Altogether, their answers match
+on ten of the twelve photographs.
+
+14
+00:00:47,470 --> 00:00:51,330
+Ten divided by twelve gives
+approximately eighty-three percent.
+
+15
+00:00:51,780 --> 00:00:54,930
+This share of matching answers
+is called observed agreement.
+
+16
+00:00:55,380 --> 00:00:58,380
+That sounds quite high, but does
+it tell us the whole story?
+
+17
+00:00:58,830 --> 00:01:01,000
+Look at each worker's answers separately.
+
+18
+00:01:01,450 --> 00:01:06,370
+Both workers use the Plastic label nine
+times and the Metal label three times.
+
+19
+00:01:06,820 --> 00:01:09,880
+Each worker says Plastic
+three-quarters of the time.
+
+20
+00:01:10,330 --> 00:01:12,656
+When both workers use
+the same label often,
+
+21
+00:01:12,656 --> 00:01:15,090
+some matching answers
+could happen by chance.
+
+22
+00:01:15,540 --> 00:01:20,060
+Imagine replacing each worker with
+a small bag containing four cards.
+
+23
+00:01:20,510 --> 00:01:24,850
+Each bag contains three blue Plastic
+cards and one orange Metal card.
+
+24
+00:01:25,300 --> 00:01:28,670
+This gives each bag the same
+mix of answers as its worker.
+
+25
+00:01:29,120 --> 00:01:32,300
+Imagine drawing one card from
+each bag without looking.
+
+26
+00:01:32,750 --> 00:01:37,230
+Sometimes both cards will say Plastic,
+and sometimes both will say Metal.
+
+27
+00:01:37,680 --> 00:01:41,500
+Let's draw a grid showing every possible
+pair of cards from the two bags.
+
+28
+00:01:41,950 --> 00:01:46,079
+Each of the four cards from the first bag
+can be paired with any of the four from
+
+29
+00:01:46,079 --> 00:01:46,640
+the second.
+
+30
+00:01:47,090 --> 00:01:50,190
+Four times four gives
+sixteen equally likely pairs.
+
+31
+00:01:50,640 --> 00:01:55,030
+Three Plastic cards from one bag can
+match three Plastic cards from the other.
+
+32
+00:01:55,480 --> 00:01:59,270
+Three times three gives nine pairs
+where both cards say Plastic.
+
+33
+00:01:59,720 --> 00:02:02,520
+There is also one pair
+where both cards say Metal.
+
+34
+00:02:02,970 --> 00:02:06,250
+Nine plus one gives ten
+matching pairs out of sixteen.
+
+35
+00:02:06,700 --> 00:02:10,300
+Ten divided by sixteen gives
+sixty-two and a half percent.
+
+36
+00:02:10,750 --> 00:02:13,472
+This is called expected
+agreement by chance,
+
+37
+00:02:13,472 --> 00:02:16,380
+based on how often each
+worker uses each label.
+
+38
+00:02:16,830 --> 00:02:20,820
+Now let's draw a bar showing agreement
+from zero to one hundred percent.
+
+39
+00:02:21,270 --> 00:02:25,530
+Mark sixty-two and a half percent as
+our expected agreement by chance.
+
+40
+00:02:25,980 --> 00:02:31,301
+Mark approximately eighty-three point three
+three percent as our workers' observed
+
+41
+00:02:31,301 --> 00:02:31,950
+agreement.
+
+42
+00:02:32,400 --> 00:02:36,708
+The distance between these marks is
+about twenty point eight three percentage
+
+43
+00:02:36,708 --> 00:02:37,100
+points.
+
+44
+00:02:37,550 --> 00:02:40,950
+A percentage point measures the
+difference between two percentages.
+
+45
+00:02:41,400 --> 00:02:44,820
+But how much better than chance
+could our workers possibly do?
+
+46
+00:02:45,270 --> 00:02:50,020
+If they agreed on every photograph, their
+agreement would reach one hundred percent.
+
+47
+00:02:50,470 --> 00:02:55,600
+From sixty-two and a half to one hundred
+is thirty-seven and a half percentage
+
+48
+00:02:55,600 --> 00:02:56,060
+points.
+
+49
+00:02:56,510 --> 00:03:01,344
+Let's compare the improvement our workers
+achieved with the largest improvement they
+
+50
+00:03:01,344 --> 00:03:02,150
+could achieve.
+
+51
+00:03:02,600 --> 00:03:06,844
+Divide their improvement of about twenty
+point eight three by the possible
+
+52
+00:03:06,844 --> 00:03:09,080
+improvement of thirty-seven and a half.
+
+53
+00:03:09,530 --> 00:03:14,700
+Using the exact numbers before rounding
+gives approximately zero point five six.
+
+54
+00:03:15,150 --> 00:03:20,487
+Our workers achieved a little more than
+half of the possible improvement beyond
+
+55
+00:03:20,487 --> 00:03:20,960
+chance.
+
+56
+00:03:21,410 --> 00:03:24,400
+This measure of agreement
+is called Cohen's kappa.
+
+57
+00:03:24,850 --> 00:03:27,600
+We can now write the
+calculation as a short formula.
+
+58
+00:03:28,050 --> 00:03:31,858
+Kappa equals observed agreement
+minus expected agreement,
+
+59
+00:03:31,858 --> 00:03:34,530
+divided by one minus expected agreement.
+
+60
+00:03:34,980 --> 00:03:38,396
+In this formula, we write
+percentages as parts of one,
+
+61
+00:03:38,396 --> 00:03:40,800
+so one represents one hundred percent.
+
+62
+00:03:41,250 --> 00:03:44,729
+A kappa of one means the
+workers agree perfectly,
+
+63
+00:03:44,729 --> 00:03:48,350
+provided there is room for
+agreement beyond chance.
+
+64
+00:03:48,800 --> 00:03:53,789
+A kappa of zero means their agreement
+is exactly what our chance calculation
+
+65
+00:03:53,789 --> 00:03:54,380
+predicts.
+
+66
+00:03:54,830 --> 00:04:00,260
+A negative kappa means they agree less
+often than our chance calculation predicts.
+
+67
+00:04:00,710 --> 00:04:03,890
+If both workers always
+use the same single label,
+
+68
+00:04:03,890 --> 00:04:06,940
+there is no room for
+improvement beyond chance.
+
+69
+00:04:07,390 --> 00:04:11,219
+In that situation, the
+calculation would divide by zero,
+
+70
+00:04:11,219 --> 00:04:13,270
+so kappa has no defined value.
+
+71
+00:04:13,720 --> 00:04:19,230
+Cohen's kappa helps us judge how consistently
+two people label the same examples.
+
+72
+00:04:19,680 --> 00:04:24,544
+Low agreement may tell us that our
+workers need clearer instructions about
+
+73
+00:04:24,544 --> 00:04:25,990
+identifying materials.
+
+74
+00:04:26,440 --> 00:04:30,431
+But even perfect agreement does not
+prove that their answers are correct,
+
+75
+00:04:30,431 --> 00:04:33,110
+because both workers could
+make the same mistake.
+
+76
+00:04:33,560 --> 00:04:34,170
+Remember:
+
+77
+00:04:34,170 --> 00:04:39,728
+Cohen's kappa measures how much of the
+possible agreement beyond chance two people
+
+78
+00:04:39,728 --> 00:04:40,270
+achieve.

@@ -1,0 +1,258 @@
+1
+00:00:00,800 --> 00:00:05,490
+Imagine teaching a computer to read
+handwritten digits on parcel labels.
+
+2
+00:00:05,940 --> 00:00:09,430
+Training improves the network's
+predictions step by step.
+
+3
+00:00:09,880 --> 00:00:13,860
+Should every step stay the same
+size, or get smaller later?
+
+4
+00:00:14,310 --> 00:00:18,810
+One card shows a digit, with the
+answer, zero to nine, on the back.
+
+5
+00:00:19,260 --> 00:00:21,750
+Imagine parking a car in a marked space.
+
+6
+00:00:22,200 --> 00:00:27,380
+When you are far away, you drive faster.
+When you are close, you move slowly.
+
+7
+00:00:27,830 --> 00:00:32,060
+Training can work the same way, with
+big steps early and small steps later.
+
+8
+00:00:32,510 --> 00:00:35,290
+Here is our neural network
+again, beside the card.
+
+9
+00:00:35,740 --> 00:00:40,140
+Remember: the circles are neurons,
+arranged in an input layer,
+
+10
+00:00:40,140 --> 00:00:42,340
+a hidden layer and ten outputs.
+
+11
+00:00:42,790 --> 00:00:45,810
+The lines are connections,
+and each one has a weight.
+
+12
+00:00:46,260 --> 00:00:50,760
+Cyan lines are positive weights,
+and pink lines are negative weights.
+
+13
+00:00:51,210 --> 00:00:53,165
+The numbers flow from left to right,
+
+14
+00:00:53,165 --> 00:00:55,880
+and the loss measures how
+wrong the prediction is.
+
+15
+00:00:56,330 --> 00:00:59,940
+Then the gradients flow back from
+right to left, shown in orange.
+
+16
+00:01:00,390 --> 00:01:04,289
+If the gradient is positive,
+raising the weight raises the loss,
+
+17
+00:01:04,289 --> 00:01:05,690
+so we lower the weight.
+
+18
+00:01:06,140 --> 00:01:10,850
+Remember: each step changes a weight by
+the learning rate times the gradient.
+
+19
+00:01:11,300 --> 00:01:15,528
+A plan that changes the learning rate
+during training is called a learning-rate
+
+20
+00:01:15,528 --> 00:01:16,010
+schedule.
+
+21
+00:01:16,460 --> 00:01:21,110
+Look at one cyan line, weight A. It
+starts at two, and the loss is high.
+
+22
+00:01:21,560 --> 00:01:24,372
+To see only the effect
+of the learning rate,
+
+23
+00:01:24,372 --> 00:01:27,120
+we keep the gradient
+at two for four steps.
+
+24
+00:01:27,570 --> 00:01:30,070
+We start with a learning
+rate of zero point two.
+
+25
+00:01:30,520 --> 00:01:35,120
+Step one: zero point two times two
+gives a change of zero point four.
+
+26
+00:01:35,570 --> 00:01:38,750
+Two minus zero point four
+gives one point six.
+
+27
+00:01:39,200 --> 00:01:42,300
+A long arrow shows this
+step, and the loss goes down.
+
+28
+00:01:42,750 --> 00:01:44,610
+Step two uses the same rate:
+
+29
+00:01:44,610 --> 00:01:48,330
+one point six minus zero point
+four gives one point two.
+
+30
+00:01:48,780 --> 00:01:53,200
+A second long arrow shows this
+step, and the prediction improves.
+
+31
+00:01:53,650 --> 00:01:56,940
+Now we cut the learning rate
+in half, to zero point one.
+
+32
+00:01:57,390 --> 00:02:01,917
+Lowering the rate at set steps, like
+a stair, is called a step schedule.
+
+33
+00:02:01,917 --> 00:02:03,300
+Here we lower it once.
+
+34
+00:02:03,750 --> 00:02:08,680
+Step three: zero point one times two
+gives a change of zero point two.
+
+35
+00:02:09,130 --> 00:02:14,900
+One point two minus zero point two gives
+one. A shorter arrow shows a smaller step.
+
+36
+00:02:15,350 --> 00:02:19,411
+Step four: one minus zero point
+two gives zero point eight,
+
+37
+00:02:19,411 --> 00:02:21,200
+with a fourth short arrow.
+
+38
+00:02:21,650 --> 00:02:27,410
+Compare all four arrows: each late
+step is half as long as an early step.
+
+39
+00:02:27,860 --> 00:02:33,180
+Now let the gradient change as it does in
+real training, and watch the loss curve.
+
+40
+00:02:33,630 --> 00:02:36,190
+Big early steps lower the loss fast.
+
+41
+00:02:36,640 --> 00:02:40,450
+Near the lowest loss, a big step
+jumps past the best weight.
+
+42
+00:02:40,900 --> 00:02:45,330
+The gradient changes sign and pushes
+back, so the loss bounces up and down.
+
+43
+00:02:45,780 --> 00:02:50,500
+After the rate drops, smaller steps stop
+the bouncing, and the loss settles.
+
+44
+00:02:50,950 --> 00:02:56,000
+Look at the formula box. First, multiply
+the current learning rate by the gradient.
+
+45
+00:02:56,450 --> 00:02:57,393
+Then subtract:
+
+46
+00:02:57,393 --> 00:03:02,240
+new weight equals old weight minus
+current learning rate times gradient.
+
+47
+00:03:02,690 --> 00:03:05,750
+We say current, because the
+rate changes during training.
+
+48
+00:03:06,200 --> 00:03:09,660
+Use a learning-rate schedule
+when training takes many steps.
+
+49
+00:03:10,110 --> 00:03:14,260
+Watch out for two mistakes: lowering
+the rate too early, or too late.
+
+50
+00:03:14,710 --> 00:03:19,500
+Too early gives tiny steps far from
+the best weight, so training is slow.
+
+51
+00:03:19,950 --> 00:03:23,350
+Too late leaves big steps
+bouncing near the lowest loss.
+
+52
+00:03:23,800 --> 00:03:27,480
+Lower the rate when the loss
+curve stops falling fast.
+
+53
+00:03:27,930 --> 00:03:32,112
+A learning-rate schedule takes big
+steps early and small steps later,
+
+54
+00:03:32,112 --> 00:03:33,870
+so training settles smoothly.

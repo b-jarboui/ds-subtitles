@@ -1,0 +1,185 @@
+1
+00:00:00,800 --> 00:00:04,790
+Imagine your teacher wants to know
+whether quiz cards would help Maya learn.
+
+2
+00:00:05,240 --> 00:00:09,290
+With the cards, Maya tries to remember
+each answer before she checks it.
+
+3
+00:00:09,740 --> 00:00:13,590
+With the review sheet, she reads
+the questions and answers together.
+
+4
+00:00:14,040 --> 00:00:17,380
+After practice, she takes
+a quiz worth ten points.
+
+5
+00:00:17,830 --> 00:00:20,380
+Picture the same
+afternoon as two drawings.
+
+6
+00:00:20,830 --> 00:00:23,040
+Maya works alone in both drawings.
+
+7
+00:00:23,490 --> 00:00:26,560
+Put a review sheet on
+the desk in one picture.
+
+8
+00:00:27,010 --> 00:00:28,860
+Put quiz cards on the desk in the other.
+
+9
+00:00:29,310 --> 00:00:33,920
+Imagine six glowing blocks beside
+the sheet, one for each quiz point.
+
+10
+00:00:34,370 --> 00:00:37,360
+Imagine eight glowing
+blocks beside the cards.
+
+11
+00:00:37,810 --> 00:00:40,120
+These are two imagined
+scores for the same student.
+
+12
+00:00:40,570 --> 00:00:44,060
+Each picture shows a score Maya
+would get if she used that activity.
+
+13
+00:00:44,510 --> 00:00:47,760
+A score she would get under one
+choice is called a potential outcome.
+
+14
+00:00:48,210 --> 00:00:51,960
+Maya has a potential outcome for
+the sheet and another for the cards.
+
+15
+00:00:52,410 --> 00:00:55,640
+Here the teacher sets up a test
+to compare the activities.
+
+16
+00:00:56,090 --> 00:00:59,910
+A choice the teacher can give a student
+in the test is called a treatment.
+
+17
+00:01:00,360 --> 00:01:03,470
+Here the two treatment
+choices are cards and a sheet.
+
+18
+00:01:03,920 --> 00:01:07,670
+How many points would Maya gain if
+she used cards in place of the sheet?
+
+19
+00:01:08,120 --> 00:01:09,940
+Let's put the two stacks side by side.
+
+20
+00:01:10,390 --> 00:01:14,140
+Start at the bottom and match each
+sheet block with a cards block.
+
+21
+00:01:14,590 --> 00:01:16,190
+All six sheet blocks have a match.
+
+22
+00:01:16,640 --> 00:01:18,090
+Look at the top of the cards stack.
+
+23
+00:01:18,540 --> 00:01:20,140
+Two blocks there have no match.
+
+24
+00:01:20,590 --> 00:01:24,240
+Those two blocks show how many
+points the cards would add for Maya.
+
+25
+00:01:24,690 --> 00:01:28,830
+That difference for one person is
+called the individual treatment effect.
+
+26
+00:01:29,280 --> 00:01:34,020
+We compare the same student under the same
+conditions, changing only the activity.
+
+27
+00:01:34,470 --> 00:01:37,340
+We can write the steps in a
+short line called a formula.
+
+28
+00:01:37,790 --> 00:01:42,420
+Maya's treatment effect equals her score
+with cards minus her score with the sheet.
+
+29
+00:01:42,870 --> 00:01:45,190
+Eight minus six equals two points.
+
+30
+00:01:45,640 --> 00:01:50,750
+Use this comparison to say how many points
+the activity itself would add for Maya.
+
+31
+00:01:51,200 --> 00:01:53,140
+Now let the real afternoon play out.
+
+32
+00:01:53,590 --> 00:01:56,080
+Suppose Maya gets the
+cards and scores eight.
+
+33
+00:01:56,530 --> 00:01:59,210
+Six is the sheet score we
+pictured for this example.
+
+34
+00:01:59,660 --> 00:02:03,160
+In a real test, her sheet score
+for that afternoon stays hidden.
+
+35
+00:02:03,610 --> 00:02:06,330
+A classmate's sheet score
+may be easy to find.
+
+36
+00:02:06,780 --> 00:02:09,310
+You might want to put that
+score above Maya's sheet desk.
+
+37
+00:02:09,760 --> 00:02:13,460
+The classmate may have known more
+or less than Maya before practice.
+
+38
+00:02:13,910 --> 00:02:18,095
+Maya's individual treatment effect
+compares her two possible scores,
+
+39
+00:02:18,095 --> 00:02:19,880
+even though you see only one.

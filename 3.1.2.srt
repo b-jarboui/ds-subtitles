@@ -1,0 +1,224 @@
+1
+00:00:00,800 --> 00:00:02,600
+Our bookstore also sells online.
+
+2
+00:00:03,050 --> 00:00:06,770
+The website sends each order to
+you as a small block of text.
+
+3
+00:00:07,220 --> 00:00:09,700
+Let's look at one of these
+blocks: order one oh three.
+
+4
+00:00:10,150 --> 00:00:14,290
+At the top, it says: order,
+one oh three. Store, North.
+
+5
+00:00:14,740 --> 00:00:18,580
+Then it says: items. And
+under items, there is a list.
+
+6
+00:00:19,030 --> 00:00:23,060
+The first item: book B two,
+one copy, price twenty.
+
+7
+00:00:23,510 --> 00:00:27,930
+The second item: book B three,
+two copies, price fifteen.
+
+8
+00:00:28,380 --> 00:00:31,802
+Each part has a name and a
+value. In "store: North",
+
+9
+00:00:31,802 --> 00:00:34,500
+the name is store and the value is North.
+
+10
+00:00:34,950 --> 00:00:40,330
+Curly brackets wrap the whole order.
+Square brackets wrap the list of items.
+
+11
+00:00:40,780 --> 00:00:45,240
+This way of writing records is called
+JSON. You say it like the name Jason.
+
+12
+00:00:45,690 --> 00:00:49,070
+It is one of the most common
+ways for websites to send data.
+
+13
+00:00:49,520 --> 00:00:53,550
+A record is everything we know
+about one thing, here one order.
+
+14
+00:00:54,000 --> 00:00:58,660
+Notice the shape. One order holds a
+list, and the list holds two items.
+
+15
+00:00:59,110 --> 00:01:01,990
+Something sitting inside
+something else is called nested.
+
+16
+00:01:02,440 --> 00:01:04,830
+It is like a shopping
+bag that holds two books.
+
+17
+00:01:05,280 --> 00:01:10,504
+This shape is natural for the website.
+But our sales table, from the last lesson,
+
+18
+00:01:10,504 --> 00:01:11,020
+is flat.
+
+19
+00:01:11,470 --> 00:01:15,980
+Flat means rows and columns only,
+with one value in each cell.
+
+20
+00:01:16,430 --> 00:01:19,980
+A cell cannot hold a whole list.
+So how do we fit this order in?
+
+21
+00:01:20,430 --> 00:01:23,130
+The idea: give each item its own row.
+
+22
+00:01:23,580 --> 00:01:26,740
+Let's take the books out of the bag,
+and put each one on its own line.
+
+23
+00:01:27,190 --> 00:01:30,890
+Row one: book B two,
+one copy, price twenty.
+
+24
+00:01:31,340 --> 00:01:35,430
+Row two: book B three,
+two copies, price fifteen.
+
+25
+00:01:35,880 --> 00:01:39,060
+But wait. Which order did each
+book come from? Which shop?
+
+26
+00:01:39,510 --> 00:01:43,110
+The bag told us that once, at the
+top. Now each row must say it again.
+
+27
+00:01:43,560 --> 00:01:46,350
+So we copy the order
+fields onto every row.
+
+28
+00:01:46,800 --> 00:01:51,699
+The JSON has no line numbers, so we
+add them: line one and line two,
+
+29
+00:01:51,699 --> 00:01:53,860
+in the order the items appear.
+
+30
+00:01:54,310 --> 00:02:00,714
+Row one becomes: order one oh three, store
+North, line one, book B two, one copy,
+
+31
+00:02:00,714 --> 00:02:01,900
+twenty dollars.
+
+32
+00:02:02,350 --> 00:02:08,515
+Row two becomes: order one oh three,
+store North, line two, book B three,
+
+33
+00:02:08,515 --> 00:02:10,880
+two copies, fifteen dollars.
+
+34
+00:02:11,330 --> 00:02:15,610
+This is called flattening: one nested
+record becomes several flat rows.
+
+35
+00:02:16,060 --> 00:02:17,610
+Let's check that nothing was lost.
+
+36
+00:02:18,060 --> 00:02:21,400
+Row one is worth one times
+twenty: twenty dollars.
+
+37
+00:02:21,850 --> 00:02:25,260
+Row two is worth two times
+fifteen: thirty dollars.
+
+38
+00:02:25,710 --> 00:02:30,560
+Twenty plus thirty is fifty. That is
+the full value of order one oh three.
+
+39
+00:02:31,010 --> 00:02:36,450
+In short: one row for each item, plus
+the order fields copied onto every row.
+
+40
+00:02:36,900 --> 00:02:41,379
+This is what flattening is for. Most
+tables and charts need flat rows,
+
+41
+00:02:41,379 --> 00:02:43,810
+and most websites send nested records.
+
+42
+00:02:44,260 --> 00:02:49,320
+Here is a common trap. After flattening,
+order one oh three appears twice.
+
+43
+00:02:49,770 --> 00:02:54,090
+If you now count rows, you will think
+there were two orders. There was only one.
+
+44
+00:02:54,540 --> 00:02:59,300
+Rows now mean items, not orders. We will
+look at this carefully in a later lesson.
+
+45
+00:02:59,750 --> 00:03:04,140
+Next, we will see how the website
+sends many orders, a few at a time.
+
+46
+00:03:04,590 --> 00:03:09,871
+In one sentence: flattening turns one
+nested record into one flat row per item,
+
+47
+00:03:09,871 --> 00:03:12,010
+with the shared fields repeated.

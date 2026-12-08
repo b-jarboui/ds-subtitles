@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:05,680
+In the last lesson, one variable held
+one temperature, like one labelled box.
+
+2
+00:00:06,130 --> 00:00:09,800
+But our greenhouse sensor records
+a temperature every day at noon.
+
+3
+00:00:10,250 --> 00:00:14,160
+Let's collect one week of these
+readings, Monday to Sunday.
+
+4
+00:00:14,610 --> 00:00:15,890
+Monday: twenty degrees.
+
+5
+00:00:16,340 --> 00:00:17,750
+Tuesday: twenty-two.
+
+6
+00:00:18,200 --> 00:00:19,800
+Wednesday: twenty-five.
+
+7
+00:00:20,250 --> 00:00:22,630
+Thursday: thirty. A hot day.
+
+8
+00:00:23,080 --> 00:00:24,460
+Friday: twenty-four.
+
+9
+00:00:24,910 --> 00:00:26,440
+Saturday: twenty-one.
+
+10
+00:00:26,890 --> 00:00:28,500
+Sunday: twenty-six.
+
+11
+00:00:28,950 --> 00:00:33,860
+We could make seven boxes with seven
+names, one per day. That gets messy fast.
+
+12
+00:00:34,310 --> 00:00:37,950
+Imagine a month, or a year.
+Hundreds of names to remember.
+
+13
+00:00:38,400 --> 00:00:43,110
+Instead, let's glue seven boxes side
+by side into one row, in day order.
+
+14
+00:00:43,560 --> 00:00:45,790
+The whole row gets one name: readings.
+
+15
+00:00:46,240 --> 00:00:51,999
+A row of values like this is called an
+array. An array keeps many values, in order,
+
+16
+00:00:51,999 --> 00:00:53,040
+under one name.
+
+17
+00:00:53,490 --> 00:00:58,755
+In plain Python, the same row is called
+a list. Data tools call it an array.
+
+18
+00:00:58,755 --> 00:01:00,210
+The idea is the same.
+
+19
+00:01:00,660 --> 00:01:06,340
+On screen, the code shows the values inside
+square brackets, separated by commas.
+
+20
+00:01:06,790 --> 00:01:09,880
+Now your boss asks: what was
+the temperature on Thursday?
+
+21
+00:01:10,330 --> 00:01:14,130
+The array holds all seven values.
+How do we take out just one?
+
+22
+00:01:14,580 --> 00:01:19,060
+We say where it sits in the row. That
+place is called its position, or its index.
+
+23
+00:01:19,510 --> 00:01:24,790
+Here is the surprise: the computer counts
+positions starting from zero, not one.
+
+24
+00:01:25,240 --> 00:01:28,340
+Think of it as: how many steps
+from the start of the row?
+
+25
+00:01:28,790 --> 00:01:34,270
+Monday is the first box. It is zero steps
+from the start, so it has index zero.
+
+26
+00:01:34,720 --> 00:01:37,600
+Tuesday is one step along, so index one.
+
+27
+00:01:38,050 --> 00:01:39,450
+Wednesday, index two.
+
+28
+00:01:39,900 --> 00:01:41,620
+Thursday, index three.
+
+29
+00:01:42,070 --> 00:01:47,270
+Friday four, Saturday five, and
+Sunday, the last box, index six.
+
+30
+00:01:47,720 --> 00:01:50,350
+Seven boxes, numbered zero to six.
+
+31
+00:01:50,800 --> 00:01:53,782
+To ask for Thursday, we
+write the name readings,
+
+32
+00:01:53,782 --> 00:01:56,080
+followed by three in square brackets.
+
+33
+00:01:56,530 --> 00:01:59,656
+The computer starts at the
+beginning, takes three steps,
+
+34
+00:01:59,656 --> 00:02:01,330
+and reads the box it lands on.
+
+35
+00:02:01,780 --> 00:02:04,500
+Thirty. Thursday was thirty degrees.
+
+36
+00:02:04,950 --> 00:02:08,770
+Getting one value from an array by
+its position is called indexing.
+
+37
+00:02:09,220 --> 00:02:13,230
+Let's try two more. Readings at
+index zero gives twenty, Monday.
+
+38
+00:02:13,680 --> 00:02:17,740
+Readings at index six gives
+twenty-six, Sunday, the last day.
+
+39
+00:02:18,190 --> 00:02:22,040
+What is this useful for? The whole
+week travels together under one name.
+
+40
+00:02:22,490 --> 00:02:26,090
+Yet you can still reach any
+single day in one short step.
+
+41
+00:02:26,540 --> 00:02:29,510
+Here is a common trap: counting
+from one out of habit.
+
+42
+00:02:29,960 --> 00:02:33,410
+Thursday is the fourth day,
+but its index is three.
+
+43
+00:02:33,860 --> 00:02:36,463
+If you ask for index four,
+thinking of Thursday,
+
+44
+00:02:36,463 --> 00:02:38,470
+you get Friday's twenty-four instead.
+
+45
+00:02:38,920 --> 00:02:41,910
+The computer gives no warning.
+The number just looks normal.
+
+46
+00:02:42,360 --> 00:02:45,480
+And if you ask for index seven,
+there is no box there at all.
+
+47
+00:02:45,930 --> 00:02:50,433
+The computer stops and says:
+index out of range. That means:
+
+48
+00:02:50,433 --> 00:02:52,610
+this position does not exist.
+
+49
+00:02:53,060 --> 00:02:57,790
+In the next lesson, we pick out many days
+at once, using a yes-or-no question.
+
+50
+00:02:58,240 --> 00:03:03,736
+In one sentence: an array keeps values
+in order under one name, and an index,
+
+51
+00:03:03,736 --> 00:03:06,520
+counted from zero, picks one value out.

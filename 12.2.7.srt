@@ -1,0 +1,274 @@
+1
+00:00:00,800 --> 00:00:03,060
+Imagine you are choosing
+between two used bikes.
+
+2
+00:00:03,510 --> 00:00:06,380
+Both bikes have travelled
+three thousand kilometres.
+
+3
+00:00:06,830 --> 00:00:09,480
+Would you say that both bikes
+have been used equally heavily?
+
+4
+00:00:09,930 --> 00:00:12,810
+Let's look at bikes four and
+five from our training bikes.
+
+5
+00:00:13,260 --> 00:00:16,520
+We draw two cards showing the
+age and mileage of each bike.
+
+6
+00:00:16,970 --> 00:00:19,450
+Mileage is the total distance
+a bike has travelled.
+
+7
+00:00:19,900 --> 00:00:21,500
+Bike four is one year old.
+
+8
+00:00:21,950 --> 00:00:23,430
+Bike five is six years old.
+
+9
+00:00:23,880 --> 00:00:27,160
+Both have the same mileage, but
+their ages are very different.
+
+10
+00:00:27,610 --> 00:00:32,000
+Let's draw three thousand kilometres
+as thirty blocks for each bike.
+
+11
+00:00:32,450 --> 00:00:35,110
+Each block represents
+one hundred kilometres.
+
+12
+00:00:35,560 --> 00:00:39,430
+Bike four has travelled all these
+kilometres in its first recorded year.
+
+13
+00:00:39,880 --> 00:00:43,250
+Bike five has had six years
+to travel the same distance.
+
+14
+00:00:43,700 --> 00:00:47,930
+Let's imagine sharing its mileage
+equally across those six years.
+
+15
+00:00:48,380 --> 00:00:51,080
+We draw six boxes, one for each year.
+
+16
+00:00:51,530 --> 00:00:54,500
+We share the thirty blocks
+equally between the six boxes.
+
+17
+00:00:54,950 --> 00:00:59,750
+Each box receives five blocks, which
+represent five hundred kilometres.
+
+18
+00:01:00,200 --> 00:01:03,510
+Bike four has travelled three
+thousand kilometres per year.
+
+19
+00:01:03,960 --> 00:01:07,650
+Bike five has travelled an average
+of five hundred kilometres per year.
+
+20
+00:01:08,100 --> 00:01:13,420
+This does not mean bike five travelled
+exactly five hundred kilometres every year.
+
+21
+00:01:13,870 --> 00:01:17,340
+We are describing its total use
+as an average for each year.
+
+22
+00:01:17,790 --> 00:01:21,310
+Now we can see a difference that
+mileage alone does not show.
+
+23
+00:01:21,760 --> 00:01:26,380
+Age and mileage are both features,
+pieces of information we give our model.
+
+24
+00:01:26,830 --> 00:01:31,580
+We can combine these two features to create
+a new feature called mileage per year.
+
+25
+00:01:32,030 --> 00:01:36,920
+Combining features in this way is one
+way to create a feature interaction.
+
+26
+00:01:37,370 --> 00:01:38,650
+Let's try another pair of bikes.
+
+27
+00:01:39,100 --> 00:01:43,450
+Bike six is four years old and has
+travelled four thousand kilometres.
+
+28
+00:01:43,900 --> 00:01:47,790
+We share four thousand kilometres
+equally across four years.
+
+29
+00:01:48,240 --> 00:01:50,690
+That gives us one thousand
+kilometres per year.
+
+30
+00:01:51,140 --> 00:01:55,800
+Bike seven is one year old and has also
+travelled four thousand kilometres.
+
+31
+00:01:56,250 --> 00:02:00,490
+Four thousand divided by one gives us
+four thousand kilometres per year.
+
+32
+00:02:00,940 --> 00:02:04,960
+Again, the same mileage tells a
+different story when we consider age.
+
+33
+00:02:05,410 --> 00:02:07,950
+Now a new Falcon bike
+arrives on our website.
+
+34
+00:02:08,400 --> 00:02:10,760
+It has travelled six hundred kilometres.
+
+35
+00:02:11,210 --> 00:02:15,070
+Its recorded age is zero because
+the bike is still in its first year.
+
+36
+00:02:15,520 --> 00:02:18,140
+But we cannot divide six hundred by zero.
+
+37
+00:02:18,590 --> 00:02:22,670
+Imagine trying to share six hundred
+kilometres between zero boxes.
+
+38
+00:02:23,120 --> 00:02:25,830
+There are no boxes to
+receive the kilometres.
+
+39
+00:02:26,280 --> 00:02:29,040
+We need a rule for bikes
+with a recorded age of zero.
+
+40
+00:02:29,490 --> 00:02:33,430
+For this calculation, we treat
+an age of zero as one year.
+
+41
+00:02:33,880 --> 00:02:37,760
+Six hundred divided by one gives us
+six hundred kilometres per year.
+
+42
+00:02:38,210 --> 00:02:41,910
+This is a useful estimate, not
+the bike's exact yearly mileage.
+
+43
+00:02:42,360 --> 00:02:45,410
+We can now write our
+calculation as a short formula.
+
+44
+00:02:45,860 --> 00:02:49,210
+Mileage per year equals
+mileage divided by age.
+
+45
+00:02:49,660 --> 00:02:52,340
+When age is zero, we use one instead.
+
+46
+00:02:52,790 --> 00:02:55,460
+We choose this rule before
+our model starts learning.
+
+47
+00:02:55,910 --> 00:02:59,530
+We use the same rule for our
+training bikes and every new bike.
+
+48
+00:02:59,980 --> 00:03:04,585
+Another new bike arrives with a mileage
+of six thousand kilometres and an age of
+
+49
+00:03:04,585 --> 00:03:04,930
+three.
+
+50
+00:03:05,380 --> 00:03:09,710
+Six thousand divided by three gives
+us two thousand kilometres per year.
+
+51
+00:03:10,160 --> 00:03:14,990
+We can give our model age, mileage and
+mileage per year as three separate features.
+
+52
+00:03:15,440 --> 00:03:19,210
+The new feature helps our model learn
+how heavily a bike has been used.
+
+53
+00:03:19,660 --> 00:03:23,680
+But a bike with high mileage per year
+is not necessarily in poor condition.
+
+54
+00:03:24,130 --> 00:03:27,120
+We still need other information,
+such as the condition of the bike.
+
+55
+00:03:27,570 --> 00:03:28,090
+Remember:
+
+56
+00:03:28,090 --> 00:03:32,889
+combine related features when their
+combination reveals something that each feature
+
+57
+00:03:32,889 --> 00:03:33,930
+alone cannot show.

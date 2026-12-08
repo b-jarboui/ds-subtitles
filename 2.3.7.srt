@@ -1,0 +1,220 @@
+1
+00:00:00,800 --> 00:00:04,900
+You help the bus service decide
+which areas to study first.
+
+2
+00:00:05,350 --> 00:00:07,810
+Where are there more trips for
+each person who lives there?
+
+3
+00:00:08,260 --> 00:00:11,180
+Draw three shapes for
+three parts of the city.
+
+4
+00:00:11,630 --> 00:00:12,570
+Put North at the top.
+
+5
+00:00:13,020 --> 00:00:15,500
+Put Center in the middle
+and South at the bottom.
+
+6
+00:00:15,950 --> 00:00:18,010
+North has eight thousand bus trips a day.
+
+7
+00:00:18,460 --> 00:00:19,690
+Center has six thousand.
+
+8
+00:00:20,140 --> 00:00:21,430
+South has five thousand.
+
+9
+00:00:21,880 --> 00:00:25,260
+Shade the shapes so that more
+trips give a darker shade.
+
+10
+00:00:25,710 --> 00:00:29,070
+A key beside the map shows the
+count that goes with each shade.
+
+11
+00:00:29,520 --> 00:00:31,280
+North is darkest on this map.
+
+12
+00:00:31,730 --> 00:00:36,250
+A map that uses one shade per area to
+show a number is called a choropleth.
+
+13
+00:00:36,700 --> 00:00:39,360
+Now write the number of
+residents in each area.
+
+14
+00:00:39,810 --> 00:00:42,060
+A resident is a person who lives there.
+
+15
+00:00:42,510 --> 00:00:44,430
+North has forty thousand residents.
+
+16
+00:00:44,880 --> 00:00:46,220
+Center has ten thousand.
+
+17
+00:00:46,670 --> 00:00:48,240
+South has twenty-five thousand.
+
+18
+00:00:48,690 --> 00:00:53,670
+Think of giving each area the same size
+group of people before you compare.
+
+19
+00:00:54,120 --> 00:00:57,670
+Start at North and split its
+residents into groups of ten.
+
+20
+00:00:58,120 --> 00:01:01,260
+Forty thousand residents
+make four thousand groups.
+
+21
+00:01:01,710 --> 00:01:06,140
+Share eight thousand trips across those
+groups to get two trips per group.
+
+22
+00:01:06,590 --> 00:01:08,700
+Center has one thousand groups of ten.
+
+23
+00:01:09,150 --> 00:01:13,430
+Share six thousand trips across those
+groups to get six trips per group.
+
+24
+00:01:13,880 --> 00:01:16,350
+South has two thousand five
+hundred groups of ten.
+
+25
+00:01:16,800 --> 00:01:21,190
+Share five thousand trips across those
+groups to get two trips per group.
+
+26
+00:01:21,640 --> 00:01:25,040
+The number of trips for a fixed
+number of residents is called a rate.
+
+27
+00:01:25,490 --> 00:01:29,520
+We can share each group’s trips again,
+this time across its ten people.
+
+28
+00:01:29,970 --> 00:01:34,100
+Two trips across ten people gives
+two tenths of a trip per person.
+
+29
+00:01:34,550 --> 00:01:38,370
+Six trips across ten people
+gives six tenths per person.
+
+30
+00:01:38,820 --> 00:01:41,660
+North has zero point
+two trips per resident.
+
+31
+00:01:42,110 --> 00:01:45,010
+Center has zero point
+six trips per resident.
+
+32
+00:01:45,460 --> 00:01:48,410
+South has zero point
+two trips per resident.
+
+33
+00:01:48,860 --> 00:01:51,310
+Write the unit as daily
+trips per resident.
+
+34
+00:01:51,760 --> 00:01:53,310
+Here, per means for each.
+
+35
+00:01:53,760 --> 00:01:58,290
+An average can be part of a trip because it
+shares the total across the whole group.
+
+36
+00:01:58,740 --> 00:02:02,080
+Now shade the map by trips per
+resident and read the new key.
+
+37
+00:02:02,530 --> 00:02:06,270
+Center is darkest, while North
+and South have the same shade.
+
+38
+00:02:06,720 --> 00:02:09,060
+The number we divide by is
+called the denominator.
+
+39
+00:02:09,510 --> 00:02:11,480
+Here is the formula in words.
+
+40
+00:02:11,930 --> 00:02:16,320
+Trips per resident equals daily trips
+divided by the number of residents.
+
+41
+00:02:16,770 --> 00:02:20,620
+Use the rate map to compare areas
+with different numbers of residents.
+
+42
+00:02:21,070 --> 00:02:23,980
+Use the count map when you want
+to see the total number of trips.
+
+43
+00:02:24,430 --> 00:02:30,035
+A common trap is to treat trips per resident
+as a record of how often each resident
+
+44
+00:02:30,035 --> 00:02:30,440
+rides.
+
+45
+00:02:30,890 --> 00:02:34,910
+Some of the trips counted in an area
+may come from people who live elsewhere.
+
+46
+00:02:35,360 --> 00:02:40,625
+A rate map divides trips by residents
+before shading each area so you can compare
+
+47
+00:02:40,625 --> 00:02:42,250
+areas of different sizes.

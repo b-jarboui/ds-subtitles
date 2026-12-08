@@ -1,0 +1,272 @@
+1
+00:00:00,800 --> 00:00:02,650
+Back to our bag of eight tiles.
+
+2
+00:00:03,100 --> 00:00:08,380
+Tiles one to five are blue. Tiles
+six, seven and eight are orange.
+
+3
+00:00:08,830 --> 00:00:13,350
+Last time, you drew two tiles one after
+the other, and the order mattered.
+
+4
+00:00:13,800 --> 00:00:15,860
+We found fifty-six arrangements.
+
+5
+00:00:16,310 --> 00:00:20,550
+Now the game changes. You reach
+in and grab two tiles at once.
+
+6
+00:00:21,000 --> 00:00:26,110
+You open your hand, and you see two tiles
+side by side. Neither one came first.
+
+7
+00:00:26,560 --> 00:00:29,980
+Your friend asks: how many different
+pairs could be in your hand?
+
+8
+00:00:30,430 --> 00:00:34,350
+Let's warm up again with three
+tiles: one, two and three.
+
+9
+00:00:34,800 --> 00:00:40,441
+Last time, we found six arrangements:
+one-two, one-three, two-one, two-three,
+
+10
+00:00:40,441 --> 00:00:41,980
+three-one, three-two.
+
+11
+00:00:42,430 --> 00:00:46,530
+Let's put them in a grid, and light up
+the ones that hold the same two tiles.
+
+12
+00:00:46,980 --> 00:00:50,230
+One-two and two-one: the
+same pair in your hand.
+
+13
+00:00:50,680 --> 00:00:53,780
+One-three and three-one: the same pair.
+
+14
+00:00:54,230 --> 00:00:57,140
+Two-three and three-two: the same pair.
+
+15
+00:00:57,590 --> 00:01:01,060
+So the six arrangements
+fold into just three pairs.
+
+16
+00:01:01,510 --> 00:01:05,090
+Every pair showed up exactly
+twice: once in each order.
+
+17
+00:01:05,540 --> 00:01:08,680
+A group where the order does not
+matter is called a combination.
+
+18
+00:01:09,130 --> 00:01:12,630
+So with three tiles, there
+are three combinations of two.
+
+19
+00:01:13,080 --> 00:01:17,170
+Now the eight tiles. We already know
+there are fifty-six arrangements.
+
+20
+00:01:17,620 --> 00:01:23,737
+Again, every pair appears twice. Tile
+one with tile two appears as one-two,
+
+21
+00:01:23,737 --> 00:01:24,960
+and as two-one.
+
+22
+00:01:25,410 --> 00:01:27,470
+So we fold the fifty-six in half.
+
+23
+00:01:27,920 --> 00:01:30,570
+Fifty-six divided by
+two makes twenty-eight.
+
+24
+00:01:31,020 --> 00:01:32,880
+There are twenty-eight
+different pairs you could hold.
+
+25
+00:01:33,330 --> 00:01:35,380
+Now the short version, in one line.
+
+26
+00:01:35,830 --> 00:01:39,800
+Number of pairs equals the number
+of arrangements, divided by two.
+
+27
+00:01:40,250 --> 00:01:44,400
+Why two? Because two tiles can be
+lined up in exactly two orders.
+
+28
+00:01:44,850 --> 00:01:48,990
+Now a chance question. What is the chance
+that both tiles in your hand are orange?
+
+29
+00:01:49,440 --> 00:01:54,360
+Let's list the orange pairs. Six with
+seven. Six with eight. Seven with eight.
+
+30
+00:01:54,810 --> 00:01:56,960
+That is three pairs, out of twenty-eight.
+
+31
+00:01:57,410 --> 00:01:59,520
+So the chance is three
+out of twenty-eight.
+
+32
+00:01:59,970 --> 00:02:02,224
+Let's check with last lesson. In order,
+
+33
+00:02:02,224 --> 00:02:05,230
+there were six orange
+arrangements out of fifty-six.
+
+34
+00:02:05,680 --> 00:02:08,603
+Cut both numbers of six
+out of fifty-six in half,
+
+35
+00:02:08,603 --> 00:02:10,870
+and you get three out of twenty-eight.
+
+36
+00:02:11,320 --> 00:02:12,490
+So they are the same share.
+
+37
+00:02:12,940 --> 00:02:15,616
+Order or no order, the chance is the same,
+
+38
+00:02:15,616 --> 00:02:18,420
+as long as both counts
+follow the same rule.
+
+39
+00:02:18,870 --> 00:02:20,260
+Let's count the other pairs too.
+
+40
+00:02:20,710 --> 00:02:25,020
+Both blue: five blue choices for
+the first tile, then four are left.
+
+41
+00:02:25,470 --> 00:02:30,030
+Five times four makes twenty
+arrangements. Halved, that is ten pairs.
+
+42
+00:02:30,480 --> 00:02:31,895
+One blue and one orange:
+
+43
+00:02:31,895 --> 00:02:36,080
+each of the five blue tiles can go
+with each of the three orange tiles.
+
+44
+00:02:36,530 --> 00:02:40,582
+Five times three makes fifteen
+pairs. No halving here:
+
+45
+00:02:40,582 --> 00:02:45,460
+we always named the blue tile
+first, so no pair was listed twice.
+
+46
+00:02:45,910 --> 00:02:51,290
+Ten, plus three, plus fifteen makes
+twenty-eight. Every pair is counted once.
+
+47
+00:02:51,740 --> 00:02:55,970
+What are combinations for? Whenever you
+pick a group and only care who is in it.
+
+48
+00:02:56,420 --> 00:02:59,802
+For example: choosing two people
+from eight to form a team.
+
+49
+00:02:59,802 --> 00:03:01,980
+There are twenty-eight possible teams.
+
+50
+00:03:02,430 --> 00:03:05,230
+Here is a common trap:
+mixing the two counts.
+
+51
+00:03:05,680 --> 00:03:10,450
+Say you list the three orange pairs,
+but divide by fifty-six arrangements.
+
+52
+00:03:10,900 --> 00:03:14,670
+You get three out of fifty-six:
+only half the true chance.
+
+53
+00:03:15,120 --> 00:03:19,040
+The pairs were counted without
+order, but the fifty-six with order.
+
+54
+00:03:19,490 --> 00:03:22,980
+The top and the bottom of the fraction
+must be counted by the same rule.
+
+55
+00:03:23,430 --> 00:03:27,370
+So before counting, always ask:
+does the order matter here?
+
+56
+00:03:27,820 --> 00:03:32,530
+In the next chapter, we will see how
+learning one fact can change a probability.
+
+57
+00:03:32,980 --> 00:03:38,542
+In one sentence: to count pairs where order
+does not matter, count the arrangements,
+
+58
+00:03:38,542 --> 00:03:39,800
+then divide by two.

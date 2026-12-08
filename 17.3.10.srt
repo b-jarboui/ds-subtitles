@@ -1,0 +1,266 @@
+1
+00:00:00,800 --> 00:00:04,530
+Imagine that our workshop has a
+machine that repairs chipped tiles.
+
+2
+00:00:04,980 --> 00:00:07,460
+Knowing that a tile has
+a chip is not enough.
+
+3
+00:00:07,910 --> 00:00:10,630
+The machine also needs to
+know where the chip is.
+
+4
+00:00:11,080 --> 00:00:15,100
+Look again at our tile picture
+with four rows and four columns.
+
+5
+00:00:15,550 --> 00:00:18,350
+The four dark pixels show
+the chipped part of the tile.
+
+6
+00:00:18,800 --> 00:00:22,140
+Imagine drawing a rectangle
+around these four pixels.
+
+7
+00:00:22,590 --> 00:00:25,540
+The rectangle tells the
+machine where the chip is.
+
+8
+00:00:25,990 --> 00:00:30,760
+Finding something in a picture and marking
+its location is called object detection.
+
+9
+00:00:31,210 --> 00:00:35,060
+A rectangle that marks the
+location is called a bounding box.
+
+10
+00:00:35,510 --> 00:00:38,790
+A worker draws a bounding
+box around the actual chip.
+
+11
+00:00:39,240 --> 00:00:42,200
+The worker's box covers
+rows two and three.
+
+12
+00:00:42,650 --> 00:00:44,590
+It covers columns three and four.
+
+13
+00:00:45,040 --> 00:00:49,050
+We call the worker's box the reference
+box because we use it for comparison.
+
+14
+00:00:49,500 --> 00:00:51,690
+Now let's see what our
+neural network finds.
+
+15
+00:00:52,140 --> 00:00:56,840
+Draw the pixel readings inside circles
+in the input column of our network.
+
+16
+00:00:57,290 --> 00:01:01,020
+The readings travel through several
+columns of connected circles.
+
+17
+00:01:01,470 --> 00:01:06,070
+The final circles give the positions
+of the four sides of a bounding box.
+
+18
+00:01:06,520 --> 00:01:10,700
+In our example, the network
+chooses rows two and three.
+
+19
+00:01:11,150 --> 00:01:13,300
+But it chooses columns two and three.
+
+20
+00:01:13,750 --> 00:01:17,060
+We call this the predicted box
+because it shows the network's answer.
+
+21
+00:01:17,510 --> 00:01:20,090
+Let's draw both boxes on
+the same tile picture.
+
+22
+00:01:20,540 --> 00:01:24,500
+The two boxes have the same size,
+but they cover different places.
+
+23
+00:01:24,950 --> 00:01:29,760
+How can we measure how well the
+predicted box matches the reference box?
+
+24
+00:01:30,210 --> 00:01:35,180
+Imagine placing two transparent sheets
+over the picture, one for each box.
+
+25
+00:01:35,630 --> 00:01:37,810
+Some squares are covered by both sheets.
+
+26
+00:01:38,260 --> 00:01:40,840
+Other squares are covered
+by only one sheet.
+
+27
+00:01:41,290 --> 00:01:45,260
+We want to know what share of all
+covered squares belongs to both boxes.
+
+28
+00:01:45,710 --> 00:01:48,540
+Let's count the squares inside
+the reference box first.
+
+29
+00:01:48,990 --> 00:01:53,310
+Two squares in each of its
+two rows give us four squares.
+
+30
+00:01:53,760 --> 00:01:56,910
+The predicted box also
+covers four squares.
+
+31
+00:01:57,360 --> 00:02:00,220
+Now count the squares that
+belong to both boxes.
+
+32
+00:02:00,670 --> 00:02:03,920
+Only the two squares in
+column three belong to both.
+
+33
+00:02:04,370 --> 00:02:07,750
+The area covered by both boxes
+is called the intersection.
+
+34
+00:02:08,200 --> 00:02:11,040
+Our intersection contains two squares.
+
+35
+00:02:11,490 --> 00:02:16,180
+Next, count every square covered
+by either box or by both boxes.
+
+36
+00:02:16,630 --> 00:02:21,240
+We count each square only once, even
+when both boxes cover the square.
+
+37
+00:02:21,690 --> 00:02:23,970
+We find six covered squares in total.
+
+38
+00:02:24,420 --> 00:02:26,650
+This whole covered area
+is called the union.
+
+39
+00:02:27,100 --> 00:02:30,220
+Our two boxes agree on
+two of these six squares.
+
+40
+00:02:30,670 --> 00:02:34,130
+We divide two by six to find
+how well the boxes match.
+
+41
+00:02:34,580 --> 00:02:36,470
+The result is one third.
+
+42
+00:02:36,920 --> 00:02:39,790
+This measure is called
+intersection over union.
+
+43
+00:02:40,240 --> 00:02:42,950
+Now we can write the
+calculation as a short formula.
+
+44
+00:02:43,400 --> 00:02:48,550
+Intersection over union equals
+intersection area divided by union area.
+
+45
+00:02:49,000 --> 00:02:51,860
+Let's move the predicted
+box one column to the right.
+
+46
+00:02:52,310 --> 00:02:55,690
+Now both boxes cover exactly
+the same four squares.
+
+47
+00:02:56,140 --> 00:03:00,550
+The intersection is four squares,
+and the union is four squares.
+
+48
+00:03:01,000 --> 00:03:05,700
+Four divided by four gives one, which
+means a perfect match between the boxes.
+
+49
+00:03:06,150 --> 00:03:11,043
+Intersection over union helps us test
+how well a network finds locations in
+
+50
+00:03:11,043 --> 00:03:11,630
+pictures.
+
+51
+00:03:12,080 --> 00:03:16,737
+But a perfect box match does not prove
+that the network knows what is inside the
+
+52
+00:03:16,737 --> 00:03:16,970
+box.
+
+53
+00:03:17,420 --> 00:03:20,560
+The network must also identify
+what it finds correctly.
+
+54
+00:03:21,010 --> 00:03:24,077
+Remember: object
+detection finds locations,
+
+55
+00:03:24,077 --> 00:03:28,500
+and intersection over union
+measures how well two boxes match.

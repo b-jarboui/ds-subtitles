@@ -1,0 +1,288 @@
+1
+00:00:00,800 --> 00:00:04,280
+Imagine you read a campus newsletter,
+but the last word is hidden.
+
+2
+00:00:04,730 --> 00:00:07,230
+You can see the words: Library opens at.
+
+3
+00:00:07,680 --> 00:00:09,380
+What word do you expect to see next?
+
+4
+00:00:09,830 --> 00:00:11,870
+Perhaps nine, ten or noon.
+
+5
+00:00:12,320 --> 00:00:15,200
+You make your prediction using
+the words you already see.
+
+6
+00:00:15,650 --> 00:00:17,720
+Now reveal the missing word: nine.
+
+7
+00:00:18,170 --> 00:00:22,740
+A language model learns by practicing
+this kind of prediction many times.
+
+8
+00:00:23,190 --> 00:00:26,280
+Let's look at our complete
+newsletter: Library opens at nine.
+
+9
+00:00:26,730 --> 00:00:29,360
+Place each word on a
+separate glowing card.
+
+10
+00:00:29,810 --> 00:00:32,930
+Remember that each small piece
+of text is called a token.
+
+11
+00:00:33,380 --> 00:00:36,460
+In our example, each word is one token.
+
+12
+00:00:36,910 --> 00:00:39,700
+Add our orange end token
+after the word nine.
+
+13
+00:00:40,150 --> 00:00:45,120
+The newsletter now contains five
+tokens, including the end token.
+
+14
+00:00:45,570 --> 00:00:48,770
+Imagine covering all the
+cards except the first one.
+
+15
+00:00:49,220 --> 00:00:53,750
+You can see Library, and your task
+is to predict the next token.
+
+16
+00:00:54,200 --> 00:00:56,450
+Reveal the second card: opens.
+
+17
+00:00:56,900 --> 00:00:59,720
+Now you can see two words: Library opens.
+
+18
+00:01:00,170 --> 00:01:02,530
+Your next task is to predict the word at.
+
+19
+00:01:02,980 --> 00:01:06,190
+Reveal the third card and
+read: Library opens at.
+
+20
+00:01:06,640 --> 00:01:09,650
+This time, your task is to predict nine.
+
+21
+00:01:10,100 --> 00:01:14,240
+Finally, you can see all four
+words: Library opens at nine.
+
+22
+00:01:14,690 --> 00:01:17,440
+Your last task is to
+predict the end token.
+
+23
+00:01:17,890 --> 00:01:22,140
+Learning by predicting the following
+token is called next-token prediction.
+
+24
+00:01:22,590 --> 00:01:24,600
+Each correct answer is called a target.
+
+25
+00:01:25,050 --> 00:01:27,700
+But we do not need someone to
+write these targets for us.
+
+26
+00:01:28,150 --> 00:01:31,110
+The newsletter already
+contains every answer.
+
+27
+00:01:31,560 --> 00:01:34,820
+Let's arrange our five token
+cards in a horizontal row.
+
+28
+00:01:35,270 --> 00:01:38,920
+Make an identical copy of this
+row directly below the first.
+
+29
+00:01:39,370 --> 00:01:42,130
+Move the lower row one
+position to the left.
+
+30
+00:01:42,580 --> 00:01:45,330
+Library now sits directly above opens.
+
+31
+00:01:45,780 --> 00:01:46,810
+Opens sits above at.
+
+32
+00:01:47,260 --> 00:01:48,150
+At sits above nine.
+
+33
+00:01:48,600 --> 00:01:50,390
+Nine sits above the end token.
+
+34
+00:01:50,840 --> 00:01:55,210
+The upper row contains the tokens the
+model receives, called the inputs.
+
+35
+00:01:55,660 --> 00:01:59,200
+The lower row contains the targets
+that the model must predict.
+
+36
+00:01:59,650 --> 00:02:03,838
+Draw our language model as a
+neural network: neurons in layers,
+
+37
+00:02:03,838 --> 00:02:05,500
+joined by weighted lines.
+
+38
+00:02:05,950 --> 00:02:09,540
+The network receives each
+input token as numbers.
+
+39
+00:02:09,990 --> 00:02:12,890
+Watch the numbers travel through
+the layers from left to right.
+
+40
+00:02:13,340 --> 00:02:17,926
+At each position, the network gives
+each possible next token a probability,
+
+41
+00:02:17,926 --> 00:02:19,760
+the chance that it comes next.
+
+42
+00:02:20,210 --> 00:02:24,750
+At the first position, the network
+uses only Library to predict opens.
+
+43
+00:02:25,200 --> 00:02:30,050
+At the second position, the network
+uses Library and opens to predict at.
+
+44
+00:02:30,500 --> 00:02:35,990
+At the third position, the network uses
+Library, opens and at to predict nine.
+
+45
+00:02:36,440 --> 00:02:41,230
+At the fourth position, the network uses
+all four words to predict the end token.
+
+46
+00:02:41,680 --> 00:02:46,290
+The computer compares each prediction with
+its target to guide the model's learning.
+
+47
+00:02:46,740 --> 00:02:48,470
+Although we have five tokens,
+
+48
+00:02:48,470 --> 00:02:51,930
+we have only four prediction
+tasks within this newsletter.
+
+49
+00:02:52,380 --> 00:02:55,000
+We can write this count
+in one short formula.
+
+50
+00:02:55,450 --> 00:02:59,360
+The number of prediction tasks equals
+the number of tokens minus one.
+
+51
+00:02:59,810 --> 00:03:05,700
+Our packed block of twelve tokens therefore
+gives eleven possible prediction tasks.
+
+52
+00:03:06,150 --> 00:03:10,280
+But imagine the network can already
+see nine while trying to predict nine.
+
+53
+00:03:10,730 --> 00:03:14,560
+The network could copy the answer instead
+of learning to predict the answer.
+
+54
+00:03:15,010 --> 00:03:19,300
+We prevent this by hiding future tokens
+from each position in the network.
+
+55
+00:03:19,750 --> 00:03:22,640
+Remember: this rule is
+called causal masking.
+
+56
+00:03:23,090 --> 00:03:27,891
+Use next-token prediction to teach a
+language model from ordinary text without
+
+57
+00:03:27,891 --> 00:03:29,430
+manually writing answers.
+
+58
+00:03:29,880 --> 00:03:35,217
+Every new piece of text supplies more
+opportunities to practice predicting what
+
+59
+00:03:35,217 --> 00:03:35,960
+comes next.
+
+60
+00:03:36,410 --> 00:03:37,003
+Remember:
+
+61
+00:03:37,003 --> 00:03:42,476
+next-token prediction teaches a model to
+predict the following token using only the
+
+62
+00:03:42,476 --> 00:03:44,190
+tokens it can already see.

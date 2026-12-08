@@ -1,0 +1,247 @@
+1
+00:00:00,800 --> 00:00:05,530
+Sami's customer asks: how long does a
+delivery on this route take, on average?
+
+2
+00:00:05,980 --> 00:00:09,820
+Sami has sixteen delivery times,
+with a mean of thirty minutes.
+
+3
+00:00:10,270 --> 00:00:15,430
+Let's build a net that really catches the
+true mean ninety-five times in a hundred.
+
+4
+00:00:15,880 --> 00:00:20,980
+We keep the recipe from two lessons
+ago: estimate, plus or minus a margin.
+
+5
+00:00:21,430 --> 00:00:22,830
+Only the cut-off changes.
+
+6
+00:00:23,280 --> 00:00:27,250
+Step one: the estimate. The
+sample mean is thirty minutes.
+
+7
+00:00:27,700 --> 00:00:31,970
+Step two: the standard error.
+The standard deviation is four,
+
+8
+00:00:31,970 --> 00:00:34,700
+and the square root of sixteen is four.
+
+9
+00:00:35,150 --> 00:00:39,330
+Four divided by four is one, so
+the standard error is one minute.
+
+10
+00:00:39,780 --> 00:00:45,220
+Step three: the degrees of freedom.
+Sixteen deliveries minus one makes fifteen.
+
+11
+00:00:45,670 --> 00:00:50,217
+Step four: the cut-off from the t
+curve with fifteen degrees of freedom:
+
+12
+00:00:50,217 --> 00:00:51,480
+two point one three.
+
+13
+00:00:51,930 --> 00:00:53,516
+Step five: the margin.
+
+14
+00:00:53,516 --> 00:00:58,420
+Two point one three times one minute
+is two point one three minutes.
+
+15
+00:00:58,870 --> 00:01:00,470
+Step six: throw the net.
+
+16
+00:01:00,920 --> 00:01:05,790
+Thirty minus two point one three
+is twenty-seven point eight seven.
+
+17
+00:01:06,240 --> 00:01:10,730
+Thirty plus two point one three
+is thirty-two point one three.
+
+18
+00:01:11,180 --> 00:01:15,456
+So the interval runs from about twenty-seven
+point nine to about thirty-two point
+
+19
+00:01:15,456 --> 00:01:16,090
+one minutes.
+
+20
+00:01:16,540 --> 00:01:18,770
+Let's put it next to the
+normal net from before.
+
+21
+00:01:19,220 --> 00:01:22,620
+The normal net ran from about
+twenty-eight to about thirty-two.
+
+22
+00:01:23,070 --> 00:01:27,381
+The t net is a little wider: about four
+point three minutes from end to end,
+
+23
+00:01:27,381 --> 00:01:29,310
+instead of about three point nine.
+
+24
+00:01:29,760 --> 00:01:32,500
+That extra width is the
+price of guessing the spread.
+
+25
+00:01:32,950 --> 00:01:36,790
+Does it work? Let's check in a
+simulation where we know the true mean.
+
+26
+00:01:37,240 --> 00:01:39,782
+Out of ten thousand samples of sixteen,
+
+27
+00:01:39,782 --> 00:01:44,020
+the t nets caught the truth about
+ninety-five times in a hundred.
+
+28
+00:01:44,470 --> 00:01:49,190
+The normal nets caught it only about
+ninety-three or ninety-four times in a hundred.
+
+29
+00:01:49,640 --> 00:01:52,240
+This net is called a
+one-sample t interval.
+
+30
+00:01:52,690 --> 00:01:55,686
+One sample, because we
+use one group of data. T,
+
+31
+00:01:55,686 --> 00:01:58,370
+because the cut-off
+comes from the t curve.
+
+32
+00:01:58,820 --> 00:02:00,320
+Here is the formula.
+
+33
+00:02:00,770 --> 00:02:05,770
+On screen, n stands for the sample size,
+and t for the cut-off from the t curve.
+
+34
+00:02:06,220 --> 00:02:12,100
+Mean, plus or minus t times standard
+deviation divided by the square root of n.
+
+35
+00:02:12,550 --> 00:02:17,520
+Read it: the mean, plus or minus the
+t cut-off times the standard error.
+
+36
+00:02:17,970 --> 00:02:22,530
+So Sami can tell the customer: the average
+delivery takes about thirty minutes.
+
+37
+00:02:22,980 --> 00:02:27,143
+And a ninety-five percent confidence
+interval runs from about twenty-eight to
+
+38
+00:02:27,143 --> 00:02:28,170
+thirty-two minutes.
+
+39
+00:02:28,620 --> 00:02:33,160
+What is it for? It gives an honest range
+for a mean, even from a small sample.
+
+40
+00:02:33,610 --> 00:02:35,120
+Here is the common trap.
+
+41
+00:02:35,570 --> 00:02:39,800
+This interval is about the average
+delivery, not about single deliveries.
+
+42
+00:02:40,250 --> 00:02:42,399
+Single deliveries vary much more:
+
+43
+00:02:42,399 --> 00:02:45,850
+Sami's run from twenty-three
+to thirty-seven minutes.
+
+44
+00:02:46,300 --> 00:02:50,262
+So do not promise a customer that their
+own parcel will arrive between twenty-eight
+
+45
+00:02:50,262 --> 00:02:51,360
+and thirty-two minutes.
+
+46
+00:02:51,810 --> 00:02:55,998
+Also, the t interval assumes
+each delivery is independent:
+
+47
+00:02:55,998 --> 00:02:58,020
+one does not affect another.
+
+48
+00:02:58,470 --> 00:03:02,606
+And with a small sample, it assumes
+the times are not very lopsided,
+
+49
+00:03:02,606 --> 00:03:04,370
+with a long tail on one side.
+
+50
+00:03:04,820 --> 00:03:08,510
+In the next lesson, we build an
+interval for a share instead of a mean.
+
+51
+00:03:08,960 --> 00:03:10,105
+In one sentence:
+
+52
+00:03:10,105 --> 00:03:15,831
+a one-sample t interval is the mean plus
+or minus a t cut-off times the standard
+
+53
+00:03:15,831 --> 00:03:16,260
+error.

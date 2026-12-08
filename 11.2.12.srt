@@ -1,0 +1,226 @@
+1
+00:00:00,800 --> 00:00:04,750
+You know which Saturday is Christmas
+before you know how many rooms will fill.
+
+2
+00:00:05,200 --> 00:00:08,610
+Can the calendar and last week's
+count both help you plan the shift?
+
+3
+00:00:09,060 --> 00:00:11,720
+Look at the cyan room
+counts through week six.
+
+4
+00:00:12,170 --> 00:00:15,630
+Keep the Christmas dot hidden
+until the forecast is ready.
+
+5
+00:00:16,080 --> 00:00:18,190
+Draw a staircase for a first guess.
+
+6
+00:00:18,640 --> 00:00:21,950
+Mark eighteen rooms as the starting
+height just before week one.
+
+7
+00:00:22,400 --> 00:00:26,220
+Step up one room from eighteen to
+nineteen for the week one guess.
+
+8
+00:00:26,670 --> 00:00:29,260
+Add one room for each
+step in the week number.
+
+9
+00:00:29,710 --> 00:00:32,590
+Put six extra room blocks
+on each holiday step.
+
+10
+00:00:33,040 --> 00:00:34,860
+Use a little switch for the holiday bump.
+
+11
+00:00:35,310 --> 00:00:37,620
+The switch is zero on an ordinary week.
+
+12
+00:00:38,070 --> 00:00:40,170
+It's one for the Christmas
+and New Year weeks.
+
+13
+00:00:40,620 --> 00:00:43,770
+A fact a rule uses to make a
+guess is called a predictor.
+
+14
+00:00:44,220 --> 00:00:47,250
+Here the week number and the
+holiday switch are the predictors.
+
+15
+00:00:47,700 --> 00:00:51,450
+A rule that ties a room guess to
+those facts is called regression.
+
+16
+00:00:51,900 --> 00:00:55,140
+In week six the staircase
+reaches twenty-four rooms.
+
+17
+00:00:55,590 --> 00:00:57,390
+The cyan dot shows twenty-nine.
+
+18
+00:00:57,840 --> 00:01:00,890
+Draw a bar for the five
+rooms above the first guess.
+
+19
+00:01:01,340 --> 00:01:03,800
+Subtract the first guess
+from the real count.
+
+20
+00:01:04,250 --> 00:01:07,990
+That gap above or below the first
+guess is called the regression error.
+
+21
+00:01:08,440 --> 00:01:10,950
+Look at the bars in
+order for all six weeks.
+
+22
+00:01:11,400 --> 00:01:14,850
+Week one's real count was
+one room above the staircase.
+
+23
+00:01:15,300 --> 00:01:16,970
+Week two was four above.
+
+24
+00:01:17,420 --> 00:01:19,090
+Week three was one below.
+
+25
+00:01:19,540 --> 00:01:20,770
+Week four was one above.
+
+26
+00:01:21,220 --> 00:01:22,580
+Week five was one above.
+
+27
+00:01:23,030 --> 00:01:24,490
+Week six was five above.
+
+28
+00:01:24,940 --> 00:01:29,500
+The hotel’s rule uses six tenths of the
+latest regression error to predict the next
+
+29
+00:01:29,500 --> 00:01:29,720
+one.
+
+30
+00:01:30,170 --> 00:01:34,890
+In this model, a gap above the staircase
+leads to a smaller predicted gap above it.
+
+31
+00:01:35,340 --> 00:01:39,210
+Errors that tend to go together across
+weeks are called autocorrelated.
+
+32
+00:01:39,660 --> 00:01:44,690
+Using predictors and a rule for how errors
+carry over is called dynamic regression.
+
+33
+00:01:45,140 --> 00:01:47,810
+Start the Christmas forecast
+with the regression guess.
+
+34
+00:01:48,260 --> 00:01:51,480
+Eighteen plus seven for the
+week number makes twenty-five.
+
+35
+00:01:51,930 --> 00:01:55,150
+Switch on the holiday blocks
+to reach thirty-one rooms.
+
+36
+00:01:55,600 --> 00:01:59,820
+Now predict the Christmas regression
+error from last week’s five-room error.
+
+37
+00:02:00,270 --> 00:02:02,680
+Six tenths of five is three rooms.
+
+38
+00:02:03,130 --> 00:02:06,700
+Together the two pieces give
+a forecast of thirty-four.
+
+39
+00:02:07,150 --> 00:02:11,420
+In words, the regression guess starts
+at eighteen plus the week number.
+
+40
+00:02:11,870 --> 00:02:15,760
+Add six times the holiday switch to
+get the complete regression guess.
+
+41
+00:02:16,210 --> 00:02:21,350
+The full forecast equals that guess plus
+six tenths of last week’s regression error.
+
+42
+00:02:21,800 --> 00:02:24,630
+Reveal the real Christmas
+dot at thirty-five.
+
+43
+00:02:25,080 --> 00:02:29,860
+Thirty-five minus thirty-four gives an
+error of one room for the full forecast.
+
+44
+00:02:30,310 --> 00:02:35,128
+Use dynamic regression when both the calendar
+and last week’s gap tell you something
+
+45
+00:02:35,128 --> 00:02:35,530
+useful.
+
+46
+00:02:35,980 --> 00:02:40,760
+A single large gap can tempt you to carry
+it forward without evidence of a pattern.
+
+47
+00:02:41,210 --> 00:02:45,916
+Dynamic regression uses facts you know
+in advance and a rule for predicting the
+
+48
+00:02:45,916 --> 00:02:46,750
+remaining gap.

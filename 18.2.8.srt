@@ -1,0 +1,304 @@
+1
+00:00:00,800 --> 00:00:05,351
+Imagine our pottery studio wants a computer
+to draw a pottery shape from the bottom
+
+2
+00:00:05,351 --> 00:00:05,790
+upwards.
+
+3
+00:00:06,240 --> 00:00:09,410
+How can the computer decide
+where to draw each new point?
+
+4
+00:00:09,860 --> 00:00:12,090
+Look at the four original pottery shapes.
+
+5
+00:00:12,540 --> 00:00:16,930
+Each shape has three measurements:
+the bottom, the middle and the rim.
+
+6
+00:00:17,380 --> 00:00:20,530
+The first bowl has measurements
+of one, three and four.
+
+7
+00:00:20,980 --> 00:00:24,490
+The second bowl has measurements
+of two, three and five.
+
+8
+00:00:24,940 --> 00:00:28,570
+The first vase has measurements
+of one, three and two.
+
+9
+00:00:29,020 --> 00:00:32,570
+The second vase has measurements
+of two, four and one.
+
+10
+00:00:33,020 --> 00:00:37,210
+Imagine drawing the right edge of a
+new pottery shape, one point at a time.
+
+11
+00:00:37,660 --> 00:00:41,840
+We begin at the bottom, then move to
+the middle, and finally reach the rim.
+
+12
+00:00:42,290 --> 00:00:46,300
+Each new measurement should make sense
+with the measurements we already chose.
+
+13
+00:00:46,750 --> 00:00:50,450
+We can learn these relationships
+by looking at the original shapes.
+
+14
+00:00:50,900 --> 00:00:54,240
+First, look at the bottom
+measurements of all four shapes.
+
+15
+00:00:54,690 --> 00:00:57,130
+Two shapes have a bottom
+measurement of one.
+
+16
+00:00:57,580 --> 00:01:00,070
+The other two have a
+bottom measurement of two.
+
+17
+00:01:00,520 --> 00:01:04,020
+Each bottom measurement therefore
+has a probability of one half.
+
+18
+00:01:04,470 --> 00:01:07,881
+Imagine choosing between these
+two measurements at random,
+
+19
+00:01:07,881 --> 00:01:09,410
+using their probabilities.
+
+20
+00:01:09,860 --> 00:01:11,380
+Our first choice is two.
+
+21
+00:01:11,830 --> 00:01:14,250
+Draw the bottom point two
+units from the centre line.
+
+22
+00:01:14,700 --> 00:01:18,060
+Now look only at the original shapes
+with a bottom measurement of two.
+
+23
+00:01:18,510 --> 00:01:21,870
+One has a middle measurement of
+three, and the other has four.
+
+24
+00:01:22,320 --> 00:01:26,660
+Each middle measurement has a probability
+of one half, given our chosen bottom.
+
+25
+00:01:27,110 --> 00:01:31,800
+A probability that depends on an earlier
+choice is called a conditional probability.
+
+26
+00:01:32,250 --> 00:01:33,760
+Our next choice is three.
+
+27
+00:01:34,210 --> 00:01:36,930
+Draw the middle point and
+connect the two points.
+
+28
+00:01:37,380 --> 00:01:41,230
+Now look for original shapes with a
+bottom of two and a middle of three.
+
+29
+00:01:41,680 --> 00:01:44,340
+Only the second bowl
+matches both measurements.
+
+30
+00:01:44,790 --> 00:01:49,210
+Its rim measurement is five, so five
+has a conditional probability of one.
+
+31
+00:01:49,660 --> 00:01:52,810
+Draw the rim point at five
+and complete the right edge.
+
+32
+00:01:53,260 --> 00:01:56,440
+Copy the edge onto the left
+side to complete the bowl.
+
+33
+00:01:56,890 --> 00:02:01,120
+We generated the measurements of
+two, three and five, one at a time.
+
+34
+00:02:01,570 --> 00:02:05,846
+This method of using earlier choices
+to generate later choices is called
+
+35
+00:02:05,846 --> 00:02:07,390
+autoregressive generation.
+
+36
+00:02:07,840 --> 00:02:11,790
+A neural network can learn the
+probabilities for each new measurement.
+
+37
+00:02:12,240 --> 00:02:16,570
+Look at the network, with neurons
+drawn as circles in layers.
+
+38
+00:02:17,020 --> 00:02:20,410
+The neurons on the left receive the
+measurements we have already chosen.
+
+39
+00:02:20,860 --> 00:02:24,900
+The neurons on the right give the probabilities
+for the possible next measurements.
+
+40
+00:02:25,350 --> 00:02:26,279
+After each choice,
+
+41
+00:02:26,279 --> 00:02:30,150
+we send the new measurement into the
+network with the earlier measurements.
+
+42
+00:02:30,600 --> 00:02:33,620
+The network then gives us
+a new set of probabilities.
+
+43
+00:02:34,070 --> 00:02:38,460
+We can also calculate the probability
+of generating our complete bowl.
+
+44
+00:02:38,910 --> 00:02:42,450
+Choosing a bottom of two has
+a probability of one half.
+
+45
+00:02:42,900 --> 00:02:47,310
+Choosing a middle of three after that
+bottom has a probability of one half.
+
+46
+00:02:47,760 --> 00:02:52,770
+Choosing a rim of five after both
+earlier choices has a probability of one.
+
+47
+00:02:53,220 --> 00:02:56,860
+Multiply one half by one
+half, then multiply by one.
+
+48
+00:02:57,310 --> 00:03:00,710
+The result is one quarter,
+or twenty-five percent.
+
+49
+00:03:01,160 --> 00:03:05,190
+Now generate another shape, beginning
+with a bottom measurement of one.
+
+50
+00:03:05,640 --> 00:03:09,250
+Both original shapes with this bottom
+have a middle measurement of three.
+
+51
+00:03:09,700 --> 00:03:14,850
+After these two measurements, the rim can
+be two or four, with equal probabilities.
+
+52
+00:03:15,300 --> 00:03:17,550
+Choose four, and we
+produce the first bowl.
+
+53
+00:03:18,000 --> 00:03:23,380
+Its probability is one half times one
+times one half, again giving one quarter.
+
+54
+00:03:23,830 --> 00:03:26,570
+We can now write our
+calculation as a formula.
+
+55
+00:03:27,020 --> 00:03:32,066
+Shape probability equals bottom probability
+times conditional middle probability
+
+56
+00:03:32,066 --> 00:03:34,210
+times conditional rim probability.
+
+57
+00:03:34,660 --> 00:03:39,165
+Autoregressive generation is useful
+for creating ordered information,
+
+58
+00:03:39,165 --> 00:03:41,580
+such as shapes, sentences and sounds.
+
+59
+00:03:42,030 --> 00:03:45,073
+Our small model only
+produces original shapes,
+
+60
+00:03:45,073 --> 00:03:48,910
+but larger networks can learn
+to produce new combinations.
+
+61
+00:03:49,360 --> 00:03:53,960
+A common trap is that an early mistake
+can affect every choice that follows.
+
+62
+00:03:54,410 --> 00:03:59,145
+Remember: autoregressive generation
+builds an example one part at a time,
+
+63
+00:03:59,145 --> 00:04:01,350
+using the parts already generated.

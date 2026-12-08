@@ -1,0 +1,246 @@
+1
+00:00:00,800 --> 00:00:04,380
+The city holds a fair draw for
+a free pass, like a lottery.
+
+2
+00:00:04,830 --> 00:00:08,250
+Anyone can still buy a pass, and
+winners can turn theirs down.
+
+3
+00:00:08,700 --> 00:00:11,810
+How can the draw help us learn
+what receiving a pass does?
+
+4
+00:00:12,260 --> 00:00:16,660
+Put ten winners in one row and ten
+people who did not win in another.
+
+5
+00:00:17,110 --> 00:00:19,520
+We'll call the second row the nonwinners.
+
+6
+00:00:19,970 --> 00:00:22,340
+Circle each person who
+ended up with a pass.
+
+7
+00:00:22,790 --> 00:00:24,510
+Eight of the winners have circles.
+
+8
+00:00:24,960 --> 00:00:27,500
+Three of the people who
+did not win have circles.
+
+9
+00:00:27,950 --> 00:00:30,050
+Now show a time bar for
+the whole winner row.
+
+10
+00:00:30,500 --> 00:00:32,550
+Its average is thirty-four minutes.
+
+11
+00:00:33,000 --> 00:00:35,980
+The other row averages
+thirty-seven minutes.
+
+12
+00:00:36,430 --> 00:00:39,250
+Think of the draw as a
+nudge toward getting a pass.
+
+13
+00:00:39,700 --> 00:00:42,700
+In each row, three people
+would get a pass either way.
+
+14
+00:00:43,150 --> 00:00:45,280
+Two people would go without either way.
+
+15
+00:00:45,730 --> 00:00:48,150
+The other five get a
+pass only if they win.
+
+16
+00:00:48,600 --> 00:00:52,654
+That is why winners have three
+plus five, or eight, passes,
+
+17
+00:00:52,654 --> 00:00:54,440
+and nonwinners only three.
+
+18
+00:00:54,890 --> 00:00:59,010
+A variable is a recorded detail that
+can differ from person to person.
+
+19
+00:00:59,460 --> 00:01:03,520
+A nudge we can use this way is called an
+instrument, or an instrumental variable.
+
+20
+00:01:03,970 --> 00:01:06,450
+Here, winning the draw is the instrument.
+
+21
+00:01:06,900 --> 00:01:08,860
+Let's measure how strong that nudge was.
+
+22
+00:01:09,310 --> 00:01:11,100
+Eight out of ten winners got a pass.
+
+23
+00:01:11,550 --> 00:01:13,620
+Three out of ten nonwinners got a pass.
+
+24
+00:01:14,070 --> 00:01:17,880
+Eight minus three is five more
+passes for every ten people.
+
+25
+00:01:18,330 --> 00:01:20,130
+Five out of ten is one half.
+
+26
+00:01:20,580 --> 00:01:22,770
+Now compare the time
+bars for the whole rows.
+
+27
+00:01:23,220 --> 00:01:26,910
+Thirty-four minus thirty-seven
+is negative three minutes.
+
+28
+00:01:27,360 --> 00:01:31,690
+Because the draw was fair, the two
+rows should be alike, on average,
+
+29
+00:01:31,690 --> 00:01:32,900
+in every other way.
+
+30
+00:01:33,350 --> 00:01:37,140
+In our picture, the draw changes
+what five people out of ten do.
+
+31
+00:01:37,590 --> 00:01:40,460
+Picture those five people
+saving six minutes each.
+
+32
+00:01:40,910 --> 00:01:43,340
+Together they save thirty minutes.
+
+33
+00:01:43,790 --> 00:01:48,560
+Spread those thirty minutes across ten
+people and you get three minutes per person.
+
+34
+00:01:49,010 --> 00:01:52,570
+Run that calculation backward
+to undo the spreading.
+
+35
+00:01:53,020 --> 00:01:58,130
+Divide the three-minute saving by one half
+to get six minutes saved for each person
+
+36
+00:01:58,130 --> 00:01:59,300
+nudged, on average.
+
+37
+00:01:59,750 --> 00:02:04,481
+Read the rule as the difference in average
+time divided by the difference in pass
+
+38
+00:02:04,481 --> 00:02:04,890
+shares.
+
+39
+00:02:05,340 --> 00:02:07,520
+This only works under a few conditions.
+
+40
+00:02:07,970 --> 00:02:09,110
+The draw must be fair.
+
+41
+00:02:09,560 --> 00:02:12,000
+Winning must change how
+often people get a pass.
+
+42
+00:02:12,450 --> 00:02:16,480
+Winning can affect commute time
+only by changing who gets a pass.
+
+43
+00:02:16,930 --> 00:02:20,560
+Winning must never put someone off getting
+a pass they otherwise would have got.
+
+44
+00:02:21,010 --> 00:02:25,041
+This tool is for cases where you
+cannot hand out passes yourself,
+
+45
+00:02:25,041 --> 00:02:26,530
+but a fair nudge exists.
+
+46
+00:02:26,980 --> 00:02:31,660
+A common trap is taking the six-minute
+saving as the effect for every commuter.
+
+47
+00:02:32,110 --> 00:02:36,140
+It estimates the effect for people
+who get a pass only if they win.
+
+48
+00:02:36,590 --> 00:02:40,770
+In Try it, drag the number of people
+nudged and watch both gaps update.
+
+49
+00:02:41,220 --> 00:02:44,180
+Find the gap in pass
+shares using the two rows.
+
+50
+00:02:44,630 --> 00:02:48,940
+Then use the time bars and that gap to
+find the saving for the people nudged.
+
+51
+00:02:49,390 --> 00:02:54,650
+Tap New data to run fresh draws and watch
+the two gaps build up across trials.
+
+52
+00:02:55,100 --> 00:02:59,887
+The lottery estimates what getting a pass
+does for people who get one only if they
+
+53
+00:02:59,887 --> 00:03:00,120
+win.

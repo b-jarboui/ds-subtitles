@@ -1,0 +1,200 @@
+1
+00:00:00,800 --> 00:00:04,980
+You start a shift at the parcel depot,
+and four South parcels are ready to go.
+
+2
+00:00:05,430 --> 00:00:08,490
+Sage and Teal each have
+a score of sixty percent.
+
+3
+00:00:08,940 --> 00:00:10,840
+Vale has a score of forty percent.
+
+4
+00:00:11,290 --> 00:00:13,210
+Wren has a score of twenty percent.
+
+5
+00:00:13,660 --> 00:00:16,360
+Which parcels should you ask
+someone to check before they leave?
+
+6
+00:00:16,810 --> 00:00:20,410
+Each score is a guess about the chance
+that a parcel will arrive late.
+
+7
+00:00:20,860 --> 00:00:24,130
+A parcel is late when it
+arrives after the promised time.
+
+8
+00:00:24,580 --> 00:00:28,060
+The depot calls for a check when the
+score is fifty percent or higher.
+
+9
+00:00:28,510 --> 00:00:30,910
+Sage and Teal both meet that rule.
+
+10
+00:00:31,360 --> 00:00:33,710
+Put a check mark beside
+each of their names.
+
+11
+00:00:34,160 --> 00:00:37,780
+That mark is called a flag, and it
+asks a person to look more closely.
+
+12
+00:00:38,230 --> 00:00:41,300
+The depot delivers every
+parcel, whatever its score.
+
+13
+00:00:41,750 --> 00:00:44,840
+Birch is the name of the saved
+tool that gives these scores.
+
+14
+00:00:45,290 --> 00:00:48,750
+A tool that uses information to
+make predictions is called a model.
+
+15
+00:00:49,200 --> 00:00:51,860
+Imagine leaving a short note
+for the next dispatcher.
+
+16
+00:00:52,310 --> 00:00:55,600
+On the first line, write what
+Birch helps the dispatcher decide.
+
+17
+00:00:56,050 --> 00:01:00,650
+Birch helps the dispatcher choose which
+parcels a person should check as they go
+
+18
+00:01:00,650 --> 00:01:00,880
+out.
+
+19
+00:01:01,330 --> 00:01:04,550
+The depot calls the time when
+parcels go out dispatch.
+
+20
+00:01:05,000 --> 00:01:09,080
+On the next line, write what happened
+when the team checked Birch’s scores.
+
+21
+00:01:09,530 --> 00:01:12,040
+Start with these four
+South parcels from Monday.
+
+22
+00:01:12,490 --> 00:01:17,280
+By Wednesday morning, the depot has confirmed
+when all the Monday parcels arrived.
+
+23
+00:01:17,730 --> 00:01:20,700
+Mark Sage, Teal, and Vale as late.
+
+24
+00:01:21,150 --> 00:01:22,310
+Mark Wren as on time.
+
+25
+00:01:22,760 --> 00:01:24,430
+Count the late parcels first.
+
+26
+00:01:24,880 --> 00:01:25,550
+There are three.
+
+27
+00:01:26,000 --> 00:01:29,300
+Compare each late parcel’s
+score with the rule for a flag.
+
+28
+00:01:29,750 --> 00:01:32,200
+Sage scored sixty percent and got a flag.
+
+29
+00:01:32,650 --> 00:01:35,190
+Teal scored sixty percent and got a flag.
+
+30
+00:01:35,640 --> 00:01:39,930
+Vale scored forty percent, below
+the fifty percent needed for a flag.
+
+31
+00:01:40,380 --> 00:01:44,450
+Vale arrived late without a
+flag, so count Vale as one miss.
+
+32
+00:01:44,900 --> 00:01:48,020
+Wren arrived on time, so Wren
+stays out of this count.
+
+33
+00:01:48,470 --> 00:01:52,270
+Write the result as one miss
+out of three late South parcels.
+
+34
+00:01:52,720 --> 00:01:57,140
+Add the date of Monday’s dispatch and
+the group size of four South parcels.
+
+35
+00:01:57,590 --> 00:02:01,820
+This short record of what Birch is for
+and how it did is called a model card.
+
+36
+00:02:02,270 --> 00:02:06,838
+Use the model card to see what decision
+Birch supports and where the team found a
+
+37
+00:02:06,838 --> 00:02:07,120
+miss.
+
+38
+00:02:07,570 --> 00:02:09,614
+Keep the counts beside the result,
+
+39
+00:02:09,614 --> 00:02:12,680
+because one small group
+can give an unusual result.
+
+40
+00:02:13,130 --> 00:02:17,916
+The team checks more South parcels before
+deciding how often Birch misses late
+
+41
+00:02:17,916 --> 00:02:19,450
+deliveries on that route.
+
+42
+00:02:19,900 --> 00:02:24,088
+A model card records the decision a model
+supports and what happened when the team
+
+43
+00:02:24,088 --> 00:02:24,650
+checked it.

@@ -1,0 +1,245 @@
+1
+00:00:00,800 --> 00:00:05,160
+Imagine one asking rent looks
+unusually high on your apartment chart.
+
+2
+00:00:05,610 --> 00:00:08,830
+How can you tell whether that
+listing changes the rent rule much?
+
+3
+00:00:09,280 --> 00:00:12,730
+Put floor area along the bottom
+and monthly rent up the side.
+
+4
+00:00:13,180 --> 00:00:16,400
+The chart shows thirteen
+listings at three sizes.
+
+5
+00:00:16,850 --> 00:00:20,420
+The card marked M stands high
+above the other large apartments.
+
+6
+00:00:20,870 --> 00:00:24,900
+It asks one thousand eight hundred
+dollars for sixty square metres.
+
+7
+00:00:25,350 --> 00:00:28,670
+Draw a straight line fitted
+to all thirteen listings.
+
+8
+00:00:29,120 --> 00:00:33,310
+Temporarily cover card M, like taking
+one slip of paper off a noticeboard.
+
+9
+00:00:33,760 --> 00:00:37,050
+Fit a second straight line to
+the twelve remaining cards.
+
+10
+00:00:37,500 --> 00:00:41,040
+Display both lines together so
+you can compare their heights.
+
+11
+00:00:41,490 --> 00:00:42,852
+At sixty square metres,
+
+12
+00:00:42,852 --> 00:00:47,410
+the full line predicts about one thousand
+four hundred and forty-one dollars.
+
+13
+00:00:47,860 --> 00:00:52,790
+Without M, it predicts about one thousand
+three hundred and sixty-seven dollars.
+
+14
+00:00:53,240 --> 00:00:57,680
+Using the unrounded predictions, the
+drop is about seventy-five dollars.
+
+15
+00:00:58,130 --> 00:01:00,390
+Look at the two lines
+at the other sizes too.
+
+16
+00:01:00,840 --> 00:01:05,440
+At fifty square metres, the line
+also drops when M is removed.
+
+17
+00:01:05,890 --> 00:01:10,100
+At forty square metres, the
+line rises when M is removed.
+
+18
+00:01:10,550 --> 00:01:13,840
+One card can move the
+predictions for many listings.
+
+19
+00:01:14,290 --> 00:01:17,450
+A listing included in our data
+is called an observation.
+
+20
+00:01:17,900 --> 00:01:21,990
+A listing that changes the fit a
+lot is an influential observation.
+
+21
+00:01:22,440 --> 00:01:25,670
+We want one score that measures
+the change across the whole chart.
+
+22
+00:01:26,120 --> 00:01:30,400
+At each original card, measure the
+vertical gap between the two lines.
+
+23
+00:01:30,850 --> 00:01:35,840
+A gap times itself is its squared gap,
+so movements in either direction count.
+
+24
+00:01:36,290 --> 00:01:40,550
+Add the squared gaps across all
+thirteen original card positions.
+
+25
+00:01:41,000 --> 00:01:41,370
+For M,
+
+26
+00:01:41,370 --> 00:01:46,186
+that total is about thirty-two thousand
+three hundred and seventy-five dollars
+
+27
+00:01:46,186 --> 00:01:46,680
+squared.
+
+28
+00:01:47,130 --> 00:01:50,850
+Now compare that change with the
+usual error size in the full fit.
+
+29
+00:01:51,300 --> 00:01:54,900
+Measure each signed gap from the
+full line to the asking rent.
+
+30
+00:01:55,350 --> 00:01:57,160
+This signed gap is called a residual.
+
+31
+00:01:57,610 --> 00:01:59,570
+Square those gaps and add them.
+
+32
+00:02:00,020 --> 00:02:04,600
+The line uses two fitted numbers: a
+starting height and a rise per step.
+
+33
+00:02:05,050 --> 00:02:08,840
+Subtract that count of two from
+the thirteen cards, leaving eleven.
+
+34
+00:02:09,290 --> 00:02:13,920
+Divide the total squared residuals by
+eleven to get the residual mean square.
+
+35
+00:02:14,370 --> 00:02:18,848
+Here the residual mean square is about
+eighteen thousand and seventy-nine dollars
+
+36
+00:02:18,848 --> 00:02:19,290
+squared.
+
+37
+00:02:19,740 --> 00:02:23,220
+The full-fit error spread is now
+measured on the squared scale.
+
+38
+00:02:23,670 --> 00:02:28,080
+Multiply the residual mean square by
+two, the count of fitted numbers.
+
+39
+00:02:28,530 --> 00:02:31,330
+Divide the total of the
+squared changes by the result.
+
+40
+00:02:31,780 --> 00:02:34,300
+The resulting score is
+called Cook's distance.
+
+41
+00:02:34,750 --> 00:02:38,150
+For M, the score is about
+zero point nine zero.
+
+42
+00:02:38,600 --> 00:02:42,350
+Card I has the next highest
+score, about zero point one zero.
+
+43
+00:02:42,800 --> 00:02:47,757
+Cook's distance equals the total squared
+prediction change divided by one combined
+
+44
+00:02:47,757 --> 00:02:48,180
+amount.
+
+45
+00:02:48,630 --> 00:02:53,600
+That amount equals the full-fit squared
+error spread times the count of fitted
+
+46
+00:02:53,600 --> 00:02:54,110
+numbers.
+
+47
+00:02:54,560 --> 00:02:57,770
+Use Cook's distance to choose
+which listing to check first.
+
+48
+00:02:58,220 --> 00:03:02,440
+A large score tells you to investigate
+the listing and compare the fits.
+
+49
+00:03:02,890 --> 00:03:07,570
+The listing might be correct, so a large
+score alone gives no reason to delete it.
+
+50
+00:03:08,020 --> 00:03:13,115
+Cook's distance measures how much the
+fitted predictions shift when you leave one
+
+51
+00:03:13,115 --> 00:03:13,870
+listing out.

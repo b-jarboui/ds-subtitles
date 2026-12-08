@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:02,340
+Imagine you want to buy a used bike.
+
+2
+00:00:02,790 --> 00:00:04,710
+You find two bikes for sale on a website.
+
+3
+00:00:05,160 --> 00:00:08,990
+The first seller tells you the bike has
+travelled three thousand kilometres.
+
+4
+00:00:09,440 --> 00:00:12,160
+The second seller leaves that
+part of the listing blank.
+
+5
+00:00:12,610 --> 00:00:14,590
+Which bike would you feel
+more comfortable buying?
+
+6
+00:00:15,040 --> 00:00:17,460
+Perhaps the second seller
+forgot to enter the number.
+
+7
+00:00:17,910 --> 00:00:21,370
+Or perhaps the seller does not want you
+to know how far the bike has travelled.
+
+8
+00:00:21,820 --> 00:00:24,050
+Even a blank can tell us something useful.
+
+9
+00:00:24,500 --> 00:00:28,430
+Let's return to our eight training
+bikes, the bikes our model learns from.
+
+10
+00:00:28,880 --> 00:00:32,610
+Each bike has a mileage, the total
+distance the bike has travelled.
+
+11
+00:00:33,060 --> 00:00:35,240
+Let's add two more sold
+bikes to our picture.
+
+12
+00:00:35,690 --> 00:00:40,070
+Bike nine is a five-year-old Ridge that
+sold for one hundred and fifty dollars.
+
+13
+00:00:40,520 --> 00:00:45,320
+Bike ten is a six-year-old Swift that also
+sold for one hundred and fifty dollars.
+
+14
+00:00:45,770 --> 00:00:47,910
+Both sellers left the mileage blank.
+
+15
+00:00:48,360 --> 00:00:52,110
+These blanks are called missing
+values, numbers that we do not have.
+
+16
+00:00:52,560 --> 00:00:56,280
+Our model needs numbers to work with,
+so what should we put in the blanks?
+
+17
+00:00:56,730 --> 00:00:59,370
+Should we enter zero
+kilometres for both bikes?
+
+18
+00:00:59,820 --> 00:01:03,940
+Zero would tell our model that neither
+bike has ever travelled anywhere.
+
+19
+00:01:04,390 --> 00:01:05,470
+But we do not know that.
+
+20
+00:01:05,920 --> 00:01:09,740
+Instead, let's find the mean mileage
+of the eight bikes with known mileage.
+
+21
+00:01:10,190 --> 00:01:14,110
+We add their eight mileages and get
+twenty-four thousand kilometres.
+
+22
+00:01:14,560 --> 00:01:17,800
+Divide by eight, and we get
+three thousand kilometres.
+
+23
+00:01:18,250 --> 00:01:21,520
+Let's fill both blanks with
+three thousand kilometres.
+
+24
+00:01:21,970 --> 00:01:26,100
+Filling a missing value with a
+chosen value is called imputation.
+
+25
+00:01:26,550 --> 00:01:29,860
+But look at bikes three,
+four, five, nine and ten.
+
+26
+00:01:30,310 --> 00:01:33,430
+All five cards now show
+three thousand kilometres.
+
+27
+00:01:33,880 --> 00:01:36,790
+We can no longer see which
+sellers left their mileage blank.
+
+28
+00:01:37,240 --> 00:01:41,170
+We have lost a piece of information that
+might help our model predict prices.
+
+29
+00:01:41,620 --> 00:01:46,370
+Let's return to the original cards and
+add a small tag beside each mileage.
+
+30
+00:01:46,820 --> 00:01:51,000
+The tag says yes if the mileage was
+missing, and no if the mileage was known.
+
+31
+00:01:51,450 --> 00:01:54,460
+Now let's turn these tags into
+numbers our model can use.
+
+32
+00:01:54,910 --> 00:01:57,660
+We write zero for no, and one for yes.
+
+33
+00:01:58,110 --> 00:02:01,100
+We call this extra column
+a missingness indicator.
+
+34
+00:02:01,550 --> 00:02:04,900
+An indicator is a number that
+tells us whether something is true.
+
+35
+00:02:05,350 --> 00:02:10,204
+Here is our rule: the indicator
+equals one when mileage is missing,
+
+36
+00:02:10,204 --> 00:02:11,580
+and zero otherwise.
+
+37
+00:02:12,030 --> 00:02:14,950
+Bikes one to eight receive
+zero in the new column.
+
+38
+00:02:15,400 --> 00:02:17,420
+Bikes nine and ten receive one.
+
+39
+00:02:17,870 --> 00:02:21,500
+Now we can fill the two blanks with
+three thousand kilometres again.
+
+40
+00:02:21,950 --> 00:02:25,470
+The indicator keeps a record of
+which mileages were missing.
+
+41
+00:02:25,920 --> 00:02:28,350
+Let's see why this extra
+column might be useful.
+
+42
+00:02:28,800 --> 00:02:33,132
+The eight bikes with known mileage sold
+for a total of three thousand two hundred
+
+43
+00:02:33,132 --> 00:02:33,560
+dollars.
+
+44
+00:02:34,010 --> 00:02:37,800
+Divide by eight, and their mean
+price is four hundred dollars.
+
+45
+00:02:38,250 --> 00:02:42,450
+The two bikes with missing mileage sold
+for a total of three hundred dollars.
+
+46
+00:02:42,900 --> 00:02:46,820
+Divide by two, and their mean price
+is one hundred and fifty dollars.
+
+47
+00:02:47,270 --> 00:02:50,490
+In our small group, bikes with
+missing mileage sell for less.
+
+48
+00:02:50,940 --> 00:02:55,420
+The missingness indicator gives our model
+a chance to learn from this difference.
+
+49
+00:02:55,870 --> 00:02:59,990
+But this does not prove that leaving
+the mileage blank causes a lower price.
+
+50
+00:03:00,440 --> 00:03:04,450
+Other things, such as the age of the
+bikes, may explain the difference.
+
+51
+00:03:04,900 --> 00:03:08,830
+When a new bike arrives with missing
+mileage, we give its indicator a one.
+
+52
+00:03:09,280 --> 00:03:13,610
+We fill the blank using the same training
+mean of three thousand kilometres.
+
+53
+00:03:14,060 --> 00:03:18,440
+Remember: fill the missing number, but
+keep a record that the number was missing.

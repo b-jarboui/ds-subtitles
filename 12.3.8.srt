@@ -1,0 +1,310 @@
+1
+00:00:00,800 --> 00:00:04,050
+Imagine you are still looking for better
+settings for your bike-price model.
+
+2
+00:00:04,500 --> 00:00:08,890
+You want to find a good penalty weight
+without spending time on hundreds of trials.
+
+3
+00:00:09,340 --> 00:00:12,790
+Let's draw a line marked from zero
+to ten for the penalty weight.
+
+4
+00:00:13,240 --> 00:00:18,010
+Above this line, we show the cross-validation
+score for each penalty weight we test.
+
+5
+00:00:18,460 --> 00:00:22,420
+Remember, a smaller score means
+fewer prediction mistakes overall.
+
+6
+00:00:22,870 --> 00:00:25,330
+We already have results from three trials.
+
+7
+00:00:25,780 --> 00:00:30,250
+A penalty weight of zero point five
+gives a score of two point four.
+
+8
+00:00:30,700 --> 00:00:33,970
+A penalty weight of two gives
+a score of one point six.
+
+9
+00:00:34,420 --> 00:00:37,560
+A penalty weight of eight gives
+a score of three point one.
+
+10
+00:00:38,010 --> 00:00:40,620
+Our best score so far is one point six.
+
+11
+00:00:41,070 --> 00:00:42,850
+Where should we place our fourth trial?
+
+12
+00:00:43,300 --> 00:00:47,270
+We could choose another penalty weight
+by chance, as we did with random search.
+
+13
+00:00:47,720 --> 00:00:51,670
+But our three earlier trials already
+give us some useful information.
+
+14
+00:00:52,120 --> 00:00:56,430
+Imagine searching for the lowest
+point in a valley covered by fog.
+
+15
+00:00:56,880 --> 00:00:59,860
+Each place you visit tells you
+the height of the ground there.
+
+16
+00:01:00,310 --> 00:01:02,700
+You use these heights to
+guess the shape of the valley.
+
+17
+00:01:03,150 --> 00:01:06,070
+You also know less about places
+far from those you visit.
+
+18
+00:01:06,520 --> 00:01:09,540
+Let's use the same idea to search
+for a good penalty weight.
+
+19
+00:01:09,990 --> 00:01:13,900
+We draw a curve that predicts the
+score at each possible penalty weight.
+
+20
+00:01:14,350 --> 00:01:17,360
+We build this curve using the
+three scores we already know.
+
+21
+00:01:17,810 --> 00:01:20,358
+This second model is
+called a surrogate model,
+
+22
+00:01:20,358 --> 00:01:23,350
+which means a model used in
+place of expensive trials.
+
+23
+00:01:23,800 --> 00:01:28,410
+Around the curve, we draw a band showing
+how unsure the surrogate model is.
+
+24
+00:01:28,860 --> 00:01:34,260
+A narrow band shows less uncertainty,
+while a wide band shows more uncertainty.
+
+25
+00:01:34,710 --> 00:01:38,400
+Uncertainty tells us how unsure
+we are about a prediction.
+
+26
+00:01:38,850 --> 00:01:41,160
+We now have two reasons
+to choose our next trial.
+
+27
+00:01:41,610 --> 00:01:44,690
+We can test near a penalty weight
+that already gives a good score.
+
+28
+00:01:45,140 --> 00:01:49,510
+Using what we already know to search near
+good results is called exploitation.
+
+29
+00:01:49,960 --> 00:01:52,400
+Or we can test somewhere
+we know very little about.
+
+30
+00:01:52,850 --> 00:01:57,570
+Searching less known areas to discover
+better results is called exploration.
+
+31
+00:01:58,020 --> 00:02:03,348
+Bayesian optimization uses earlier trial
+results to balance these two ways of
+
+32
+00:02:03,348 --> 00:02:04,040
+searching.
+
+33
+00:02:04,490 --> 00:02:08,000
+Let's compare three possible
+places for our fourth trial.
+
+34
+00:02:08,450 --> 00:02:13,540
+At a penalty weight of one point five,
+the predicted score is one point seven.
+
+35
+00:02:13,990 --> 00:02:16,660
+The uncertainty is zero point one.
+
+36
+00:02:17,110 --> 00:02:21,200
+At a penalty weight of four, the
+predicted score is one point nine.
+
+37
+00:02:21,650 --> 00:02:24,450
+The uncertainty is zero point four.
+
+38
+00:02:24,900 --> 00:02:28,930
+At a penalty weight of seven, the
+predicted score is two point nine.
+
+39
+00:02:29,380 --> 00:02:31,940
+The uncertainty is zero point two.
+
+40
+00:02:32,390 --> 00:02:36,376
+We want to consider both the predicted
+score and the possibility of finding
+
+41
+00:02:36,376 --> 00:02:37,280
+something better.
+
+42
+00:02:37,730 --> 00:02:40,903
+For this example, multiply
+the uncertainty by two,
+
+43
+00:02:40,903 --> 00:02:44,140
+then subtract that number
+from the predicted score.
+
+44
+00:02:44,590 --> 00:02:45,827
+At one point five,
+
+45
+00:02:45,827 --> 00:02:50,430
+subtract zero point two from one
+point seven to get one point five.
+
+46
+00:02:50,880 --> 00:02:55,670
+At four, subtract zero point eight from
+one point nine to get one point one.
+
+47
+00:02:56,120 --> 00:03:00,760
+At seven, subtract zero point four from
+two point nine to get two point five.
+
+48
+00:03:01,210 --> 00:03:06,110
+Each result is called a lower confidence
+bound, a score that allows for uncertainty.
+
+49
+00:03:06,560 --> 00:03:07,787
+Our formula is:
+
+50
+00:03:07,787 --> 00:03:13,840
+lower confidence bound equals predicted
+score minus two times uncertainty.
+
+51
+00:03:14,290 --> 00:03:18,020
+We choose the penalty weight with
+the smallest lower confidence bound.
+
+52
+00:03:18,470 --> 00:03:21,930
+That is four, with a lower
+confidence bound of one point one.
+
+53
+00:03:22,380 --> 00:03:27,300
+Notice how a larger uncertainty makes
+this less explored place worth testing.
+
+54
+00:03:27,750 --> 00:03:32,422
+We now run our fourth trial and discover
+that four gives a real score of two point
+
+55
+00:03:32,422 --> 00:03:32,650
+one.
+
+56
+00:03:33,100 --> 00:03:37,540
+Our best tested score remains one
+point six, at a penalty weight of two.
+
+57
+00:03:37,990 --> 00:03:42,377
+We add the fourth result to our surrogate
+model and update the curve and its
+
+58
+00:03:42,377 --> 00:03:43,070
+uncertainty.
+
+59
+00:03:43,520 --> 00:03:48,120
+We repeat this process, using each
+new result to guide the next trial.
+
+60
+00:03:48,570 --> 00:03:53,590
+Watch the best tested score as more
+trials run: it can fall or stay the same.
+
+61
+00:03:54,040 --> 00:03:59,690
+Bayesian optimization is useful when each
+trial takes a long time or costs a lot.
+
+62
+00:04:00,140 --> 00:04:03,641
+But a low confidence bound does
+not promise a good result,
+
+63
+00:04:03,641 --> 00:04:05,210
+as our fourth trial shows.
+
+64
+00:04:05,660 --> 00:04:10,352
+Bayesian optimization helps you search
+for better settings by learning from each
+
+65
+00:04:10,352 --> 00:04:12,170
+trial before choosing the next.

@@ -1,0 +1,178 @@
+1
+00:00:00,800 --> 00:00:04,020
+A teammate says a new rule
+gets every renewal right.
+
+2
+00:00:04,470 --> 00:00:08,560
+Would it help the music app decide who
+should get a discount on renewal day?
+
+3
+00:00:09,010 --> 00:00:11,450
+Let’s add a new space to
+each of our twenty cards.
+
+4
+00:00:11,900 --> 00:00:15,610
+The space holds the day the customer
+cancelled, so we call it cancel date.
+
+5
+00:00:16,060 --> 00:00:19,040
+Farah's February card shows
+the fifth of February.
+
+6
+00:00:19,490 --> 00:00:22,390
+Bea's March card shows
+the twelfth of March.
+
+7
+00:00:22,840 --> 00:00:25,670
+Chen's April card shows
+the twentieth of April.
+
+8
+00:00:26,120 --> 00:00:28,820
+Eli's June card shows
+the twenty-fifth of June.
+
+9
+00:00:29,270 --> 00:00:31,310
+The other sixteen spaces are empty.
+
+10
+00:00:31,760 --> 00:00:34,500
+Try the new rule on the
+cards as they look today.
+
+11
+00:00:34,950 --> 00:00:36,710
+When you see a date, guess cancel.
+
+12
+00:00:37,160 --> 00:00:39,100
+When the space is empty, guess stay.
+
+13
+00:00:39,550 --> 00:00:42,820
+All four pink cards have dates, so
+the rule gets those four right.
+
+14
+00:00:43,270 --> 00:00:48,060
+All sixteen cyan cards have empty spaces,
+so the rule gets those sixteen right.
+
+15
+00:00:48,510 --> 00:00:51,530
+Twenty out of twenty gives
+one hundred percent accuracy.
+
+16
+00:00:51,980 --> 00:00:54,510
+Now place Bea's card on a line of dates.
+
+17
+00:00:54,960 --> 00:00:57,180
+Put renewal day on the first of March.
+
+18
+00:00:57,630 --> 00:01:02,240
+Her cancel date goes on the twelfth of
+March, to the right of renewal day.
+
+19
+00:01:02,690 --> 00:01:05,960
+Imagine standing on the first of
+March and looking at the card.
+
+20
+00:01:06,410 --> 00:01:08,620
+The cancel date space is still empty.
+
+21
+00:01:09,070 --> 00:01:12,080
+It's like trying to use a score from
+a game before the game is played.
+
+22
+00:01:12,530 --> 00:01:14,460
+The answer we want to
+guess is called the target.
+
+23
+00:01:14,910 --> 00:01:19,050
+Here, the target is whether the
+customer cancels within thirty days.
+
+24
+00:01:19,500 --> 00:01:22,820
+The date gives that answer away after
+we are supposed to make the guess.
+
+25
+00:01:23,270 --> 00:01:28,270
+On the old cards, a fact from after renewal
+sits among the clues for renewal day.
+
+26
+00:01:28,720 --> 00:01:30,240
+This is called target leakage.
+
+27
+00:01:30,690 --> 00:01:33,390
+Now put every card back
+on its own renewal day.
+
+28
+00:01:33,840 --> 00:01:36,890
+Every cancel date space
+is empty at that point.
+
+29
+00:01:37,340 --> 00:01:39,880
+The rule guesses stay for every card.
+
+30
+00:01:40,330 --> 00:01:43,410
+It gets sixteen out of twenty
+right, or eighty percent.
+
+31
+00:01:43,860 --> 00:01:46,270
+It finds none of the four cancellations.
+
+32
+00:01:46,720 --> 00:01:48,168
+Compare the two scores:
+
+33
+00:01:48,168 --> 00:01:52,010
+twenty right with later dates
+and sixteen right without them.
+
+34
+00:01:52,460 --> 00:01:56,667
+Checking for leakage helps you find clues
+that would be missing when the app has to
+
+35
+00:01:56,667 --> 00:01:56,870
+act.
+
+36
+00:01:57,320 --> 00:02:01,260
+Here's a trap: a perfect score can make
+you want to trust a rule straight away.
+
+37
+00:02:01,710 --> 00:02:04,860
+Look at when the app first learns
+the fact behind each clue.
+
+38
+00:02:05,310 --> 00:02:09,500
+A rule can look perfect when a clue gives
+away an answer the app only learns later.

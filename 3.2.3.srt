@@ -1,0 +1,220 @@
+1
+00:00:00,800 --> 00:00:04,580
+Our gardener wants to know how much warmer
+the greenhouse is than the air outside.
+
+2
+00:00:05,030 --> 00:00:08,520
+Inside, sensor A gives the
+temperature every hour.
+
+3
+00:00:08,970 --> 00:00:13,130
+Outside, a weather website gives
+the outdoor temperature every hour.
+
+4
+00:00:13,580 --> 00:00:17,140
+Let's put the two lists side by side,
+by the time written on each row.
+
+5
+00:00:17,590 --> 00:00:20,940
+Sensor A, eight o'clock: eighteen degrees.
+
+6
+00:00:21,390 --> 00:00:24,650
+The weather website, eight
+o'clock: twenty-four degrees.
+
+7
+00:00:25,100 --> 00:00:28,040
+That says it is six degrees
+colder inside than outside.
+
+8
+00:00:28,490 --> 00:00:32,774
+That seems strange. A greenhouse
+is built to trap the sun's warmth,
+
+9
+00:00:32,774 --> 00:00:34,500
+so inside should be warmer.
+
+10
+00:00:34,950 --> 00:00:36,450
+Let's look closer at the clocks.
+
+11
+00:00:36,900 --> 00:00:41,240
+The greenhouse writes its times in
+local time, the time on the wall clock.
+
+12
+00:00:41,690 --> 00:00:44,930
+The weather website writes
+its times in U T C.
+
+13
+00:00:45,380 --> 00:00:49,178
+U T C is a shared world clock.
+Every country can use it,
+
+14
+00:00:49,178 --> 00:00:51,620
+so that everyone agrees on the time.
+
+15
+00:00:52,070 --> 00:00:55,680
+Here, local time is four
+hours ahead of U T C.
+
+16
+00:00:56,130 --> 00:01:00,630
+We write this as U T C plus four.
+The plus four is called the offset.
+
+17
+00:01:01,080 --> 00:01:03,164
+So when the website says eight o'clock,
+
+18
+00:01:03,164 --> 00:01:05,730
+it is already noon on the
+greenhouse wall clock.
+
+19
+00:01:06,180 --> 00:01:09,180
+We were comparing the morning
+inside with noon outside.
+
+20
+00:01:09,630 --> 00:01:14,970
+To fix this, we bring every time onto one
+timeline. This is called time alignment.
+
+21
+00:01:15,420 --> 00:01:17,820
+We choose local time as our one timeline.
+
+22
+00:01:18,270 --> 00:01:20,650
+So we add four hours to each website time.
+
+23
+00:01:21,100 --> 00:01:25,520
+Website four o'clock becomes local
+eight o'clock. Fifteen degrees outside.
+
+24
+00:01:25,970 --> 00:01:29,820
+Website five o'clock becomes
+local nine. Seventeen degrees.
+
+25
+00:01:30,270 --> 00:01:33,660
+Website six becomes local
+ten. Nineteen degrees.
+
+26
+00:01:34,110 --> 00:01:37,710
+Website seven becomes local
+eleven. Twenty-one degrees.
+
+27
+00:01:38,160 --> 00:01:41,860
+Website eight becomes local
+noon. Twenty-four degrees.
+
+28
+00:01:42,310 --> 00:01:44,640
+Now let's line them up
+again with sensor A.
+
+29
+00:01:45,090 --> 00:01:50,580
+At eight: eighteen inside, fifteen outside.
+The greenhouse is three degrees warmer.
+
+30
+00:01:51,030 --> 00:01:55,650
+At nine: twenty-one inside, seventeen
+outside. Four degrees warmer.
+
+31
+00:01:56,100 --> 00:02:00,000
+At ten: twenty-four against
+nineteen. Five degrees warmer.
+
+32
+00:02:00,450 --> 00:02:04,620
+At eleven: twenty-seven against
+twenty-one. Six degrees warmer.
+
+33
+00:02:05,070 --> 00:02:08,830
+At noon: thirty against
+twenty-four. Six degrees warmer.
+
+34
+00:02:09,280 --> 00:02:12,968
+Now the picture makes sense: the
+greenhouse traps the sun's heat,
+
+35
+00:02:12,968 --> 00:02:15,010
+and gets warmer through the morning.
+
+36
+00:02:15,460 --> 00:02:19,970
+In short: local time equals
+U T C time plus the offset.
+
+37
+00:02:20,420 --> 00:02:24,620
+Here: local time equals U
+T C time plus four hours.
+
+38
+00:02:25,070 --> 00:02:28,724
+What is it for? You need it whenever
+you join two sources by time,
+
+39
+00:02:28,724 --> 00:02:31,160
+which means putting
+their rows side by side.
+
+40
+00:02:31,610 --> 00:02:34,260
+Without it, you match readings
+that were never taken together.
+
+41
+00:02:34,710 --> 00:02:38,060
+Here is a common trap: a
+time written with no offset.
+
+42
+00:02:38,510 --> 00:02:42,320
+Eight o'clock, but whose eight
+o'clock? Nobody can tell anymore.
+
+43
+00:02:42,770 --> 00:02:46,058
+In some places the offset
+even changes during the year,
+
+44
+00:02:46,058 --> 00:02:48,210
+when clocks move forward for summer.
+
+45
+00:02:48,660 --> 00:02:53,610
+So always store the offset, or the
+U T C time, next to every reading.
+
+46
+00:02:54,060 --> 00:02:59,220
+In one sentence: before you compare by
+time, put every clock on the same timeline.

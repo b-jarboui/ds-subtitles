@@ -1,0 +1,284 @@
+1
+00:00:00,800 --> 00:00:05,380
+Imagine a dispatcher at our water company
+asks you about one particular home.
+
+2
+00:00:05,830 --> 00:00:09,100
+How does the number of calls change
+the predicted risk for this home?
+
+3
+00:00:09,550 --> 00:00:13,800
+Remember, risk is the estimated
+chance that a visit is urgent.
+
+4
+00:00:14,250 --> 00:00:16,310
+Let's look again at our four homes.
+
+5
+00:00:16,760 --> 00:00:19,380
+Home A made two calls
+and has an older pipe.
+
+6
+00:00:19,830 --> 00:00:22,520
+Home B made zero calls
+and has a newer pipe.
+
+7
+00:00:22,970 --> 00:00:25,710
+Home C made two calls
+and has a newer pipe.
+
+8
+00:00:26,160 --> 00:00:29,350
+Home D made zero calls
+and has an older pipe.
+
+9
+00:00:29,800 --> 00:00:34,260
+In the last lesson, we studied how the
+mean risk changes across all four homes.
+
+10
+00:00:34,710 --> 00:00:36,980
+But does every home
+respond in the same way?
+
+11
+00:00:37,430 --> 00:00:40,950
+Let's move the other three homes
+to the side and focus on Home A.
+
+12
+00:00:41,400 --> 00:00:46,520
+Home A has an older pipe, two calls
+and a predicted risk of ninety percent.
+
+13
+00:00:46,970 --> 00:00:50,160
+Imagine a small dial that lets
+us change the number of calls.
+
+14
+00:00:50,610 --> 00:00:55,240
+The dial has three positions:
+zero, one and two calls.
+
+15
+00:00:55,690 --> 00:00:57,360
+We connect the dial to our model.
+
+16
+00:00:57,810 --> 00:01:01,490
+Whenever we turn the dial, the
+model gives us a new prediction.
+
+17
+00:01:01,940 --> 00:01:05,900
+We only change the number of calls
+on a copy of Home A's request.
+
+18
+00:01:06,350 --> 00:01:09,440
+Home A keeps its older
+pipe throughout this test.
+
+19
+00:01:09,890 --> 00:01:11,820
+Let's turn the dial to zero calls.
+
+20
+00:01:12,270 --> 00:01:16,090
+The model now gives Home A
+a risk of thirty percent.
+
+21
+00:01:16,540 --> 00:01:18,490
+Let's place this prediction on a graph.
+
+22
+00:01:18,940 --> 00:01:21,390
+Along the bottom, we show
+the number of calls.
+
+23
+00:01:21,840 --> 00:01:24,370
+Up the side, we show the predicted risk.
+
+24
+00:01:24,820 --> 00:01:28,250
+Our first dot sits at zero
+calls and thirty percent.
+
+25
+00:01:28,700 --> 00:01:30,520
+Now let's turn the dial to one call.
+
+26
+00:01:30,970 --> 00:01:34,530
+The model gives Home A
+a risk of sixty percent.
+
+27
+00:01:34,980 --> 00:01:38,370
+We place another dot at
+one call and sixty percent.
+
+28
+00:01:38,820 --> 00:01:42,190
+The predicted risk rises by
+thirty percentage points.
+
+29
+00:01:42,640 --> 00:01:44,630
+Now let's turn the dial to two calls.
+
+30
+00:01:45,080 --> 00:01:48,190
+The model gives Home A a
+risk of ninety percent.
+
+31
+00:01:48,640 --> 00:01:52,060
+We place our final dot at
+two calls and ninety percent.
+
+32
+00:01:52,510 --> 00:01:56,380
+Again, the predicted risk rises
+by thirty percentage points.
+
+33
+00:01:56,830 --> 00:01:58,710
+Let's join these three dots with a line.
+
+34
+00:01:59,160 --> 00:02:03,270
+This line shows how the model responds to
+changes in the number of calls for Home A.
+
+35
+00:02:03,720 --> 00:02:06,130
+We call this an individual response curve.
+
+36
+00:02:06,580 --> 00:02:10,070
+Individual means we study one
+home rather than a whole group.
+
+37
+00:02:10,520 --> 00:02:13,630
+A curve is the line that connects
+our predictions on the graph.
+
+38
+00:02:14,080 --> 00:02:17,900
+Now let's bring back the group's partial
+dependence curve from the last lesson.
+
+39
+00:02:18,350 --> 00:02:23,480
+Remember, this curve shows the mean
+predicted risk across all four homes.
+
+40
+00:02:23,930 --> 00:02:27,610
+At zero calls, the group has
+a mean risk of twenty percent.
+
+41
+00:02:28,060 --> 00:02:31,910
+At one call, the mean risk
+rises to forty-five percent.
+
+42
+00:02:32,360 --> 00:02:35,820
+At two calls, the mean risk
+reaches seventy percent.
+
+43
+00:02:36,270 --> 00:02:39,940
+Let's compare how much each line
+rises when we add one call.
+
+44
+00:02:40,390 --> 00:02:43,000
+We can write this change
+as a short formula.
+
+45
+00:02:43,450 --> 00:02:49,383
+Change in predicted risk equals the new
+predicted risk minus the previous predicted
+
+46
+00:02:49,383 --> 00:02:49,740
+risk.
+
+47
+00:02:50,190 --> 00:02:55,230
+For Home A, sixty minus thirty gives an
+increase of thirty percentage points.
+
+48
+00:02:55,680 --> 00:02:56,540
+For the group,
+
+49
+00:02:56,540 --> 00:03:01,150
+forty-five minus twenty gives an increase
+of twenty-five percentage points.
+
+50
+00:03:01,600 --> 00:03:06,150
+Home A's line rises more with each
+extra call than the group's mean line.
+
+51
+00:03:06,600 --> 00:03:11,180
+So the mean does not describe exactly
+how the model responds for every home.
+
+52
+00:03:11,630 --> 00:03:16,550
+Individual response curves help you understand
+how a model responds to changes for
+
+53
+00:03:16,550 --> 00:03:17,750
+one particular home.
+
+54
+00:03:18,200 --> 00:03:21,610
+You can also draw a curve for each
+home and compare their shapes.
+
+55
+00:03:22,060 --> 00:03:25,523
+Be careful: these curves
+show changes in predictions,
+
+56
+00:03:25,523 --> 00:03:27,810
+not changes in real water problems.
+
+57
+00:03:28,260 --> 00:03:32,620
+Changing the number of calls on our copy
+does not change the condition of the pipe.
+
+58
+00:03:33,070 --> 00:03:33,623
+Remember:
+
+59
+00:03:33,623 --> 00:03:38,723
+an individual response curve shows how one
+home's prediction changes when we change
+
+60
+00:03:38,723 --> 00:03:39,460
+one feature.

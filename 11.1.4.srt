@@ -1,0 +1,223 @@
+1
+00:00:00,800 --> 00:00:04,450
+Our bakery sells more on Saturdays,
+and a little more each week.
+
+2
+00:00:04,900 --> 00:00:09,850
+So the owner wonders: if I know last
+Saturday's sales, can I guess this Saturday's?
+
+3
+00:00:10,300 --> 00:00:14,880
+To answer, we need to put each day
+next to an earlier day. Let's see how.
+
+4
+00:00:15,330 --> 00:00:18,880
+Here are the four weeks again, as
+one line of twenty-eight days.
+
+5
+00:00:19,330 --> 00:00:22,980
+Pick Saturday of week two.
+It sold seventy-five loaves.
+
+6
+00:00:23,430 --> 00:00:28,950
+Now step back exactly seven days, along
+the dates. We land on Saturday of week one.
+
+7
+00:00:29,400 --> 00:00:31,750
+That Saturday sold sixty-seven.
+
+8
+00:00:32,200 --> 00:00:36,950
+So we write the pair: seventy-five
+today, sixty-seven one week before.
+
+9
+00:00:37,400 --> 00:00:40,970
+Let's do another one. Saturday
+of week three sold eighty.
+
+10
+00:00:41,420 --> 00:00:46,152
+Seven days earlier, Saturday
+of week two sold seventy-five.
+
+11
+00:00:46,152 --> 00:00:49,040
+The pair is eighty and seventy-five.
+
+12
+00:00:49,490 --> 00:00:52,800
+One more. Monday of week
+four sold fifty-eight.
+
+13
+00:00:53,250 --> 00:00:57,206
+Seven days earlier, Monday of
+week three sold fifty-one.
+
+14
+00:00:57,206 --> 00:00:59,890
+The pair is fifty-eight and fifty-one.
+
+15
+00:01:00,340 --> 00:01:05,320
+Picture a second copy of the sales
+line, slid seven days to the right.
+
+16
+00:01:05,770 --> 00:01:11,310
+Now every day has a partner directly below
+it: the same weekday, one week earlier.
+
+17
+00:01:11,760 --> 00:01:15,250
+The value from seven days earlier
+is called the lag seven value.
+
+18
+00:01:15,700 --> 00:01:19,470
+A lag is a look back in time. The
+number says how many steps back.
+
+19
+00:01:19,920 --> 00:01:22,500
+Lag one means one day back: yesterday.
+
+20
+00:01:22,950 --> 00:01:26,568
+For example, Tuesday of
+week one sold thirty-nine.
+
+21
+00:01:26,568 --> 00:01:29,680
+Its lag one value is
+Monday's thirty-seven.
+
+22
+00:01:30,130 --> 00:01:33,970
+Lag seven means one week back:
+the same weekday last week.
+
+23
+00:01:34,420 --> 00:01:35,620
+Now let's count the pairs.
+
+24
+00:01:36,070 --> 00:01:39,911
+The first seven days, week one, have
+nothing seven days before them.
+
+25
+00:01:39,911 --> 00:01:41,380
+The notebook starts there.
+
+26
+00:01:41,830 --> 00:01:45,260
+So twenty-eight days give
+twenty-one pairs for lag seven.
+
+27
+00:01:45,710 --> 00:01:51,620
+For lag one, only the very first day has no
+yesterday. So we get twenty-seven pairs.
+
+28
+00:01:52,070 --> 00:01:56,700
+In general: the bigger the lag, the more
+days at the start lose their partner.
+
+29
+00:01:57,150 --> 00:02:02,750
+As a short line: lag seven of today equals
+the sales on the date seven days earlier.
+
+30
+00:02:03,200 --> 00:02:09,240
+Let's put the pairs in a scatterplot, a
+chart of dots. Across: sales a week earlier.
+
+31
+00:02:09,240 --> 00:02:10,390
+Up: sales today.
+
+32
+00:02:10,840 --> 00:02:13,390
+Each dot is one day with its partner.
+
+33
+00:02:13,840 --> 00:02:19,090
+Saturday of week two sits at
+sixty-seven across and seventy-five up.
+
+34
+00:02:19,540 --> 00:02:24,450
+This is what lagged values are for: they
+turn the past into a clue for today.
+
+35
+00:02:24,900 --> 00:02:28,270
+A forecast is a guess about
+the future, made from data.
+
+36
+00:02:28,720 --> 00:02:33,920
+Many forecasting tools are built from
+these pairs: today explained by yesterday,
+
+37
+00:02:33,920 --> 00:02:34,960
+or by last week.
+
+38
+00:02:35,410 --> 00:02:39,380
+Here is a common trap. Count
+back by dates, not by rows.
+
+39
+00:02:39,830 --> 00:02:43,050
+Remember the winter week, where
+Wednesday's row was missing.
+
+40
+00:02:43,500 --> 00:02:48,040
+If you count back rows, Thursday's lag
+one would be Tuesday, not Wednesday.
+
+41
+00:02:48,490 --> 00:02:51,040
+The pair would be wrong, and
+you would not even notice.
+
+42
+00:02:51,490 --> 00:02:54,930
+With a proper time index,
+Wednesday keeps its empty slot.
+
+43
+00:02:55,380 --> 00:02:59,740
+So Thursday's lag one partner is
+unknown, and we leave that pair out.
+
+44
+00:03:00,190 --> 00:03:04,370
+Next, we ask how strongly today
+is linked to its lagged partner.
+
+45
+00:03:04,820 --> 00:03:05,903
+In one sentence:
+
+46
+00:03:05,903 --> 00:03:10,977
+a lagged value pairs each day with the
+day a fixed number of steps earlier,
+
+47
+00:03:10,977 --> 00:03:12,060
+counted by date.

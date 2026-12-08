@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:03,260
+Here is a detail we have ignored so far.
+
+2
+00:00:03,710 --> 00:00:07,480
+Sami's sixteen deliveries were not
+timed on sixteen different days.
+
+3
+00:00:07,930 --> 00:00:11,270
+Sami timed four deliveries
+a day, on four days.
+
+4
+00:00:11,720 --> 00:00:13,090
+Let's colour the dots by day.
+
+5
+00:00:13,540 --> 00:00:19,600
+Monday: twenty-three, twenty-five,
+twenty-six, twenty-six. Mean twenty-five.
+
+6
+00:00:20,050 --> 00:00:23,801
+Tuesday: twenty-seven,
+twenty-eight, twenty-nine, thirty.
+
+7
+00:00:23,801 --> 00:00:25,710
+Mean twenty-eight point five.
+
+8
+00:00:26,160 --> 00:00:32,720
+Wednesday: thirty, thirty-one, thirty-two,
+thirty-three. Mean thirty-one point five.
+
+9
+00:00:33,170 --> 00:00:39,400
+Thursday: thirty-four, thirty-four,
+thirty-five, thirty-seven. Mean thirty-five.
+
+10
+00:00:39,850 --> 00:00:42,670
+Look: deliveries on the
+same day sit together.
+
+11
+00:00:43,120 --> 00:00:47,819
+Why? Traffic. A calm day makes
+all of that day's deliveries fast.
+
+12
+00:00:47,819 --> 00:00:50,060
+A busy day makes them all slow.
+
+13
+00:00:50,510 --> 00:00:54,196
+When values in a group are alike
+like this, they are dependent.
+
+14
+00:00:54,196 --> 00:00:56,010
+They are not independent draws.
+
+15
+00:00:56,460 --> 00:00:58,840
+A group like a day is called a cluster.
+
+16
+00:00:59,290 --> 00:01:03,804
+So Sami does not really have sixteen
+separate pieces of information.
+
+17
+00:01:03,804 --> 00:01:05,530
+It is closer to four days.
+
+18
+00:01:05,980 --> 00:01:10,914
+Last lesson, our bootstrap drew
+single cards. That mixes days freely,
+
+19
+00:01:10,914 --> 00:01:13,560
+as if each delivery were independent.
+
+20
+00:01:14,010 --> 00:01:15,570
+That hides the day-to-day swing.
+
+21
+00:01:16,020 --> 00:01:19,340
+The fix: put each whole
+day in the hat as one card.
+
+22
+00:01:19,790 --> 00:01:24,550
+Four day-cards: Monday,
+Tuesday, Wednesday, Thursday.
+
+23
+00:01:25,000 --> 00:01:27,400
+Draw four day-cards, with replacement.
+
+24
+00:01:27,850 --> 00:01:31,720
+For example: Tuesday,
+Thursday, Thursday, Monday.
+
+25
+00:01:32,170 --> 00:01:35,150
+Each day-card brings all four
+of its deliveries along.
+
+26
+00:01:35,600 --> 00:01:39,910
+So the resample still has sixteen
+deliveries, but they stay grouped by day.
+
+27
+00:01:40,360 --> 00:01:42,500
+Its mean is about thirty
+point nine minutes.
+
+28
+00:01:42,950 --> 00:01:46,740
+Now repeat ten thousand times,
+each time taking the mean.
+
+29
+00:01:47,190 --> 00:01:48,770
+This is called a cluster bootstrap.
+
+30
+00:01:49,220 --> 00:01:52,200
+Now compare the two
+piles of resampled means.
+
+31
+00:01:52,650 --> 00:01:57,480
+Drawing single deliveries, the spread
+was about zero point nine eight minutes.
+
+32
+00:01:57,930 --> 00:02:03,010
+Drawing whole days, the spread is about one
+point eight four minutes: nearly double.
+
+33
+00:02:03,460 --> 00:02:04,420
+The nets change too.
+
+34
+00:02:04,870 --> 00:02:09,290
+Single deliveries: from about twenty-eight
+point one to thirty-one point nine.
+
+35
+00:02:09,740 --> 00:02:14,060
+Whole days: from about twenty-six
+point six to thirty-three point four.
+
+36
+00:02:14,510 --> 00:02:18,905
+The wider net is the honest one.
+It allows for a run of calm days,
+
+37
+00:02:18,905 --> 00:02:20,370
+or a run of busy days.
+
+38
+00:02:20,820 --> 00:02:25,750
+In short: resample the groups that were
+sampled, not the single values inside them.
+
+39
+00:02:26,200 --> 00:02:28,670
+What is it for? Any data
+that come in groups.
+
+40
+00:02:29,120 --> 00:02:34,770
+Pupils in classes, patients in hospitals,
+sales in shops, and deliveries on days.
+
+41
+00:02:35,220 --> 00:02:36,720
+Here is the common trap.
+
+42
+00:02:37,170 --> 00:02:41,240
+Ignoring clusters gives nets that
+look precise but are too narrow.
+
+43
+00:02:41,690 --> 00:02:43,035
+And with only four days,
+
+44
+00:02:43,035 --> 00:02:46,620
+there are just two hundred and
+fifty-six possible day resamples.
+
+45
+00:02:47,070 --> 00:02:49,760
+That is four choices for
+each of the four draws:
+
+46
+00:02:49,760 --> 00:02:51,890
+four times four times four times four.
+
+47
+00:02:52,340 --> 00:02:55,240
+Four clusters are too few
+for a trustworthy net.
+
+48
+00:02:55,240 --> 00:02:58,020
+Sami should time deliveries
+on many more days.
+
+49
+00:02:58,470 --> 00:03:01,830
+That is the end of this chapter
+on intervals and resampling.
+
+50
+00:03:02,280 --> 00:03:06,256
+In one sentence: a cluster
+bootstrap resamples whole groups,
+
+51
+00:03:06,256 --> 00:03:09,570
+so the net keeps the
+dependence inside each group.

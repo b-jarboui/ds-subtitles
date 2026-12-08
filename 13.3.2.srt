@@ -1,0 +1,310 @@
+1
+00:00:00,800 --> 00:00:05,591
+Imagine our computer is learning to
+recognise plastic and metal at the recycling
+
+2
+00:00:05,591 --> 00:00:06,130
+facility.
+
+3
+00:00:06,580 --> 00:00:11,592
+A worker has already checked twelve
+photographs and labelled each one with its
+
+4
+00:00:11,592 --> 00:00:12,170
+material.
+
+5
+00:00:12,620 --> 00:00:15,410
+Let's arrange those
+photographs into two rows.
+
+6
+00:00:15,860 --> 00:00:18,640
+The top row contains nine plastic items.
+
+7
+00:00:19,090 --> 00:00:22,190
+The bottom row contains three metal items.
+
+8
+00:00:22,640 --> 00:00:27,400
+Our computer sees three plastic
+examples for every metal example.
+
+9
+00:00:27,850 --> 00:00:30,830
+This could make it better at
+recognising plastic than metal.
+
+10
+00:00:31,280 --> 00:00:35,575
+But what if we could change how often
+the computer sees each material while
+
+11
+00:00:35,575 --> 00:00:36,090
+learning?
+
+12
+00:00:36,540 --> 00:00:39,850
+Imagine a teacher preparing a pile
+of practice cards for a student.
+
+13
+00:00:40,300 --> 00:00:44,410
+There are nine cards showing plastic
+and only three showing metal.
+
+14
+00:00:44,860 --> 00:00:47,510
+The teacher could make extra
+copies of the metal cards.
+
+15
+00:00:47,960 --> 00:00:50,920
+The student would then practise
+recognising metal more often.
+
+16
+00:00:51,370 --> 00:00:53,480
+We can do the same thing
+with our photographs.
+
+17
+00:00:53,930 --> 00:00:58,650
+Choosing which examples to include,
+or repeat, is called resampling.
+
+18
+00:00:59,100 --> 00:01:01,430
+Let's start with our
+three metal photographs.
+
+19
+00:01:01,880 --> 00:01:06,390
+We make one extra copy of each photograph
+and place it beside the original.
+
+20
+00:01:06,840 --> 00:01:09,930
+Each copy keeps the same
+picture and the same label.
+
+21
+00:01:10,380 --> 00:01:14,450
+We now have nine plastic
+examples and six metal examples.
+
+22
+00:01:14,900 --> 00:01:17,080
+That gives us fifteen examples altogether.
+
+23
+00:01:17,530 --> 00:01:20,650
+Six out of fifteen are metal,
+which is forty percent.
+
+24
+00:01:21,100 --> 00:01:24,880
+Before copying, only twenty-five
+percent of our examples were metal.
+
+25
+00:01:25,330 --> 00:01:29,390
+Let's make another copy of each of
+the three original metal photographs.
+
+26
+00:01:29,840 --> 00:01:32,650
+The metal row grows from
+six examples to nine.
+
+27
+00:01:33,100 --> 00:01:36,260
+The plastic row still
+contains nine examples.
+
+28
+00:01:36,710 --> 00:01:40,850
+Both rows are now the same length,
+with eighteen examples altogether.
+
+29
+00:01:41,300 --> 00:01:45,420
+This way of repeating examples from the
+smaller group is called oversampling.
+
+30
+00:01:45,870 --> 00:01:48,120
+There is another way to
+make the two rows equal.
+
+31
+00:01:48,570 --> 00:01:52,930
+Let's return to our original nine
+plastic and three metal photographs.
+
+32
+00:01:53,380 --> 00:01:56,132
+This time, instead of
+copying metal photographs,
+
+33
+00:01:56,132 --> 00:01:59,400
+we remove six plastic photographs
+from the practice pile.
+
+34
+00:01:59,850 --> 00:02:04,370
+We keep three plastic photographs
+and all three metal photographs.
+
+35
+00:02:04,820 --> 00:02:09,280
+Both groups are equal again, but now
+we have only six examples altogether.
+
+36
+00:02:09,730 --> 00:02:14,050
+This way of using fewer examples from
+the larger group is called undersampling.
+
+37
+00:02:14,500 --> 00:02:19,000
+Let's write a short formula to measure
+how balanced our practice pile has become.
+
+38
+00:02:19,450 --> 00:02:22,497
+The metal share equals the
+number of metal examples,
+
+39
+00:02:22,497 --> 00:02:24,840
+divided by the total number of examples.
+
+40
+00:02:25,290 --> 00:02:29,473
+Before resampling, three divided
+by twelve gives one quarter,
+
+41
+00:02:29,473 --> 00:02:31,050
+or twenty-five percent.
+
+42
+00:02:31,500 --> 00:02:37,020
+After oversampling, nine divided by
+eighteen gives one half, or fifty percent.
+
+43
+00:02:37,470 --> 00:02:42,720
+After undersampling, three divided by six
+also gives one half, or fifty percent.
+
+44
+00:02:43,170 --> 00:02:47,020
+Both methods give us an equal mix,
+but they do it in different ways.
+
+45
+00:02:47,470 --> 00:02:52,700
+Oversampling keeps all the original examples,
+while undersampling leaves some out.
+
+46
+00:02:53,150 --> 00:02:57,330
+Now look at four separate photographs
+that we kept aside before learning began.
+
+47
+00:02:57,780 --> 00:03:00,360
+Three show plastic, and one shows metal.
+
+48
+00:03:00,810 --> 00:03:05,221
+These photographs help us check how well
+the computer works on examples it has not
+
+49
+00:03:05,221 --> 00:03:05,920
+learned from.
+
+50
+00:03:06,370 --> 00:03:09,180
+We call this separate
+collection the validation set.
+
+51
+00:03:09,630 --> 00:03:13,670
+Notice that we have not copied or
+removed any of these four photographs.
+
+52
+00:03:14,120 --> 00:03:19,630
+Their original mix reflects how common
+each material is in our facility example.
+
+53
+00:03:20,080 --> 00:03:22,154
+We want our checks to reflect that mix,
+
+54
+00:03:22,154 --> 00:03:24,600
+even when we change the
+mix used for learning.
+
+55
+00:03:25,050 --> 00:03:29,870
+Resampling is useful when one group has
+too few examples compared with another.
+
+56
+00:03:30,320 --> 00:03:34,070
+But look closely at our nine
+metal examples after oversampling.
+
+57
+00:03:34,520 --> 00:03:37,310
+They still come from only
+three different photographs.
+
+58
+00:03:37,760 --> 00:03:42,252
+Seeing the same photograph again does not
+teach the computer about a new kind of
+
+59
+00:03:42,252 --> 00:03:42,870
+metal item.
+
+60
+00:03:43,320 --> 00:03:48,348
+And removing plastic photographs may hide
+some useful differences between plastic
+
+61
+00:03:48,348 --> 00:03:48,720
+items.
+
+62
+00:03:49,170 --> 00:03:51,162
+Resampling can help with learning,
+
+63
+00:03:51,162 --> 00:03:54,560
+but equal group sizes do not
+guarantee better predictions.
+
+64
+00:03:55,010 --> 00:03:59,255
+Remember: resampling changes the
+mix of examples used for learning,
+
+65
+00:03:59,255 --> 00:04:02,740
+while leaving the examples
+used for checking unchanged.

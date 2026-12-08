@@ -1,0 +1,298 @@
+1
+00:00:00,800 --> 00:00:03,240
+Imagine you work in a
+fruit packing station.
+
+2
+00:00:03,690 --> 00:00:06,940
+Plums go into one basket,
+and apples go into another.
+
+3
+00:00:07,390 --> 00:00:11,560
+You want a machine to decide which
+basket each new fruit belongs in.
+
+4
+00:00:12,010 --> 00:00:16,180
+To help the machine, a worker has
+already identified eight fruits.
+
+5
+00:00:16,630 --> 00:00:19,920
+Here are four plums,
+shown as purple circles.
+
+6
+00:00:20,370 --> 00:00:23,610
+And here are four apples,
+shown as orange squares.
+
+7
+00:00:24,060 --> 00:00:26,870
+We measure the weight
+of each fruit in grams.
+
+8
+00:00:27,320 --> 00:00:31,490
+We also compare its colour with a numbered
+strip, running from red towards green.
+
+9
+00:00:31,940 --> 00:00:34,770
+The position of a colour on
+this strip is called its hue.
+
+10
+00:00:35,220 --> 00:00:39,520
+Let's place the fruits on a drawing, with
+weight increasing from left to right.
+
+11
+00:00:39,970 --> 00:00:42,160
+Hue increases from bottom to top.
+
+12
+00:00:42,610 --> 00:00:46,690
+Each shape shows one fruit, placed
+according to its weight and hue.
+
+13
+00:00:47,140 --> 00:00:51,058
+Look at the plums. They weigh
+fifty, one hundred, one hundred,
+
+14
+00:00:51,058 --> 00:00:53,080
+and one hundred and fifty grams.
+
+15
+00:00:53,530 --> 00:00:59,220
+The apples weigh two hundred, three hundred,
+three hundred, and four hundred grams.
+
+16
+00:00:59,670 --> 00:01:03,620
+Notice the empty space between the
+heaviest plum and the lightest apple.
+
+17
+00:01:04,070 --> 00:01:07,250
+Could we use this space to decide
+where a new fruit belongs?
+
+18
+00:01:07,700 --> 00:01:11,853
+Let's draw a straight vertical line
+halfway between those two fruits,
+
+19
+00:01:11,853 --> 00:01:14,140
+at one hundred and seventy-five grams.
+
+20
+00:01:14,590 --> 00:01:18,600
+Every plum is now on the left,
+and every apple is on the right.
+
+21
+00:01:19,050 --> 00:01:23,830
+Let's colour the entire left region purple
+and the entire right region orange.
+
+22
+00:01:24,280 --> 00:01:28,920
+Our machine now has a rule: fruits
+on the left receive the label plum.
+
+23
+00:01:29,370 --> 00:01:31,820
+Fruits on the right
+receive the label apple.
+
+24
+00:01:32,270 --> 00:01:34,890
+This dividing line is
+called a decision boundary.
+
+25
+00:01:35,340 --> 00:01:38,780
+A tool that assigns labels to
+things is called a classifier.
+
+26
+00:01:39,230 --> 00:01:43,277
+Because our tool chooses between
+two labels using a straight line,
+
+27
+00:01:43,277 --> 00:01:45,300
+it is a binary linear classifier.
+
+28
+00:01:45,750 --> 00:01:50,390
+Binary means two choices. Linear
+means our dividing line is straight.
+
+29
+00:01:50,840 --> 00:01:53,870
+Now a new fruit arrives,
+shown as a white diamond.
+
+30
+00:01:54,320 --> 00:01:57,920
+It weighs one hundred and fifty
+grams, and its hue is four.
+
+31
+00:01:58,370 --> 00:02:01,430
+We place it on the drawing,
+inside the purple region.
+
+32
+00:02:01,880 --> 00:02:03,700
+Our machine predicts that it is a plum.
+
+33
+00:02:04,150 --> 00:02:07,300
+But the machine does not need to
+draw this picture every time.
+
+34
+00:02:07,750 --> 00:02:12,260
+Let's give it a calculation that tells it
+which side of the line a fruit occupies.
+
+35
+00:02:12,710 --> 00:02:17,830
+To keep the numbers small, each horizontal
+grid space represents fifty grams.
+
+36
+00:02:18,280 --> 00:02:21,290
+Our new fruit is three
+grid spaces from zero.
+
+37
+00:02:21,740 --> 00:02:25,190
+The dividing line is three and
+a half grid spaces from zero.
+
+38
+00:02:25,640 --> 00:02:28,010
+Subtract three and a half from three.
+
+39
+00:02:28,460 --> 00:02:33,610
+We get negative zero point five, meaning
+the fruit is half a grid space to the left.
+
+40
+00:02:34,060 --> 00:02:36,720
+This result is called
+the classification score.
+
+41
+00:02:37,170 --> 00:02:41,930
+Now imagine another fruit weighing two
+hundred grams, or four grid spaces.
+
+42
+00:02:42,380 --> 00:02:46,210
+Four minus three and a half
+gives positive zero point five.
+
+43
+00:02:46,660 --> 00:02:51,130
+This fruit is half a grid space to the
+right, so the machine predicts apple.
+
+44
+00:02:51,580 --> 00:02:56,590
+A fruit weighing exactly one hundred and
+seventy-five grams gives a score of zero.
+
+45
+00:02:57,040 --> 00:03:01,780
+It sits directly on the boundary, where
+we need an extra rule to make a choice.
+
+46
+00:03:02,230 --> 00:03:05,880
+We can write our calculation in
+one short line, called a formula.
+
+47
+00:03:06,330 --> 00:03:10,220
+Score equals weight in grid
+units minus three and a half.
+
+48
+00:03:10,670 --> 00:03:14,890
+A negative score gives plum, and
+a positive score gives apple.
+
+49
+00:03:15,340 --> 00:03:20,433
+This is useful because one rule lets the
+machine make predictions for many new
+
+50
+00:03:20,433 --> 00:03:20,890
+fruits.
+
+51
+00:03:21,340 --> 00:03:25,220
+But real apples and plums may
+overlap in weight and colour.
+
+52
+00:03:25,670 --> 00:03:27,781
+When the two groups are mixed together,
+
+53
+00:03:27,781 --> 00:03:30,380
+a straight line may not
+separate them correctly.
+
+54
+00:03:30,830 --> 00:03:31,448
+In Try it,
+
+55
+00:03:31,448 --> 00:03:36,264
+drag the white diamond across the drawing
+and watch its label and score change
+
+56
+00:03:36,264 --> 00:03:36,820
+together.
+
+57
+00:03:37,270 --> 00:03:41,410
+Make the score exactly zero by
+placing the fruit on the boundary.
+
+58
+00:03:41,860 --> 00:03:46,760
+Move the dividing line until all eight
+known fruits receive their correct labels.
+
+59
+00:03:47,210 --> 00:03:50,270
+Press New data to explore
+different arrangements,
+
+60
+00:03:50,270 --> 00:03:54,080
+including fruits that cannot be
+separated by a straight line.
+
+61
+00:03:54,530 --> 00:03:58,604
+Remember: a decision boundary
+divides the drawing into regions,
+
+62
+00:03:58,604 --> 00:04:01,320
+with each region giving a predicted label.

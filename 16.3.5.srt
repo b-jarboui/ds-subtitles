@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:05,760
+Imagine your depot uses a model that
+gives useful predictions of late delivery.
+
+2
+00:00:06,210 --> 00:00:09,710
+But over time, the roads and
+delivery conditions can change.
+
+3
+00:00:10,160 --> 00:00:14,960
+Can the same information about a parcel lead
+to a different chance of late delivery?
+
+4
+00:00:15,410 --> 00:00:17,960
+Let's return to the four
+North parcels from Monday.
+
+5
+00:00:18,410 --> 00:00:20,530
+Here are Nell, Oak, Pine and Reed.
+
+6
+00:00:20,980 --> 00:00:24,620
+All four travel on a dry day,
+with similar loading conditions.
+
+7
+00:00:25,070 --> 00:00:26,780
+Now let's look at their delivery results.
+
+8
+00:00:27,230 --> 00:00:28,170
+Nell arrives late.
+
+9
+00:00:28,620 --> 00:00:29,620
+Oak arrives on time.
+
+10
+00:00:30,070 --> 00:00:31,090
+Pine arrives on time.
+
+11
+00:00:31,540 --> 00:00:33,000
+Reed also arrives on time.
+
+12
+00:00:33,450 --> 00:00:38,750
+Place a red block beside Nell and a
+green block beside each on-time parcel.
+
+13
+00:00:39,200 --> 00:00:41,060
+One of the four parcels arrives late.
+
+14
+00:00:41,510 --> 00:00:44,500
+Now imagine another dry
+day at the same depot.
+
+15
+00:00:44,950 --> 00:00:48,120
+Four more parcels are ready to
+travel along the North route.
+
+16
+00:00:48,570 --> 00:00:51,840
+The recorded loading conditions
+are the same as on Monday.
+
+17
+00:00:52,290 --> 00:00:56,350
+The depot also follows the same rules
+when sending parcels for delivery.
+
+18
+00:00:56,800 --> 00:00:59,251
+From the information
+available to the model,
+
+19
+00:00:59,251 --> 00:01:01,870
+these parcels look similar
+to Monday's parcels.
+
+20
+00:01:02,320 --> 00:01:04,430
+Now let's reveal their delivery results.
+
+21
+00:01:04,880 --> 00:01:06,360
+The first parcel arrives late.
+
+22
+00:01:06,810 --> 00:01:08,500
+The second parcel arrives late.
+
+23
+00:01:08,950 --> 00:01:10,970
+The third parcel also arrives late.
+
+24
+00:01:11,420 --> 00:01:13,310
+Only the fourth parcel arrives on time.
+
+25
+00:01:13,760 --> 00:01:15,890
+Look at the two rows of colored blocks.
+
+26
+00:01:16,340 --> 00:01:18,570
+On Monday, one parcel arrives late.
+
+27
+00:01:19,020 --> 00:01:21,750
+On the later day, three
+parcels arrive late.
+
+28
+00:01:22,200 --> 00:01:23,070
+What has changed?
+
+29
+00:01:23,520 --> 00:01:26,130
+Workers are repairing a
+road along the North route.
+
+30
+00:01:26,580 --> 00:01:30,530
+Delivery drivers must now take a
+longer path around the road repairs.
+
+31
+00:01:30,980 --> 00:01:35,250
+But the information we send to the model
+does not include these road repairs.
+
+32
+00:01:35,700 --> 00:01:39,250
+Similar parcels now have a
+higher chance of arriving late.
+
+33
+00:01:39,700 --> 00:01:44,246
+When the relationship between the model's
+inputs and the actual results changes,
+
+34
+00:01:44,246 --> 00:01:45,780
+we call this concept drift.
+
+35
+00:01:46,230 --> 00:01:48,440
+Let's measure the difference
+between our two groups.
+
+36
+00:01:48,890 --> 00:01:53,630
+Each block represents one of four parcels,
+or twenty-five percent of the group.
+
+37
+00:01:54,080 --> 00:01:58,470
+On Monday, one red block represents
+twenty-five percent late deliveries.
+
+38
+00:01:58,920 --> 00:02:01,700
+On the later day, we
+have three red blocks.
+
+39
+00:02:02,150 --> 00:02:04,800
+Twenty-five plus twenty-five makes fifty.
+
+40
+00:02:05,250 --> 00:02:09,330
+Add another twenty-five, and we get
+seventy-five percent late deliveries.
+
+41
+00:02:09,780 --> 00:02:12,930
+Seventy-five minus
+twenty-five equals fifty.
+
+42
+00:02:13,380 --> 00:02:18,520
+The observed percentage of late deliveries
+increases by fifty percentage points.
+
+43
+00:02:18,970 --> 00:02:22,060
+We can write our calculation
+in two short formulas.
+
+44
+00:02:22,510 --> 00:02:27,136
+Late percentage equals the number of late
+parcels divided by the total number of
+
+45
+00:02:27,136 --> 00:02:29,160
+parcels, multiplied by one hundred.
+
+46
+00:02:29,610 --> 00:02:34,050
+Change in percentage points equals the
+new percentage minus the old percentage.
+
+47
+00:02:34,500 --> 00:02:40,055
+Detecting concept drift helps you notice
+when a model's learned relationships may no
+
+48
+00:02:40,055 --> 00:02:42,370
+longer describe current conditions.
+
+49
+00:02:42,820 --> 00:02:44,291
+Unlike covariate shift,
+
+50
+00:02:44,291 --> 00:02:48,450
+concept drift concerns how the
+results change for similar inputs.
+
+51
+00:02:48,900 --> 00:02:52,470
+But four parcels in each group
+give us very little information.
+
+52
+00:02:52,920 --> 00:02:55,494
+Even when delivery
+conditions stay the same,
+
+53
+00:02:55,494 --> 00:02:58,420
+small groups can have
+different results by chance.
+
+54
+00:02:58,870 --> 00:03:02,770
+We need to check more similar parcels
+to see whether the change lasts.
+
+55
+00:03:03,220 --> 00:03:04,389
+If the change lasts,
+
+56
+00:03:04,389 --> 00:03:08,130
+the team may need to train the
+model using more recent examples.
+
+57
+00:03:08,580 --> 00:03:09,159
+Remember:
+
+58
+00:03:09,159 --> 00:03:14,559
+concept drift means the same inputs can now
+have a different chance of producing the
+
+59
+00:03:14,559 --> 00:03:15,330
+same result.

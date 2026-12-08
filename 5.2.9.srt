@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:04,890
+In this chapter, we used the normal
+bell for the fill weights of Machine A.
+
+2
+00:00:05,340 --> 00:00:10,010
+But was that a good choice? The manager
+asks: do our real bags follow the bell?
+
+3
+00:00:10,460 --> 00:00:13,260
+Let's take five bags from
+Machine A and weigh them.
+
+4
+00:00:13,710 --> 00:00:19,065
+Sorted from light to heavy: four hundred
+ninety-seven, four hundred ninety-nine,
+
+5
+00:00:19,065 --> 00:00:22,880
+five hundred, five hundred
+one, five hundred three grams.
+
+6
+00:00:23,330 --> 00:00:28,250
+Now let's ask the bell: where would five
+typical bags sit, if the bell were true?
+
+7
+00:00:28,700 --> 00:00:33,200
+Cut the bell, with mean five
+hundred and standard deviation two,
+
+8
+00:00:33,200 --> 00:00:35,380
+into five slices of equal area.
+
+9
+00:00:35,830 --> 00:00:38,090
+Each slice holds one fifth of the bags.
+
+10
+00:00:38,540 --> 00:00:40,985
+In the middle of each slice, put a mark.
+
+11
+00:00:40,985 --> 00:00:45,080
+These marks are the bell's expected
+positions for five sorted bags.
+
+12
+00:00:45,530 --> 00:00:48,950
+The middle of the first slice
+is the ten percent point:
+
+13
+00:00:48,950 --> 00:00:51,500
+ten percent of the area lies to its left.
+
+14
+00:00:51,950 --> 00:00:56,100
+The others are the thirty, fifty,
+seventy and ninety percent points.
+
+15
+00:00:56,550 --> 00:01:01,030
+A point like this, with a fixed share of
+the area to its left, is called a quantile.
+
+16
+00:01:01,480 --> 00:01:07,100
+You met this idea before as a percentile.
+Quantile is the same idea, for any share.
+
+17
+00:01:07,550 --> 00:01:11,350
+We read them from the standard
+curve, as in the lesson on z-scores.
+
+18
+00:01:11,800 --> 00:01:16,239
+The ten percent point is about one
+point two eight steps below the mean.
+
+19
+00:01:16,239 --> 00:01:20,369
+One step is two grams, so that is
+about two and a half grams below:
+
+20
+00:01:20,369 --> 00:01:22,650
+four hundred ninety-seven point four.
+
+21
+00:01:23,100 --> 00:01:27,419
+The same way, all five marks are about
+four hundred ninety-seven point four,
+
+22
+00:01:27,419 --> 00:01:30,658
+four hundred ninety-nine, five
+hundred, five hundred one,
+
+23
+00:01:30,658 --> 00:01:32,760
+and five hundred two point six grams.
+
+24
+00:01:33,210 --> 00:01:37,303
+Now pair them up, in order: the
+lightest bag with the first mark,
+
+25
+00:01:37,303 --> 00:01:39,570
+the next with the second, and so on.
+
+26
+00:01:40,020 --> 00:01:44,580
+Draw each pair as a dot. Across:
+the bell's mark. Up: the real bag.
+
+27
+00:01:45,030 --> 00:01:48,147
+First dot: four hundred
+ninety-seven point four across,
+
+28
+00:01:48,147 --> 00:01:49,790
+four hundred ninety-seven up.
+
+29
+00:01:50,240 --> 00:01:53,940
+Second: four hundred ninety-nine
+and four hundred ninety-nine.
+
+30
+00:01:54,390 --> 00:01:56,230
+Third: five hundred and five hundred.
+
+31
+00:01:56,680 --> 00:01:59,620
+Fourth: five hundred one
+and five hundred one.
+
+32
+00:02:00,070 --> 00:02:03,860
+Fifth: five hundred two point six
+across, five hundred three up.
+
+33
+00:02:04,310 --> 00:02:07,440
+Now draw the straight line
+where up equals across.
+
+34
+00:02:07,890 --> 00:02:13,170
+All five dots sit very close to the
+line. The bags behave like the bell says.
+
+35
+00:02:13,620 --> 00:02:17,940
+This picture is called a
+quantile–quantile plot, or Q-Q plot:
+
+36
+00:02:17,940 --> 00:02:21,410
+the data's quantiles
+against the law's quantiles.
+
+37
+00:02:21,860 --> 00:02:26,477
+Now a faulty batch. Its five sorted
+bags are: four hundred ninety-eight,
+
+38
+00:02:26,477 --> 00:02:31,800
+four hundred ninety-nine, four hundred
+ninety-nine, five hundred, five hundred six.
+
+39
+00:02:32,250 --> 00:02:35,570
+Pair them with the same five
+marks, and draw the dots.
+
+40
+00:02:36,020 --> 00:02:39,370
+The first four stay near the line.
+The last dot jumps far above it.
+
+41
+00:02:39,820 --> 00:02:43,020
+The heaviest bag is much heavier
+than the bell would expect.
+
+42
+00:02:43,470 --> 00:02:48,920
+A bend at the right end means a long right
+tail. The bell does not fit this batch.
+
+43
+00:02:49,370 --> 00:02:51,420
+Now the short version, in one line.
+
+44
+00:02:51,870 --> 00:02:56,341
+Sort the data. Pair each value with
+the matching quantile of the law.
+
+45
+00:02:56,341 --> 00:02:58,480
+On a straight line, the law fits.
+
+46
+00:02:58,930 --> 00:03:03,422
+In everyday words: line up the real
+bags next to the bags the law predicts,
+
+47
+00:03:03,422 --> 00:03:04,740
+and see if they agree.
+
+48
+00:03:05,190 --> 00:03:08,900
+What is it for? Before you use
+any law, check it on your data.
+
+49
+00:03:09,350 --> 00:03:15,360
+It works for any law in this chapter:
+normal, exponential, lognormal, and more.
+
+50
+00:03:15,810 --> 00:03:19,221
+A bend at one end shows
+a tail the law misses.
+
+51
+00:03:19,221 --> 00:03:23,670
+An S shape shows tails too heavy
+or too light on both sides.
+
+52
+00:03:24,120 --> 00:03:26,925
+Here is a common trap.
+With only five bags,
+
+53
+00:03:26,925 --> 00:03:29,730
+dots wobble around the
+line just by chance.
+
+54
+00:03:30,180 --> 00:03:34,720
+Do not reject a law for a small
+wiggle. Look for a clear, steady bend,
+
+55
+00:03:34,720 --> 00:03:36,730
+and use more data when you can.
+
+56
+00:03:37,180 --> 00:03:41,901
+In the next chapter, we use simulation
+to create data from these laws,
+
+57
+00:03:41,901 --> 00:03:42,980
+many times over.
+
+58
+00:03:43,430 --> 00:03:48,267
+In one sentence: a Q-Q plot pairs
+sorted data with a law's quantiles;
+
+59
+00:03:48,267 --> 00:03:50,720
+a straight line means the law fits.

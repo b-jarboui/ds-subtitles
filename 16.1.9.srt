@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:05,500
+Imagine you are responsible for deciding
+which homes our water company visits today.
+
+2
+00:00:05,950 --> 00:00:08,410
+You use a model to help
+you make these decisions.
+
+3
+00:00:08,860 --> 00:00:12,040
+But some requests are harder
+to judge than others.
+
+4
+00:00:12,490 --> 00:00:16,560
+When should you ask a person to examine
+a request before making a decision?
+
+5
+00:00:17,010 --> 00:00:19,070
+Let's look again at our four homes.
+
+6
+00:00:19,520 --> 00:00:22,750
+Home A has a predicted
+risk of ninety percent.
+
+7
+00:00:23,200 --> 00:00:24,750
+Home B has ten percent.
+
+8
+00:00:25,200 --> 00:00:26,910
+Home C has fifty percent.
+
+9
+00:00:27,360 --> 00:00:28,960
+Home D has thirty percent.
+
+10
+00:00:29,410 --> 00:00:33,690
+Let's place these four homes on a line
+showing risk from zero to one hundred
+
+11
+00:00:33,690 --> 00:00:34,140
+percent.
+
+12
+00:00:34,590 --> 00:00:35,152
+Remember,
+
+13
+00:00:35,152 --> 00:00:40,270
+our original rule puts homes with a risk
+of fifty percent or more on today's list.
+
+14
+00:00:40,720 --> 00:00:45,560
+Homes below fifty percent join the routine
+list, meaning their visits can wait.
+
+15
+00:00:46,010 --> 00:00:49,620
+But look at Home C, which sits
+exactly at fifty percent.
+
+16
+00:00:50,070 --> 00:00:53,440
+A small change in its predicted
+risk could change the decision.
+
+17
+00:00:53,890 --> 00:00:57,740
+What if we give requests near this
+dividing point to a person instead?
+
+18
+00:00:58,190 --> 00:01:00,750
+Imagine three baskets for our requests.
+
+19
+00:01:01,200 --> 00:01:03,910
+The first basket is for routine visits.
+
+20
+00:01:04,360 --> 00:01:07,970
+The second basket is for requests
+that need more examination.
+
+21
+00:01:08,420 --> 00:01:10,650
+The third basket is for urgent visits.
+
+22
+00:01:11,100 --> 00:01:15,227
+A person who examines requests and
+decides where to send crews is called a
+
+23
+00:01:15,227 --> 00:01:15,840
+dispatcher.
+
+24
+00:01:16,290 --> 00:01:21,076
+Asking the dispatcher to examine a request
+before making a decision is called human
+
+25
+00:01:21,076 --> 00:01:21,480
+review.
+
+26
+00:01:21,930 --> 00:01:24,810
+Let's return to our line
+showing predicted risk.
+
+27
+00:01:25,260 --> 00:01:27,820
+We place one dividing
+point at forty percent.
+
+28
+00:01:28,270 --> 00:01:31,320
+We place another dividing
+point at sixty percent.
+
+29
+00:01:31,770 --> 00:01:34,330
+We color the space between
+these two points yellow.
+
+30
+00:01:34,780 --> 00:01:39,360
+Within this range, the system leaves
+the final decision to the dispatcher.
+
+31
+00:01:39,810 --> 00:01:42,960
+Holding back an automatic
+decision is called abstention.
+
+32
+00:01:43,410 --> 00:01:47,370
+The range where the system holds back its
+decision is called an abstention band.
+
+33
+00:01:47,820 --> 00:01:50,000
+Let's try our new rule
+with the four homes.
+
+34
+00:01:50,450 --> 00:01:55,250
+Home A has ninety percent, so it
+joins the urgent list automatically.
+
+35
+00:01:55,700 --> 00:01:59,960
+Home B has ten percent, so it joins
+the routine list automatically.
+
+36
+00:02:00,410 --> 00:02:04,820
+Home C has fifty percent, so the
+dispatcher examines its request.
+
+37
+00:02:05,270 --> 00:02:10,130
+Home D has thirty percent, so it
+joins the routine list automatically.
+
+38
+00:02:10,580 --> 00:02:13,420
+Let's follow Home C's
+request to the dispatcher.
+
+39
+00:02:13,870 --> 00:02:16,120
+The dispatcher reads a note from Home C.
+
+40
+00:02:16,570 --> 00:02:19,080
+The note says that water is
+coming through the floor.
+
+41
+00:02:19,530 --> 00:02:23,710
+This note contains important
+information that our model does not use.
+
+42
+00:02:24,160 --> 00:02:28,550
+After reading the note, the dispatcher
+puts Home C on today's list.
+
+43
+00:02:29,000 --> 00:02:32,300
+Let's compare our final decisions
+with what the crews later confirm.
+
+44
+00:02:32,750 --> 00:02:36,480
+Homes A, C and D really
+need urgent visits.
+
+45
+00:02:36,930 --> 00:02:39,480
+Homes A and C are on today's list.
+
+46
+00:02:39,930 --> 00:02:42,240
+Home D is still a missed urgent visit.
+
+47
+00:02:42,690 --> 00:02:47,380
+Human review helps with some decisions,
+but it does not remove every mistake.
+
+48
+00:02:47,830 --> 00:02:51,390
+We can now write our new decision
+rule in three short lines.
+
+49
+00:02:51,840 --> 00:02:55,550
+Below forty percent, send the
+request to the routine list.
+
+50
+00:02:56,000 --> 00:02:59,965
+From forty percent up to, but
+not including, sixty percent,
+
+51
+00:02:59,965 --> 00:03:02,250
+send the request for human review.
+
+52
+00:03:02,700 --> 00:03:06,490
+At sixty percent or more, send
+the request to the urgent list.
+
+53
+00:03:06,940 --> 00:03:11,470
+We can move these two dividing points to
+change how many requests the dispatcher
+
+54
+00:03:11,470 --> 00:03:11,980
+examines.
+
+55
+00:03:12,430 --> 00:03:16,340
+A wider abstention band gives
+more requests to the dispatcher.
+
+56
+00:03:16,790 --> 00:03:20,470
+A narrower abstention band leaves
+more decisions to the model.
+
+57
+00:03:20,920 --> 00:03:25,469
+Human review is useful when a person can
+examine additional information before
+
+58
+00:03:25,469 --> 00:03:27,160
+making an important decision.
+
+59
+00:03:27,610 --> 00:03:30,218
+Be careful: people can also make mistakes,
+
+60
+00:03:30,218 --> 00:03:32,950
+and examining more
+requests takes more time.
+
+61
+00:03:33,400 --> 00:03:38,240
+We still need to check the final decisions,
+including those made automatically.
+
+62
+00:03:38,690 --> 00:03:39,314
+Remember:
+
+63
+00:03:39,314 --> 00:03:45,139
+an abstention band leaves selected decisions
+to a person instead of relying entirely
+
+64
+00:03:45,139 --> 00:03:46,040
+on the model.

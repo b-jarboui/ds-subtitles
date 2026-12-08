@@ -1,0 +1,226 @@
+1
+00:00:00,800 --> 00:00:04,890
+A new staff member starts her shift.
+She is the urgent-ticket expert.
+
+2
+00:00:05,340 --> 00:00:09,050
+She asks: on which ticket will
+my first urgent one arrive?
+
+3
+00:00:09,500 --> 00:00:13,790
+Each ticket is urgent with a chance
+of one in five, independently.
+
+4
+00:00:14,240 --> 00:00:18,060
+Let's watch tickets arrive one by one,
+and stop at the first orange card.
+
+5
+00:00:18,510 --> 00:00:21,740
+Could it be the very first ticket?
+Yes, with chance one fifth.
+
+6
+00:00:22,190 --> 00:00:26,020
+Could it be the second? Then the first
+must be calm, and the second urgent.
+
+7
+00:00:26,470 --> 00:00:31,840
+Four fifths times one fifth: four
+twenty-fifths, which is zero point one six.
+
+8
+00:00:32,290 --> 00:00:35,050
+The third? Two calm tickets,
+then an urgent one.
+
+9
+00:00:35,500 --> 00:00:40,480
+Four fifths, times four fifths, times
+one fifth: zero point one two eight.
+
+10
+00:00:40,930 --> 00:00:45,930
+The fourth? Three calm tickets, then
+an urgent one: about zero point one.
+
+11
+00:00:46,380 --> 00:00:51,727
+Here are the bars: zero point two, zero
+point one six, zero point one two eight,
+
+12
+00:00:51,727 --> 00:00:53,130
+about zero point one.
+
+13
+00:00:53,580 --> 00:00:56,780
+Look at the pattern. Each bar is
+four fifths of the bar before.
+
+14
+00:00:57,230 --> 00:01:00,882
+Each extra ticket of waiting
+needs one more calm ticket,
+
+15
+00:01:00,882 --> 00:01:03,230
+which costs a factor of four fifths.
+
+16
+00:01:03,680 --> 00:01:08,913
+So the bars shrink step by step, but
+never reach zero. A long wait is rare,
+
+17
+00:01:08,913 --> 00:01:09,820
+but possible.
+
+18
+00:01:10,270 --> 00:01:14,650
+Added together, all the bars,
+forever, make exactly one whole.
+
+19
+00:01:15,100 --> 00:01:19,619
+The number of the ticket where the first
+yes arrives is called a geometric waiting
+
+20
+00:01:19,619 --> 00:01:19,950
+count.
+
+21
+00:01:20,400 --> 00:01:24,983
+Geometric, because each bar is the
+same fraction of the one before,
+
+22
+00:01:24,983 --> 00:01:26,830
+like a shrinking staircase.
+
+23
+00:01:27,280 --> 00:01:30,917
+How long does she wait on average?
+We look for the expected value,
+
+24
+00:01:30,917 --> 00:01:32,570
+the balance point of the bars.
+
+25
+00:01:33,020 --> 00:01:35,090
+The bars balance at five tickets.
+
+26
+00:01:35,540 --> 00:01:41,250
+That makes sense: if one ticket in five is
+urgent, you wait five tickets on average.
+
+27
+00:01:41,700 --> 00:01:45,150
+In words, the mean wait
+is one divided by p.
+
+28
+00:01:45,600 --> 00:01:48,880
+Now the short version. Y is the
+ticket number of the first yes.
+
+29
+00:01:49,330 --> 00:01:56,150
+The chance that Y equals k is: one minus
+p, to the power k minus one, times p.
+
+30
+00:01:56,600 --> 00:02:00,860
+Read it: k minus one calm
+tickets, then one urgent ticket.
+
+31
+00:02:01,310 --> 00:02:07,067
+For k equals three: four fifths twice,
+then one fifth. Zero point one two eight,
+
+32
+00:02:07,067 --> 00:02:07,930
+as we found.
+
+33
+00:02:08,380 --> 00:02:12,290
+What is it for? It answers questions
+about waiting for a first success.
+
+34
+00:02:12,740 --> 00:02:17,104
+How many calls until a sale. How
+many tries until a part fails.
+
+35
+00:02:17,104 --> 00:02:19,320
+How many days until a rainy one.
+
+36
+00:02:19,770 --> 00:02:23,630
+Here is the common trap. Imagine
+four calm tickets in a row.
+
+37
+00:02:24,080 --> 00:02:26,440
+Surely the next one is due to be urgent?
+
+38
+00:02:26,890 --> 00:02:31,275
+Four calm tickets in a row happen
+often. Four fifths, four times over,
+
+39
+00:02:31,275 --> 00:02:33,280
+is about forty-one in a hundred.
+
+40
+00:02:33,730 --> 00:02:35,810
+But the tickets do not
+remember each other.
+
+41
+00:02:36,260 --> 00:02:40,310
+The fifth ticket is still urgent with
+a chance of one in five, no more.
+
+42
+00:02:40,760 --> 00:02:43,910
+The waiting starts fresh,
+as if nothing had happened.
+
+43
+00:02:44,360 --> 00:02:46,344
+This is called being memoryless.
+
+44
+00:02:46,344 --> 00:02:49,630
+The geometric count has no
+memory of the wait so far.
+
+45
+00:02:50,080 --> 00:02:55,350
+So, after four calm tickets, her expected
+extra wait is still five tickets.
+
+46
+00:02:55,800 --> 00:03:00,290
+In the next lesson, we wait not for the
+first urgent ticket, but for the third.
+
+47
+00:03:00,740 --> 00:03:05,350
+In one sentence: the geometric
+count is the trial of the first yes,
+
+48
+00:03:05,350 --> 00:03:08,240
+and on average you wait one over p trials.

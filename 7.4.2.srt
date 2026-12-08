@@ -1,0 +1,318 @@
+1
+00:00:00,800 --> 00:00:05,770
+Imagine a cookie bakery that runs three
+shifts: morning, afternoon and night.
+
+2
+00:00:06,220 --> 00:00:09,000
+Every cookie should weigh thirty grams.
+
+3
+00:00:09,450 --> 00:00:13,830
+The quality team picks three cookies
+from each shift and weighs them.
+
+4
+00:00:14,280 --> 00:00:17,960
+Each dot is one cookie, on
+a line marked in grams.
+
+5
+00:00:18,410 --> 00:00:22,140
+Morning: twenty-nine, thirty
+and thirty-one grams.
+
+6
+00:00:22,590 --> 00:00:26,450
+Afternoon: twenty-eight,
+thirty and thirty-two grams.
+
+7
+00:00:26,900 --> 00:00:30,460
+Night: twenty-six, thirty
+and thirty-four grams.
+
+8
+00:00:30,910 --> 00:00:35,740
+First, the averages. All three
+shifts average exactly thirty grams.
+
+9
+00:00:36,190 --> 00:00:40,303
+But morning's lightest and heaviest
+cookies are two grams apart.
+
+10
+00:00:40,303 --> 00:00:43,260
+Afternoon's are four
+apart. Night's are eight.
+
+11
+00:00:43,710 --> 00:00:46,260
+How widely values are
+scattered is called the spread.
+
+12
+00:00:46,710 --> 00:00:49,767
+One common measure of spread
+is called the variance.
+
+13
+00:00:49,767 --> 00:00:52,530
+So checks of spread are
+called variance checks.
+
+14
+00:00:52,980 --> 00:00:57,900
+So the team asks: do the shifts really
+differ in spread, or is it just chance?
+
+15
+00:00:58,350 --> 00:01:04,140
+This matters. The usual tool for comparing
+group averages relies on equal spreads.
+
+16
+00:01:04,590 --> 00:01:07,120
+A condition like this is
+called an assumption.
+
+17
+00:01:07,570 --> 00:01:13,070
+Here is the idea: for each cookie, ask how
+far it is from the middle of its shift.
+
+18
+00:01:13,520 --> 00:01:18,000
+For the middle, we use the median: the
+middle value once the weights are sorted.
+
+19
+00:01:18,450 --> 00:01:21,270
+Here, every median is thirty grams.
+
+20
+00:01:21,720 --> 00:01:26,440
+Why not the average? Imagine one night
+cookie weighed fifty grams instead.
+
+21
+00:01:26,890 --> 00:01:31,040
+The night average would jump to about
+thirty-five. The median would stay at thirty.
+
+22
+00:01:31,490 --> 00:01:34,850
+So one odd cookie cannot shake the median.
+
+23
+00:01:35,300 --> 00:01:39,970
+Now measure each cookie's distance from
+thirty. Above or below does not matter.
+
+24
+00:01:40,420 --> 00:01:43,550
+Morning: one, zero and one gram.
+
+25
+00:01:44,000 --> 00:01:46,450
+Afternoon: two, zero and two.
+
+26
+00:01:46,900 --> 00:01:49,270
+Night: four, zero and four.
+
+27
+00:01:49,720 --> 00:01:53,660
+Wide shifts now have big distances.
+Tight shifts have small ones.
+
+28
+00:01:54,110 --> 00:01:56,720
+Next, average the distances in each shift.
+
+29
+00:01:57,170 --> 00:02:02,800
+Morning's distances add up to two. Divide
+by three cookies: two thirds of a gram.
+
+30
+00:02:03,250 --> 00:02:07,560
+Afternoon's average distance is
+double that. Night's is double again.
+
+31
+00:02:08,010 --> 00:02:11,420
+So a question about spread has
+become a question about averages.
+
+32
+00:02:11,870 --> 00:02:15,857
+In an earlier lesson, you met a
+tool for comparing group averages.
+
+33
+00:02:15,857 --> 00:02:17,730
+It is called the one-way ANOVA.
+
+34
+00:02:18,180 --> 00:02:20,779
+It asks: are the group averages far apart,
+
+35
+00:02:20,779 --> 00:02:23,440
+compared with the wobble
+inside each group?
+
+36
+00:02:23,890 --> 00:02:28,607
+Wobble means how much values in the
+same group differ. Night's distances,
+
+37
+00:02:28,607 --> 00:02:30,740
+for example, go four, zero, four.
+
+38
+00:02:31,190 --> 00:02:35,611
+Running that ANOVA on the distances
+is called the Brown–Forsythe test,
+
+39
+00:02:35,611 --> 00:02:37,380
+named after two researchers.
+
+40
+00:02:37,830 --> 00:02:41,586
+The ANOVA recipe turns the gap
+between groups into one score,
+
+41
+00:02:41,586 --> 00:02:43,310
+and the wobble into another.
+
+42
+00:02:43,760 --> 00:02:46,305
+These scores come from the
+recipe's own arithmetic,
+
+43
+00:02:46,305 --> 00:02:48,750
+so don't try to match them
+to the gaps on screen.
+
+44
+00:02:49,200 --> 00:02:51,836
+Here, the gap score is
+a little over three.
+
+45
+00:02:51,836 --> 00:02:54,410
+The wobble score is about two and a third.
+
+46
+00:02:54,860 --> 00:02:59,810
+Divide the gap score by the wobble score.
+The result is called F, just the letter F.
+
+47
+00:03:00,260 --> 00:03:02,380
+Here, F is about one and a third.
+
+48
+00:03:02,830 --> 00:03:05,840
+A big F would mean the gap
+clearly beats the wobble.
+
+49
+00:03:06,290 --> 00:03:10,100
+A computer then turns F into
+a chance, called the p-value.
+
+50
+00:03:10,550 --> 00:03:12,490
+Suppose the spreads were truly equal.
+
+51
+00:03:12,940 --> 00:03:17,870
+The p-value says how often chance alone
+would still give an F this big, or bigger.
+
+52
+00:03:18,320 --> 00:03:21,070
+Here, the p-value is about one in three.
+
+53
+00:03:21,520 --> 00:03:26,880
+The usual line is one in twenty. Below
+it, a result is called significant.
+
+54
+00:03:27,330 --> 00:03:31,930
+One in three is far above the line, so
+there is no clear difference in spread.
+
+55
+00:03:32,380 --> 00:03:36,761
+As a short formula: distance equals
+weight minus the shift's median,
+
+56
+00:03:36,761 --> 00:03:38,500
+always counted as positive.
+
+57
+00:03:38,950 --> 00:03:42,260
+And F equals the gap score
+divided by the wobble score.
+
+58
+00:03:42,710 --> 00:03:47,480
+What is it for? Use it to check whether some
+groups are more consistent than others,
+
+59
+00:03:47,480 --> 00:03:49,070
+for example before an ANOVA.
+
+60
+00:03:49,520 --> 00:03:53,426
+Now the trap. Night's cookies were
+four times as scattered as morning's,
+
+61
+00:03:53,426 --> 00:03:54,620
+yet nothing showed up.
+
+62
+00:03:55,070 --> 00:03:58,680
+Three cookies per shift is too
+little information to be sure.
+
+63
+00:03:59,130 --> 00:04:04,150
+Not significant does not prove equal
+spreads. We may just need more cookies.
+
+64
+00:04:04,600 --> 00:04:09,610
+If spreads may differ, there is a version
+of ANOVA that does not need equal spreads.
+
+65
+00:04:09,610 --> 00:04:11,220
+It is called Welch's ANOVA.
+
+66
+00:04:11,670 --> 00:04:12,694
+In one sentence:
+
+67
+00:04:12,694 --> 00:04:17,560
+Brown–Forsythe runs an ANOVA on each
+value's distance from its group median.
+
+68
+00:04:18,010 --> 00:04:21,830
+Next, we check another assumption:
+whether the data follow a bell shape.

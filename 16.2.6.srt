@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:04,490
+Imagine you manage our bakery
+with its North and South shops.
+
+2
+00:00:04,940 --> 00:00:08,410
+You want to know how many dollars
+North received from sales on Monday.
+
+3
+00:00:08,860 --> 00:00:12,450
+The computer has saved sales from
+both shops over several days.
+
+4
+00:00:12,900 --> 00:00:16,760
+Does the computer need to read every
+ticket to answer your question?
+
+5
+00:00:17,210 --> 00:00:21,280
+Let's look at the seven tickets we have
+collected by Tuesday morning, after eleven.
+
+6
+00:00:21,730 --> 00:00:24,980
+Ticket A is from North on
+Monday, for four dollars.
+
+7
+00:00:25,430 --> 00:00:28,640
+Ticket B is from North on
+Monday, for eight dollars.
+
+8
+00:00:29,090 --> 00:00:32,110
+Ticket C is from South on
+Monday, for six dollars.
+
+9
+00:00:32,560 --> 00:00:35,700
+Ticket D is from South on
+Monday, for ten dollars.
+
+10
+00:00:36,150 --> 00:00:39,760
+Ticket E is from South on
+Monday, for fourteen dollars.
+
+11
+00:00:40,210 --> 00:00:43,510
+Ticket F is from North on
+Tuesday, for eight dollars.
+
+12
+00:00:43,960 --> 00:00:47,640
+Ticket G is from South on
+Tuesday, for twelve dollars.
+
+13
+00:00:48,090 --> 00:00:50,960
+Let's place all seven
+tickets in one large box.
+
+14
+00:00:51,410 --> 00:00:54,310
+To find North's Monday sales,
+we need to check each ticket.
+
+15
+00:00:54,760 --> 00:00:58,470
+But imagine a cabinet with separate
+drawers for different shops and days.
+
+16
+00:00:58,920 --> 00:01:02,580
+Each drawer has a label that tells
+us which tickets belong inside.
+
+17
+00:01:03,030 --> 00:01:06,310
+Let's arrange our seven
+tickets into four drawers.
+
+18
+00:01:06,760 --> 00:01:09,130
+The first drawer is marked North, Monday.
+
+19
+00:01:09,580 --> 00:01:11,910
+We place tickets A and B inside.
+
+20
+00:01:12,360 --> 00:01:14,750
+The second drawer is marked South, Monday.
+
+21
+00:01:15,200 --> 00:01:18,310
+We place tickets C, D and E inside.
+
+22
+00:01:18,760 --> 00:01:21,450
+The third drawer is marked North, Tuesday.
+
+23
+00:01:21,900 --> 00:01:23,250
+We place ticket F inside.
+
+24
+00:01:23,700 --> 00:01:26,290
+The fourth drawer is
+marked South, Tuesday.
+
+25
+00:01:26,740 --> 00:01:28,220
+We place ticket G inside.
+
+26
+00:01:28,670 --> 00:01:31,940
+Notice that each ticket
+belongs to exactly one drawer.
+
+27
+00:01:32,390 --> 00:01:35,540
+Each separate group of saved
+records is called a partition.
+
+28
+00:01:35,990 --> 00:01:40,310
+Dividing records into separate groups
+according to a rule is called partitioning.
+
+29
+00:01:40,760 --> 00:01:43,310
+Our rule uses the shop
+and the day of the sale.
+
+30
+00:01:43,760 --> 00:01:46,910
+Now let's return to our question
+about North's Monday sales.
+
+31
+00:01:47,360 --> 00:01:50,520
+Step one: look at the labels
+on our four partitions.
+
+32
+00:01:50,970 --> 00:01:54,370
+North, Monday matches both
+the shop and the day we want.
+
+33
+00:01:54,820 --> 00:01:56,690
+South, Monday is the wrong shop.
+
+34
+00:01:57,140 --> 00:01:59,160
+North, Tuesday is the wrong day.
+
+35
+00:01:59,610 --> 00:02:03,000
+South, Tuesday is both the
+wrong shop and the wrong day.
+
+36
+00:02:03,450 --> 00:02:07,060
+Step two: open only the
+partition marked North, Monday.
+
+37
+00:02:07,510 --> 00:02:10,330
+Step three: read the two tickets inside.
+
+38
+00:02:10,780 --> 00:02:12,770
+Ticket A gives us four dollars.
+
+39
+00:02:13,220 --> 00:02:15,200
+Ticket B gives us eight dollars.
+
+40
+00:02:15,650 --> 00:02:17,880
+Four plus eight makes twelve dollars.
+
+41
+00:02:18,330 --> 00:02:21,040
+North's total sales on
+Monday are twelve dollars.
+
+42
+00:02:21,490 --> 00:02:23,630
+Look at the other three partitions.
+
+43
+00:02:24,080 --> 00:02:28,224
+The computer answers our question
+without reading the tickets inside those
+
+44
+00:02:28,224 --> 00:02:28,840
+partitions.
+
+45
+00:02:29,290 --> 00:02:33,576
+Skipping partitions that cannot contain
+the records we need is called partition
+
+46
+00:02:33,576 --> 00:02:34,010
+pruning.
+
+47
+00:02:34,460 --> 00:02:37,850
+Imagine a bakery with years of
+sales from hundreds of shops.
+
+48
+00:02:38,300 --> 00:02:42,760
+Partitioning can help the computer avoid
+reading large amounts of unnecessary data.
+
+49
+00:02:43,210 --> 00:02:45,366
+This is what partitioning is for:
+
+50
+00:02:45,366 --> 00:02:50,070
+organizing records so the computer
+can find relevant groups efficiently.
+
+51
+00:02:50,520 --> 00:02:54,560
+But imagine we want the total sales
+from both shops across both days.
+
+52
+00:02:55,010 --> 00:02:58,330
+All four partitions now
+contain information we need.
+
+53
+00:02:58,780 --> 00:03:01,490
+The computer cannot skip
+any of these partitions.
+
+54
+00:03:01,940 --> 00:03:06,560
+Partitioning works best when the group
+labels match the questions we often ask.
+
+55
+00:03:07,010 --> 00:03:10,211
+Remember: partitioning divides
+records into labeled groups,
+
+56
+00:03:10,211 --> 00:03:12,870
+so the computer can skip
+groups it does not need.

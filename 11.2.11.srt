@@ -1,0 +1,187 @@
+1
+00:00:00,800 --> 00:00:02,623
+When you plan Christmas staffing,
+
+2
+00:00:02,623 --> 00:00:05,660
+last Christmas is an especially
+helpful starting point.
+
+3
+00:00:06,110 --> 00:00:10,520
+Can you use this autumn to see how much
+busier the hotel might be this year?
+
+4
+00:00:10,970 --> 00:00:13,670
+Draw this year's cyan
+dots through week six.
+
+5
+00:00:14,120 --> 00:00:17,810
+Line up last year’s pink dots
+with the matching cyan weeks.
+
+6
+00:00:18,260 --> 00:00:20,180
+Leave this year's holiday dots hidden.
+
+7
+00:00:20,630 --> 00:00:25,030
+In week one, this year's twenty sits
+two rooms above last year's eighteen.
+
+8
+00:00:25,480 --> 00:00:28,220
+Draw an upright bar for
+those two extra rooms.
+
+9
+00:00:28,670 --> 00:00:32,800
+In week two, twenty-four minus
+twenty-one gives a bar of three rooms.
+
+10
+00:00:33,250 --> 00:00:35,400
+The week three bar rises one.
+
+11
+00:00:35,850 --> 00:00:37,600
+The week four bar rises two.
+
+12
+00:00:38,050 --> 00:00:40,050
+The week five bar also rises two.
+
+13
+00:00:40,500 --> 00:00:42,090
+The week six bar rises three.
+
+14
+00:00:42,540 --> 00:00:45,890
+Move the bars to their own row
+so we can work with the gains.
+
+15
+00:00:46,340 --> 00:00:51,160
+A gain here is the count this year minus
+the count in the same week last year.
+
+16
+00:00:51,610 --> 00:00:54,840
+A week with fewer rooms than last
+year would have a downward bar.
+
+17
+00:00:55,290 --> 00:00:58,200
+That step back is fifty-two
+weeks in our calendar.
+
+18
+00:00:58,650 --> 00:01:02,220
+Subtracting at that repeating distance
+is called seasonal differencing.
+
+19
+00:01:02,670 --> 00:01:06,850
+In regular differencing, we stepped
+back one week to find each change.
+
+20
+00:01:07,300 --> 00:01:09,830
+Here we'll predict the
+yearly gap for next week.
+
+21
+00:01:10,280 --> 00:01:13,260
+Draw a line at two rooms
+in the row of bars.
+
+22
+00:01:13,710 --> 00:01:17,170
+That line marks our model’s
+usual yearly gain of two rooms.
+
+23
+00:01:17,620 --> 00:01:20,690
+Week six has a gain of three
+rooms, one above the line.
+
+24
+00:01:21,140 --> 00:01:26,120
+To guess the next gain, start at the line
+and move halfway toward week six’s gain.
+
+25
+00:01:26,570 --> 00:01:28,520
+Take half of that gap,
+which is half a room.
+
+26
+00:01:28,970 --> 00:01:31,500
+Add that half to the usual gain of two.
+
+27
+00:01:31,950 --> 00:01:36,120
+We expect this Christmas to have two and
+a half more rooms than last Christmas.
+
+28
+00:01:36,570 --> 00:01:40,060
+Return to last year’s Christmas
+dot at thirty-two rooms.
+
+29
+00:01:40,510 --> 00:01:43,970
+Add the expected gain to reach
+thirty-four and a half rooms.
+
+30
+00:01:44,420 --> 00:01:45,044
+In words,
+
+31
+00:01:45,044 --> 00:01:50,800
+next gain equals usual gain plus half the
+gap between the last gain and usual gain.
+
+32
+00:01:51,250 --> 00:01:55,620
+We call it seasonal ARIMA because it
+uses differences one season apart.
+
+33
+00:01:56,070 --> 00:02:01,130
+The room forecast equals last year’s
+matching count plus the predicted gain.
+
+34
+00:02:01,580 --> 00:02:04,230
+Now reveal thirty-five for this Christmas.
+
+35
+00:02:04,680 --> 00:02:06,100
+The guess was half a room low.
+
+36
+00:02:06,550 --> 00:02:11,587
+Use seasonal ARIMA when counts at the same
+point in each season give you a useful
+
+37
+00:02:11,587 --> 00:02:11,960
+match.
+
+38
+00:02:12,410 --> 00:02:16,430
+The trap is to match weeks by date when
+a holiday has moved to another week.
+
+39
+00:02:16,880 --> 00:02:21,645
+This seasonal ARIMA forecast predicts the
+gap from the matching week last year and
+
+40
+00:02:21,645 --> 00:02:22,400
+adds it back.

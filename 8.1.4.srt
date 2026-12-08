@@ -1,0 +1,217 @@
+1
+00:00:00,800 --> 00:00:05,090
+Our teacher wants to test quiz cards and
+also wants to know whether partners help.
+
+2
+00:00:05,540 --> 00:00:08,120
+How can one experiment
+answer both questions?
+
+3
+00:00:08,570 --> 00:00:11,470
+Picture a classroom
+diagram with four boxes.
+
+4
+00:00:11,920 --> 00:00:13,760
+The left boxes get the review sheet.
+
+5
+00:00:14,210 --> 00:00:16,120
+The right boxes get quiz cards.
+
+6
+00:00:16,570 --> 00:00:18,710
+Students in the top row work alone.
+
+7
+00:00:19,160 --> 00:00:21,690
+Students in the bottom row work in pairs.
+
+8
+00:00:22,140 --> 00:00:24,190
+Trace the top row with your finger.
+
+9
+00:00:24,640 --> 00:00:27,210
+It shows the sheet
+alone, then cards alone.
+
+10
+00:00:27,660 --> 00:00:31,410
+Trace the bottom row to find
+both activities with partners.
+
+11
+00:00:31,860 --> 00:00:35,100
+The teacher puts the same
+number of places in every box.
+
+12
+00:00:35,550 --> 00:00:40,033
+The teacher shuffles the students' names
+and fills the places in the order the names
+
+13
+00:00:40,033 --> 00:00:40,460
+come up.
+
+14
+00:00:40,910 --> 00:00:44,280
+Students share materials only
+with others in the same box.
+
+15
+00:00:44,730 --> 00:00:48,750
+Testing every combination like
+this is called a factorial design.
+
+16
+00:00:49,200 --> 00:00:51,530
+Each choice we change is called a factor.
+
+17
+00:00:51,980 --> 00:00:57,090
+The activity is one factor, and working
+alone or with a partner is the other.
+
+18
+00:00:57,540 --> 00:01:00,690
+After practice, add up the
+quiz points in each box.
+
+19
+00:01:01,140 --> 00:01:05,030
+Picture sharing that total equally
+among the students in the box.
+
+20
+00:01:05,480 --> 00:01:08,550
+Write that fair share, the
+average score, inside the box.
+
+21
+00:01:09,000 --> 00:01:12,210
+The top row shows four for the
+sheet and six for the cards.
+
+22
+00:01:12,660 --> 00:01:16,240
+The bottom row shows five for the
+sheet and seven for the cards.
+
+23
+00:01:16,690 --> 00:01:18,290
+First ask how much cards help.
+
+24
+00:01:18,740 --> 00:01:20,890
+In the top row, everyone works alone.
+
+25
+00:01:21,340 --> 00:01:25,150
+Move across that row from the sheet
+score of four to the cards score of six.
+
+26
+00:01:25,600 --> 00:01:26,630
+Count two more points.
+
+27
+00:01:27,080 --> 00:01:31,240
+Now move across the bottom row,
+where everyone works with a partner.
+
+28
+00:01:31,690 --> 00:01:35,090
+The score goes from five to
+seven, again two more points.
+
+29
+00:01:35,540 --> 00:01:40,390
+To get one result for cards across both
+rows, count each row's difference equally.
+
+30
+00:01:40,840 --> 00:01:43,280
+Add the two differences
+to get four points.
+
+31
+00:01:43,730 --> 00:01:47,810
+Share the four points equally across
+the two rows to get two points.
+
+32
+00:01:48,260 --> 00:01:50,340
+Now ask how much working
+with a partner helps.
+
+33
+00:01:50,790 --> 00:01:53,124
+Move down the sheet
+column from four to five,
+
+34
+00:01:53,124 --> 00:01:55,250
+so working with a partner adds one point.
+
+35
+00:01:55,700 --> 00:01:59,780
+Move down the cards column from six
+to seven, which also adds one point.
+
+36
+00:02:00,230 --> 00:02:02,990
+Add those two differences
+to get two points.
+
+37
+00:02:03,440 --> 00:02:07,810
+Share those two points equally across
+the two columns to get one point.
+
+38
+00:02:08,260 --> 00:02:13,100
+For each effect, take the differences
+from the rows or columns you just traced.
+
+39
+00:02:13,550 --> 00:02:17,330
+Add those differences to get their
+total, also called their sum.
+
+40
+00:02:17,780 --> 00:02:21,460
+The effect equals that sum divided
+by how many differences you found.
+
+41
+00:02:21,910 --> 00:02:25,020
+The teacher can estimate both
+effects with one experiment.
+
+42
+00:02:25,470 --> 00:02:30,080
+The cards result gives equal weight to
+working alone and working with a partner.
+
+43
+00:02:30,530 --> 00:02:34,550
+A tempting shortcut is to compare cards
+with a partner against the sheet alone.
+
+44
+00:02:35,000 --> 00:02:40,010
+Seven minus four gives three points, but
+that move changes both choices at once.
+
+45
+00:02:40,460 --> 00:02:45,058
+A factorial design gives you every combination
+so you can compare what changes when
+
+46
+00:02:45,058 --> 00:02:46,720
+you move one choice at a time.

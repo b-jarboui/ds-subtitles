@@ -1,0 +1,265 @@
+1
+00:00:00,800 --> 00:00:04,570
+Until now, we used one reading
+per day, taken at noon.
+
+2
+00:00:05,020 --> 00:00:07,930
+In fact, the sensor
+records four times a day.
+
+3
+00:00:08,380 --> 00:00:12,790
+At six in the morning, at noon, at
+six in the evening, and at midnight.
+
+4
+00:00:13,240 --> 00:00:18,510
+Here is Monday, in an array: sixteen,
+twenty, twenty-four, twenty.
+
+5
+00:00:18,960 --> 00:00:22,540
+The second one, twenty, is the
+noon reading we already know.
+
+6
+00:00:22,990 --> 00:00:26,647
+Your boss wants a short summary
+of each day: the lowest reading,
+
+7
+00:00:26,647 --> 00:00:28,590
+the highest reading, and the mean.
+
+8
+00:00:29,040 --> 00:00:30,950
+Let's work it out for
+Monday, step by step.
+
+9
+00:00:31,400 --> 00:00:33,450
+The lowest of the four is sixteen.
+
+10
+00:00:33,900 --> 00:00:35,690
+The highest is twenty-four.
+
+11
+00:00:36,140 --> 00:00:39,720
+For the mean, we add everything,
+then divide by how many.
+
+12
+00:00:40,170 --> 00:00:43,970
+Sixteen plus twenty plus twenty-four
+plus twenty makes eighty.
+
+13
+00:00:44,420 --> 00:00:47,150
+Eighty divided by four readings is twenty.
+
+14
+00:00:47,600 --> 00:00:53,160
+So Monday's summary is: lowest sixteen,
+highest twenty-four, mean twenty.
+
+15
+00:00:53,610 --> 00:00:57,434
+In the notebook, this is three
+lines of code: one for the lowest,
+
+16
+00:00:57,434 --> 00:00:59,670
+one for the highest, one for the mean.
+
+17
+00:01:00,120 --> 00:01:04,420
+Now Tuesday: eighteen, twenty-two,
+twenty-six, twenty-two.
+
+18
+00:01:04,870 --> 00:01:08,420
+We could copy the three lines
+and swap in Tuesday's array.
+
+19
+00:01:08,870 --> 00:01:12,250
+But think of a whole year: three
+hundred and sixty-five copies.
+
+20
+00:01:12,700 --> 00:01:16,350
+And if you find one mistake, you
+must fix it in every single copy.
+
+21
+00:01:16,800 --> 00:01:19,750
+There is a better way. Think
+of a recipe card in a kitchen.
+
+22
+00:01:20,200 --> 00:01:22,762
+The card is written
+once. Each time you cook,
+
+23
+00:01:22,762 --> 00:01:25,780
+you bring fresh ingredients
+and follow the same card.
+
+24
+00:01:26,230 --> 00:01:31,520
+In code, we write our three steps once,
+on one card, and give the card a name:
+
+25
+00:01:31,520 --> 00:01:32,470
+daily summary.
+
+26
+00:01:32,920 --> 00:01:35,980
+A named recipe like this
+is called a function.
+
+27
+00:01:36,430 --> 00:01:39,966
+On the card, the ingredients
+have a placeholder name: values.
+
+28
+00:01:39,966 --> 00:01:42,110
+It stands for whatever day you bring.
+
+29
+00:01:42,560 --> 00:01:46,860
+The first line of the card says:
+define daily summary, taking values.
+
+30
+00:01:47,310 --> 00:01:51,971
+Inside are our three steps: the lowest
+of values, the highest of values,
+
+31
+00:01:51,971 --> 00:01:53,460
+and the mean of values.
+
+32
+00:01:53,910 --> 00:01:59,060
+The last line says: return these three
+results. Return means: hand them back.
+
+33
+00:01:59,510 --> 00:02:02,730
+What goes in is called the input.
+What comes back is called the output.
+
+34
+00:02:03,180 --> 00:02:07,790
+Writing the card does not compute
+anything yet. It only stores the recipe.
+
+35
+00:02:08,240 --> 00:02:12,920
+Now we use it. We write: daily
+summary, with Tuesday in brackets.
+
+36
+00:02:13,370 --> 00:02:15,880
+Using a function like this
+is called calling it.
+
+37
+00:02:16,330 --> 00:02:19,570
+Tuesday's four readings
+slide in, in place of values.
+
+38
+00:02:20,020 --> 00:02:22,530
+Step one: the lowest is eighteen.
+
+39
+00:02:22,980 --> 00:02:25,950
+Step two: the highest is twenty-six.
+
+40
+00:02:26,400 --> 00:02:27,076
+Step three:
+
+41
+00:02:27,076 --> 00:02:31,750
+eighteen plus twenty-two plus twenty-six
+plus twenty-two makes eighty-eight.
+
+42
+00:02:32,200 --> 00:02:34,800
+Eighty-eight divided
+by four is twenty-two.
+
+43
+00:02:35,250 --> 00:02:39,530
+Out comes Tuesday's summary:
+eighteen, twenty-six, twenty-two.
+
+44
+00:02:39,980 --> 00:02:44,197
+And calling it with Monday gives
+back sixteen, twenty-four, twenty,
+
+45
+00:02:44,197 --> 00:02:45,770
+just as we found by hand.
+
+46
+00:02:46,220 --> 00:02:48,870
+Same card, different day, nothing copied.
+
+47
+00:02:49,320 --> 00:02:54,530
+What is a function for? It lets you reuse
+one calculation on any number of inputs.
+
+48
+00:02:54,980 --> 00:02:59,130
+You fix or improve it in one
+place, and every use gets the fix.
+
+49
+00:02:59,580 --> 00:03:03,430
+Here is a common trap: a function
+only works on what you hand it.
+
+50
+00:03:03,880 --> 00:03:06,910
+Say you meant Tuesday, but
+typed Monday in the brackets.
+
+51
+00:03:07,360 --> 00:03:11,120
+You get sixteen, twenty-four, twenty.
+It looks like a normal summary.
+
+52
+00:03:11,570 --> 00:03:15,580
+Nothing warns you. The card did its
+job perfectly, on the wrong day.
+
+53
+00:03:16,030 --> 00:03:18,770
+So always check what you hand
+in, not only what comes out.
+
+54
+00:03:19,220 --> 00:03:23,260
+In the next lesson, we check that the
+whole notebook works from top to bottom.
+
+55
+00:03:23,710 --> 00:03:29,200
+In one sentence: a function is a named
+recipe that turns any input into an output,
+
+56
+00:03:29,200 --> 00:03:31,410
+so one calculation can be reused.

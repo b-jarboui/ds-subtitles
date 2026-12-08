@@ -1,0 +1,297 @@
+1
+00:00:00,800 --> 00:00:04,180
+Imagine you are visiting a university
+campus for the first time.
+
+2
+00:00:04,630 --> 00:00:09,420
+You take a photo of the campus map and ask
+a chat assistant: where is the library?
+
+3
+00:00:09,870 --> 00:00:12,303
+Remember how a language model reads text.
+
+4
+00:00:12,303 --> 00:00:15,210
+It cuts the text into
+small pieces called tokens.
+
+5
+00:00:15,660 --> 00:00:18,605
+Each token is turned into
+a short list of numbers,
+
+6
+00:00:18,605 --> 00:00:21,020
+and the model reads the numbers in a row.
+
+7
+00:00:21,470 --> 00:00:24,880
+But a photo is not text. So
+how can the model read a map?
+
+8
+00:00:25,330 --> 00:00:26,924
+Let's look at the map first.
+
+9
+00:00:26,924 --> 00:00:30,340
+It is three hundred pixels wide
+and two hundred pixels tall.
+
+10
+00:00:30,790 --> 00:00:33,630
+A pixel is one tiny coloured
+dot of the picture.
+
+11
+00:00:34,080 --> 00:00:38,998
+Each pixel is stored as three numbers:
+how much red, how much green,
+
+12
+00:00:38,998 --> 00:00:40,300
+and how much blue.
+
+13
+00:00:40,750 --> 00:00:42,110
+Think of a jigsaw puzzle.
+
+14
+00:00:42,110 --> 00:00:45,700
+We will cut the map into pieces
+and look at the pieces one by one.
+
+15
+00:00:46,150 --> 00:00:49,800
+Let's cut the map into squares of
+one hundred by one hundred pixels.
+
+16
+00:00:50,250 --> 00:00:54,800
+Three squares fit across, and two
+fit down. That makes six squares.
+
+17
+00:00:55,250 --> 00:00:56,940
+Each square is called a patch.
+
+18
+00:00:57,390 --> 00:01:00,780
+Top row: the pond, the
+library, the lab building.
+
+19
+00:01:01,230 --> 00:01:05,330
+Bottom row: the cafeteria, the
+main gate, the sports hall.
+
+20
+00:01:05,780 --> 00:01:10,550
+One patch holds one hundred times one
+hundred pixels: ten thousand pixels.
+
+21
+00:01:11,000 --> 00:01:15,540
+With three numbers for each pixel, that
+is thirty thousand numbers for one patch.
+
+22
+00:01:15,990 --> 00:01:21,090
+A text token gets only a short list of
+numbers. Thirty thousand is far too long.
+
+23
+00:01:21,540 --> 00:01:26,080
+So each patch goes through a squeezing
+step that turns it into one short list.
+
+24
+00:01:26,530 --> 00:01:29,811
+The model learned this step in
+training, from many pictures.
+
+25
+00:01:29,811 --> 00:01:32,490
+It learned to keep what
+helps it understand them.
+
+26
+00:01:32,940 --> 00:01:35,580
+A short list of numbers like
+this is called a vector.
+
+27
+00:01:36,030 --> 00:01:38,960
+In our picture, each vector
+has just four numbers.
+
+28
+00:01:39,410 --> 00:01:44,769
+The library patch becomes zero point
+nine, zero point one, zero point four,
+
+29
+00:01:44,769 --> 00:01:46,270
+and zero point seven.
+
+30
+00:01:46,720 --> 00:01:52,080
+Real models use about a thousand numbers
+in each vector, but the idea is the same.
+
+31
+00:01:52,530 --> 00:01:56,689
+Now we line up the six vectors in
+reading order: top row left to right,
+
+32
+00:01:56,689 --> 00:01:57,860
+then the bottom row.
+
+33
+00:01:58,310 --> 00:02:02,380
+But look: in the row, the lab building
+sits right next to the cafeteria.
+
+34
+00:02:02,830 --> 00:02:06,180
+On the map, they are far apart.
+The row has lost the layout.
+
+35
+00:02:06,630 --> 00:02:10,610
+So each vector also gets a position
+tag: its row and its column.
+
+36
+00:02:11,060 --> 00:02:13,760
+The library gets the
+tag row one, column two.
+
+37
+00:02:13,760 --> 00:02:16,580
+Now the model knows where
+each piece came from.
+
+38
+00:02:17,030 --> 00:02:19,810
+These six tagged vectors
+are called vision tokens.
+
+39
+00:02:20,260 --> 00:02:22,854
+A vision token is one patch of a picture,
+
+40
+00:02:22,854 --> 00:02:26,270
+turned into a vector that
+the model reads like a word.
+
+41
+00:02:26,720 --> 00:02:30,507
+The model now reads one long
+row: six vision tokens,
+
+42
+00:02:30,507 --> 00:02:32,910
+then the tokens of your question.
+
+43
+00:02:33,360 --> 00:02:38,080
+How many vision tokens does a picture
+give? Here is the short version.
+
+44
+00:02:38,530 --> 00:02:42,184
+Number of patches equals the
+width divided by the patch size,
+
+45
+00:02:42,184 --> 00:02:44,760
+times the height divided
+by the patch size.
+
+46
+00:02:45,210 --> 00:02:47,672
+Three hundred divided by
+one hundred is three.
+
+47
+00:02:47,672 --> 00:02:49,920
+Two hundred divided by one hundred is two.
+
+48
+00:02:50,370 --> 00:02:52,850
+Three times two is six vision tokens.
+
+49
+00:02:53,300 --> 00:02:54,170
+What is this for?
+
+50
+00:02:54,170 --> 00:02:57,750
+It lets a language model read a
+picture in the same way it reads text.
+
+51
+00:02:58,200 --> 00:03:01,680
+So it can answer your questions
+about a map, a photo or a chart.
+
+52
+00:03:02,130 --> 00:03:08,070
+Here is a common trap. Smaller patches show
+finer detail, but they cost more tokens.
+
+53
+00:03:08,520 --> 00:03:13,780
+With patches of fifty by fifty pixels,
+the map gives six across and four down.
+
+54
+00:03:14,230 --> 00:03:18,900
+Six times four is twenty-four tokens:
+four times as many, for the same map.
+
+55
+00:03:19,350 --> 00:03:21,815
+More tokens means more work for the model,
+
+56
+00:03:21,815 --> 00:03:24,690
+and a model can only hold
+so many tokens at once.
+
+57
+00:03:25,140 --> 00:03:26,129
+With big patches,
+
+58
+00:03:26,129 --> 00:03:30,550
+a small sign is squeezed into one vector
+together with everything around it.
+
+59
+00:03:31,000 --> 00:03:32,750
+Its fine detail can be lost.
+
+60
+00:03:33,200 --> 00:03:36,310
+So patch size is a trade
+between detail and cost.
+
+61
+00:03:36,760 --> 00:03:41,120
+But how does the model know that a patch
+shows a library? That is our next lesson.
+
+62
+00:03:41,570 --> 00:03:46,691
+In one sentence: a vision token is a patch
+of a picture turned into a tagged vector,
+
+63
+00:03:46,691 --> 00:03:49,190
+so a language model can read the picture.

@@ -1,0 +1,285 @@
+1
+00:00:00,800 --> 00:00:05,630
+Imagine our bakery runs three shifts:
+morning, afternoon, and night.
+
+2
+00:00:06,080 --> 00:00:10,180
+The team checks five cookie features
+to see if they differ between shifts.
+
+3
+00:00:10,630 --> 00:00:14,280
+Which features should the team flag,
+meaning mark for a closer check?
+
+4
+00:00:14,730 --> 00:00:19,700
+Each feature gets a bar: weight,
+width, thickness, colour, and salt.
+
+5
+00:00:20,150 --> 00:00:23,920
+A bar's height is a luck score
+in percent, not a cookie size.
+
+6
+00:00:24,370 --> 00:00:29,485
+The score asks: if the shifts were the
+same, how likely is a difference this big,
+
+7
+00:00:29,485 --> 00:00:29,990
+by luck?
+
+8
+00:00:30,440 --> 00:00:33,640
+A short bar means stronger
+evidence of a real difference.
+
+9
+00:00:34,090 --> 00:00:36,070
+This luck score is called a p-value.
+
+10
+00:00:36,520 --> 00:00:40,320
+Sorted from shortest to tallest,
+four bars are under four percent.
+
+11
+00:00:40,770 --> 00:00:45,000
+Salt is tall, forty percent, so
+the top of its bar is cut off.
+
+12
+00:00:45,450 --> 00:00:48,570
+Now give each bar a rank:
+its place from one to five.
+
+13
+00:00:49,020 --> 00:00:52,410
+A false alarm flags a feature when
+the shifts are really the same.
+
+14
+00:00:52,860 --> 00:00:57,394
+Last lesson's strict rules keep the
+chance of even one false alarm small,
+
+15
+00:00:57,394 --> 00:00:59,320
+but miss more real differences.
+
+16
+00:00:59,770 --> 00:01:03,490
+Today the goal is different: keep
+the share of false alarms small.
+
+17
+00:01:03,940 --> 00:01:08,160
+Think of a worker who marks a hundred
+cookies as broken, but five are fine.
+
+18
+00:01:08,610 --> 00:01:10,960
+That is a five percent
+share of false alarms.
+
+19
+00:01:11,410 --> 00:01:13,640
+Suppose your target is five percent.
+
+20
+00:01:14,090 --> 00:01:19,150
+On average over many checks, at most five
+in every hundred flags are false alarms.
+
+21
+00:01:19,600 --> 00:01:24,770
+Each flag is called a discovery, so this
+average share is the false discovery rate.
+
+22
+00:01:25,220 --> 00:01:30,380
+Now each rank gets a cutoff, and a bar
+passes when it is at or below its cutoff.
+
+23
+00:01:30,830 --> 00:01:32,310
+How tall should each cutoff be?
+
+24
+00:01:32,760 --> 00:01:35,650
+Count the luck passes in
+a hundred repeated checks.
+
+25
+00:01:36,100 --> 00:01:37,555
+With no real difference,
+
+26
+00:01:37,555 --> 00:01:41,980
+a bar passes a one percent cutoff by
+luck about once in a hundred checks.
+
+27
+00:01:42,430 --> 00:01:45,010
+So five bars give at
+most five luck passes.
+
+28
+00:01:45,460 --> 00:01:50,240
+If each check flags one feature, a
+hundred checks give a hundred flags.
+
+29
+00:01:50,690 --> 00:01:54,780
+At most five of those hundred flags are
+luck: five percent, right on target.
+
+30
+00:01:55,230 --> 00:01:57,630
+So the rank one cutoff is one percent.
+
+31
+00:01:58,080 --> 00:02:01,920
+If each check flags two features,
+use a two percent cutoff.
+
+32
+00:02:02,370 --> 00:02:07,270
+Each bar now passes by luck about twice,
+so five bars give at most ten luck passes.
+
+33
+00:02:07,720 --> 00:02:11,850
+Ten luck passes among two hundred
+flags is again five percent.
+
+34
+00:02:12,300 --> 00:02:17,583
+With three flags and a three percent
+cutoff: at most fifteen in three hundred,
+
+35
+00:02:17,583 --> 00:02:18,870
+still five percent.
+
+36
+00:02:19,320 --> 00:02:24,590
+So each rank adds one percent:
+one, two, three, four, five.
+
+37
+00:02:25,040 --> 00:02:27,830
+The cutoffs form a rising staircase.
+
+38
+00:02:28,280 --> 00:02:33,020
+This method is named after two
+researchers, Benjamini and Hochberg.
+
+39
+00:02:33,470 --> 00:02:35,090
+You do not need to remember the names.
+
+40
+00:02:35,540 --> 00:02:40,790
+Rank one, thickness: less than half a
+percent, below its one percent cutoff.
+
+41
+00:02:41,240 --> 00:02:45,440
+Rank two, weight: just over
+one percent, below two percent.
+
+42
+00:02:45,890 --> 00:02:51,180
+Width, at two percent, and colour, at
+three percent, also pass their cutoffs.
+
+43
+00:02:51,630 --> 00:02:56,880
+Rank five, salt: forty percent, far
+above five percent, so salt fails.
+
+44
+00:02:57,330 --> 00:03:01,080
+The rule: find the highest rank
+that passes, here rank four.
+
+45
+00:03:01,530 --> 00:03:07,440
+Flag that bar and every bar left of it:
+thickness, weight, width, and colour.
+
+46
+00:03:07,890 --> 00:03:13,050
+Why the highest rank? Imagine width failed
+its cutoff, but colour still passed.
+
+47
+00:03:13,500 --> 00:03:16,800
+Then we still flag width,
+because a higher rank passes.
+
+48
+00:03:17,250 --> 00:03:23,250
+The short formula: cutoff equals rank,
+divided by total tests, times target rate.
+
+49
+00:03:23,700 --> 00:03:29,100
+For rank four: four divided by five,
+times five percent, gives four percent.
+
+50
+00:03:29,550 --> 00:03:34,950
+On the same bars, last lesson's strict
+rules flag only one or two features.
+
+51
+00:03:35,400 --> 00:03:37,810
+This staircase method flags four.
+
+52
+00:03:38,260 --> 00:03:40,664
+Use it for a first check of many tests,
+
+53
+00:03:40,664 --> 00:03:43,870
+like website tests or a lab
+testing many substances.
+
+54
+00:03:44,320 --> 00:03:48,200
+When one false alarm is costly,
+use the strict rules instead.
+
+55
+00:03:48,650 --> 00:03:54,170
+One trap: five percent is an average over
+many checks, not a promise for one list.
+
+56
+00:03:54,620 --> 00:03:57,850
+Even among our four flags,
+one could be a false alarm.
+
+57
+00:03:58,300 --> 00:04:03,450
+Next, see what happens when you test every
+day and stop at the first good result.
+
+58
+00:04:03,900 --> 00:04:04,510
+To recap:
+
+59
+00:04:04,510 --> 00:04:10,138
+Benjamini–Hochberg gives each ranked bar
+a rising cutoff to keep the share of false
+
+60
+00:04:10,138 --> 00:04:11,020
+alarms small.

@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:05,320
+Imagine a small support desk. Customers
+send messages asking for help.
+
+2
+00:00:05,770 --> 00:00:07,370
+Each message is called a ticket.
+
+3
+00:00:07,820 --> 00:00:12,030
+Some tickets are urgent: a customer
+cannot work at all. Most are not.
+
+4
+00:00:12,480 --> 00:00:17,210
+The desk manager asks: how should I describe
+the next ticket, before it arrives?
+
+5
+00:00:17,660 --> 00:00:20,710
+Let's watch one hundred
+tickets arrive, one card each.
+
+6
+00:00:21,160 --> 00:00:24,560
+Urgent cards glow orange.
+The others glow blue.
+
+7
+00:00:25,010 --> 00:00:28,480
+About twenty cards are orange,
+and about eighty are blue.
+
+8
+00:00:28,930 --> 00:00:32,817
+So each ticket is urgent with a
+chance of about twenty in a hundred.
+
+9
+00:00:32,817 --> 00:00:33,960
+That is one in five.
+
+10
+00:00:34,410 --> 00:00:39,240
+Look at one single ticket. Only two
+things can happen: urgent, or not urgent.
+
+11
+00:00:39,690 --> 00:00:44,384
+A single try of something with an
+uncertain result is called a trial. Here,
+
+12
+00:00:44,384 --> 00:00:46,450
+each trial has only two outcomes.
+
+13
+00:00:46,900 --> 00:00:49,250
+To count it, we turn the
+answer into a number.
+
+14
+00:00:49,700 --> 00:00:52,920
+We write one if the ticket is
+urgent, and zero if it is not.
+
+15
+00:00:53,370 --> 00:00:57,450
+A number that is one for yes and
+zero for no is called an indicator.
+
+16
+00:00:57,900 --> 00:01:02,880
+Now the whole story of one ticket fits
+in a single number: the chance of a one.
+
+17
+00:01:03,330 --> 00:01:04,970
+Here, that chance is one in five.
+
+18
+00:01:05,420 --> 00:01:08,860
+The chance of a zero is
+whatever is left: four in five.
+
+19
+00:01:09,310 --> 00:01:13,130
+One fifth plus four fifths makes
+one whole, as all chances must.
+
+20
+00:01:13,580 --> 00:01:16,519
+This simple model is
+called a Bernoulli trial,
+
+21
+00:01:16,519 --> 00:01:19,330
+after a Swiss mathematician
+named Bernoulli.
+
+22
+00:01:19,780 --> 00:01:25,111
+Its one number, the chance of yes, is
+written with the letter p, for probability,
+
+23
+00:01:25,111 --> 00:01:26,690
+another word for chance.
+
+24
+00:01:27,140 --> 00:01:28,780
+Here, p is one fifth.
+
+25
+00:01:29,230 --> 00:01:33,286
+Now, what is the mean of this indicator?
+Let's use the expected value,
+
+26
+00:01:33,286 --> 00:01:35,430
+the long-run mean from the last unit.
+
+27
+00:01:35,880 --> 00:01:39,470
+Zero, times its chance of
+four fifths, gives zero.
+
+28
+00:01:39,920 --> 00:01:43,470
+One, times its chance of
+one fifth, gives one fifth.
+
+29
+00:01:43,920 --> 00:01:46,870
+Add them: the expected value is one fifth.
+
+30
+00:01:47,320 --> 00:01:51,460
+So the expected value of an
+indicator is p, the chance of yes.
+
+31
+00:01:51,910 --> 00:01:53,792
+In words: over many tickets,
+
+32
+00:01:53,792 --> 00:01:58,160
+the average of the zeros and ones
+is the share of urgent tickets.
+
+33
+00:01:58,610 --> 00:02:02,803
+About twenty ones among one hundred
+cards, divided by one hundred,
+
+34
+00:02:02,803 --> 00:02:04,200
+gives about one fifth.
+
+35
+00:02:04,650 --> 00:02:06,853
+How spread out is it? In the last unit,
+
+36
+00:02:06,853 --> 00:02:09,620
+the variance measured the
+spread around the mean.
+
+37
+00:02:10,070 --> 00:02:14,670
+For a yes-or-no indicator, the variance
+works out to p times one minus p.
+
+38
+00:02:15,120 --> 00:02:19,950
+One fifth times four fifths makes four
+twenty-fifths, which is zero point one six.
+
+39
+00:02:20,400 --> 00:02:23,904
+That spread is largest when
+yes and no are equally likely,
+
+40
+00:02:23,904 --> 00:02:26,140
+and zero when one outcome is certain.
+
+41
+00:02:26,590 --> 00:02:28,640
+Now the short version, in one line.
+
+42
+00:02:29,090 --> 00:02:33,485
+U is the indicator. The
+probability that U equals one is p.
+
+43
+00:02:33,485 --> 00:02:37,210
+The probability that U
+equals zero is one minus p.
+
+44
+00:02:37,660 --> 00:02:41,320
+What is it for? Every yes-or-no
+question is a Bernoulli trial.
+
+45
+00:02:41,770 --> 00:02:47,470
+A customer buys or does not. A part is
+faulty or not. A patient recovers or not.
+
+46
+00:02:47,920 --> 00:02:52,780
+It is the building block for the next
+lessons, where we count many trials together.
+
+47
+00:02:53,230 --> 00:02:57,450
+Here is a common trap. One in
+five is a chance, not a schedule.
+
+48
+00:02:57,900 --> 00:03:01,270
+It does not mean that every
+fifth ticket is urgent.
+
+49
+00:03:01,720 --> 00:03:06,010
+You could see three urgent tickets
+in a row, then ten calm ones.
+
+50
+00:03:06,460 --> 00:03:10,210
+Only over many tickets does the
+share settle near one fifth.
+
+51
+00:03:10,660 --> 00:03:15,330
+In the next lesson, we look at five
+tickets at once and count the urgent ones.
+
+52
+00:03:15,780 --> 00:03:20,085
+In one sentence: a Bernoulli
+trial is one yes-or-no try,
+
+53
+00:03:20,085 --> 00:03:23,160
+fully described by its chance of yes, p.

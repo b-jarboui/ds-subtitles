@@ -1,0 +1,218 @@
+1
+00:00:00,800 --> 00:00:05,310
+Welcome to the very first lesson of this
+course. We will go one step at a time.
+
+2
+00:00:05,760 --> 00:00:10,030
+Data science is about learning useful things
+from notes about what really happened.
+
+3
+00:00:10,480 --> 00:00:12,530
+Our first notes come from a small café.
+
+4
+00:00:12,980 --> 00:00:14,274
+The owner wants to know:
+
+5
+00:00:14,274 --> 00:00:17,510
+how many customers came between
+eight and nine this morning?
+
+6
+00:00:17,960 --> 00:00:23,260
+To find out, she opens her notebook. She
+writes one short note for every order.
+
+7
+00:00:23,710 --> 00:00:24,900
+Here are her notes from that hour.
+
+8
+00:00:25,350 --> 00:00:28,780
+The first note is about a
+small coffee, at eight oh five.
+
+9
+00:00:29,230 --> 00:00:32,200
+The second is about a medium
+tea, at eight eleven.
+
+10
+00:00:32,650 --> 00:00:37,240
+Four more notes follow, until eight
+fifty-two. That makes six notes in all.
+
+11
+00:00:37,690 --> 00:00:42,350
+These notes are data. Data means facts
+that were written down, to look at later.
+
+12
+00:00:42,800 --> 00:00:46,980
+Now she copies the notes into
+a table: a grid of small boxes.
+
+13
+00:00:47,430 --> 00:00:52,490
+Each note becomes one line going across.
+A line going across is called a row.
+
+14
+00:00:52,940 --> 00:00:58,850
+Above the boxes, a heading says what each
+box holds, such as time, drink or price.
+
+15
+00:00:59,300 --> 00:01:03,060
+To answer the owner, we first need
+to know: what does one row describe?
+
+16
+00:01:03,510 --> 00:01:07,230
+Let's follow the first row, from
+left to right, one box at a time.
+
+17
+00:01:07,680 --> 00:01:12,040
+The label: number one. It only numbers
+the notes, like a ticket number.
+
+18
+00:01:12,490 --> 00:01:14,890
+Time of the order: eight oh five.
+
+19
+00:01:15,340 --> 00:01:17,430
+Drink: coffee. Size: small.
+
+20
+00:01:17,880 --> 00:01:19,460
+Price: three dollars.
+
+21
+00:01:19,910 --> 00:01:22,456
+Waiting time: one hundred
+and twenty seconds,
+
+22
+00:01:22,456 --> 00:01:24,720
+from ordering until the drink was ready.
+
+23
+00:01:25,170 --> 00:01:28,590
+Takeaway: yes. The customer
+took the drink away.
+
+24
+00:01:29,040 --> 00:01:33,980
+Apart from the label, every fact here is
+about the same thing: this one order.
+
+25
+00:01:34,430 --> 00:01:36,360
+So the first row is one order.
+
+26
+00:01:36,810 --> 00:01:40,770
+The second row is the tea at eight
+eleven. That is another order.
+
+27
+00:01:41,220 --> 00:01:45,440
+Every row works the same way.
+One note, one order, one row.
+
+28
+00:01:45,890 --> 00:01:50,340
+The thing that each row describes has a
+name. It is called the observational unit.
+
+29
+00:01:50,790 --> 00:01:55,690
+Observational means looked at and written
+down. Unit means one single thing.
+
+30
+00:01:56,140 --> 00:01:59,140
+Here, the observational unit is one order.
+
+31
+00:01:59,590 --> 00:02:03,100
+Now, back to the owner's
+question. How many customers came?
+
+32
+00:02:03,550 --> 00:02:07,670
+Let's count the rows: one,
+two, three, four, five, six.
+
+33
+00:02:08,120 --> 00:02:11,550
+Six rows, so six orders.
+But is that six customers?
+
+34
+00:02:12,000 --> 00:02:17,220
+Not for sure. Imagine one customer bought
+a coffee, then came back later for a tea.
+
+35
+00:02:17,670 --> 00:02:21,900
+That is one person, but two rows,
+because each order gets its own row.
+
+36
+00:02:22,350 --> 00:02:26,710
+And look at the headings: there is no
+name. The table does not say who ordered.
+
+37
+00:02:27,160 --> 00:02:32,610
+So six orders could mean six people, or
+fewer. This table alone cannot tell us.
+
+38
+00:02:33,060 --> 00:02:37,070
+A guest list would be different.
+There, one row is one person.
+
+39
+00:02:37,520 --> 00:02:40,460
+So in a guest list, counting
+rows counts people.
+
+40
+00:02:40,910 --> 00:02:43,830
+That is what the unit is for. It
+tells you what you are counting.
+
+41
+00:02:44,280 --> 00:02:46,397
+It also tells you what a total means.
+
+42
+00:02:46,397 --> 00:02:49,430
+Adding up the prices gives
+the money from six orders.
+
+43
+00:02:49,880 --> 00:02:54,170
+So before you count or add anything,
+first ask: what is one row?
+
+44
+00:02:54,620 --> 00:02:58,660
+In the next lesson, we will look down
+the table, at one heading at a time.
+
+45
+00:02:59,110 --> 00:03:03,867
+To sum up: the observational unit
+is what one row describes. Here,
+
+46
+00:03:03,867 --> 00:03:05,380
+one row is one order.

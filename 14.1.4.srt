@@ -1,0 +1,301 @@
+1
+00:00:00,800 --> 00:00:04,420
+Imagine you have grouped your six
+bicycle stations using k-means.
+
+2
+00:00:04,870 --> 00:00:09,270
+The group centres have stopped moving,
+and every station has found its group.
+
+3
+00:00:09,720 --> 00:00:13,590
+But can you trust these groups just
+because the centres stopped moving?
+
+4
+00:00:14,040 --> 00:00:16,311
+Let's bring back our six station dots,
+
+5
+00:00:16,311 --> 00:00:19,180
+using the same departures
+and returns as before.
+
+6
+00:00:19,630 --> 00:00:23,360
+We will run k-means twice,
+asking for two groups each time.
+
+7
+00:00:23,810 --> 00:00:27,480
+The only thing we will change
+is where the two centres begin.
+
+8
+00:00:27,930 --> 00:00:32,050
+Imagine two flags that guide stations
+towards their nearest meeting place.
+
+9
+00:00:32,500 --> 00:00:36,730
+Placing those flags in different
+locations may attract different stations.
+
+10
+00:00:37,180 --> 00:00:41,770
+Choosing the starting positions of
+our centres is called initialization.
+
+11
+00:00:42,220 --> 00:00:46,630
+For our first run, place the blue
+centre at A and the orange centre at B.
+
+12
+00:00:47,080 --> 00:00:49,110
+Each station joins its nearest centre.
+
+13
+00:00:49,560 --> 00:00:54,080
+Blue receives A, while orange
+receives the other five stations.
+
+14
+00:00:54,530 --> 00:00:58,600
+Add the squared distances from every
+station to its assigned centre.
+
+15
+00:00:59,050 --> 00:01:02,490
+This total is our inertia,
+the error we want to reduce.
+
+16
+00:01:02,940 --> 00:01:05,680
+Our starting inertia is one
+hundred and twenty-nine.
+
+17
+00:01:06,130 --> 00:01:10,650
+In round one, the blue centre stays
+at one departure and one return.
+
+18
+00:01:11,100 --> 00:01:13,564
+The orange centre moves
+to its group's mean:
+
+19
+00:01:13,564 --> 00:01:16,700
+five point eight departures
+and two point eight returns.
+
+20
+00:01:17,150 --> 00:01:20,130
+Our inertia falls to
+fifty-three point six.
+
+21
+00:01:20,580 --> 00:01:24,850
+In round two, station B finds that
+the blue centre is now closer.
+
+22
+00:01:25,300 --> 00:01:31,350
+Blue contains A and B, while
+orange contains C, D, E and F.
+
+23
+00:01:31,800 --> 00:01:36,420
+The blue centre moves to one point five
+departures and one point five returns.
+
+24
+00:01:36,870 --> 00:01:41,600
+The orange centre moves to six point
+seven five departures and three returns.
+
+25
+00:01:42,050 --> 00:01:45,220
+Our inertia falls to
+thirty-five point seven five.
+
+26
+00:01:45,670 --> 00:01:49,360
+In round three, station C
+also moves to the blue group.
+
+27
+00:01:49,810 --> 00:01:53,380
+The blue centre moves to two
+departures and two returns.
+
+28
+00:01:53,830 --> 00:01:57,930
+The orange centre moves to eight
+departures and three returns.
+
+29
+00:01:58,380 --> 00:01:59,970
+Our inertia falls to twenty.
+
+30
+00:02:00,420 --> 00:02:03,790
+In round four, nothing changes,
+so this run is finished.
+
+31
+00:02:04,240 --> 00:02:06,750
+Save these groups and their
+error beside the grid.
+
+32
+00:02:07,200 --> 00:02:10,830
+Now clear the group colours
+without moving any station dots.
+
+33
+00:02:11,280 --> 00:02:15,700
+For our second run, place the blue
+centre at D and the orange centre at F.
+
+34
+00:02:16,150 --> 00:02:19,200
+Again, every station
+joins its nearest centre.
+
+35
+00:02:19,650 --> 00:02:26,490
+Blue receives A, B, C, D and E,
+while orange receives only F.
+
+36
+00:02:26,940 --> 00:02:31,560
+Our starting inertia is eighty-four,
+which is lower than in our first run.
+
+37
+00:02:32,010 --> 00:02:32,834
+In round one,
+
+38
+00:02:32,834 --> 00:02:37,650
+the five blue stations have twenty-one
+departures and nine returns in total.
+
+39
+00:02:38,100 --> 00:02:41,520
+Share each total equally
+among five stations.
+
+40
+00:02:41,970 --> 00:02:46,530
+Move the blue centre to four point two
+departures and one point eight returns.
+
+41
+00:02:46,980 --> 00:02:52,370
+The orange centre stays at nine departures
+and six returns because F is alone.
+
+42
+00:02:52,820 --> 00:02:56,460
+Our inertia falls from eighty-four
+to forty-one point six.
+
+43
+00:02:56,910 --> 00:03:01,070
+In round two, compare every
+station with both centres again.
+
+44
+00:03:01,520 --> 00:03:05,890
+Every station is still closest to
+the centre it already belongs to.
+
+45
+00:03:06,340 --> 00:03:10,670
+Neither centre moves, and our
+inertia stays at forty-one point six.
+
+46
+00:03:11,120 --> 00:03:14,890
+This second run has finished too, but
+look at how different its groups are.
+
+47
+00:03:15,340 --> 00:03:21,270
+The first run grouped A, B and C
+together, and D, E and F together.
+
+48
+00:03:21,720 --> 00:03:25,700
+The second run placed five stations
+together and left F alone.
+
+49
+00:03:26,150 --> 00:03:28,320
+Draw both error curves beside each other.
+
+50
+00:03:28,770 --> 00:03:32,930
+The second run started with a smaller
+error but finished with a larger one.
+
+51
+00:03:33,380 --> 00:03:38,420
+The first run finished at twenty, while
+the second finished at forty-one point six.
+
+52
+00:03:38,870 --> 00:03:41,196
+Here is our rule for comparing runs:
+
+53
+00:03:41,196 --> 00:03:45,590
+inertia equals the sum of all squared
+distances to assigned centres.
+
+54
+00:03:46,040 --> 00:03:49,236
+When the stations and number
+of groups are unchanged,
+
+55
+00:03:49,236 --> 00:03:51,950
+we prefer the run with
+smaller final inertia.
+
+56
+00:03:52,400 --> 00:03:57,010
+In practice, you can run k-means several
+times from different starting positions.
+
+57
+00:03:57,460 --> 00:04:01,610
+Keep the grouping with the smallest
+final inertia among those runs.
+
+58
+00:04:02,060 --> 00:04:02,685
+Be careful:
+
+59
+00:04:02,685 --> 00:04:07,177
+even several different starts cannot
+guarantee that you have found the smallest
+
+60
+00:04:07,177 --> 00:04:08,030
+possible error.
+
+61
+00:04:08,480 --> 00:04:12,327
+Remember: where k-means begins
+can change where it finishes,
+
+62
+00:04:12,327 --> 00:04:16,430
+so compare several starting choices
+before choosing your groups.

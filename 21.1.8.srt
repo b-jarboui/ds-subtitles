@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:03,370
+Let's return to the question
+that fooled fusion.
+
+2
+00:00:03,820 --> 00:00:06,630
+What happens if I bring a
+novel back after the deadline?
+
+3
+00:00:07,080 --> 00:00:12,372
+After fusion, the top four pages were:
+page two first, page four second,
+
+4
+00:00:12,372 --> 00:00:14,650
+then pages three and one, tied.
+
+5
+00:00:15,100 --> 00:00:19,200
+Page four, about late fees, is the
+right one. But it is only second.
+
+6
+00:00:19,650 --> 00:00:21,890
+Both of our searches
+worked in the same way.
+
+7
+00:00:22,340 --> 00:00:26,984
+Each page got its own arrow or its
+own word counts, computed alone,
+
+8
+00:00:26,984 --> 00:00:28,370
+before any question.
+
+9
+00:00:28,820 --> 00:00:33,396
+The question was handled on its own
+too. The two only met at the very end,
+
+10
+00:00:33,396 --> 00:00:34,200
+as one score.
+
+11
+00:00:34,650 --> 00:00:37,840
+Nobody ever read the question
+and the page side by side.
+
+12
+00:00:38,290 --> 00:00:41,601
+Imagine a librarian who picks
+four pages off the shelf,
+
+13
+00:00:41,601 --> 00:00:44,430
+then reads each one with
+your question in mind.
+
+14
+00:00:44,880 --> 00:00:45,530
+Let's do that.
+
+15
+00:00:45,980 --> 00:00:50,280
+We give a model the question and
+page two together, as one text.
+
+16
+00:00:50,730 --> 00:00:55,064
+This model was trained for one job:
+to read both and give one number,
+
+17
+00:00:55,064 --> 00:00:57,640
+how well this page answers this question.
+
+18
+00:00:58,090 --> 00:01:02,520
+The number goes from zero,
+useless, to one, a perfect answer.
+
+19
+00:01:02,970 --> 00:01:06,804
+Question with page two, about
+borrowing: zero point two.
+
+20
+00:01:06,804 --> 00:01:09,680
+It mentions bringing a card, not lateness.
+
+21
+00:01:10,130 --> 00:01:14,055
+Question with page four, about
+late fees: zero point nine.
+
+22
+00:01:14,055 --> 00:01:16,830
+Bringing something back late costs a fee.
+
+23
+00:01:17,280 --> 00:01:22,880
+Question with page three, about renewals:
+zero point four. It mentions the due date.
+
+24
+00:01:23,330 --> 00:01:27,320
+Question with page one, about
+opening hours: zero point one.
+
+25
+00:01:27,770 --> 00:01:33,250
+Sort by these new numbers: page
+four, page three, page two, page one.
+
+26
+00:01:33,700 --> 00:01:35,170
+Page four is now first.
+
+27
+00:01:35,620 --> 00:01:39,500
+Putting a short list of pages into
+a new order is called reranking.
+
+28
+00:01:39,950 --> 00:01:42,693
+Each page on that short
+list is called a candidate:
+
+29
+00:01:42,693 --> 00:01:45,220
+a page the first search
+kept for a closer look.
+
+30
+00:01:45,670 --> 00:01:49,980
+The model that reads question and page
+together is called a cross-encoder.
+
+31
+00:01:50,430 --> 00:01:52,137
+Cross, because while it reads,
+
+32
+00:01:52,137 --> 00:01:55,550
+each word of the question can
+look at each word of the page.
+
+33
+00:01:56,000 --> 00:01:58,932
+This is the attention
+you met in unit nineteen,
+
+34
+00:01:58,932 --> 00:02:01,740
+now working across
+question and page at once.
+
+35
+00:02:02,190 --> 00:02:05,120
+Why not do this from the
+start, on every page?
+
+36
+00:02:05,570 --> 00:02:10,157
+Because it is slow. The careful
+reader must read each pair fresh,
+
+37
+00:02:10,157 --> 00:02:11,780
+for every new question.
+
+38
+00:02:12,230 --> 00:02:16,490
+Nothing can be computed in advance, because
+the question is part of what it reads.
+
+39
+00:02:16,940 --> 00:02:19,949
+With the archive of one
+thousand two hundred passages,
+
+40
+00:02:19,949 --> 00:02:23,460
+that would be one thousand two
+hundred slow reads per question.
+
+41
+00:02:23,910 --> 00:02:26,110
+With reranking, it is only four.
+
+42
+00:02:26,560 --> 00:02:28,560
+So the pattern has two stages.
+
+43
+00:02:29,010 --> 00:02:32,910
+Stage one: a fast search picks
+a few candidates from many.
+
+44
+00:02:33,360 --> 00:02:38,430
+Stage two: a slow, careful reader
+puts those few in the best order.
+
+45
+00:02:38,880 --> 00:02:41,627
+In words: the final
+order is the candidates,
+
+46
+00:02:41,627 --> 00:02:45,810
+sorted by the cross-encoder's score
+for question and page together.
+
+47
+00:02:46,260 --> 00:02:49,994
+This is what reranking is for:
+putting the best page first,
+
+48
+00:02:49,994 --> 00:02:51,830
+so the answer is built on it.
+
+49
+00:02:52,280 --> 00:02:56,960
+Here is a common trap. Reranking can
+only reorder what stage one found.
+
+50
+00:02:57,410 --> 00:03:01,930
+If the right page is not among the
+candidates, no reader can bring it back.
+
+51
+00:03:02,380 --> 00:03:06,230
+So stage one must keep enough
+candidates, and its recall must be good.
+
+52
+00:03:06,680 --> 00:03:11,582
+In one sentence: reranking reads the
+question and each candidate together,
+
+53
+00:03:11,582 --> 00:03:13,900
+and puts the best candidates first.

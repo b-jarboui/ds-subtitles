@@ -1,0 +1,172 @@
+1
+00:00:00,800 --> 00:00:03,880
+You help the bus service
+see how long people wait.
+
+2
+00:00:04,330 --> 00:00:05,510
+Where do most waits fall?
+
+3
+00:00:05,960 --> 00:00:08,980
+The service records the wait
+for five hundred bus trips.
+
+4
+00:00:09,430 --> 00:00:11,710
+Each wait is written in whole minutes.
+
+5
+00:00:12,160 --> 00:00:15,390
+Draw a ruler up the screen
+from zero to fifteen minutes.
+
+6
+00:00:15,840 --> 00:00:19,130
+Place one dot at the
+recorded wait for each trip.
+
+7
+00:00:19,580 --> 00:00:22,550
+If a trip has a wait of two
+minutes, its dot goes at two.
+
+8
+00:00:23,000 --> 00:00:26,880
+If the next trip also has a wait of
+two minutes, place its dot there too.
+
+9
+00:00:27,330 --> 00:00:29,300
+The second dot covers the first.
+
+10
+00:00:29,750 --> 00:00:33,560
+Think of flat coins piled in
+one place and viewed from above.
+
+11
+00:00:34,010 --> 00:00:35,640
+A pile can look like a single coin.
+
+12
+00:00:36,090 --> 00:00:39,580
+On the chart, many trips look
+like one dot at each minute.
+
+13
+00:00:40,030 --> 00:00:42,020
+This problem is called overplotting.
+
+14
+00:00:42,470 --> 00:00:44,670
+It happens when one mark covers another.
+
+15
+00:00:45,120 --> 00:00:48,830
+First, make each dot pale so
+you can see through it a little.
+
+16
+00:00:49,280 --> 00:00:50,780
+This is called transparency.
+
+17
+00:00:51,230 --> 00:00:53,410
+Place the first dot at two minutes again.
+
+18
+00:00:53,860 --> 00:00:56,230
+Place the second dot at the same spot.
+
+19
+00:00:56,680 --> 00:00:59,580
+The marks together look
+darker than either dot alone.
+
+20
+00:01:00,030 --> 00:01:02,770
+Darker marks can show
+where more dots meet.
+
+21
+00:01:03,220 --> 00:01:06,800
+If too many dots meet, darkness
+can hide differences again.
+
+22
+00:01:07,250 --> 00:01:08,700
+There is another way to show the pile.
+
+23
+00:01:09,150 --> 00:01:11,140
+Put the time ruler in the same place.
+
+24
+00:01:11,590 --> 00:01:14,910
+Give each dot a small sideways
+move chosen by chance.
+
+25
+00:01:15,360 --> 00:01:17,630
+Leave its height exactly where it was.
+
+26
+00:01:18,080 --> 00:01:20,370
+Check both dots against the ruler again.
+
+27
+00:01:20,820 --> 00:01:26,000
+Both dots still show two minutes, but
+the sideways gap lets you see each dot.
+
+28
+00:01:26,450 --> 00:01:28,070
+We call this small shift jitter.
+
+29
+00:01:28,520 --> 00:01:30,830
+Here is the drawing rule in words.
+
+30
+00:01:31,280 --> 00:01:33,360
+Dot height equals the recorded wait.
+
+31
+00:01:33,810 --> 00:01:36,550
+The small sideways shift
+only helps you see the dots.
+
+32
+00:01:37,000 --> 00:01:40,240
+Now you can see many dots
+between two and six minutes.
+
+33
+00:01:40,690 --> 00:01:43,360
+Most of the recorded
+waits fall in that range.
+
+34
+00:01:43,810 --> 00:01:48,200
+Use either method when repeated marks
+hide the crowded parts of a chart.
+
+35
+00:01:48,650 --> 00:01:52,800
+A common trap is to read the sideways
+spread as a second measurement.
+
+36
+00:01:53,250 --> 00:01:56,290
+Only height shows recorded
+wait in this picture.
+
+37
+00:01:56,740 --> 00:01:58,436
+When dots cover each other,
+
+38
+00:01:58,436 --> 00:02:02,770
+use transparency or a small sideways
+shift to show where they gather.

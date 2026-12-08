@@ -1,0 +1,239 @@
+1
+00:00:00,800 --> 00:00:04,780
+Imagine you manage a depot that
+sends parcels along two routes.
+
+2
+00:00:05,230 --> 00:00:09,030
+Your model estimates the chance
+of late delivery for each parcel.
+
+3
+00:00:09,480 --> 00:00:12,910
+But what if the depot starts
+receiving a different mix of parcels?
+
+4
+00:00:13,360 --> 00:00:16,590
+How can you notice this change
+before the delivery results arrive?
+
+5
+00:00:17,040 --> 00:00:19,860
+Let's look at eight parcels
+that leave the depot on Monday.
+
+6
+00:00:20,310 --> 00:00:22,430
+Here are Nell, Oak, Pine and Reed.
+
+7
+00:00:22,880 --> 00:00:24,640
+All four have North as
+their planned route.
+
+8
+00:00:25,090 --> 00:00:28,100
+Here are Sage, Teal, Vale and Wren.
+
+9
+00:00:28,550 --> 00:00:30,350
+All four have South as
+their planned route.
+
+10
+00:00:30,800 --> 00:00:34,510
+Let's place the North parcels on the
+left and the South parcels on the right.
+
+11
+00:00:34,960 --> 00:00:37,180
+Both groups contain four parcels.
+
+12
+00:00:37,630 --> 00:00:41,620
+Now draw a row of eight blocks,
+with one block for each parcel.
+
+13
+00:00:42,070 --> 00:00:44,380
+Four blocks represent North parcels.
+
+14
+00:00:44,830 --> 00:00:47,050
+Four blocks represent South parcels.
+
+15
+00:00:47,500 --> 00:00:50,550
+South parcels make up exactly
+half of the whole row.
+
+16
+00:00:51,000 --> 00:00:55,400
+That means fifty percent of Monday's
+parcels have South as their planned route.
+
+17
+00:00:55,850 --> 00:00:58,300
+Now imagine another day at the same depot.
+
+18
+00:00:58,750 --> 00:01:01,510
+The depot receives another eight parcels.
+
+19
+00:01:01,960 --> 00:01:05,060
+This time, two parcels have
+North as their planned route.
+
+20
+00:01:05,510 --> 00:01:08,410
+The other six parcels have
+South as their planned route.
+
+21
+00:01:08,860 --> 00:01:12,040
+Let's draw another row of eight
+blocks beneath Monday's row.
+
+22
+00:01:12,490 --> 00:01:14,780
+The total number of
+parcels stays the same.
+
+23
+00:01:15,230 --> 00:01:17,130
+But the mix of planned routes changes.
+
+24
+00:01:17,580 --> 00:01:21,340
+The planned route is one piece of
+information that the model uses.
+
+25
+00:01:21,790 --> 00:01:25,180
+We call each piece of information
+that enters the model an input.
+
+26
+00:01:25,630 --> 00:01:28,920
+A change in the mix of inputs
+is called covariate shift.
+
+27
+00:01:29,370 --> 00:01:32,640
+Let's measure how much the
+share of South parcels changes.
+
+28
+00:01:33,090 --> 00:01:36,680
+Divide each row into four
+equal groups of two blocks.
+
+29
+00:01:37,130 --> 00:01:41,470
+Each group represents one quarter of
+the parcels, or twenty-five percent.
+
+30
+00:01:41,920 --> 00:01:45,120
+On Monday, South parcels
+fill two of these groups.
+
+31
+00:01:45,570 --> 00:01:48,900
+Twenty-five plus twenty-five
+equals fifty percent.
+
+32
+00:01:49,350 --> 00:01:53,120
+On the later day, South parcels
+fill three of these groups.
+
+33
+00:01:53,570 --> 00:01:56,840
+Fifty plus twenty-five
+equals seventy-five percent.
+
+34
+00:01:57,290 --> 00:02:01,910
+The share of South parcels grows from
+fifty percent to seventy-five percent.
+
+35
+00:02:02,360 --> 00:02:05,300
+Seventy-five minus fifty
+equals twenty-five.
+
+36
+00:02:05,750 --> 00:02:09,990
+We call this difference between two
+percentages twenty-five percentage points.
+
+37
+00:02:10,440 --> 00:02:13,410
+We can write the steps
+in two short formulas.
+
+38
+00:02:13,860 --> 00:02:18,514
+South percentage equals the number of South
+parcels divided by the total number of
+
+39
+00:02:18,514 --> 00:02:20,500
+parcels, multiplied by one hundred.
+
+40
+00:02:20,950 --> 00:02:25,400
+Change in percentage points equals the
+new percentage minus the old percentage.
+
+41
+00:02:25,850 --> 00:02:30,070
+We use the planned routes before the depot
+makes any changes to delivery routes.
+
+42
+00:02:30,520 --> 00:02:34,110
+Notice that we have not checked whether
+any of these parcels arrive late.
+
+43
+00:02:34,560 --> 00:02:37,980
+We only need the incoming
+information to notice this change.
+
+44
+00:02:38,430 --> 00:02:43,410
+Detecting covariate shift helps you notice
+when a model starts receiving a different
+
+45
+00:02:43,410 --> 00:02:44,240
+mix of inputs.
+
+46
+00:02:44,690 --> 00:02:48,790
+The model may now face situations that
+were less common during training.
+
+47
+00:02:49,240 --> 00:02:53,450
+But a change in the input mix does not
+prove that the model makes more mistakes.
+
+48
+00:02:53,900 --> 00:02:58,460
+You need actual delivery results to check
+whether the predictions are still correct.
+
+49
+00:02:58,910 --> 00:03:03,170
+These small groups give us an early clue,
+so we should also check more parcels.
+
+50
+00:03:03,620 --> 00:03:08,760
+Remember: covariate shift means the mix of
+information entering the model changes.

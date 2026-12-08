@@ -1,0 +1,283 @@
+1
+00:00:00,800 --> 00:00:02,640
+Let's go back to our bag of eight tiles.
+
+2
+00:00:03,090 --> 00:00:08,360
+Tiles one to five are blue. Tiles
+six, seven and eight are orange.
+
+3
+00:00:08,810 --> 00:00:10,690
+You pull out one tile without looking.
+
+4
+00:00:11,140 --> 00:00:16,364
+Last time, we listed every possible
+outcome. That list is the sample space:
+
+5
+00:00:16,364 --> 00:00:17,270
+one to eight.
+
+6
+00:00:17,720 --> 00:00:19,590
+Now a friend makes you an offer.
+
+7
+00:00:20,040 --> 00:00:23,200
+If the number on your tile
+is even, you win a coffee.
+
+8
+00:00:23,650 --> 00:00:28,420
+A number is even when you can share it
+between two people, with nothing left over.
+
+9
+00:00:28,870 --> 00:00:32,260
+So two, four, six and eight are even.
+
+10
+00:00:32,710 --> 00:00:35,350
+Your question: how likely is
+it that I win the coffee?
+
+11
+00:00:35,800 --> 00:00:37,690
+Let's lay the eight tiles in a row again.
+
+12
+00:00:38,140 --> 00:00:40,400
+Now we light up every tile that wins.
+
+13
+00:00:40,850 --> 00:00:46,330
+Tile two wins. Tile four wins.
+Tile six wins. Tile eight wins.
+
+14
+00:00:46,780 --> 00:00:50,761
+The other tiles, one, three,
+five and seven, stay dark.
+
+15
+00:00:50,761 --> 00:00:52,860
+These numbers are called odd.
+
+16
+00:00:53,310 --> 00:00:56,610
+Let's draw a glowing ring
+around the four winning tiles.
+
+17
+00:00:57,060 --> 00:01:01,730
+This ring holds a group of outcomes,
+picked by one rule: the number is even.
+
+18
+00:01:02,180 --> 00:01:05,130
+A group of outcomes picked by
+a rule is called an event.
+
+19
+00:01:05,580 --> 00:01:10,230
+So "the tile is even" is an event.
+It holds two, four, six and eight.
+
+20
+00:01:10,680 --> 00:01:13,133
+Every event is a part of the sample space.
+
+21
+00:01:13,133 --> 00:01:15,820
+Its tiles all come from
+the same row of eight.
+
+22
+00:01:16,270 --> 00:01:19,660
+An event happens when the tile
+you pull is inside its ring.
+
+23
+00:01:20,110 --> 00:01:21,220
+Now, how likely is it?
+
+24
+00:01:21,670 --> 00:01:24,770
+Each tile has a chance of one in
+eight. We found that last time.
+
+25
+00:01:25,220 --> 00:01:29,270
+The ring holds four tiles, so
+it holds four of those slices.
+
+26
+00:01:29,720 --> 00:01:32,300
+One eighth, four times,
+makes four eighths.
+
+27
+00:01:32,750 --> 00:01:35,820
+We write it as a four above
+the line and an eight below it.
+
+28
+00:01:36,270 --> 00:01:40,060
+Picture a bar cut into eight
+pieces, with four pieces lit.
+
+29
+00:01:40,510 --> 00:01:44,850
+That is exactly half the bar. So four
+eighths is the same as one half.
+
+30
+00:01:45,300 --> 00:01:47,550
+As a percent, that is fifty percent.
+
+31
+00:01:48,000 --> 00:01:52,190
+So your chance of winning the coffee
+is one half: as likely as not.
+
+32
+00:01:52,640 --> 00:01:55,090
+Let's try a second rule: the tile is blue.
+
+33
+00:01:55,540 --> 00:02:00,470
+We draw a new ring around tiles
+one, two, three, four and five.
+
+34
+00:02:00,920 --> 00:02:02,840
+The ring holds five tiles out of eight.
+
+35
+00:02:03,290 --> 00:02:06,270
+So the probability of
+blue is five eighths.
+
+36
+00:02:06,720 --> 00:02:09,244
+Each tile is twelve and a half percent,
+
+37
+00:02:09,244 --> 00:02:12,350
+so five tiles make sixty-two
+and a half percent.
+
+38
+00:02:12,800 --> 00:02:14,370
+That is a bit more likely than not.
+
+39
+00:02:14,820 --> 00:02:18,947
+Notice what we did both times. We
+counted the tiles inside the ring,
+
+40
+00:02:18,947 --> 00:02:20,950
+then compared with all the tiles.
+
+41
+00:02:21,400 --> 00:02:23,450
+Now the short version, in one line.
+
+42
+00:02:23,900 --> 00:02:27,735
+Probability of an event equals the
+number of outcomes in the event,
+
+43
+00:02:27,735 --> 00:02:29,910
+divided by the number of all outcomes.
+
+44
+00:02:30,360 --> 00:02:35,310
+In everyday words: count the tiles in
+the ring, then divide by all the tiles.
+
+45
+00:02:35,760 --> 00:02:39,450
+Two special events, at the
+very ends, help us check this.
+
+46
+00:02:39,900 --> 00:02:43,912
+The event "the number is nine"
+has no tiles in its ring.
+
+47
+00:02:43,912 --> 00:02:47,350
+Zero divided by eight is
+zero. It is impossible.
+
+48
+00:02:47,800 --> 00:02:52,283
+The event "a number from one to
+eight" holds all eight tiles.
+
+49
+00:02:52,283 --> 00:02:55,370
+Eight divided by eight is one. It is sure.
+
+50
+00:02:55,820 --> 00:02:59,950
+Every other event sits between
+those two, between zero and one.
+
+51
+00:03:00,400 --> 00:03:04,218
+What is an event for? It turns a
+real question, like "do I win?",
+
+52
+00:03:04,218 --> 00:03:06,450
+into a ring of outcomes you can count.
+
+53
+00:03:06,900 --> 00:03:08,410
+Here is a common trap.
+
+54
+00:03:08,410 --> 00:03:13,010
+This counting rule only works when
+every outcome is equally likely.
+
+55
+00:03:13,460 --> 00:03:17,900
+Imagine tile eight were twice as big,
+so your hand finds it more often.
+
+56
+00:03:18,350 --> 00:03:21,015
+Then the tiles are no
+longer equally likely,
+
+57
+00:03:21,015 --> 00:03:23,620
+and simple counting
+gives the wrong answer.
+
+58
+00:03:24,070 --> 00:03:28,760
+So before you count, always check: is
+each outcome really equally likely?
+
+59
+00:03:29,210 --> 00:03:32,530
+In the next lesson, we will look
+at the tiles outside the ring.
+
+60
+00:03:32,980 --> 00:03:36,259
+In one sentence: an event
+is a group of outcomes,
+
+61
+00:03:36,259 --> 00:03:40,810
+and its probability is its share of
+all the equally likely outcomes.

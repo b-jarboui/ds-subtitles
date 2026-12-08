@@ -1,0 +1,292 @@
+1
+00:00:00,800 --> 00:00:06,710
+For our repair shop, the posterior was
+easy: beta five, fifteen, by simple adding.
+
+2
+00:00:07,160 --> 00:00:12,464
+But real models are often harder. A shop
+may have many machines, many workers,
+
+3
+00:00:12,464 --> 00:00:14,300
+many unknown rates at once.
+
+4
+00:00:14,750 --> 00:00:19,670
+Then the posterior has no neat name,
+and no simple formula for its area.
+
+5
+00:00:20,120 --> 00:00:24,080
+What we can still do is check the
+height of the hill at any single point.
+
+6
+00:00:24,530 --> 00:00:28,164
+Height means: prior times
+likelihood, before rescaling.
+
+7
+00:00:28,164 --> 00:00:30,410
+We did that by hand in lesson two.
+
+8
+00:00:30,860 --> 00:00:32,001
+So here is the puzzle:
+
+9
+00:00:32,001 --> 00:00:35,580
+can we draw the whole hill if we
+can only check one height at a time?
+
+10
+00:00:36,030 --> 00:00:40,950
+Let's use our easy hill, beta five, fifteen,
+so we can check the answer at the end.
+
+11
+00:00:41,400 --> 00:00:45,400
+Imagine a walker standing on the
+rate line at twenty five percent.
+
+12
+00:00:45,850 --> 00:00:49,231
+At each step, the walker
+picks a nearby spot at random,
+
+13
+00:00:49,231 --> 00:00:52,550
+a little left or a little
+right. This is the proposal.
+
+14
+00:00:53,000 --> 00:00:57,880
+Left and right are equally likely,
+so the walker has no built-in lean.
+
+15
+00:00:58,330 --> 00:01:02,740
+Rule one: if the proposed spot is
+higher on the hill, always move there.
+
+16
+00:01:03,190 --> 00:01:07,930
+Rule two: if it is lower, move there
+only sometimes. The lower it is,
+
+17
+00:01:07,930 --> 00:01:08,960
+the less often.
+
+18
+00:01:09,410 --> 00:01:12,840
+The chance of moving is the new
+height divided by the old height.
+
+19
+00:01:13,290 --> 00:01:17,470
+Let's try it. The walker at twenty
+five percent proposes twenty percent.
+
+20
+00:01:17,920 --> 00:01:23,117
+We read the heights off the drawn hill.
+At twenty percent, about four point one.
+
+21
+00:01:23,117 --> 00:01:25,910
+At twenty five, about
+four point zero five.
+
+22
+00:01:26,360 --> 00:01:28,050
+So twenty is a little higher.
+
+23
+00:01:28,500 --> 00:01:31,770
+Rule one: move. The walker
+steps to twenty percent.
+
+24
+00:01:32,220 --> 00:01:36,440
+Another time, from twenty five,
+the walker proposes thirty percent.
+
+25
+00:01:36,890 --> 00:01:40,430
+Height at thirty: about
+three point two. Lower.
+
+26
+00:01:40,880 --> 00:01:45,450
+Three point two divided by four point
+zero five is about zero point eight.
+
+27
+00:01:45,900 --> 00:01:50,836
+So the walker moves with chance about four
+in five. Otherwise it stays where it is,
+
+28
+00:01:50,836 --> 00:01:52,620
+and we record that spot again.
+
+29
+00:01:53,070 --> 00:01:57,140
+If it proposes forty percent, the
+height is about one point two.
+
+30
+00:01:57,590 --> 00:02:02,338
+One point two divided by four point
+zero five is about zero point three.
+
+31
+00:02:02,338 --> 00:02:04,910
+It moves only about three times in ten.
+
+32
+00:02:05,360 --> 00:02:08,760
+Notice: we only ever divided
+one height by another.
+
+33
+00:02:09,210 --> 00:02:12,442
+So we never needed the
+rescaling total from lesson two,
+
+34
+00:02:12,442 --> 00:02:14,440
+which is the hard part to compute.
+
+35
+00:02:14,890 --> 00:02:19,980
+Now let the walker take thousands of
+steps, and mark each place it stands.
+
+36
+00:02:20,430 --> 00:02:23,210
+Let's watch the footprints
+pile up into a histogram.
+
+37
+00:02:23,660 --> 00:02:26,690
+The walker spends most time
+near the top of the hill,
+
+38
+00:02:26,690 --> 00:02:28,520
+and rarely visits the low tails.
+
+39
+00:02:28,970 --> 00:02:33,850
+After five thousand steps, the footprint
+histogram has the shape of the green hill.
+
+40
+00:02:34,300 --> 00:02:37,467
+The mean of the footprints is
+about twenty five percent.
+
+41
+00:02:37,467 --> 00:02:41,200
+The middle ninety five percent runs
+from about eight to forty six.
+
+42
+00:02:41,650 --> 00:02:47,220
+That matches the exact answer: mean
+twenty five, interval nine to forty six.
+
+43
+00:02:47,670 --> 00:02:53,710
+This method has a long name: Markov
+chain Monte Carlo. People say M C M C.
+
+44
+00:02:54,160 --> 00:02:57,850
+Monte Carlo means using random
+draws, as in unit five.
+
+45
+00:02:58,300 --> 00:03:03,175
+Markov chain means each step depends
+only on where the walker stands now,
+
+46
+00:03:03,175 --> 00:03:04,510
+also from unit five.
+
+47
+00:03:04,960 --> 00:03:07,380
+Here is the short version, in words.
+
+48
+00:03:07,830 --> 00:03:09,163
+Propose a nearby value.
+
+49
+00:03:09,163 --> 00:03:12,989
+Accept it with chance equal to the
+new height over the old height,
+
+50
+00:03:12,989 --> 00:03:14,380
+but never more than one.
+
+51
+00:03:14,830 --> 00:03:19,266
+In everyday words: wander, always
+climb, sometimes step down,
+
+52
+00:03:19,266 --> 00:03:21,230
+and record where you stand.
+
+53
+00:03:21,680 --> 00:03:26,290
+What is it for? It gives draws from
+posteriors that have no simple formula.
+
+54
+00:03:26,740 --> 00:03:30,672
+From those draws you get means,
+credible intervals and predictions,
+
+55
+00:03:30,672 --> 00:03:31,670
+just by counting.
+
+56
+00:03:32,120 --> 00:03:36,060
+Here is a common trap. The first footprints
+depend on where the walker started.
+
+57
+00:03:36,510 --> 00:03:39,448
+And with too few steps, or
+steps of the wrong size,
+
+58
+00:03:39,448 --> 00:03:41,810
+the footprints can miss part of the hill.
+
+59
+00:03:42,260 --> 00:03:46,983
+The draws only look like the posterior
+once the walker has explored it well.
+
+60
+00:03:46,983 --> 00:03:49,220
+Next lesson, we learn to check that.
+
+61
+00:03:49,670 --> 00:03:54,329
+In one sentence: MCMC sends a
+walker that prefers higher ground,
+
+62
+00:03:54,329 --> 00:03:57,460
+and its footprints
+trace out the posterior.

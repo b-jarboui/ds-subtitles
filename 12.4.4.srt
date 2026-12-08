@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:04,680
+Imagine you are leading the team that
+looks after our twelve water pumps.
+
+2
+00:00:05,130 --> 00:00:09,090
+Whenever your computer tool raises an
+alert, you send someone to check the pump.
+
+3
+00:00:09,540 --> 00:00:12,790
+But checking a pump takes time,
+and your team has other work to do.
+
+4
+00:00:13,240 --> 00:00:16,900
+So you want to know: how often does
+an alert point to a real problem?
+
+5
+00:00:17,350 --> 00:00:19,040
+Let's bring back our twelve pump cards.
+
+6
+00:00:19,490 --> 00:00:20,043
+Remember,
+
+7
+00:00:20,043 --> 00:00:25,148
+our tool raises an alert when the predicted
+chance of failure reaches sixty percent
+
+8
+00:00:25,148 --> 00:00:25,640
+or more.
+
+9
+00:00:26,090 --> 00:00:29,250
+Pumps one, two, and three receive alerts.
+
+10
+00:00:29,700 --> 00:00:31,910
+We place a small bell
+on each of their cards.
+
+11
+00:00:32,360 --> 00:00:36,130
+Now ten hours pass, and we discover
+which pumps actually failed.
+
+12
+00:00:36,580 --> 00:00:40,320
+Pumps two and four failed, so
+we mark them with red diamonds.
+
+13
+00:00:40,770 --> 00:00:44,280
+The other ten did not fail, so
+we mark them with green circles.
+
+14
+00:00:44,730 --> 00:00:47,640
+Let's gather just the cards
+with bells into one group.
+
+15
+00:00:48,090 --> 00:00:51,590
+There are three cards in this group,
+representing the three alerts.
+
+16
+00:00:52,040 --> 00:00:55,100
+Look closely at what actually
+happened to these three pumps.
+
+17
+00:00:55,550 --> 00:00:56,540
+Pump one did not fail.
+
+18
+00:00:56,990 --> 00:00:57,950
+Pump two failed.
+
+19
+00:00:58,400 --> 00:00:59,970
+Pump three did not fail.
+
+20
+00:01:00,420 --> 00:01:03,980
+So only one of our three alerts
+pointed to a real failure.
+
+21
+00:01:04,430 --> 00:01:06,560
+The other two were false alarms.
+
+22
+00:01:07,010 --> 00:01:11,060
+Imagine receiving three messages
+asking you to send a repair worker.
+
+23
+00:01:11,510 --> 00:01:14,530
+Only one of those messages
+warns you about a real failure.
+
+24
+00:01:14,980 --> 00:01:17,480
+One out of three is about
+thirty-three percent.
+
+25
+00:01:17,930 --> 00:01:22,480
+This share of alerts that correctly
+identify real failures is called precision.
+
+26
+00:01:22,930 --> 00:01:26,110
+Our tool has a precision of
+about thirty-three percent.
+
+27
+00:01:26,560 --> 00:01:29,410
+But trusting our alerts
+is only half the story.
+
+28
+00:01:29,860 --> 00:01:33,800
+We also want to know whether any
+real failures escaped our attention.
+
+29
+00:01:34,250 --> 00:01:37,340
+Let's return all twelve cards
+to their original places.
+
+30
+00:01:37,790 --> 00:01:41,000
+This time, gather only the
+cards with red diamonds.
+
+31
+00:01:41,450 --> 00:01:43,610
+There are two of them: pumps two and four.
+
+32
+00:01:44,060 --> 00:01:46,650
+Pump two has a bell, so
+we caught this failure.
+
+33
+00:01:47,100 --> 00:01:49,880
+Pump four has no bell, so
+we missed this failure.
+
+34
+00:01:50,330 --> 00:01:52,300
+We caught one out of two real failures.
+
+35
+00:01:52,750 --> 00:01:54,750
+One out of two is fifty percent.
+
+36
+00:01:55,200 --> 00:01:58,640
+This share of real failures
+that we catch is called recall.
+
+37
+00:01:59,090 --> 00:02:03,430
+Recall is another name for sensitivity,
+which we learned in the previous lesson.
+
+38
+00:02:03,880 --> 00:02:06,670
+Our tool has a recall of fifty percent.
+
+39
+00:02:07,120 --> 00:02:08,950
+Let's place the two groups side by side.
+
+40
+00:02:09,400 --> 00:02:13,450
+Precision starts with the three alerts
+and asks how many were correct.
+
+41
+00:02:13,900 --> 00:02:17,820
+Recall starts with the two real
+failures and asks how many we caught.
+
+42
+00:02:18,270 --> 00:02:20,707
+Both groups contain
+the same correct alert,
+
+43
+00:02:20,707 --> 00:02:23,200
+but they contain different
+numbers of cards.
+
+44
+00:02:23,650 --> 00:02:26,890
+Now we can write these two
+ideas as short formulas.
+
+45
+00:02:27,340 --> 00:02:29,917
+Precision equals the
+number of caught failures,
+
+46
+00:02:29,917 --> 00:02:32,000
+divided by the total number of alerts.
+
+47
+00:02:32,450 --> 00:02:36,500
+Here, that is one divided by three,
+or about thirty-three percent.
+
+48
+00:02:36,950 --> 00:02:39,457
+Recall equals the number
+of caught failures,
+
+49
+00:02:39,457 --> 00:02:42,020
+divided by the total
+number of real failures.
+
+50
+00:02:42,470 --> 00:02:45,870
+Here, that is one divided
+by two, or fifty percent.
+
+51
+00:02:46,320 --> 00:02:50,650
+Now let's lower our alert threshold
+from sixty percent to thirty percent.
+
+52
+00:02:51,100 --> 00:02:56,810
+Pumps four, five, and six receive alerts
+too, giving us six alerts altogether.
+
+53
+00:02:57,260 --> 00:03:00,462
+Two of those six alerts
+point to real failures,
+
+54
+00:03:00,462 --> 00:03:03,800
+so precision stays at
+about thirty-three percent.
+
+55
+00:03:04,250 --> 00:03:09,400
+But we now catch both real failures, so
+recall rises to one hundred percent.
+
+56
+00:03:09,850 --> 00:03:14,190
+Use precision when you want to know how
+often acting on an alert is justified.
+
+57
+00:03:14,640 --> 00:03:18,830
+Use recall when you want to know how
+many real problems your tool catches.
+
+58
+00:03:19,280 --> 00:03:23,890
+But be careful: raising an alert for
+every pump would give perfect recall.
+
+59
+00:03:24,340 --> 00:03:27,128
+Only two of those twelve
+alerts would be correct,
+
+60
+00:03:27,128 --> 00:03:29,460
+giving about seventeen percent precision.
+
+61
+00:03:29,910 --> 00:03:32,500
+This is why we need to
+examine both numbers together.
+
+62
+00:03:32,950 --> 00:03:36,565
+Remember: precision measures
+how many alerts are correct,
+
+63
+00:03:36,565 --> 00:03:39,990
+while recall measures how
+many real failures we catch.

@@ -1,0 +1,339 @@
+1
+00:00:00,800 --> 00:00:05,690
+Imagine you want to arrange our teas on a
+shelf so that similar teas sit together.
+
+2
+00:00:06,140 --> 00:00:10,970
+Each tea has twelve tasting scores,
+but your shelf has only two directions.
+
+3
+00:00:11,420 --> 00:00:15,220
+Can we arrange the teas without
+losing their closest relationships?
+
+4
+00:00:15,670 --> 00:00:20,490
+Let's look again at the twelve
+tasting scores for teas A, B, C and D.
+
+5
+00:00:20,940 --> 00:00:25,270
+Remember that we measure differences by
+squaring the differences between matching
+
+6
+00:00:25,270 --> 00:00:26,500
+scores and adding them.
+
+7
+00:00:26,950 --> 00:00:31,420
+A smaller squared distance means the
+teas have more similar tasting scores.
+
+8
+00:00:31,870 --> 00:00:36,070
+The squared distance between
+tea A and tea B is eight.
+
+9
+00:00:36,520 --> 00:00:41,590
+Between tea A and tea C, the
+squared distance is ninety-six.
+
+10
+00:00:42,040 --> 00:00:47,200
+Between tea A and tea D, the squared
+distance is one hundred and four.
+
+11
+00:00:47,650 --> 00:00:50,640
+So tea B is the closest neighbor of tea A.
+
+12
+00:00:51,090 --> 00:00:54,570
+Draw a glowing line
+connecting tea A to tea B.
+
+13
+00:00:55,020 --> 00:00:59,010
+Repeat the search for the closest
+neighbor of each remaining tea.
+
+14
+00:00:59,460 --> 00:01:04,020
+Tea B chooses tea A, while tea
+C and tea D choose each other.
+
+15
+00:01:04,470 --> 00:01:08,130
+We now have four dots with two
+glowing lines connecting them.
+
+16
+00:01:08,580 --> 00:01:12,380
+A group of dots and the lines
+connecting them is called a graph.
+
+17
+00:01:12,830 --> 00:01:18,390
+Each dot represents a tea, and each
+line represents a close relationship.
+
+18
+00:01:18,840 --> 00:01:23,860
+The connected teas form small neighborhoods,
+meaning groups of nearby teas.
+
+19
+00:01:24,310 --> 00:01:27,731
+Imagine that the connected
+dots pull toward each other,
+
+20
+00:01:27,731 --> 00:01:29,970
+like balls joined by stretchy bands.
+
+21
+00:01:30,420 --> 00:01:33,060
+Dots without a connection
+push away from each other.
+
+22
+00:01:33,510 --> 00:01:37,220
+We want to arrange the dots on a
+flat map using these relationships.
+
+23
+00:01:37,670 --> 00:01:40,840
+This is the main idea behind
+a method called UMAP.
+
+24
+00:01:41,290 --> 00:01:45,490
+In our small example, each tea
+has only one closest neighbor.
+
+25
+00:01:45,940 --> 00:01:46,664
+In practice,
+
+26
+00:01:46,664 --> 00:01:51,670
+UMAP usually considers several neighbors
+and gives connections different strengths.
+
+27
+00:01:52,120 --> 00:01:56,240
+Let's begin with our four dots arranged
+in a square around the center.
+
+28
+00:01:56,690 --> 00:02:00,120
+Each dot starts one step from
+the center in both directions.
+
+29
+00:02:00,570 --> 00:02:03,360
+Tea D starts one step to
+the right and one step up.
+
+30
+00:02:03,810 --> 00:02:08,159
+The computer measures how poorly the map
+matches the connections using a number
+
+31
+00:02:08,159 --> 00:02:09,040
+called the loss.
+
+32
+00:02:09,490 --> 00:02:13,720
+Our starting loss is approximately
+three point nine zero one.
+
+33
+00:02:14,170 --> 00:02:18,490
+At every step, the computer balances
+the pull and push on each dot.
+
+34
+00:02:18,940 --> 00:02:21,950
+Each dot moves a small amount
+to try to reduce the loss.
+
+35
+00:02:22,400 --> 00:02:25,880
+Let's follow tea D while
+all four dots move together.
+
+36
+00:02:26,330 --> 00:02:29,750
+Tea C pulls tea D downward
+because they share a connection.
+
+37
+00:02:30,200 --> 00:02:34,360
+Teas A and B push tea D away because
+they have no connection with tea D.
+
+38
+00:02:34,810 --> 00:02:39,550
+In the first step, tea D moves approximately
+zero point zero six four steps right.
+
+39
+00:02:40,000 --> 00:02:44,590
+Tea D also moves approximately zero
+point one eight six steps down.
+
+40
+00:02:45,040 --> 00:02:50,065
+Its new position is approximately one
+point zero six four across and zero point
+
+41
+00:02:50,065 --> 00:02:51,210
+eight one four up.
+
+42
+00:02:51,660 --> 00:02:54,190
+The loss falls to three
+point two four nine.
+
+43
+00:02:54,640 --> 00:02:55,964
+In the second step,
+
+44
+00:02:55,964 --> 00:03:01,680
+tea D moves about zero point zero six one
+right and zero point two zero nine down.
+
+45
+00:03:02,130 --> 00:03:07,784
+Its new position is approximately one point
+one two five across and zero point six
+
+46
+00:03:07,784 --> 00:03:08,680
+zero five up.
+
+47
+00:03:09,130 --> 00:03:11,960
+The loss falls again, to
+two point four four nine.
+
+48
+00:03:12,410 --> 00:03:13,591
+In the third step,
+
+49
+00:03:13,591 --> 00:03:18,772
+tea D moves about zero point zero six
+zero right and zero point two three three
+
+50
+00:03:18,772 --> 00:03:19,100
+down.
+
+51
+00:03:19,550 --> 00:03:25,021
+Its new position is approximately one
+point one eight four across and zero point
+
+52
+00:03:25,021 --> 00:03:26,320
+three seven two up.
+
+53
+00:03:26,770 --> 00:03:29,370
+The loss falls to one
+point five zero eight.
+
+54
+00:03:29,820 --> 00:03:33,540
+Now repeat the steps faster and
+watch the loss curve descend.
+
+55
+00:03:33,990 --> 00:03:37,454
+After ten steps, tea D is
+almost level with tea C,
+
+56
+00:03:37,454 --> 00:03:41,680
+and the loss reaches approximately
+zero point four one eight.
+
+57
+00:03:42,130 --> 00:03:44,870
+Our two neighborhoods
+are now clearly visible.
+
+58
+00:03:45,320 --> 00:03:46,718
+Behind these movements,
+
+59
+00:03:46,718 --> 00:03:50,910
+the computer measures how close each
+pair of dots appears on the map.
+
+60
+00:03:51,360 --> 00:03:53,085
+In our simplified example,
+
+61
+00:03:53,085 --> 00:03:58,660
+map similarity equals one divided by one
+plus the squared distance between two dots.
+
+62
+00:03:59,110 --> 00:04:04,220
+Nearby dots have high similarity,
+while distant dots have low similarity.
+
+63
+00:04:04,670 --> 00:04:09,372
+The computer tries to match these map
+similarities to the connections in our
+
+64
+00:04:09,372 --> 00:04:10,300
+original graph.
+
+65
+00:04:10,750 --> 00:04:15,230
+Use UMAP to explore neighborhoods in
+data that contain many attributes.
+
+66
+00:04:15,680 --> 00:04:19,000
+But notice that our two neighborhoods
+have no connection between them.
+
+67
+00:04:19,450 --> 00:04:24,040
+The gap between them can continue growing
+even when each neighborhood has settled.
+
+68
+00:04:24,490 --> 00:04:29,095
+A large gap on the map does not necessarily
+measure a large difference in the
+
+69
+00:04:29,095 --> 00:04:30,530
+original tasting scores.
+
+70
+00:04:30,980 --> 00:04:34,913
+Remember: UMAP builds a smaller
+map from nearby relationships,
+
+71
+00:04:34,913 --> 00:04:38,910
+but the space between separate
+neighborhoods can be misleading.

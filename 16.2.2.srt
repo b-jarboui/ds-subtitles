@@ -1,0 +1,241 @@
+1
+00:00:00,800 --> 00:00:04,490
+Imagine you manage our bakery
+with its North and South shops.
+
+2
+00:00:04,940 --> 00:00:05,653
+Every morning,
+
+3
+00:00:05,653 --> 00:00:09,730
+you want to know how much money the bakery
+received from sales the previous day.
+
+4
+00:00:10,180 --> 00:00:12,460
+But what happens when a
+ticket arrives a day late?
+
+5
+00:00:12,910 --> 00:00:14,440
+Let's look at the sales from Monday.
+
+6
+00:00:14,890 --> 00:00:18,270
+At nine in the morning, North
+makes a sale of four dollars.
+
+7
+00:00:18,720 --> 00:00:22,100
+Ticket A reaches the bakery's
+main computer at the same time.
+
+8
+00:00:22,550 --> 00:00:25,360
+At ten, South makes a sale of six dollars.
+
+9
+00:00:25,810 --> 00:00:27,760
+Ticket C arrives at the same time.
+
+10
+00:00:28,210 --> 00:00:31,580
+At eleven, North makes another
+sale, for eight dollars.
+
+11
+00:00:32,030 --> 00:00:36,030
+The shop creates ticket B, but its
+internet connection stops working.
+
+12
+00:00:36,480 --> 00:00:37,900
+Ticket B stays at the shop.
+
+13
+00:00:38,350 --> 00:00:41,840
+At noon, ticket D arrives
+from South, for ten dollars.
+
+14
+00:00:42,290 --> 00:00:46,590
+At two in the afternoon, ticket E
+arrives from South, for fourteen dollars.
+
+15
+00:00:47,040 --> 00:00:49,610
+Now Monday ends, and Tuesday begins.
+
+16
+00:00:50,060 --> 00:00:54,470
+At eight on Tuesday morning, ticket
+B finally reaches the main computer.
+
+17
+00:00:54,920 --> 00:00:58,400
+Look at ticket B and these two
+different days on our time line.
+
+18
+00:00:58,850 --> 00:01:02,160
+The customer pays eight
+dollars on Monday, not Tuesday.
+
+19
+00:01:02,610 --> 00:01:05,490
+But the main computer receives
+the ticket on Tuesday.
+
+20
+00:01:05,940 --> 00:01:08,020
+Which day should receive
+these eight dollars?
+
+21
+00:01:08,470 --> 00:01:10,250
+Imagine a letter that arrives late.
+
+22
+00:01:10,700 --> 00:01:14,710
+The day someone writes the letter is
+different from the day you receive the letter.
+
+23
+00:01:15,160 --> 00:01:19,770
+In the same way, the time of a sale can
+differ from the time its ticket arrives.
+
+24
+00:01:20,220 --> 00:01:22,330
+Let's give these two times their names.
+
+25
+00:01:22,780 --> 00:01:25,110
+The time when something
+happens is called event time.
+
+26
+00:01:25,560 --> 00:01:27,510
+Here, the event is the sale.
+
+27
+00:01:27,960 --> 00:01:31,520
+The time when the main computer receives
+the ticket is called arrival time.
+
+28
+00:01:31,970 --> 00:01:35,070
+Ticket B has an event time
+of eleven on Monday morning.
+
+29
+00:01:35,520 --> 00:01:38,630
+Ticket B has an arrival time
+of eight on Tuesday morning.
+
+30
+00:01:39,080 --> 00:01:44,010
+Let's draw two spaces for our sales:
+one for Monday and one for Tuesday.
+
+31
+00:01:44,460 --> 00:01:48,230
+At six on Tuesday morning, Monday's
+space contains four tickets.
+
+32
+00:01:48,680 --> 00:01:50,750
+Four plus six makes ten dollars.
+
+33
+00:01:51,200 --> 00:01:53,310
+Plus ten makes twenty dollars.
+
+34
+00:01:53,760 --> 00:01:56,230
+Plus fourteen makes thirty-four dollars.
+
+35
+00:01:56,680 --> 00:01:59,540
+Now the clock reaches eight,
+and ticket B arrives.
+
+36
+00:01:59,990 --> 00:02:02,540
+We read the event time
+written on ticket B.
+
+37
+00:02:02,990 --> 00:02:06,700
+The sale happened on Monday, so we
+place ticket B in Monday's space.
+
+38
+00:02:07,150 --> 00:02:09,630
+Thirty-four plus eight
+makes forty-two dollars.
+
+39
+00:02:10,080 --> 00:02:12,930
+Ticket B adds eight
+dollars to Monday's total.
+
+40
+00:02:13,380 --> 00:02:16,380
+Ticket B adds zero dollars
+to Tuesday's total.
+
+41
+00:02:16,830 --> 00:02:19,590
+We can now write our
+rule in one short line.
+
+42
+00:02:20,040 --> 00:02:22,440
+A sale belongs to the
+day of its event time.
+
+43
+00:02:22,890 --> 00:02:26,559
+Event time helps us describe
+what happened on each day,
+
+44
+00:02:26,559 --> 00:02:28,560
+even when records arrive late.
+
+45
+00:02:29,010 --> 00:02:33,710
+Arrival time helps us understand when
+the computer receives each record.
+
+46
+00:02:34,160 --> 00:02:38,770
+But imagine we use arrival time to
+decide which day receives the sale.
+
+47
+00:02:39,220 --> 00:02:43,880
+Monday's total would remain thirty-four
+dollars, which is eight dollars too low.
+
+48
+00:02:44,330 --> 00:02:48,530
+Tuesday's total would include eight dollars
+from a sale that happened on Monday.
+
+49
+00:02:48,980 --> 00:02:52,330
+Both daily totals would give a
+wrong picture of the bakery's sales.
+
+50
+00:02:52,780 --> 00:02:56,005
+Remember: event time tells
+us when something happened,
+
+51
+00:02:56,005 --> 00:02:59,110
+while arrival time tells us
+when its record arrived.

@@ -1,0 +1,187 @@
+1
+00:00:00,800 --> 00:00:04,200
+Imagine ordering water for
+North from two suppliers.
+
+2
+00:00:04,650 --> 00:00:06,170
+One takes your order a week ahead.
+
+3
+00:00:06,620 --> 00:00:08,270
+The other needs it four weeks ahead.
+
+4
+00:00:08,720 --> 00:00:11,580
+How big are your misses at
+each ordering distance?
+
+5
+00:00:12,030 --> 00:00:15,480
+Draw North's demand as
+dots along a row of weeks.
+
+6
+00:00:15,930 --> 00:00:19,560
+Circle week nine, when customers
+wanted forty-nine cases.
+
+7
+00:00:20,010 --> 00:00:22,580
+Draw one arrow into that
+dot from week eight.
+
+8
+00:00:23,030 --> 00:00:26,360
+Draw another arrow into the
+same dot from week five.
+
+9
+00:00:26,810 --> 00:00:31,320
+The length of an arrow is how far ahead
+you make the forecast, or your horizon.
+
+10
+00:00:31,770 --> 00:00:35,460
+Week nine is the week being
+forecast, called the target week.
+
+11
+00:00:35,910 --> 00:00:40,230
+For both arrows, copy the last count
+you could see when placing the order.
+
+12
+00:00:40,680 --> 00:00:42,850
+That's the naive rule
+from the last lesson.
+
+13
+00:00:43,300 --> 00:00:46,920
+At one week ahead, week
+eight gives you forty-six.
+
+14
+00:00:47,370 --> 00:00:51,000
+Compared with forty-nine, that
+is a miss of three cases.
+
+15
+00:00:51,450 --> 00:00:54,880
+At four weeks ahead, week
+five gives you forty-four.
+
+16
+00:00:55,330 --> 00:00:58,680
+Compared with forty-nine,
+that is a miss of five cases.
+
+17
+00:00:59,130 --> 00:01:02,510
+Move the four-week arrow
+so it ends at week ten.
+
+18
+00:01:02,960 --> 00:01:05,800
+Week six gives you a
+forecast of forty-five.
+
+19
+00:01:06,250 --> 00:01:09,810
+The actual count of forty-eight
+makes the miss three cases.
+
+20
+00:01:10,260 --> 00:01:13,230
+For week eleven, copy
+forty-eight from week seven.
+
+21
+00:01:13,680 --> 00:01:17,180
+The actual count of fifty
+makes the miss two cases.
+
+22
+00:01:17,630 --> 00:01:20,740
+For week twelve, copy
+forty-six from week eight.
+
+23
+00:01:21,190 --> 00:01:24,870
+The actual count of fifty-two
+makes the miss six cases.
+
+24
+00:01:25,320 --> 00:01:29,900
+Line up the four-week misses:
+five, three, two and six.
+
+25
+00:01:30,350 --> 00:01:32,260
+These add to sixteen cases.
+
+26
+00:01:32,710 --> 00:01:36,810
+Sixteen divided by four gives
+an average miss of four cases.
+
+27
+00:01:37,260 --> 00:01:42,200
+Now line up the one-week misses from the
+same target weeks: three, one, two and two.
+
+28
+00:01:42,650 --> 00:01:44,050
+They add to eight cases.
+
+29
+00:01:44,500 --> 00:01:48,180
+Eight divided by four gives
+an average miss of two cases.
+
+30
+00:01:48,630 --> 00:01:50,900
+Draw a bar of two next to a bar of four.
+
+31
+00:01:51,350 --> 00:01:54,690
+Across these weeks, the
+four-week bar is twice as tall.
+
+32
+00:01:55,140 --> 00:01:59,620
+Each bar gives a horizon-specific
+error, a score for one distance ahead.
+
+33
+00:02:00,070 --> 00:02:05,090
+For each horizon, add its miss sizes
+and divide by its number of forecasts.
+
+34
+00:02:05,540 --> 00:02:09,100
+Use the score that matches how
+much notice your supplier needs.
+
+35
+00:02:09,550 --> 00:02:12,510
+The trap is to mix the two
+distances in one score.
+
+36
+00:02:12,960 --> 00:02:16,710
+That hides the difference between the
+orders you place early and the orders you
+
+37
+00:02:16,710 --> 00:02:17,280
+place later.
+
+38
+00:02:17,730 --> 00:02:18,084
+Recap:
+
+39
+00:02:18,084 --> 00:02:22,740
+compare forecasts on the same target
+weeks and give each horizon its own score.

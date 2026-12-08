@@ -1,0 +1,245 @@
+1
+00:00:00,800 --> 00:00:04,190
+The trial also timed how long
+agents spend on a ticket.
+
+2
+00:00:04,640 --> 00:00:09,209
+Nine agents were timed twice: their average
+minutes per ticket with the old script,
+
+3
+00:00:09,209 --> 00:00:10,640
+and then with the new one.
+
+4
+00:00:11,090 --> 00:00:16,100
+Agent A went from twelve minutes to
+nine. Agent B from fifteen to eleven.
+
+5
+00:00:16,550 --> 00:00:20,579
+Let's look at each agent's
+change, written as minutes saved:
+
+6
+00:00:20,579 --> 00:00:22,190
+old time minus new time.
+
+7
+00:00:22,640 --> 00:00:28,982
+Here are the nine changes, one dot per
+agent: plus three, plus four, minus one,
+
+8
+00:00:28,982 --> 00:00:34,200
+plus five, plus six, minus two,
+plus seven, plus eight, and zero.
+
+9
+00:00:34,650 --> 00:00:40,130
+Plus means the agent got faster. Minus
+means slower. Zero means no change.
+
+10
+00:00:40,580 --> 00:00:43,620
+Your question: does the new
+script make agents faster?
+
+11
+00:00:44,070 --> 00:00:48,273
+Times like these can be strange. One
+agent might have one very bad day,
+
+12
+00:00:48,273 --> 00:00:49,990
+and their average would jump.
+
+13
+00:00:50,440 --> 00:00:54,010
+So here is a very careful
+approach. Forget the sizes.
+
+14
+00:00:54,010 --> 00:00:56,300
+Keep only the sign of each change.
+
+15
+00:00:56,750 --> 00:00:58,980
+The sign is just plus or minus.
+
+16
+00:00:59,430 --> 00:01:04,540
+Agent I had zero change. A zero
+has no sign, so we set it aside.
+
+17
+00:01:04,990 --> 00:01:09,420
+That leaves eight agents. Six
+plus signs and two minus signs.
+
+18
+00:01:09,870 --> 00:01:13,280
+The null hypothesis says: the
+script makes no difference.
+
+19
+00:01:13,730 --> 00:01:18,630
+Then each agent is like a coin
+flip. Plus or minus, half and half.
+
+20
+00:01:19,080 --> 00:01:21,720
+Out of eight, we would
+expect about four of each.
+
+21
+00:01:22,170 --> 00:01:26,280
+We saw only two minus signs.
+How surprising is that, by luck?
+
+22
+00:01:26,730 --> 00:01:30,410
+This is a binomial count again, like
+our first lesson in this chapter.
+
+23
+00:01:30,860 --> 00:01:34,210
+Eight coins give two hundred
+and fifty-six possible patterns.
+
+24
+00:01:34,660 --> 00:01:39,303
+No minus at all: one pattern.
+Exactly one minus: eight patterns,
+
+25
+00:01:39,303 --> 00:01:42,350
+one for each agent who could be the minus.
+
+26
+00:01:42,800 --> 00:01:45,059
+Exactly two minus: twenty-eight patterns,
+
+27
+00:01:45,059 --> 00:01:48,200
+because there are twenty-eight
+different pairs of agents.
+
+28
+00:01:48,650 --> 00:01:52,755
+Together: thirty-seven patterns
+out of two hundred and fifty-six.
+
+29
+00:01:52,755 --> 00:01:54,460
+That is about one in seven.
+
+30
+00:01:54,910 --> 00:01:58,841
+We did not fix a direction in
+advance, so we count both sides.
+
+31
+00:01:58,841 --> 00:02:01,440
+The p-value is about zero point two nine.
+
+32
+00:02:01,890 --> 00:02:05,820
+That is far above five in a hundred.
+So we cannot reject the null.
+
+33
+00:02:06,270 --> 00:02:10,450
+Six out of eight looks good, but luck
+gives a split this lopsided quite often.
+
+34
+00:02:10,900 --> 00:02:14,490
+This is called the sign test,
+because it uses only the signs.
+
+35
+00:02:14,940 --> 00:02:19,500
+Count the plus signs among the changes
+that are not zero. Under the null,
+
+36
+00:02:19,500 --> 00:02:22,560
+that count is binomial
+with a chance of one half.
+
+37
+00:02:23,010 --> 00:02:28,240
+Read it: is the split of plus and minus
+more lopsided than fair coins would give?
+
+38
+00:02:28,690 --> 00:02:33,674
+What is it for? Paired data, where
+each person or item is measured twice,
+
+39
+00:02:33,674 --> 00:02:36,610
+and you only trust the
+direction of change.
+
+40
+00:02:37,060 --> 00:02:42,675
+It needs no bell curve and no trust in
+the sizes. It works for ratings, rankings,
+
+41
+00:02:42,675 --> 00:02:44,200
+and very skewed times.
+
+42
+00:02:44,650 --> 00:02:49,960
+One wild value cannot fool it, because
+a huge change counts as just one plus.
+
+43
+00:02:50,410 --> 00:02:54,070
+Here is the trap: it throws
+away a lot of information.
+
+44
+00:02:54,520 --> 00:02:58,800
+Look at the two minus changes:
+minus one and minus two minutes.
+
+45
+00:02:58,800 --> 00:03:01,110
+They are the two smallest changes.
+
+46
+00:03:01,560 --> 00:03:04,740
+The six plus changes are all
+bigger, up to eight minutes.
+
+47
+00:03:05,190 --> 00:03:10,550
+The sign test cannot see that. A tiny
+minus counts exactly as much as a big plus.
+
+48
+00:03:11,000 --> 00:03:15,545
+So it can miss a real effect. In the
+next lesson, we will use the sizes too,
+
+49
+00:03:15,545 --> 00:03:17,220
+without trusting them fully.
+
+50
+00:03:17,670 --> 00:03:18,611
+In one sentence:
+
+51
+00:03:18,611 --> 00:03:23,491
+the sign test asks whether plus and minus
+changes are more lopsided than coin flips
+
+52
+00:03:23,491 --> 00:03:24,020
+would be.

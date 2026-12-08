@@ -1,0 +1,326 @@
+1
+00:00:00,800 --> 00:00:03,351
+Imagine you manage our
+six bicycle stations,
+
+2
+00:00:03,351 --> 00:00:05,960
+but you do not know how
+many groups you need.
+
+3
+00:00:06,410 --> 00:00:10,640
+Could you explore several possible
+groupings without starting over each time?
+
+4
+00:00:11,090 --> 00:00:15,520
+Let's bring back our six station dots,
+with departures across and returns up.
+
+5
+00:00:15,970 --> 00:00:19,280
+This time, we will not place
+any group centres on the grid.
+
+6
+00:00:19,730 --> 00:00:23,640
+Instead, imagine that every
+station begins as a separate group.
+
+7
+00:00:24,090 --> 00:00:27,210
+We have six stations, so
+we begin with six groups.
+
+8
+00:00:27,660 --> 00:00:31,640
+Now imagine joining the two
+closest groups with a small bridge.
+
+9
+00:00:32,090 --> 00:00:35,390
+Then look for the next two
+closest groups and join those too.
+
+10
+00:00:35,840 --> 00:00:40,040
+Keep joining groups until all the
+stations belong to one large group.
+
+11
+00:00:40,490 --> 00:00:42,530
+Each joining step is called a merge.
+
+12
+00:00:42,980 --> 00:00:47,060
+Building larger groups from smaller
+ones is called hierarchical clustering.
+
+13
+00:00:47,510 --> 00:00:52,330
+The word hierarchical describes how
+smaller groups sit inside larger groups.
+
+14
+00:00:52,780 --> 00:00:55,303
+But once a group contains
+several stations,
+
+15
+00:00:55,303 --> 00:00:58,120
+how do we measure its
+distance to another group?
+
+16
+00:00:58,570 --> 00:00:59,403
+For this lesson,
+
+17
+00:00:59,403 --> 00:01:03,670
+we will measure the straight-line distance
+between their closest pair of stations.
+
+18
+00:01:04,120 --> 00:01:08,569
+This particular rule for measuring the
+distance between groups is called single
+
+19
+00:01:08,569 --> 00:01:09,020
+linkage.
+
+20
+00:01:09,470 --> 00:01:14,070
+Let's begin round one by comparing the
+distances between our six separate stations.
+
+21
+00:01:14,520 --> 00:01:17,460
+A and B are about one
+point four one units apart.
+
+22
+00:01:17,910 --> 00:01:21,680
+B and C are equally close,
+and so are D and E.
+
+23
+00:01:22,130 --> 00:01:26,900
+When distances are equal, we will choose
+the pair that comes first alphabetically.
+
+24
+00:01:27,350 --> 00:01:31,170
+Join A and B to create our first
+group, leaving five groups.
+
+25
+00:01:31,620 --> 00:01:36,140
+Beneath the grid, draw six station
+letters along the bottom of a new picture.
+
+26
+00:01:36,590 --> 00:01:39,254
+Draw two rising branches from A and B,
+
+27
+00:01:39,254 --> 00:01:42,550
+joining them at a height
+of one point four one.
+
+28
+00:01:43,000 --> 00:01:46,070
+The height records the distance
+at which these stations joined.
+
+29
+00:01:46,520 --> 00:01:49,860
+In round two, compare our new group
+with all the remaining groups.
+
+30
+00:01:50,310 --> 00:01:53,730
+Station B is about one
+point four one units from C.
+
+31
+00:01:54,180 --> 00:01:57,670
+This is the shortest distance
+between our new group and C.
+
+32
+00:01:58,120 --> 00:02:01,430
+Join C with A and B, leaving four groups.
+
+33
+00:02:01,880 --> 00:02:06,170
+Extend the tree to connect C at the
+same height of one point four one.
+
+34
+00:02:06,620 --> 00:02:10,710
+In round three, D and E are
+the closest remaining groups.
+
+35
+00:02:11,160 --> 00:02:14,730
+Join them at one point four one
+and draw their connecting branches.
+
+36
+00:02:15,180 --> 00:02:21,900
+We now have three groups: A, B and C
+together, D and E together, and F alone.
+
+37
+00:02:22,350 --> 00:02:27,600
+In round four, the closest connection
+between different groups is between E and F.
+
+38
+00:02:28,050 --> 00:02:30,540
+Their distance is about
+four point one two.
+
+39
+00:02:30,990 --> 00:02:34,500
+Join F with D and E, leaving two groups.
+
+40
+00:02:34,950 --> 00:02:38,190
+Draw their connecting branch
+higher up, at four point one two.
+
+41
+00:02:38,640 --> 00:02:39,530
+In round five,
+
+42
+00:02:39,530 --> 00:02:44,300
+the closest connection between our two
+remaining groups is between C and D.
+
+43
+00:02:44,750 --> 00:02:47,290
+Their distance is about
+four point four seven.
+
+44
+00:02:47,740 --> 00:02:50,860
+Join the two groups at that
+height, completing our tree.
+
+45
+00:02:51,310 --> 00:02:54,840
+This tree-shaped picture of the
+joining steps is called a dendrogram.
+
+46
+00:02:55,290 --> 00:02:56,996
+Our rule for building it was:
+
+47
+00:02:56,996 --> 00:03:01,760
+group distance equals the smallest distance
+between stations in different groups.
+
+48
+00:03:02,210 --> 00:03:06,590
+At every round, we merged the two groups
+with the smallest group distance.
+
+49
+00:03:07,040 --> 00:03:11,790
+Now imagine drawing a horizontal
+cutting line across our finished tree.
+
+50
+00:03:12,240 --> 00:03:16,780
+Place the line at a height of three,
+ignoring every connection above it.
+
+51
+00:03:17,230 --> 00:03:23,242
+Below the line, A, B and C remain
+together, D and E remain together,
+
+52
+00:03:23,242 --> 00:03:25,010
+and F remains alone.
+
+53
+00:03:25,460 --> 00:03:28,830
+We have recovered three groups
+without running the method again.
+
+54
+00:03:29,280 --> 00:03:31,640
+Raise the cutting line
+to four point three.
+
+55
+00:03:32,090 --> 00:03:36,000
+Now F joins D and E,
+leaving us with two groups.
+
+56
+00:03:36,450 --> 00:03:41,050
+Raising the line allows more connections,
+giving us fewer and larger groups.
+
+57
+00:03:41,500 --> 00:03:44,690
+Lowering the line gives us
+more and smaller groups.
+
+58
+00:03:45,140 --> 00:03:48,552
+This is what hierarchical
+clustering is useful for:
+
+59
+00:03:48,552 --> 00:03:52,030
+exploring how smaller groups
+fit inside larger ones.
+
+60
+00:03:52,480 --> 00:03:54,775
+Be careful: once two groups merge,
+
+61
+00:03:54,775 --> 00:03:58,420
+the method cannot separate
+them later in the same run.
+
+62
+00:03:58,870 --> 00:03:59,164
+Also,
+
+63
+00:03:59,164 --> 00:04:03,754
+joining groups through their closest
+stations can create groups whose farthest
+
+64
+00:04:03,754 --> 00:04:05,460
+stations are quite different.
+
+65
+00:04:05,910 --> 00:04:06,948
+In the next lesson,
+
+66
+00:04:06,948 --> 00:04:10,990
+we will compare different rules for
+measuring the distance between groups.
+
+67
+00:04:11,440 --> 00:04:15,629
+Remember: hierarchical clustering
+builds a tree by joining nearby groups,
+
+68
+00:04:15,629 --> 00:04:19,130
+and you choose your groups by
+deciding where to cut the tree.

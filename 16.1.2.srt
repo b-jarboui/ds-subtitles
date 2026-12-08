@@ -1,0 +1,290 @@
+1
+00:00:00,800 --> 00:00:04,360
+Imagine you manage a team that
+visits homes with water problems.
+
+2
+00:00:04,810 --> 00:00:07,910
+An urgent visit means a
+crew needs to come today.
+
+3
+00:00:08,360 --> 00:00:11,710
+You wonder how the number of calls from
+a home affects the model's predictions.
+
+4
+00:00:12,160 --> 00:00:14,220
+Let's look again at our four homes.
+
+5
+00:00:14,670 --> 00:00:17,300
+Home A made two calls
+and has an older pipe.
+
+6
+00:00:17,750 --> 00:00:20,430
+Home B made zero calls
+and has a newer pipe.
+
+7
+00:00:20,880 --> 00:00:23,620
+Home C made two calls
+and has a newer pipe.
+
+8
+00:00:24,070 --> 00:00:27,270
+Home D made zero calls
+and has an older pipe.
+
+9
+00:00:27,720 --> 00:00:31,548
+The model uses these two pieces
+of information, called features,
+
+10
+00:00:31,548 --> 00:00:34,060
+to estimate the chance of an urgent visit.
+
+11
+00:00:34,510 --> 00:00:36,710
+We call this estimated chance the risk.
+
+12
+00:00:37,160 --> 00:00:40,270
+The model gives Home A a
+risk of ninety percent.
+
+13
+00:00:40,720 --> 00:00:42,040
+Home B gets ten percent.
+
+14
+00:00:42,490 --> 00:00:44,210
+Home C gets fifty percent.
+
+15
+00:00:44,660 --> 00:00:46,430
+Home D gets thirty percent.
+
+16
+00:00:46,880 --> 00:00:51,180
+But both the number of calls and the type
+of pipe can affect these predictions.
+
+17
+00:00:51,630 --> 00:00:53,610
+How can we study the number
+of calls on its own?
+
+18
+00:00:54,060 --> 00:00:56,520
+Imagine making a copy
+of our four requests.
+
+19
+00:00:56,970 --> 00:01:00,410
+On this copy, let's give every
+home the same number of calls.
+
+20
+00:01:00,860 --> 00:01:02,810
+Each home keeps its own type of pipe.
+
+21
+00:01:03,260 --> 00:01:07,339
+Now we can see what the model predicts for
+the same number of calls across different
+
+22
+00:01:07,339 --> 00:01:07,630
+homes.
+
+23
+00:01:08,080 --> 00:01:10,490
+Let's start with zero
+calls for every home.
+
+24
+00:01:10,940 --> 00:01:14,090
+With its older pipe, Home
+A gets thirty percent.
+
+25
+00:01:14,540 --> 00:01:17,200
+With its newer pipe,
+Home B gets ten percent.
+
+26
+00:01:17,650 --> 00:01:19,220
+Home C gets ten percent.
+
+27
+00:01:19,670 --> 00:01:21,450
+Home D gets thirty percent.
+
+28
+00:01:21,900 --> 00:01:25,630
+Let's describe these four predictions
+with one number, their mean.
+
+29
+00:01:26,080 --> 00:01:30,040
+Remember, the mean is the total
+divided by how many numbers we have.
+
+30
+00:01:30,490 --> 00:01:33,600
+Thirty plus ten plus ten
+plus thirty makes eighty.
+
+31
+00:01:34,050 --> 00:01:37,880
+Eighty divided by four gives
+a mean risk of twenty percent.
+
+32
+00:01:38,330 --> 00:01:42,010
+Let's place a dot at zero calls
+and twenty percent on a graph.
+
+33
+00:01:42,460 --> 00:01:46,560
+The graph shows the number of calls along
+the bottom and the mean risk up the side.
+
+34
+00:01:47,010 --> 00:01:50,880
+Now let's give every home one
+call, without changing any pipes.
+
+35
+00:01:51,330 --> 00:01:55,100
+Home A gets sixty percent, and
+Home B gets thirty percent.
+
+36
+00:01:55,550 --> 00:01:59,520
+Home C gets thirty percent,
+and Home D gets sixty percent.
+
+37
+00:01:59,970 --> 00:02:01,580
+The total is one hundred and eighty.
+
+38
+00:02:02,030 --> 00:02:05,980
+Dividing by four gives a mean
+risk of forty-five percent.
+
+39
+00:02:06,430 --> 00:02:09,940
+Let's place another dot at one
+call and forty-five percent.
+
+40
+00:02:10,390 --> 00:02:12,790
+Now let's give every home two calls.
+
+41
+00:02:13,240 --> 00:02:17,100
+Home A gets ninety percent,
+and Home B gets fifty percent.
+
+42
+00:02:17,550 --> 00:02:21,490
+Home C gets fifty percent, and
+Home D gets ninety percent.
+
+43
+00:02:21,940 --> 00:02:23,680
+The total is two hundred and eighty.
+
+44
+00:02:24,130 --> 00:02:27,600
+Dividing by four gives a mean
+risk of seventy percent.
+
+45
+00:02:28,050 --> 00:02:31,660
+Let's place our last dot at
+two calls and seventy percent.
+
+46
+00:02:32,110 --> 00:02:33,870
+We join the three dots with a line.
+
+47
+00:02:34,320 --> 00:02:38,220
+The line shows how the mean prediction
+changes as we change one feature.
+
+48
+00:02:38,670 --> 00:02:41,510
+This picture is called a
+partial dependence plot.
+
+49
+00:02:41,960 --> 00:02:46,960
+We say partial because we change only one
+part of the information the model uses.
+
+50
+00:02:47,410 --> 00:02:49,510
+Let's write what we did
+in one short formula.
+
+51
+00:02:49,960 --> 00:02:54,622
+Partial dependence at a chosen feature
+value equals the sum of the new predictions
+
+52
+00:02:54,622 --> 00:02:55,930
+divided by their count.
+
+53
+00:02:56,380 --> 00:03:00,110
+Here, a feature value is the number
+of calls we give every home.
+
+54
+00:03:00,560 --> 00:03:05,625
+Partial dependence helps you understand how
+a model responds to one feature across a
+
+55
+00:03:05,625 --> 00:03:06,530
+group of homes.
+
+56
+00:03:06,980 --> 00:03:11,160
+Our model predicts a higher mean risk
+as the number of calls increases.
+
+57
+00:03:11,610 --> 00:03:12,324
+Be careful:
+
+58
+00:03:12,324 --> 00:03:17,450
+some combinations of features we create
+may be rare or impossible in real life.
+
+59
+00:03:17,900 --> 00:03:22,659
+A rise in predicted risk does not prove
+that making more calls causes more urgent
+
+60
+00:03:22,659 --> 00:03:23,540
+water problems.
+
+61
+00:03:23,990 --> 00:03:29,120
+Remember: partial dependence changes one
+feature, keeps the other features fixed,
+
+62
+00:03:29,120 --> 00:03:31,780
+and shows how the mean prediction changes.

@@ -1,0 +1,265 @@
+1
+00:00:00,800 --> 00:00:05,620
+Imagine your depot uses a model to
+identify parcels that may arrive late.
+
+2
+00:00:06,070 --> 00:00:10,130
+When a parcel receives a high score,
+a worker reviews its planned route.
+
+3
+00:00:10,580 --> 00:00:14,150
+The worker may choose a different route
+to help the parcel arrive on time.
+
+4
+00:00:14,600 --> 00:00:18,080
+But what happens when the model later
+learns from these delivery results?
+
+5
+00:00:18,530 --> 00:00:22,490
+Let's look at four North parcels from
+before the depot introduces this rule.
+
+6
+00:00:22,940 --> 00:00:24,690
+All four parcels have high scores.
+
+7
+00:00:25,140 --> 00:00:27,590
+All four follow their
+original delivery routes.
+
+8
+00:00:28,040 --> 00:00:29,530
+The first parcel arrives late.
+
+9
+00:00:29,980 --> 00:00:31,670
+The second parcel arrives late.
+
+10
+00:00:32,120 --> 00:00:34,140
+The third parcel also arrives late.
+
+11
+00:00:34,590 --> 00:00:36,470
+Only the fourth parcel arrives on time.
+
+12
+00:00:36,920 --> 00:00:41,260
+Draw three red blocks for the late parcels
+and one green block for the on-time
+
+13
+00:00:41,260 --> 00:00:41,650
+parcel.
+
+14
+00:00:42,100 --> 00:00:44,270
+Three of the four parcels arrive late.
+
+15
+00:00:44,720 --> 00:00:47,400
+Now imagine the depot
+introduces a new rule.
+
+16
+00:00:47,850 --> 00:00:51,980
+Workers review parcels with high scores
+and change their routes when needed.
+
+17
+00:00:52,430 --> 00:00:55,880
+Let's look at another group of
+four similar North parcels.
+
+18
+00:00:56,330 --> 00:00:58,420
+All four receive high
+scores from the model.
+
+19
+00:00:58,870 --> 00:01:01,220
+Workers review all four parcels.
+
+20
+00:01:01,670 --> 00:01:05,700
+In this example, workers choose a
+different route for each parcel.
+
+21
+00:01:06,150 --> 00:01:08,860
+Changing a parcel's route
+is called rerouting.
+
+22
+00:01:09,310 --> 00:01:11,580
+Now let's reveal the new delivery results.
+
+23
+00:01:12,030 --> 00:01:13,650
+Only one parcel arrives late.
+
+24
+00:01:14,100 --> 00:01:16,470
+The other three parcels arrive on time.
+
+25
+00:01:16,920 --> 00:01:21,030
+Draw one red block and three green
+blocks beneath our first row.
+
+26
+00:01:21,480 --> 00:01:25,230
+The depot saves these new delivery
+results for future training.
+
+27
+00:01:25,680 --> 00:01:29,480
+Remember, training means teaching
+a model using past examples.
+
+28
+00:01:29,930 --> 00:01:33,660
+Draw an arrow from the model's
+predictions to the workers' decisions.
+
+29
+00:01:34,110 --> 00:01:37,950
+Draw another arrow from the
+decisions to the delivery results.
+
+30
+00:01:38,400 --> 00:01:42,930
+Finally, draw an arrow from the delivery
+results to the model's next training.
+
+31
+00:01:43,380 --> 00:01:44,990
+Look at the circle we have created.
+
+32
+00:01:45,440 --> 00:01:49,244
+Predictions guide decisions,
+decisions can change results,
+
+33
+00:01:49,244 --> 00:01:51,670
+and results shape future predictions.
+
+34
+00:01:52,120 --> 00:01:54,160
+This circle is called a feedback loop.
+
+35
+00:01:54,610 --> 00:01:57,720
+Let's measure the change in
+recorded late deliveries.
+
+36
+00:01:58,170 --> 00:02:02,920
+Each block represents one of four parcels,
+or twenty-five percent of the group.
+
+37
+00:02:03,370 --> 00:02:04,582
+Before the new rule,
+
+38
+00:02:04,582 --> 00:02:08,460
+three red blocks represent
+seventy-five percent late deliveries.
+
+39
+00:02:08,910 --> 00:02:13,910
+After the new rule, one red block represents
+twenty-five percent late deliveries.
+
+40
+00:02:14,360 --> 00:02:17,500
+Seventy-five minus
+twenty-five equals fifty.
+
+41
+00:02:17,950 --> 00:02:22,670
+The recorded percentage of late deliveries
+falls by fifty percentage points.
+
+42
+00:02:23,120 --> 00:02:25,660
+We can write this calculation
+as a short formula.
+
+43
+00:02:26,110 --> 00:02:30,950
+Decrease in percentage points equals the
+old percentage minus the new percentage.
+
+44
+00:02:31,400 --> 00:02:34,870
+Now imagine the model learns
+from these new delivery results.
+
+45
+00:02:35,320 --> 00:02:39,200
+The model may learn to give lower
+scores to similar North parcels.
+
+46
+00:02:39,650 --> 00:02:42,830
+With lower scores, fewer
+parcels may receive a review.
+
+47
+00:02:43,280 --> 00:02:47,010
+Without a review, some parcels may
+stay on routes that make them late.
+
+48
+00:02:47,460 --> 00:02:51,999
+Understanding feedback loops helps you check
+how decisions influence the information
+
+49
+00:02:51,999 --> 00:02:53,350
+used for future training.
+
+50
+00:02:53,800 --> 00:02:58,673
+But an on-time delivery after rerouting
+does not prove that the original route was
+
+51
+00:02:58,673 --> 00:02:58,970
+safe.
+
+52
+00:02:59,420 --> 00:03:03,370
+We cannot see what would have happened to
+that same parcel on its original route.
+
+53
+00:03:03,820 --> 00:03:07,030
+Even the earlier group cannot
+tell us that missing result.
+
+54
+00:03:07,480 --> 00:03:12,300
+The team should record both the model's
+predictions and the workers' route changes.
+
+55
+00:03:12,750 --> 00:03:13,247
+Remember:
+
+56
+00:03:13,247 --> 00:03:17,889
+a feedback loop happens when predictions
+guide decisions that can change the model's
+
+57
+00:03:17,889 --> 00:03:19,050
+future training data.

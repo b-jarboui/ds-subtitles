@@ -1,0 +1,229 @@
+1
+00:00:00,800 --> 00:00:05,400
+The North shop manager has one question:
+what did my shop sell in January?
+
+2
+00:00:05,850 --> 00:00:09,570
+Let's look at our sales table
+again. Six rows, and six columns.
+
+3
+00:00:10,020 --> 00:00:15,260
+The columns are: order, line,
+store, book, copies, and price.
+
+4
+00:00:15,710 --> 00:00:19,890
+The manager does not need all of this.
+Let's find just what the question needs.
+
+5
+00:00:20,340 --> 00:00:23,870
+First, the rows. The question
+is about North only.
+
+6
+00:00:24,320 --> 00:00:26,800
+Let's light up every row
+where the store is North.
+
+7
+00:00:27,250 --> 00:00:31,230
+Order one oh one, line one.
+Order one oh one, line two.
+
+8
+00:00:31,680 --> 00:00:36,260
+Order one oh three, line one.
+Order one oh three, line two.
+
+9
+00:00:36,710 --> 00:00:39,780
+Four rows glow. The two
+South rows fade away.
+
+10
+00:00:40,230 --> 00:00:43,490
+Keeping only the rows that pass
+a test is called filtering.
+
+11
+00:00:43,940 --> 00:00:48,310
+Second, the columns. The manager wants
+to know which books, and how many.
+
+12
+00:00:48,760 --> 00:00:53,240
+So we keep two columns: book, and
+copies. The other four fade away.
+
+13
+00:00:53,690 --> 00:00:57,660
+What is left is a small table:
+four rows, two columns.
+
+14
+00:00:58,110 --> 00:01:04,830
+B one, two copies. B two, one copy.
+B two, one copy. B three, two copies.
+
+15
+00:01:05,280 --> 00:01:09,500
+Two plus one plus one plus two
+makes six copies sold in North.
+
+16
+00:01:09,950 --> 00:01:12,120
+Now let's ask a computer
+to do this for us.
+
+17
+00:01:12,570 --> 00:01:15,524
+Tables like ours often live in a database.
+
+18
+00:01:15,524 --> 00:01:18,900
+A database is a program
+that stores many tables.
+
+19
+00:01:19,350 --> 00:01:24,500
+We talk to it in a language called
+SQL. People say it "sequel", or S Q L.
+
+20
+00:01:24,950 --> 00:01:28,530
+It is the most common language
+for asking a database questions.
+
+21
+00:01:28,980 --> 00:01:32,590
+Here is our question, written
+in SQL, one word at a time.
+
+22
+00:01:33,040 --> 00:01:36,330
+SELECT book, copies. This
+says which columns to keep.
+
+23
+00:01:36,780 --> 00:01:39,490
+FROM sales. This says
+which table to look in.
+
+24
+00:01:39,940 --> 00:01:45,290
+WHERE store equals North. This says which
+rows to keep. North sits in quote marks,
+
+25
+00:01:45,290 --> 00:01:46,530
+to show it is text.
+
+26
+00:01:46,980 --> 00:01:51,253
+Read the whole line in everyday
+words: show the book and the copies,
+
+27
+00:01:51,253 --> 00:01:54,520
+from the sales table, only
+where the store is North.
+
+28
+00:01:54,970 --> 00:01:58,710
+In short: SELECT picks the
+columns, and WHERE picks the rows.
+
+29
+00:01:59,160 --> 00:02:02,475
+It is like a cook who takes only
+the ingredients a recipe needs,
+
+30
+00:02:02,475 --> 00:02:04,340
+and leaves the rest in the cupboard.
+
+31
+00:02:04,790 --> 00:02:09,328
+Notice that nothing is deleted. The
+full table stays safe in the database.
+
+32
+00:02:09,328 --> 00:02:11,290
+We only get a result to look at.
+
+33
+00:02:11,740 --> 00:02:16,920
+Why is this useful? Real tables can have
+millions of rows and hundreds of columns.
+
+34
+00:02:17,370 --> 00:02:21,650
+Selecting first keeps the work small,
+fast, and focused on the question.
+
+35
+00:02:22,100 --> 00:02:25,270
+It also makes the answer
+easier to read and to check.
+
+36
+00:02:25,720 --> 00:02:28,780
+Now a common trap. Let's
+write north with a small n.
+
+37
+00:02:29,230 --> 00:02:31,900
+WHERE store equals north, small n.
+
+38
+00:02:32,350 --> 00:02:35,240
+The answer: zero rows. Nothing at all.
+
+39
+00:02:35,690 --> 00:02:36,931
+In many databases,
+
+40
+00:02:36,931 --> 00:02:41,620
+North with a capital N and north
+with a small n are different words.
+
+41
+00:02:42,070 --> 00:02:44,250
+A hidden space after
+North would break it too.
+
+42
+00:02:44,700 --> 00:02:49,600
+And no error appears. You just get an
+empty table, which looks like "no sales".
+
+43
+00:02:50,050 --> 00:02:53,082
+So when a filter returns
+nothing, or too little,
+
+44
+00:02:53,082 --> 00:02:55,420
+check the exact spelling in the data.
+
+45
+00:02:55,870 --> 00:02:59,197
+Next, we will bring in a second
+table, the book catalog,
+
+46
+00:02:59,197 --> 00:03:00,980
+and combine it with our sales.
+
+47
+00:03:01,430 --> 00:03:06,753
+In one sentence: SELECT keeps the columns
+you need, WHERE keeps the rows you need,
+
+48
+00:03:06,753 --> 00:03:08,570
+and text must match exactly.

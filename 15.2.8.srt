@@ -1,0 +1,304 @@
+1
+00:00:00,800 --> 00:00:04,620
+Our delivery cart has learned how
+to estimate the value of each cell.
+
+2
+00:00:05,070 --> 00:00:08,780
+But knowing the value of a cell does
+not tell the cart which move to choose.
+
+3
+00:00:09,230 --> 00:00:11,030
+Imagine you are the cart in cell B.
+
+4
+00:00:11,480 --> 00:00:14,260
+You can move left to cell
+A or down to the dock.
+
+5
+00:00:14,710 --> 00:00:17,320
+Moving down earns ten points immediately.
+
+6
+00:00:17,770 --> 00:00:21,500
+Moving left earns nothing and
+takes you farther from the dock.
+
+7
+00:00:21,950 --> 00:00:24,220
+Would it help to give
+each move its own value?
+
+8
+00:00:24,670 --> 00:00:28,260
+Let's draw an arrow for every
+available move in our warehouse.
+
+9
+00:00:28,710 --> 00:00:32,710
+There are two arrows from
+each of the cells A, B and C.
+
+10
+00:00:33,160 --> 00:00:36,483
+Instead of placing one
+number inside each cell,
+
+11
+00:00:36,483 --> 00:00:39,170
+we place one number beside each arrow.
+
+12
+00:00:39,620 --> 00:00:43,994
+Each number estimates the return if the
+cart chooses that move and makes the best
+
+13
+00:00:43,994 --> 00:00:45,020
+choices afterwards.
+
+14
+00:00:45,470 --> 00:00:48,340
+This number is called an
+action value, or Q-value.
+
+15
+00:00:48,790 --> 00:00:51,970
+Learning these numbers through
+experience is called Q-learning.
+
+16
+00:00:52,420 --> 00:00:54,950
+Let's start with all six
+action values at zero.
+
+17
+00:00:55,400 --> 00:00:58,470
+We keep the discount factor
+and learning rate at one half.
+
+18
+00:00:58,920 --> 00:01:02,010
+For our first learning step,
+we place the cart in cell B.
+
+19
+00:01:02,460 --> 00:01:06,370
+The cart chooses down, reaches
+the dock and earns ten points.
+
+20
+00:01:06,820 --> 00:01:10,860
+There are no future rewards after
+reaching the dock, so our target is ten.
+
+21
+00:01:11,310 --> 00:01:14,240
+The old action value
+for moving down is zero.
+
+22
+00:01:14,690 --> 00:01:16,850
+Ten minus zero gives an error of ten.
+
+23
+00:01:17,300 --> 00:01:19,630
+We correct half of this
+error, which is five.
+
+24
+00:01:20,080 --> 00:01:24,130
+The action value for moving
+down from cell B becomes five.
+
+25
+00:01:24,580 --> 00:01:29,440
+The action value for moving left remains
+zero because we did not choose that move.
+
+26
+00:01:29,890 --> 00:01:31,880
+Let's start a new delivery from cell A.
+
+27
+00:01:32,330 --> 00:01:35,470
+The cart moves right to cell
+B and earns zero points.
+
+28
+00:01:35,920 --> 00:01:38,130
+Now look at the two
+action values in cell B.
+
+29
+00:01:38,580 --> 00:01:43,080
+Moving left has a value of zero,
+and moving down has a value of five.
+
+30
+00:01:43,530 --> 00:01:47,490
+We use the larger value because we want
+to learn the best possible choices.
+
+31
+00:01:47,940 --> 00:01:50,100
+Half of five is two point five.
+
+32
+00:01:50,550 --> 00:01:54,260
+Zero plus two point five gives
+our target of two point five.
+
+33
+00:01:54,710 --> 00:01:58,310
+The old action value for moving
+right from cell A is zero.
+
+34
+00:01:58,760 --> 00:02:02,910
+Our error is two point five, and
+half of that is one point two five.
+
+35
+00:02:03,360 --> 00:02:07,900
+The action value for moving right from
+cell A becomes one point two five.
+
+36
+00:02:08,350 --> 00:02:12,420
+For our third learning step, the cart
+moves down from cell B to the dock.
+
+37
+00:02:12,870 --> 00:02:15,870
+The reward is ten, and
+our target is ten again.
+
+38
+00:02:16,320 --> 00:02:18,390
+The old action value is five.
+
+39
+00:02:18,840 --> 00:02:21,240
+Ten minus five gives an error of five.
+
+40
+00:02:21,690 --> 00:02:24,690
+We correct half of this error,
+which is two point five.
+
+41
+00:02:25,140 --> 00:02:29,440
+Five plus two point five gives a new
+action value of seven point five.
+
+42
+00:02:29,890 --> 00:02:34,489
+Let's run many more deliveries and give
+the cart chances to try every available
+
+43
+00:02:34,489 --> 00:02:34,780
+move.
+
+44
+00:02:35,230 --> 00:02:39,220
+Trying different moves to learn
+what happens is called exploration.
+
+45
+00:02:39,670 --> 00:02:43,290
+Watch the small graph of the errors
+as the cart gains experience.
+
+46
+00:02:43,740 --> 00:02:45,510
+The errors sometimes grow,
+
+47
+00:02:45,510 --> 00:02:50,140
+but they approach zero as the action
+values settle in our warehouse.
+
+48
+00:02:50,590 --> 00:02:54,010
+In cell A, both moves approach
+an action value of five.
+
+49
+00:02:54,460 --> 00:02:59,850
+In cell B, moving down approaches ten,
+while moving left approaches two point five.
+
+50
+00:03:00,300 --> 00:03:05,700
+In cell C, moving right approaches ten,
+while moving up approaches two point five.
+
+51
+00:03:06,150 --> 00:03:09,960
+We can now write our learning
+steps as three short formulas.
+
+52
+00:03:10,410 --> 00:03:15,818
+Target equals the reward plus the discount
+factor times the largest action value in
+
+53
+00:03:15,818 --> 00:03:16,730
+the next cell.
+
+54
+00:03:17,180 --> 00:03:20,270
+Error equals the target
+minus the old action value.
+
+55
+00:03:20,720 --> 00:03:25,620
+New action value equals the old action value
+plus the learning rate times the error.
+
+56
+00:03:26,070 --> 00:03:29,921
+We use Q-learning to discover the
+best moves through experience,
+
+57
+00:03:29,921 --> 00:03:32,930
+without knowing all the
+movement rules beforehand.
+
+58
+00:03:33,380 --> 00:03:37,630
+The cart can then choose the move with the
+highest action value in its current cell.
+
+59
+00:03:38,080 --> 00:03:41,140
+But be careful: if the
+cart never tries a move,
+
+60
+00:03:41,140 --> 00:03:43,680
+it cannot learn that move's true value.
+
+61
+00:03:44,130 --> 00:03:47,540
+A move that looks bad at first
+might lead to a better reward later.
+
+62
+00:03:47,990 --> 00:03:48,600
+Remember:
+
+63
+00:03:48,600 --> 00:03:53,815
+Q-learning improves each move's estimated
+value using the reward and the best
+
+64
+00:03:53,815 --> 00:03:55,170
+estimated next move.

@@ -1,0 +1,270 @@
+1
+00:00:00,800 --> 00:00:03,450
+Imagine a workshop that
+makes ceramic tiles.
+
+2
+00:00:03,900 --> 00:00:06,940
+Some tiles have a small chip
+in their smooth surface.
+
+3
+00:00:07,390 --> 00:00:10,230
+You place a tile under a
+camera to find these chips.
+
+4
+00:00:10,680 --> 00:00:12,910
+But how can a computer
+know where the chip is?
+
+5
+00:00:13,360 --> 00:00:15,410
+Look at this small
+picture of a chipped tile.
+
+6
+00:00:15,860 --> 00:00:19,890
+Our camera divides the picture
+into sixteen small squares.
+
+7
+00:00:20,340 --> 00:00:23,550
+Each small square in a digital
+picture is called a pixel.
+
+8
+00:00:24,000 --> 00:00:26,830
+The pixels sit in four
+lines across the picture.
+
+9
+00:00:27,280 --> 00:00:29,390
+Each horizontal line is called a row.
+
+10
+00:00:29,840 --> 00:00:32,750
+We number the rows from top
+to bottom, starting at one.
+
+11
+00:00:33,200 --> 00:00:35,100
+Each vertical line is called a column.
+
+12
+00:00:35,550 --> 00:00:38,570
+We number the columns from left
+to right, starting at one.
+
+13
+00:00:39,020 --> 00:00:42,100
+So our picture has four
+rows and four columns.
+
+14
+00:00:42,550 --> 00:00:44,910
+Every pixel has its own
+place in the picture.
+
+15
+00:00:45,360 --> 00:00:47,830
+Now let's see what the camera
+measures at each place.
+
+16
+00:00:48,280 --> 00:00:51,850
+The camera records three
+numbers for every pixel.
+
+17
+00:00:52,300 --> 00:00:56,010
+One number tells us how much
+red light the camera measures.
+
+18
+00:00:56,460 --> 00:00:59,710
+Another tells us how much green
+light the camera measures.
+
+19
+00:01:00,160 --> 00:01:03,380
+The last tells us how much blue
+light the camera measures.
+
+20
+00:01:03,830 --> 00:01:07,990
+Let's separate these readings into
+three grids, like three sheets of paper.
+
+21
+00:01:08,440 --> 00:01:12,770
+Each grid keeps the readings for
+one color in their original places.
+
+22
+00:01:13,220 --> 00:01:15,230
+Each color grid is called a channel.
+
+23
+00:01:15,680 --> 00:01:17,670
+Channel one holds the red readings.
+
+24
+00:01:18,120 --> 00:01:20,180
+Channel two holds the green readings.
+
+25
+00:01:20,630 --> 00:01:23,030
+Channel three holds the blue readings.
+
+26
+00:01:23,480 --> 00:01:27,140
+In our small example, all three
+channels have the same numbers.
+
+27
+00:01:27,590 --> 00:01:29,970
+A bright part of the tile
+has a reading of four.
+
+28
+00:01:30,420 --> 00:01:32,910
+A dark part of the tile
+has a reading of one.
+
+29
+00:01:33,360 --> 00:01:38,180
+Together, these three grids form an
+arrangement of numbers called an image tensor.
+
+30
+00:01:38,630 --> 00:01:41,700
+Think of an image tensor as
+a stack of numbered grids.
+
+31
+00:01:42,150 --> 00:01:45,310
+How can we find one exact
+reading inside this stack?
+
+32
+00:01:45,760 --> 00:01:48,920
+Let's find the green reading
+at row two, column three.
+
+33
+00:01:49,370 --> 00:01:52,570
+First, find row two by
+counting from the top.
+
+34
+00:01:53,020 --> 00:01:56,210
+Next, find column three by
+counting from the left.
+
+35
+00:01:56,660 --> 00:01:59,860
+Finally, choose channel two
+because we want the green reading.
+
+36
+00:02:00,310 --> 00:02:02,040
+The number at this place is one.
+
+37
+00:02:02,490 --> 00:02:06,710
+Now move one pixel to the left,
+keeping the same row and channel.
+
+38
+00:02:07,160 --> 00:02:10,240
+We are at row two,
+column two, channel two.
+
+39
+00:02:10,690 --> 00:02:12,330
+The reading here is four.
+
+40
+00:02:12,780 --> 00:02:17,050
+We can find any reading by giving
+its row, column and channel numbers.
+
+41
+00:02:17,500 --> 00:02:20,330
+Now let's count how many
+readings the camera records.
+
+42
+00:02:20,780 --> 00:02:22,340
+Each row has four pixels.
+
+43
+00:02:22,790 --> 00:02:25,900
+Four rows of four pixels
+give us sixteen pixels.
+
+44
+00:02:26,350 --> 00:02:28,460
+Each channel holds sixteen readings.
+
+45
+00:02:28,910 --> 00:02:32,749
+Three channels give us sixteen
+plus sixteen plus sixteen,
+
+46
+00:02:32,749 --> 00:02:34,770
+which is forty-eight readings.
+
+47
+00:02:35,220 --> 00:02:38,850
+We can describe the size of our
+image tensor in one short line.
+
+48
+00:02:39,300 --> 00:02:42,450
+Four rows by four columns
+by three channels.
+
+49
+00:02:42,900 --> 00:02:47,620
+To find the total number of readings, we
+multiply rows by columns by channels.
+
+50
+00:02:48,070 --> 00:02:52,863
+An image tensor helps a computer work with
+a picture while keeping every reading in
+
+51
+00:02:52,863 --> 00:02:53,440
+its place.
+
+52
+00:02:53,890 --> 00:02:56,646
+These readings can enter a neural network,
+
+53
+00:02:56,646 --> 00:03:00,320
+which uses connected units to
+find patterns in pictures.
+
+54
+00:03:00,770 --> 00:03:06,180
+But be careful: the three channels are
+equal in our example, not in every picture.
+
+55
+00:03:06,630 --> 00:03:11,490
+A colored tile can have different red,
+green and blue readings at the same pixel.
+
+56
+00:03:11,940 --> 00:03:16,816
+Remember: an image tensor stores a
+picture as numbers arranged by row,
+
+57
+00:03:16,816 --> 00:03:18,140
+column and channel.

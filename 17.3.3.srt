@@ -1,0 +1,272 @@
+1
+00:00:00,800 --> 00:00:05,390
+Imagine that our camera checks
+hundreds of ceramic tiles every day.
+
+2
+00:00:05,840 --> 00:00:08,080
+A chip can appear anywhere on a tile.
+
+3
+00:00:08,530 --> 00:00:13,350
+Does our network need to learn a
+different filter for every possible place?
+
+4
+00:00:13,800 --> 00:00:17,770
+Let's look again at our small picture
+with four rows and four columns.
+
+5
+00:00:18,220 --> 00:00:20,790
+Focus on the second row,
+where the chip begins.
+
+6
+00:00:21,240 --> 00:00:24,870
+The four brightness readings
+are four, four, one and one.
+
+7
+00:00:25,320 --> 00:00:29,650
+Our filter has two weights: one on
+the left and minus one on the right.
+
+8
+00:00:30,100 --> 00:00:32,860
+Place the filter over
+the first two pixels.
+
+9
+00:00:33,310 --> 00:00:35,820
+Now move the filter
+one pixel to the right.
+
+10
+00:00:36,270 --> 00:00:38,670
+Move the filter one more
+pixel to the right.
+
+11
+00:00:39,120 --> 00:00:42,910
+Notice that the readings change,
+but the two weights stay the same.
+
+12
+00:00:43,360 --> 00:00:47,430
+Think of a small stamp that prints
+the same shape in many places.
+
+13
+00:00:47,880 --> 00:00:50,570
+You move the stamp, but you
+do not change its shape.
+
+14
+00:00:51,020 --> 00:00:53,120
+Our filter works in a similar way.
+
+15
+00:00:53,570 --> 00:00:57,000
+Using the same weights at different
+places is called weight sharing.
+
+16
+00:00:57,450 --> 00:01:00,630
+Let's see what weight sharing looks
+like inside our neural network.
+
+17
+00:01:01,080 --> 00:01:04,890
+Draw the four input readings as
+four circles in the left column.
+
+18
+00:01:05,340 --> 00:01:09,660
+Draw three circles in the right
+column, one for each filter position.
+
+19
+00:01:10,110 --> 00:01:14,080
+Connect the first two input
+circles to the first output circle.
+
+20
+00:01:14,530 --> 00:01:18,410
+Connect the middle two input
+circles to the second output circle.
+
+21
+00:01:18,860 --> 00:01:22,690
+Connect the last two input circles
+to the third output circle.
+
+22
+00:01:23,140 --> 00:01:28,110
+Every left connection uses the
+same weight of one, shown in cyan.
+
+23
+00:01:28,560 --> 00:01:33,200
+Every right connection uses the same
+weight of minus one, shown in pink.
+
+24
+00:01:33,650 --> 00:01:37,950
+Watch the pink connections as the
+readings travel through the network.
+
+25
+00:01:38,400 --> 00:01:41,430
+At the first position,
+the right reading is four.
+
+26
+00:01:41,880 --> 00:01:43,970
+Four times minus one gives minus four.
+
+27
+00:01:44,420 --> 00:01:47,480
+At the second position,
+the right reading is one.
+
+28
+00:01:47,930 --> 00:01:50,400
+One times minus one gives minus one.
+
+29
+00:01:50,850 --> 00:01:54,230
+At the third position, the
+right reading is also one.
+
+30
+00:01:54,680 --> 00:01:57,200
+One times minus one gives minus one again.
+
+31
+00:01:57,650 --> 00:02:01,170
+The three output circles add the
+results from their two connections.
+
+32
+00:02:01,620 --> 00:02:05,230
+Our filter scores are
+zero, three and zero.
+
+33
+00:02:05,680 --> 00:02:09,990
+Now imagine that we change the shared
+right weight from minus one to zero.
+
+34
+00:02:10,440 --> 00:02:13,300
+Watch all three pink
+connections change together.
+
+35
+00:02:13,750 --> 00:02:18,180
+At the first position, four times
+one plus four times zero gives four.
+
+36
+00:02:18,630 --> 00:02:23,450
+At the second position, four times
+one plus one times zero gives four.
+
+37
+00:02:23,900 --> 00:02:28,170
+At the third position, one times
+one plus one times zero gives one.
+
+38
+00:02:28,620 --> 00:02:31,590
+Our new filter scores
+are four, four and one.
+
+39
+00:02:32,040 --> 00:02:35,090
+We changed just one weight,
+but all three scores changed.
+
+40
+00:02:35,540 --> 00:02:39,200
+Now let's count how many different
+weights our network needs to learn.
+
+41
+00:02:39,650 --> 00:02:44,170
+Without weight sharing, each of the three
+positions could have its own two weights.
+
+42
+00:02:44,620 --> 00:02:48,550
+That would give us two plus two
+plus two, or six separate weights.
+
+43
+00:02:49,000 --> 00:02:52,670
+With weight sharing, we learn only
+two weights for the whole filter.
+
+44
+00:02:53,120 --> 00:02:55,940
+We can write these two
+counts as short formulas.
+
+45
+00:02:56,390 --> 00:02:57,225
+Without sharing,
+
+46
+00:02:57,225 --> 00:03:01,350
+the weight count equals the number of
+positions times the weights per position.
+
+47
+00:03:01,800 --> 00:03:06,080
+With sharing, the weight count equals
+the number of weights in one filter.
+
+48
+00:03:06,530 --> 00:03:10,750
+Imagine how many separate weights a
+network would need for a large picture.
+
+49
+00:03:11,200 --> 00:03:15,380
+Weight sharing reduces the number of
+weights that the network needs to learn.
+
+50
+00:03:15,830 --> 00:03:21,060
+Weight sharing also lets the same filter
+search for an edge anywhere in the picture.
+
+51
+00:03:21,510 --> 00:03:24,820
+But one filter cannot find
+every kind of pattern.
+
+52
+00:03:25,270 --> 00:03:29,690
+Our original filter looks for changes
+between pixels next to each other in a row.
+
+53
+00:03:30,140 --> 00:03:33,820
+Another filter can compare pixels
+above and below each other.
+
+54
+00:03:34,270 --> 00:03:38,260
+Each filter can learn its own weights
+and share them across the picture.
+
+55
+00:03:38,710 --> 00:03:39,318
+Remember:
+
+56
+00:03:39,318 --> 00:03:44,380
+weight sharing lets one filter use the
+same learned weights in many places.

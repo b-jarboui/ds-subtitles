@@ -1,0 +1,367 @@
+1
+00:00:00,800 --> 00:00:04,400
+Imagine an unknown fruit
+arrives at our packing station.
+
+2
+00:00:04,850 --> 00:00:06,636
+Its weight suggests it might be a plum,
+
+3
+00:00:06,636 --> 00:00:08,880
+but its colour might tell
+us something different.
+
+4
+00:00:09,330 --> 00:00:13,360
+Could our machine combine several
+clues before choosing a label?
+
+5
+00:00:13,810 --> 00:00:17,420
+Here are our twelve known
+fruits, arranged in three groups.
+
+6
+00:00:17,870 --> 00:00:20,900
+We have four plums, four
+apples, and four pears.
+
+7
+00:00:21,350 --> 00:00:24,340
+This time, we will use
+weight, hue, and firmness.
+
+8
+00:00:24,790 --> 00:00:28,150
+Firmness tells us how much a
+fruit resists being pressed.
+
+9
+00:00:28,600 --> 00:00:32,920
+Let's turn these three measurements into
+three questions with yes-or-no answers.
+
+10
+00:00:33,370 --> 00:00:36,930
+Does the fruit weigh one
+hundred and fifty grams or less?
+
+11
+00:00:37,380 --> 00:00:38,450
+Is its hue at least four?
+
+12
+00:00:38,900 --> 00:00:40,530
+Is its firmness at least three?
+
+13
+00:00:40,980 --> 00:00:45,788
+Our unknown fruit weighs one hundred
+and fifty grams, has a hue of four,
+
+14
+00:00:45,788 --> 00:00:47,390
+and a firmness of three.
+
+15
+00:00:47,840 --> 00:00:50,420
+So it answers yes to all three questions.
+
+16
+00:00:50,870 --> 00:00:55,171
+Imagine a detective comparing these clues
+with what is already known about each
+
+17
+00:00:55,171 --> 00:00:55,770
+fruit type.
+
+18
+00:00:56,220 --> 00:00:57,875
+Before looking at the clues,
+
+19
+00:00:57,875 --> 00:01:01,600
+all three fruit types have equal
+shares among our known fruits.
+
+20
+00:01:02,050 --> 00:01:04,722
+Each group contains four
+of the twelve fruits,
+
+21
+00:01:04,722 --> 00:01:07,220
+giving a starting
+probability of one third.
+
+22
+00:01:07,670 --> 00:01:12,510
+This starting probability, before considering
+the new clues, is called the prior.
+
+23
+00:01:12,960 --> 00:01:16,410
+Now let's see how common each
+yes answer is among the plums.
+
+24
+00:01:16,860 --> 00:01:19,430
+All four plums answer yes
+to the weight question.
+
+25
+00:01:19,880 --> 00:01:22,590
+Only one answers yes to the hue question.
+
+26
+00:01:23,040 --> 00:01:24,960
+Three answer yes to the firmness question.
+
+27
+00:01:25,410 --> 00:01:30,390
+Among the four apples, the corresponding
+counts are zero, one, and two.
+
+28
+00:01:30,840 --> 00:01:34,470
+Among the four pears, they
+are one, four, and one.
+
+29
+00:01:34,920 --> 00:01:38,880
+Notice that none of our four apples
+answers yes to the weight question.
+
+30
+00:01:39,330 --> 00:01:43,480
+But seeing no lightweight apples in this
+small group does not mean lightweight
+
+31
+00:01:43,480 --> 00:01:44,650
+apples are impossible.
+
+32
+00:01:45,100 --> 00:01:50,470
+For each question in each group, let's add
+one imaginary yes and one imaginary no.
+
+33
+00:01:50,920 --> 00:01:54,000
+This gives six answers per
+question instead of four,
+
+34
+00:01:54,000 --> 00:01:57,020
+preventing any answer from
+having zero probability.
+
+35
+00:01:57,470 --> 00:02:00,550
+This small adjustment is
+called add-one smoothing.
+
+36
+00:02:01,000 --> 00:02:06,027
+For plums, our three yes probabilities
+are now five sixths, two sixths,
+
+37
+00:02:06,027 --> 00:02:07,160
+and four sixths.
+
+38
+00:02:07,610 --> 00:02:11,890
+For apples, they are one sixth,
+two sixths, and three sixths.
+
+39
+00:02:12,340 --> 00:02:16,180
+For pears, they are two sixths,
+five sixths, and two sixths.
+
+40
+00:02:16,630 --> 00:02:20,730
+Each number describes the chance of an
+answer when we already know the fruit type.
+
+41
+00:02:21,180 --> 00:02:23,170
+This is called a conditional probability.
+
+42
+00:02:23,620 --> 00:02:26,392
+Our next step assumes that,
+within each fruit type,
+
+43
+00:02:26,392 --> 00:02:29,490
+knowing one answer does not
+change the chance of another.
+
+44
+00:02:29,940 --> 00:02:31,204
+Under this assumption,
+
+45
+00:02:31,204 --> 00:02:35,630
+we can multiply the three answer
+probabilities together to combine our clues.
+
+46
+00:02:36,080 --> 00:02:39,810
+We also multiply by the starting
+probability of one third.
+
+47
+00:02:40,260 --> 00:02:42,476
+This method is called Naive Bayes,
+
+48
+00:02:42,476 --> 00:02:46,190
+and the word naive refers to
+that simplifying assumption.
+
+49
+00:02:46,640 --> 00:02:52,800
+For plum, multiply one third by five
+sixths, then two sixths, then four sixths.
+
+50
+00:02:53,250 --> 00:02:55,503
+Multiplying the top numbers gives forty,
+
+51
+00:02:55,503 --> 00:02:59,390
+and multiplying the bottom numbers
+gives six hundred and forty-eight.
+
+52
+00:02:59,840 --> 00:03:03,900
+Repeating these steps for apple gives
+six over six hundred and forty-eight.
+
+53
+00:03:04,350 --> 00:03:07,290
+For pear, we get twenty over
+six hundred and forty-eight.
+
+54
+00:03:07,740 --> 00:03:09,985
+All three scores have
+the same bottom number,
+
+55
+00:03:09,985 --> 00:03:12,230
+so we can compare their
+top numbers directly.
+
+56
+00:03:12,680 --> 00:03:15,710
+Forty plus six plus
+twenty gives sixty-six.
+
+57
+00:03:16,160 --> 00:03:20,949
+Sharing one hundred percent in these
+proportions gives plum approximately sixty
+
+58
+00:03:20,949 --> 00:03:22,040
+point six percent.
+
+59
+00:03:22,490 --> 00:03:25,657
+Apple receives approximately
+nine point one percent,
+
+60
+00:03:25,657 --> 00:03:29,250
+and pear receives approximately
+thirty point three percent.
+
+61
+00:03:29,700 --> 00:03:33,550
+Plum receives the largest share,
+so our machine predicts plum.
+
+62
+00:03:34,000 --> 00:03:37,120
+We can now write our two
+steps as short formulas.
+
+63
+00:03:37,570 --> 00:03:42,329
+Score equals the prior multiplied by the
+conditional probability of each observed
+
+64
+00:03:42,329 --> 00:03:42,740
+answer.
+
+65
+00:03:43,190 --> 00:03:48,410
+Predicted probability equals the fruit
+type's score divided by the sum of all three
+
+66
+00:03:48,410 --> 00:03:48,850
+scores.
+
+67
+00:03:49,300 --> 00:03:54,752
+Naive Bayes is useful for combining several
+pieces of evidence when choosing between
+
+68
+00:03:54,752 --> 00:03:55,790
+possible labels.
+
+69
+00:03:56,240 --> 00:03:59,690
+But related clues can make
+the machine too confident,
+
+70
+00:03:59,690 --> 00:04:03,400
+because it may effectively
+count the same evidence twice.
+
+71
+00:04:03,850 --> 00:04:08,373
+In Try it, change the three answers
+and watch the scores, probabilities,
+
+72
+00:04:08,373 --> 00:04:10,320
+and prediction update together.
+
+73
+00:04:10,770 --> 00:04:15,750
+First, make all three answers yes and
+check that plum receives the largest share.
+
+74
+00:04:16,200 --> 00:04:20,075
+Next, predict what happens if only
+the weight answer changes to no,
+
+75
+00:04:20,075 --> 00:04:23,140
+then check your prediction
+and explore with New data.
+
+76
+00:04:23,590 --> 00:04:24,155
+Remember:
+
+77
+00:04:24,155 --> 00:04:29,241
+Naive Bayes starts with what we already
+know and combines clues to estimate which
+
+78
+00:04:29,241 --> 00:04:30,560
+label is most likely.

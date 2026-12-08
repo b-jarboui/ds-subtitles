@@ -1,0 +1,318 @@
+1
+00:00:00,800 --> 00:00:04,850
+Imagine you want a language model to
+describe a sentence using fewer words.
+
+2
+00:00:05,300 --> 00:00:08,330
+Your original sentence
+is: the red cup fell.
+
+3
+00:00:08,780 --> 00:00:11,470
+The model begins its shorter
+sentence with the word it.
+
+4
+00:00:11,920 --> 00:00:13,980
+But how does the model
+know what it refers to?
+
+5
+00:00:14,430 --> 00:00:18,170
+Let us place our original four
+tokens at the top of the screen.
+
+6
+00:00:18,620 --> 00:00:21,780
+Below them, place the first
+token of our new sentence: it.
+
+7
+00:00:22,230 --> 00:00:25,010
+We now have two separate
+sequences of tokens.
+
+8
+00:00:25,460 --> 00:00:29,760
+Imagine a student reading a story and
+writing a short description of that story.
+
+9
+00:00:30,210 --> 00:00:31,013
+While writing,
+
+10
+00:00:31,013 --> 00:00:35,140
+the student can return to the original
+story to find useful information.
+
+11
+00:00:35,590 --> 00:00:39,840
+A language model can do something
+similar using two connected networks.
+
+12
+00:00:40,290 --> 00:00:45,738
+The first network reads the original sentence
+and represents its information using
+
+13
+00:00:45,738 --> 00:00:46,270
+vectors.
+
+14
+00:00:46,720 --> 00:00:48,600
+We call this network the encoder.
+
+15
+00:00:49,050 --> 00:00:52,910
+The second network uses this
+information to create a new sequence,
+
+16
+00:00:52,910 --> 00:00:54,080
+one token at a time.
+
+17
+00:00:54,530 --> 00:00:56,400
+We call this network the decoder.
+
+18
+00:00:56,850 --> 00:01:01,020
+The decoder needs a way to receive
+useful information from the encoder.
+
+19
+00:01:01,470 --> 00:01:05,750
+This way of sharing information between
+two sequences is called cross-attention.
+
+20
+00:01:06,200 --> 00:01:11,250
+Let us draw the encoder and decoder
+as two networks of connected circles.
+
+21
+00:01:11,700 --> 00:01:16,970
+Our encoder has already produced four
+vectors, one for each original token.
+
+22
+00:01:17,420 --> 00:01:19,049
+For this teaching example,
+
+23
+00:01:19,049 --> 00:01:23,120
+we use our familiar four original
+vectors as the encoder outputs.
+
+24
+00:01:23,570 --> 00:01:27,520
+Send these vectors through the
+networks that create keys and values.
+
+25
+00:01:27,970 --> 00:01:32,010
+The key for the contains
+zero, zero, zero, zero.
+
+26
+00:01:32,460 --> 00:01:36,530
+The key for red contains
+zero, one, zero, zero.
+
+27
+00:01:36,980 --> 00:01:40,890
+The key for cup contains
+one, zero, zero, zero.
+
+28
+00:01:41,340 --> 00:01:45,470
+The key for fell contains
+zero, zero, zero, zero.
+
+29
+00:01:45,920 --> 00:01:49,470
+Now look at the decoder, where we have
+started our new sentence with it.
+
+30
+00:01:49,920 --> 00:01:56,090
+In our example, the decoder produces a
+query containing two, zero, zero, zero.
+
+31
+00:01:56,540 --> 00:02:00,200
+Draw connections from this query
+to the four keys in the encoder.
+
+32
+00:02:00,650 --> 00:02:03,950
+Notice that the query and keys
+come from different sequences.
+
+33
+00:02:04,400 --> 00:02:07,950
+Let us compare the decoder
+query with each encoder key.
+
+34
+00:02:08,400 --> 00:02:12,670
+For the, multiplying matching numbers
+and adding the results gives zero.
+
+35
+00:02:13,120 --> 00:02:15,780
+For red, the result is also zero.
+
+36
+00:02:16,230 --> 00:02:21,190
+For cup, two times one gives two,
+while the remaining products give zero.
+
+37
+00:02:21,640 --> 00:02:23,600
+Adding these products
+gives a score of two.
+
+38
+00:02:24,050 --> 00:02:26,310
+For fell, the score is zero.
+
+39
+00:02:26,760 --> 00:02:30,650
+Divide each score by two, the
+square root of our query length.
+
+40
+00:02:31,100 --> 00:02:34,780
+Our scaled scores are
+zero, zero, one, zero.
+
+41
+00:02:35,230 --> 00:02:38,960
+Softmax turns these scores
+into shares of attention.
+
+42
+00:02:39,410 --> 00:02:44,330
+Cup receives approximately forty-seven
+point five percent of the attention.
+
+43
+00:02:44,780 --> 00:02:48,960
+Each other token receives approximately
+seventeen point five percent.
+
+44
+00:02:49,410 --> 00:02:54,140
+Watch the connection from cup in the
+encoder to it in the decoder become thicker.
+
+45
+00:02:54,590 --> 00:02:57,400
+Now draw the encoder's four value vectors.
+
+46
+00:02:57,850 --> 00:03:01,710
+The carries zero, zero,
+and red carries zero, two.
+
+47
+00:03:02,160 --> 00:03:06,380
+Cup carries two, zero, and
+fell carries zero, zero.
+
+48
+00:03:06,830 --> 00:03:11,760
+Cup contributes approximately zero
+point nine five one and zero.
+
+49
+00:03:12,210 --> 00:03:17,180
+Red contributes zero and approximately
+zero point three five zero.
+
+50
+00:03:17,630 --> 00:03:20,490
+The other two tokens contribute zeros.
+
+51
+00:03:20,940 --> 00:03:26,022
+Adding these contributions gives approximately
+zero point nine five one and zero
+
+52
+00:03:26,022 --> 00:03:27,420
+point three five zero.
+
+53
+00:03:27,870 --> 00:03:33,158
+The decoder now has information from the
+original sentence to help predict its next
+
+54
+00:03:33,158 --> 00:03:33,540
+token.
+
+55
+00:03:33,990 --> 00:03:37,770
+We can write this calculation using
+our familiar attention formula.
+
+56
+00:03:38,220 --> 00:03:42,801
+Each output number equals the sum of the
+matching encoder value numbers multiplied
+
+57
+00:03:42,801 --> 00:03:44,310
+by their attention weights.
+
+58
+00:03:44,760 --> 00:03:48,762
+Cross-attention is useful when
+creating text from another sequence,
+
+59
+00:03:48,762 --> 00:03:51,450
+such as translating or
+shortening a sentence.
+
+60
+00:03:51,900 --> 00:03:55,675
+Be careful: the attention output
+is a vector of information,
+
+61
+00:03:55,675 --> 00:03:57,500
+not the next predicted token.
+
+62
+00:03:57,950 --> 00:04:03,010
+In self-attention, the queries, keys
+and values come from the same sequence.
+
+63
+00:04:03,460 --> 00:04:06,832
+In cross-attention, the query
+comes from one sequence,
+
+64
+00:04:06,832 --> 00:04:09,580
+while the keys and values
+come from another.
+
+65
+00:04:10,030 --> 00:04:10,559
+Remember:
+
+66
+00:04:10,559 --> 00:04:15,381
+cross-attention lets the decoder collect
+useful information from the sequence that
+
+67
+00:04:15,381 --> 00:04:16,440
+the encoder reads.

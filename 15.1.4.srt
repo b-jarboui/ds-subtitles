@@ -1,0 +1,324 @@
+1
+00:00:00,800 --> 00:00:05,280
+Imagine your study app is still learning
+which prompt helps more learners return.
+
+2
+00:00:05,730 --> 00:00:09,240
+Prompt A offers a quiz, and
+prompt B offers a reminder.
+
+3
+00:00:09,690 --> 00:00:13,130
+Our first learner receives
+A and returns the next day.
+
+4
+00:00:13,580 --> 00:00:16,570
+Our second learner receives
+B and does not return.
+
+5
+00:00:17,020 --> 00:00:20,060
+A has an estimated return
+rate of one hundred percent.
+
+6
+00:00:20,510 --> 00:00:23,320
+B has an estimated return
+rate of zero percent.
+
+7
+00:00:23,770 --> 00:00:26,580
+But how much can we trust an
+estimate from just one learner?
+
+8
+00:00:27,030 --> 00:00:30,400
+Imagine a restaurant where you
+try each of two meals once.
+
+9
+00:00:30,850 --> 00:00:34,260
+One good meal does not tell you
+that the meal is always good.
+
+10
+00:00:34,710 --> 00:00:37,350
+You need more visits before
+you can trust your judgment.
+
+11
+00:00:37,800 --> 00:00:40,210
+Our app has the same problem
+with its return rates.
+
+12
+00:00:40,660 --> 00:00:43,700
+When we have few results, we are
+less sure about our estimate.
+
+13
+00:00:44,150 --> 00:00:46,710
+This lack of knowledge
+is called uncertainty.
+
+14
+00:00:47,160 --> 00:00:50,250
+Let's draw each estimated
+return rate as a solid bar.
+
+15
+00:00:50,700 --> 00:00:55,050
+Above each bar, we add a transparent
+bar to represent uncertainty.
+
+16
+00:00:55,500 --> 00:00:58,650
+We call this extra amount
+the uncertainty bonus.
+
+17
+00:00:59,100 --> 00:01:03,905
+The estimated return rate and the
+uncertainty bonus together give each prompt a
+
+18
+00:01:03,905 --> 00:01:04,270
+score.
+
+19
+00:01:04,720 --> 00:01:08,833
+A prompt can receive a high score because
+it works well or because we know little
+
+20
+00:01:08,833 --> 00:01:09,290
+about it.
+
+21
+00:01:09,740 --> 00:01:12,970
+This way of choosing is called
+the upper confidence bound method.
+
+22
+00:01:13,420 --> 00:01:16,170
+The app always chooses the
+prompt with the highest score.
+
+23
+00:01:16,620 --> 00:01:20,860
+Let's watch the app make its next
+choice, using rates between zero and one.
+
+24
+00:01:21,310 --> 00:01:22,929
+Both prompts have one result,
+
+25
+00:01:22,929 --> 00:01:26,280
+so both receive the same bonus
+of about one point one eight.
+
+26
+00:01:26,730 --> 00:01:30,050
+A scores two point one eight,
+while B scores one point one eight.
+
+27
+00:01:30,500 --> 00:01:33,400
+A has the higher score,
+so the app chooses A.
+
+28
+00:01:33,850 --> 00:01:35,480
+The learner does not return.
+
+29
+00:01:35,930 --> 00:01:40,970
+A now has one return from two choices,
+giving an estimate of zero point five.
+
+30
+00:01:41,420 --> 00:01:44,990
+Before the next choice, the app
+calculates both bonuses again.
+
+31
+00:01:45,440 --> 00:01:49,690
+A has more results, so its bonus
+is now about one point zero five.
+
+32
+00:01:50,140 --> 00:01:54,580
+B still has only one result, so its bonus
+grows to about one point four eight.
+
+33
+00:01:55,030 --> 00:01:59,420
+A scores about one point five five, while
+B scores about one point four eight.
+
+34
+00:01:59,870 --> 00:02:03,100
+A still has the higher score,
+so the app chooses A again.
+
+35
+00:02:03,550 --> 00:02:05,470
+This learner does not return either.
+
+36
+00:02:05,920 --> 00:02:08,417
+A now has one return from three choices,
+
+37
+00:02:08,417 --> 00:02:11,600
+giving an estimate of about
+zero point three three.
+
+38
+00:02:12,050 --> 00:02:16,930
+The app calculates both bonuses again,
+and A now scores about one point two nine.
+
+39
+00:02:17,380 --> 00:02:19,693
+B scores about one point six seven,
+
+40
+00:02:19,693 --> 00:02:23,130
+even though its estimated
+return rate is still zero.
+
+41
+00:02:23,580 --> 00:02:27,020
+B now has the higher score
+because we know much less about B.
+
+42
+00:02:27,470 --> 00:02:30,270
+The app chooses B, and
+the learner returns.
+
+43
+00:02:30,720 --> 00:02:35,710
+B now has one return from two choices,
+giving an estimate of zero point five.
+
+44
+00:02:36,160 --> 00:02:40,190
+Watch as the app continues, collecting
+more results from both prompts.
+
+45
+00:02:40,640 --> 00:02:41,774
+Over many choices,
+
+46
+00:02:41,774 --> 00:02:46,560
+B tends to receive more choices as the
+app discovers its higher return rate.
+
+47
+00:02:47,010 --> 00:02:50,380
+Now let's see how the app
+calculates the uncertainty bonus.
+
+48
+00:02:50,830 --> 00:02:54,040
+We start with the total number
+of choices across both prompts.
+
+49
+00:02:54,490 --> 00:02:57,468
+We use a calculation called
+the natural logarithm,
+
+50
+00:02:57,468 --> 00:02:59,790
+which grows slowly as this total grows.
+
+51
+00:03:00,240 --> 00:03:05,320
+Your calculator can perform this calculation
+using its natural logarithm button.
+
+52
+00:03:05,770 --> 00:03:07,560
+We multiply the result by two.
+
+53
+00:03:08,010 --> 00:03:11,130
+We divide by the number of times we
+choose the prompt we are scoring.
+
+54
+00:03:11,580 --> 00:03:13,592
+Finally, we find the square root,
+
+55
+00:03:13,592 --> 00:03:17,250
+the number that gives this result
+when multiplied by itself.
+
+56
+00:03:17,700 --> 00:03:23,439
+Uncertainty bonus equals the square root of
+two times the natural logarithm of total
+
+57
+00:03:23,439 --> 00:03:25,830
+choices, divided by prompt choices.
+
+58
+00:03:26,280 --> 00:03:30,690
+The score equals the estimated return
+rate plus the uncertainty bonus.
+
+59
+00:03:31,140 --> 00:03:33,991
+More choices of a prompt
+help reduce its bonus,
+
+60
+00:03:33,991 --> 00:03:36,720
+while ignoring a prompt
+makes its bonus grow.
+
+61
+00:03:37,170 --> 00:03:41,630
+This method helps the app earn rewards
+while exploring prompts that still need more
+
+62
+00:03:41,630 --> 00:03:42,060
+testing.
+
+63
+00:03:42,510 --> 00:03:46,360
+But a score is not a return rate,
+so a score can be greater than one.
+
+64
+00:03:46,810 --> 00:03:51,480
+The app also needs at least one result from
+each prompt before using this formula.
+
+65
+00:03:51,930 --> 00:03:56,120
+In the next lesson, we will use another way
+to choose prompts when we are uncertain.
+
+66
+00:03:56,570 --> 00:03:57,114
+Remember:
+
+67
+00:03:57,114 --> 00:04:02,133
+upper confidence bounds help us choose good
+prompts without ignoring the prompts we
+
+68
+00:04:02,133 --> 00:04:03,100
+know less about.

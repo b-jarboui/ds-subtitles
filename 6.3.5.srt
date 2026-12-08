@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:05,580
+So far, we asked about the failure rate.
+Now the owner asks about real parts.
+
+2
+00:00:06,030 --> 00:00:10,910
+Tomorrow, four more parts will be inspected.
+How likely is it that all four pass?
+
+3
+00:00:11,360 --> 00:00:15,445
+Here is the easy way. Take one
+best rate, twenty five percent,
+
+4
+00:00:15,445 --> 00:00:17,290
+and pretend it is the truth.
+
+5
+00:00:17,740 --> 00:00:20,770
+Then each part passes with
+chance seventy five percent.
+
+6
+00:00:21,220 --> 00:00:26,996
+For all four to pass, we multiply: zero
+point seven five, times itself four times.
+
+7
+00:00:26,996 --> 00:00:29,320
+That is about thirty two percent.
+
+8
+00:00:29,770 --> 00:00:32,315
+This shortcut is called
+a plug-in prediction.
+
+9
+00:00:32,315 --> 00:00:34,690
+We plug in one value and forget the doubt.
+
+10
+00:00:35,140 --> 00:00:40,020
+But our posterior hill says the rate could
+be lower, or higher, than twenty five.
+
+11
+00:00:40,470 --> 00:00:41,840
+Let's see what that doubt does.
+
+12
+00:00:42,290 --> 00:00:46,058
+Picture the posterior as a
+crowd of one thousand people.
+
+13
+00:00:46,058 --> 00:00:48,480
+Each person holds one possible rate.
+
+14
+00:00:48,930 --> 00:00:52,950
+More people stand where the green hill
+is tall, and fewer where it is low.
+
+15
+00:00:53,400 --> 00:00:58,282
+Most of the crowd stands near twenty to
+thirty percent. A few stand near ten,
+
+16
+00:00:58,282 --> 00:00:59,930
+and a few near forty five.
+
+17
+00:01:00,380 --> 00:01:04,166
+For each person in the crowd, we
+imagine tomorrow's batch of four,
+
+18
+00:01:04,166 --> 00:01:05,600
+using that person's rate.
+
+19
+00:01:06,050 --> 00:01:09,790
+A person at ten percent will
+usually see all four pass.
+
+20
+00:01:10,240 --> 00:01:14,760
+A person at forty five percent will
+often see two or more failures.
+
+21
+00:01:15,210 --> 00:01:18,330
+Now we pool all the imagined
+batches together, and count.
+
+22
+00:01:18,780 --> 00:01:23,351
+This is just simulation, which you
+met in unit five: many random trials,
+
+23
+00:01:23,351 --> 00:01:24,240
+then we count.
+
+24
+00:01:24,690 --> 00:01:26,354
+Pooling over the whole crowd,
+
+25
+00:01:26,354 --> 00:01:30,200
+all four pass in about thirty five
+percent of the imagined batches.
+
+26
+00:01:30,650 --> 00:01:33,950
+Exactly one failure: about
+thirty eight percent.
+
+27
+00:01:34,400 --> 00:01:36,720
+Exactly two: about twenty percent.
+
+28
+00:01:37,170 --> 00:01:39,520
+Three or more: about seven percent.
+
+29
+00:01:39,970 --> 00:01:41,960
+Let's put these next to
+the plug-in answers.
+
+30
+00:01:42,410 --> 00:01:47,280
+All four pass: thirty five percent,
+against thirty two for plug-in.
+
+31
+00:01:47,730 --> 00:01:52,290
+Three or more failures: seven
+percent, against five for plug-in.
+
+32
+00:01:52,740 --> 00:01:55,697
+Both ends have grown. The
+prediction is more spread out,
+
+33
+00:01:55,697 --> 00:01:58,020
+because it carries our
+doubt about the rate.
+
+34
+00:01:58,470 --> 00:02:01,403
+This is called the posterior
+predictive distribution.
+
+35
+00:02:01,403 --> 00:02:03,340
+Predictive means about future data.
+
+36
+00:02:03,790 --> 00:02:08,230
+It answers: what data should we expect
+next, given everything we have learned?
+
+37
+00:02:08,680 --> 00:02:11,276
+For one single part, the answer is simple:
+
+38
+00:02:11,276 --> 00:02:15,170
+the chance it fails is the
+posterior mean, twenty five percent.
+
+39
+00:02:15,620 --> 00:02:18,050
+Here is the short version, in words.
+
+40
+00:02:18,500 --> 00:02:22,542
+The chance of a future result
+equals its chance under each rate,
+
+41
+00:02:22,542 --> 00:02:24,310
+averaged over the posterior.
+
+42
+00:02:24,760 --> 00:02:27,693
+In everyday words: ask
+every plausible rate,
+
+43
+00:02:27,693 --> 00:02:31,560
+then take a vote where more
+believable rates get more say.
+
+44
+00:02:32,010 --> 00:02:35,900
+Why does this matter? Plans are
+made for real parts, not for rates.
+
+45
+00:02:36,350 --> 00:02:40,660
+How many spare parts should the shop
+keep? How many returns should it expect?
+
+46
+00:02:41,110 --> 00:02:44,810
+Using the predictive spread, the
+owner prepares for the bad days too.
+
+47
+00:02:45,260 --> 00:02:48,430
+A plug-in answer makes the bad
+days look rarer than they are.
+
+48
+00:02:48,880 --> 00:02:50,144
+Here is a common trap.
+
+49
+00:02:50,144 --> 00:02:54,050
+Do not confuse the rate's interval
+with the spread of future counts.
+
+50
+00:02:54,500 --> 00:02:58,510
+Even if we knew the rate exactly,
+batches would still vary by chance.
+
+51
+00:02:58,960 --> 00:03:03,673
+The predictive distribution includes
+both sources: chance in each batch,
+
+52
+00:03:03,673 --> 00:03:05,310
+and doubt about the rate.
+
+53
+00:03:05,760 --> 00:03:09,414
+A third source of trouble is
+the prior itself. Next lesson,
+
+54
+00:03:09,414 --> 00:03:11,210
+we check how much it matters.
+
+55
+00:03:11,660 --> 00:03:14,150
+In one sentence: to predict new data,
+
+56
+00:03:14,150 --> 00:03:19,130
+average the prediction of every plausible
+rate, weighted by the posterior.

@@ -1,0 +1,263 @@
+1
+00:00:00,800 --> 00:00:04,490
+Imagine you manage our bakery
+with its North and South shops.
+
+2
+00:00:04,940 --> 00:00:08,440
+You want to know the average amount
+a customer pays per sale on Monday.
+
+3
+00:00:08,890 --> 00:00:11,540
+But each shop keeps its
+sales on a separate computer.
+
+4
+00:00:11,990 --> 00:00:15,930
+Can the two computers help answer your
+question without sending every ticket?
+
+5
+00:00:16,380 --> 00:00:20,270
+Let's look at Monday's five sales,
+after the late ticket B arrives.
+
+6
+00:00:20,720 --> 00:00:23,330
+North has ticket A, worth four dollars.
+
+7
+00:00:23,780 --> 00:00:26,630
+North also has ticket
+B, worth eight dollars.
+
+8
+00:00:27,080 --> 00:00:29,720
+South has ticket C, worth six dollars.
+
+9
+00:00:30,170 --> 00:00:33,150
+South also has ticket
+D, worth ten dollars.
+
+10
+00:00:33,600 --> 00:00:37,400
+Finally, South has ticket
+E, worth fourteen dollars.
+
+11
+00:00:37,850 --> 00:00:42,160
+Let's draw each sale as a stack of
+blocks, with each block worth one dollar.
+
+12
+00:00:42,610 --> 00:00:45,770
+North has two stacks, and
+South has three stacks.
+
+13
+00:00:46,220 --> 00:00:49,680
+We want to find one fair
+share for all five sales.
+
+14
+00:00:50,130 --> 00:00:53,840
+Remember, this fair share is
+called the mean, or average.
+
+15
+00:00:54,290 --> 00:00:57,710
+Imagine two people counting
+money at separate tables.
+
+16
+00:00:58,160 --> 00:01:00,720
+Each person counts the
+money on their own table.
+
+17
+00:01:01,170 --> 00:01:05,380
+They then combine their totals to find
+how much money they have together.
+
+18
+00:01:05,830 --> 00:01:08,180
+Our two shop computers
+can work in the same way.
+
+19
+00:01:08,630 --> 00:01:14,220
+Combining several numbers into a summary,
+such as a total, is called aggregation.
+
+20
+00:01:14,670 --> 00:01:19,550
+When separate computers share this work, we
+call the method distributed aggregation.
+
+21
+00:01:20,000 --> 00:01:21,670
+Let's start with the computer at North.
+
+22
+00:01:22,120 --> 00:01:24,350
+Four plus eight makes twelve dollars.
+
+23
+00:01:24,800 --> 00:01:28,720
+North's sum, which means the total
+of its amounts, is twelve dollars.
+
+24
+00:01:29,170 --> 00:01:31,420
+North has two tickets,
+so its count is two.
+
+25
+00:01:31,870 --> 00:01:34,060
+The count tells us how many sales we have.
+
+26
+00:01:34,510 --> 00:01:39,110
+North sends two numbers to the bakery's
+main computer: its sum and its count.
+
+27
+00:01:39,560 --> 00:01:41,240
+Now let's look at the computer at South.
+
+28
+00:01:41,690 --> 00:01:44,280
+Six plus ten makes sixteen dollars.
+
+29
+00:01:44,730 --> 00:01:46,960
+Plus fourteen makes thirty dollars.
+
+30
+00:01:47,410 --> 00:01:50,360
+South's sum is thirty dollars,
+and its count is three.
+
+31
+00:01:50,810 --> 00:01:53,610
+South sends its sum and
+count to the main computer.
+
+32
+00:01:54,060 --> 00:01:59,350
+The main computer now receives two small
+summaries instead of five complete tickets.
+
+33
+00:01:59,800 --> 00:02:02,540
+Step one: combine the
+sums from both shops.
+
+34
+00:02:02,990 --> 00:02:05,830
+Twelve plus thirty
+makes forty-two dollars.
+
+35
+00:02:06,280 --> 00:02:08,980
+Step two: combine the
+counts from both shops.
+
+36
+00:02:09,430 --> 00:02:11,660
+Two plus three makes five sales.
+
+37
+00:02:12,110 --> 00:02:16,740
+Step three: share the forty-two
+dollars equally among the five sales.
+
+38
+00:02:17,190 --> 00:02:21,740
+Forty-two dollars divided by five
+is eight dollars and forty cents.
+
+39
+00:02:22,190 --> 00:02:24,700
+This is the mean amount
+per sale across both shops.
+
+40
+00:02:25,150 --> 00:02:28,810
+We can write our calculation in
+one short line, called a formula.
+
+41
+00:02:29,260 --> 00:02:32,730
+Overall mean equals combined
+sum divided by combined count.
+
+42
+00:02:33,180 --> 00:02:38,543
+Distributed aggregation lets several
+computers share the work of summarizing large
+
+43
+00:02:38,543 --> 00:02:39,590
+amounts of data.
+
+44
+00:02:40,040 --> 00:02:42,880
+But there is a common mistake
+when we combine averages.
+
+45
+00:02:43,330 --> 00:02:46,050
+Let's calculate the mean
+for each shop separately.
+
+46
+00:02:46,500 --> 00:02:50,670
+North's twelve dollars divided by
+two sales gives six dollars per sale.
+
+47
+00:02:51,120 --> 00:02:55,430
+South's thirty dollars divided by
+three sales gives ten dollars per sale.
+
+48
+00:02:55,880 --> 00:02:58,560
+What if we give these two
+means equal importance?
+
+49
+00:02:59,010 --> 00:03:01,600
+Six plus ten makes sixteen dollars.
+
+50
+00:03:02,050 --> 00:03:05,000
+Sixteen divided by two
+makes eight dollars.
+
+51
+00:03:05,450 --> 00:03:09,390
+But we know the correct overall mean
+is eight dollars and forty cents.
+
+52
+00:03:09,840 --> 00:03:12,600
+North has two sales,
+while South has three.
+
+53
+00:03:13,050 --> 00:03:16,940
+Giving both shop means equal
+importance ignores this difference.
+
+54
+00:03:17,390 --> 00:03:20,360
+Each sale should have the same
+importance, not each shop.
+
+55
+00:03:20,810 --> 00:03:25,680
+Remember: to find the overall mean, combine
+the sums and counts before dividing.

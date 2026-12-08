@@ -1,0 +1,230 @@
+1
+00:00:00,800 --> 00:00:05,000
+Which apartment is far from the middle
+of our listings on the area and age map?
+
+2
+00:00:05,450 --> 00:00:07,070
+Put all three dots back on the grid.
+
+3
+00:00:07,520 --> 00:00:11,990
+The bottom counts area chunks and the
+side counts years of building age.
+
+4
+00:00:12,440 --> 00:00:15,720
+We need a starting point that
+reflects all three apartments.
+
+5
+00:00:16,170 --> 00:00:20,220
+For area, share the total equally
+across the three listings.
+
+6
+00:00:20,670 --> 00:00:24,140
+Three plus six plus nine
+makes eighteen area chunks.
+
+7
+00:00:24,590 --> 00:00:28,760
+Eighteen shared among three gives
+six area chunks per listing.
+
+8
+00:00:29,210 --> 00:00:33,450
+For age, fourteen plus two plus
+fourteen makes thirty years.
+
+9
+00:00:33,900 --> 00:00:37,680
+Thirty shared among three
+gives ten years per listing.
+
+10
+00:00:38,130 --> 00:00:41,190
+Each fair share is a mean,
+also called an average.
+
+11
+00:00:41,640 --> 00:00:44,260
+Place a new dot at six across and ten up.
+
+12
+00:00:44,710 --> 00:00:48,140
+Imagine putting the zero corner
+of a clear grid on that dot.
+
+13
+00:00:48,590 --> 00:00:50,720
+Leave all the apartment
+dots where they are.
+
+14
+00:00:51,170 --> 00:00:53,880
+Now count each apartment’s
+steps from the new zero.
+
+15
+00:00:54,330 --> 00:00:57,260
+Moving the starting point
+this way is called centering.
+
+16
+00:00:57,710 --> 00:01:00,530
+Look at the arrow from that
+new starting point to A.
+
+17
+00:01:00,980 --> 00:01:03,200
+A is three steps left of the new zero.
+
+18
+00:01:03,650 --> 00:01:06,650
+On this grid, leftward
+steps carry a minus sign.
+
+19
+00:01:07,100 --> 00:01:10,480
+Write negative three
+for A’s sideways step.
+
+20
+00:01:10,930 --> 00:01:13,850
+A is four steps up, so
+the second number is four.
+
+21
+00:01:14,300 --> 00:01:18,670
+The two numbers describe the centered vector,
+the arrow from the new starting point.
+
+22
+00:01:19,120 --> 00:01:23,640
+Draw its sideways step and its upward
+step as two sides of a triangle.
+
+23
+00:01:24,090 --> 00:01:27,770
+The arrow itself is the straight
+side across the triangle.
+
+24
+00:01:28,220 --> 00:01:30,210
+We want the length of that straight arrow.
+
+25
+00:01:30,660 --> 00:01:33,550
+We call this straight-line
+length the Euclidean norm.
+
+26
+00:01:34,000 --> 00:01:37,000
+Picture a square built on
+each side of the triangle.
+
+27
+00:01:37,450 --> 00:01:41,950
+The little square on the sideways
+side has three rows of three tiles.
+
+28
+00:01:42,400 --> 00:01:43,730
+That gives nine tiles.
+
+29
+00:01:44,180 --> 00:01:47,440
+The one on the upright side
+has four rows of four tiles.
+
+30
+00:01:47,890 --> 00:01:49,640
+That gives sixteen tiles.
+
+31
+00:01:50,090 --> 00:01:52,814
+Because those sides meet
+at a square corner,
+
+32
+00:01:52,814 --> 00:01:56,220
+their tile totals add to the
+arrow-side square's total.
+
+33
+00:01:56,670 --> 00:01:59,500
+Nine plus sixteen gives twenty-five tiles.
+
+34
+00:01:59,950 --> 00:02:04,340
+A square of twenty-five tiles
+has five tiles along each edge.
+
+35
+00:02:04,790 --> 00:02:07,100
+So the arrow is five grid steps long.
+
+36
+00:02:07,550 --> 00:02:10,660
+To square a number means
+to multiply it by itself.
+
+37
+00:02:11,110 --> 00:02:15,140
+Negative three times negative
+three gives positive nine.
+
+38
+00:02:15,590 --> 00:02:19,820
+To find the square root, ask which number
+of edge tiles makes that full square.
+
+39
+00:02:20,270 --> 00:02:23,870
+Add the square of negative
+three to the square of four.
+
+40
+00:02:24,320 --> 00:02:27,390
+Take the square root of
+that total to get the norm.
+
+41
+00:02:27,840 --> 00:02:32,329
+Use this straight-line norm to see how far
+an apartment is from your chosen starting
+
+42
+00:02:32,329 --> 00:02:32,650
+point.
+
+43
+00:02:33,100 --> 00:02:37,280
+The grid treats a step of area
+and a step of age as equally long.
+
+44
+00:02:37,730 --> 00:02:41,870
+Using single square metres would make
+each area difference take up more steps.
+
+45
+00:02:42,320 --> 00:02:45,920
+In Try it, trace A's straight
+arrow and check its length.
+
+46
+00:02:46,370 --> 00:02:50,900
+Then predict whether C’s arrow is
+shorter, longer, or the same length.
+
+47
+00:02:51,350 --> 00:02:54,570
+Tap New data to compare
+lengths from a new average.
+
+48
+00:02:55,020 --> 00:02:59,170
+A straight-line norm measures how far a
+vector reaches from its starting point.

@@ -1,0 +1,222 @@
+1
+00:00:00,800 --> 00:00:03,890
+Imagine you run a small
+hotel with forty rooms.
+
+2
+00:00:04,340 --> 00:00:07,610
+Every week you count how many rooms
+guests took on Saturday night.
+
+3
+00:00:08,060 --> 00:00:11,000
+We call those rooms occupied
+because guests are using them.
+
+4
+00:00:11,450 --> 00:00:14,510
+Christmas is coming, and you
+need to plan next week’s shifts.
+
+5
+00:00:14,960 --> 00:00:19,020
+Look at the latest counts as dots,
+with weeks running from left to right.
+
+6
+00:00:19,470 --> 00:00:21,260
+Week one: twenty rooms.
+
+7
+00:00:21,710 --> 00:00:23,170
+Week two: twenty-four.
+
+8
+00:00:23,620 --> 00:00:25,650
+Week three had twenty rooms.
+
+9
+00:00:26,100 --> 00:00:27,830
+A storm closed the road that week.
+
+10
+00:00:28,280 --> 00:00:29,800
+Week four: twenty-three.
+
+11
+00:00:30,250 --> 00:00:31,880
+Week five: twenty-four.
+
+12
+00:00:32,330 --> 00:00:33,740
+Week six: twenty-nine.
+
+13
+00:00:34,190 --> 00:00:38,350
+It is the end of week six, and the
+week seven dot is still hidden.
+
+14
+00:00:38,800 --> 00:00:40,900
+How many rooms should
+you plan for next week?
+
+15
+00:00:41,350 --> 00:00:44,060
+A guess about a future
+count is called a forecast.
+
+16
+00:00:44,510 --> 00:00:47,140
+Say that next week will look
+exactly like this week.
+
+17
+00:00:47,590 --> 00:00:51,300
+Draw a flat dashed line from
+the last dot: twenty-nine rooms.
+
+18
+00:00:51,750 --> 00:00:55,500
+This is called the naive forecast
+because it uses just the latest count.
+
+19
+00:00:55,950 --> 00:01:00,530
+With the same information, the forecast
+for the following week is also twenty-nine.
+
+20
+00:01:00,980 --> 00:01:06,260
+Try the same rule on earlier weeks, hiding
+each real count until after the guess.
+
+21
+00:01:06,710 --> 00:01:09,830
+To guess week two, copy
+week one’s twenty rooms.
+
+22
+00:01:10,280 --> 00:01:12,510
+Now reveal the real count of twenty-four.
+
+23
+00:01:12,960 --> 00:01:16,790
+The distance between the two dots
+shows how far the guess missed.
+
+24
+00:01:17,240 --> 00:01:20,930
+To tell which way it missed, subtract
+the forecast from the real count.
+
+25
+00:01:21,380 --> 00:01:23,390
+The result is called the forecast error.
+
+26
+00:01:23,840 --> 00:01:27,370
+Twenty-four minus twenty
+gives an error of four rooms.
+
+27
+00:01:27,820 --> 00:01:31,490
+For week three, copy week
+two’s twenty-four rooms.
+
+28
+00:01:31,940 --> 00:01:34,150
+Reveal the storm week at twenty rooms.
+
+29
+00:01:34,600 --> 00:01:38,090
+Twenty minus twenty-four gives
+an error of minus four rooms.
+
+30
+00:01:38,540 --> 00:01:41,290
+A minus sign means the
+forecast was too high.
+
+31
+00:01:41,740 --> 00:01:45,490
+For week four, copy week
+three’s twenty rooms.
+
+32
+00:01:45,940 --> 00:01:49,210
+Reveal twenty-three, so
+the error is three rooms.
+
+33
+00:01:49,660 --> 00:01:53,020
+For week five, the
+forecast is one room low.
+
+34
+00:01:53,470 --> 00:01:56,900
+For week six, the forecast
+is five rooms low.
+
+35
+00:01:57,350 --> 00:02:00,570
+Now reveal the real Christmas
+count at thirty-five rooms.
+
+36
+00:02:01,020 --> 00:02:03,070
+The forecast was twenty-nine rooms.
+
+37
+00:02:03,520 --> 00:02:07,410
+Thirty-five minus twenty-nine
+gives an error of six rooms.
+
+38
+00:02:07,860 --> 00:02:11,710
+Why is the naive forecast
+useful, if it is so simple?
+
+39
+00:02:12,160 --> 00:02:16,090
+A forecast you use as a standard for
+comparison is called a benchmark.
+
+40
+00:02:16,540 --> 00:02:20,610
+Compare other rules with this benchmark
+before choosing a rule for staffing.
+
+41
+00:02:21,060 --> 00:02:23,380
+It can work well when
+counts change slowly.
+
+42
+00:02:23,830 --> 00:02:27,850
+In words, next week’s forecast
+equals the last count you have seen.
+
+43
+00:02:28,300 --> 00:02:31,310
+The trap is that this guess
+only looks back one step.
+
+44
+00:02:31,760 --> 00:02:35,420
+If the count jumps at Christmas,
+the forecast stays at the old count.
+
+45
+00:02:35,870 --> 00:02:39,140
+In the next lesson, we will look
+back one whole year instead.
+
+46
+00:02:39,590 --> 00:02:44,141
+A naive forecast copies the latest count
+and gives you a benchmark for other
+
+47
+00:02:44,141 --> 00:02:44,740
+forecasts.

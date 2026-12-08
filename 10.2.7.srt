@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:04,700
+Imagine you want to know how rent changes
+with space and the walk to transit.
+
+2
+00:00:05,150 --> 00:00:09,170
+Can three Cedar listings help
+you tell those two changes apart?
+
+3
+00:00:09,620 --> 00:00:11,370
+All three buildings are ten years old.
+
+4
+00:00:11,820 --> 00:00:15,110
+The small card has forty square
+metres and a ten-minute walk.
+
+5
+00:00:15,560 --> 00:00:18,330
+Its monthly rent is one thousand dollars.
+
+6
+00:00:18,780 --> 00:00:22,340
+The middle card has fifty square
+metres and an eight-minute walk.
+
+7
+00:00:22,790 --> 00:00:25,890
+Its monthly rent is one
+thousand one hundred dollars.
+
+8
+00:00:26,340 --> 00:00:30,100
+The large card has sixty square
+metres and a seven-minute walk.
+
+9
+00:00:30,550 --> 00:00:33,720
+Its monthly rent is one
+thousand four hundred dollars.
+
+10
+00:00:34,170 --> 00:00:38,860
+Place the cards as dots, with area along
+the bottom and walk time up the side.
+
+11
+00:00:39,310 --> 00:00:41,520
+The dots almost form a straight line.
+
+12
+00:00:41,970 --> 00:00:46,250
+Think of two people pushing a box
+while you watch how far the box moves.
+
+13
+00:00:46,700 --> 00:00:48,368
+If they always push together,
+
+14
+00:00:48,368 --> 00:00:51,590
+the movement gives little clue
+about each person's push.
+
+15
+00:00:52,040 --> 00:00:57,540
+Area and walk time are predictors, the
+details our rule uses to predict rent.
+
+16
+00:00:57,990 --> 00:01:01,226
+When predictors are almost tied
+by a straight-line pattern,
+
+17
+00:01:01,226 --> 00:01:03,420
+the problem is called multicollinearity.
+
+18
+00:01:03,870 --> 00:01:07,220
+Our fitted rule matches
+all three asking rents.
+
+19
+00:01:07,670 --> 00:01:11,270
+It gives a fixed rent change for
+each step of either predictor.
+
+20
+00:01:11,720 --> 00:01:15,380
+That change is a slope, measured
+with the other predictor fixed.
+
+21
+00:01:15,830 --> 00:01:19,670
+From small to middle, area
+rises by ten square metres.
+
+22
+00:01:20,120 --> 00:01:24,280
+The walk shortens by two minutes, and
+the rent rises by one hundred dollars.
+
+23
+00:01:24,730 --> 00:01:27,700
+Picture both changes happening
+together a second time.
+
+24
+00:01:28,150 --> 00:01:32,150
+The imaginary card has sixty square
+metres and a six-minute walk.
+
+25
+00:01:32,600 --> 00:01:36,230
+The rule gives the same rent
+rise for the same two changes.
+
+26
+00:01:36,680 --> 00:01:40,480
+Add another hundred dollars to predict
+one thousand two hundred dollars.
+
+27
+00:01:40,930 --> 00:01:44,580
+The real large card has the same
+area and a walk one minute longer.
+
+28
+00:01:45,030 --> 00:01:48,910
+The real rent is two hundred dollars higher
+than the imaginary card's prediction.
+
+29
+00:01:49,360 --> 00:01:54,760
+The area stays fixed, so the rule gives all
+two hundred dollars to the extra minute.
+
+30
+00:01:55,210 --> 00:01:58,180
+The walk slope is positive two
+hundred dollars per minute.
+
+31
+00:01:58,630 --> 00:02:02,060
+Return to the first move, where
+the walk gets two minutes shorter.
+
+32
+00:02:02,510 --> 00:02:06,310
+The walk part lowers the predicted
+rent by four hundred dollars.
+
+33
+00:02:06,760 --> 00:02:11,700
+Area must add five hundred dollars to
+leave the observed rise of one hundred
+
+34
+00:02:11,700 --> 00:02:12,220
+dollars.
+
+35
+00:02:12,670 --> 00:02:16,550
+So the area slope is five hundred
+dollars per ten square metres.
+
+36
+00:02:17,000 --> 00:02:21,674
+Now change only the rent of the large card
+to one thousand four hundred and twenty
+
+37
+00:02:21,674 --> 00:02:22,130
+dollars.
+
+38
+00:02:22,580 --> 00:02:27,230
+The large card is now two hundred and twenty
+dollars above the imaginary prediction.
+
+39
+00:02:27,680 --> 00:02:30,510
+The walk slope becomes two hundred
+and twenty dollars per minute.
+
+40
+00:02:30,960 --> 00:02:34,790
+Two shorter minutes now subtract
+four hundred and forty dollars.
+
+41
+00:02:35,240 --> 00:02:39,440
+Area now adds five hundred and
+forty dollars per ten square metres.
+
+42
+00:02:39,890 --> 00:02:43,130
+The middle card still gains one
+hundred dollars over the small card.
+
+43
+00:02:43,580 --> 00:02:47,779
+Five hundred and forty dollars minus four
+hundred and forty dollars leaves one
+
+44
+00:02:47,779 --> 00:02:48,640
+hundred dollars.
+
+45
+00:02:49,090 --> 00:02:52,530
+Walk slope equals extra rent
+divided by extra walk time.
+
+46
+00:02:52,980 --> 00:02:56,630
+Both extras compare the real large
+card with the imaginary card.
+
+47
+00:02:57,080 --> 00:03:01,390
+If the large card had a six-minute walk,
+all three dots would be on one line.
+
+48
+00:03:01,840 --> 00:03:05,450
+Each area step would then come
+with exactly the same walk change.
+
+49
+00:03:05,900 --> 00:03:09,150
+Many pairs of slopes could
+produce the same predictions.
+
+50
+00:03:09,600 --> 00:03:14,518
+No pair could match all three rents because
+the same combined move would need two
+
+51
+00:03:14,518 --> 00:03:15,490
+different rises.
+
+52
+00:03:15,940 --> 00:03:21,460
+Draw one predictor against the other
+before trusting a slope on its own.
+
+53
+00:03:21,910 --> 00:03:26,360
+A rule can match the listed rents even
+when a small change moves the slopes.
+
+54
+00:03:26,810 --> 00:03:32,180
+When predictors move together, a good
+match can hide uncertain separate slopes.

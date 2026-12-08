@@ -1,0 +1,293 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:08,490
+The model wants to predict
+the next token after fell.
+
+3
+00:00:08,940 --> 00:00:11,940
+Which of the four tokens might
+provide useful information?
+
+4
+00:00:12,390 --> 00:00:16,770
+In the previous lesson, we created
+three groups of numbers for each token.
+
+5
+00:00:17,220 --> 00:00:20,732
+The query helps find information,
+the key helps find a match,
+
+6
+00:00:20,732 --> 00:00:22,690
+and the value carries information.
+
+7
+00:00:23,140 --> 00:00:27,080
+Today, we will see how the model
+compares a query with different keys.
+
+8
+00:00:27,530 --> 00:00:29,630
+Let us place the four
+tokens on the screen.
+
+9
+00:00:30,080 --> 00:00:34,650
+Below each token, we draw its key
+as four circles containing numbers.
+
+10
+00:00:35,100 --> 00:00:38,760
+The key for the is zero, zero, zero, zero.
+
+11
+00:00:39,210 --> 00:00:42,690
+The key for red is zero, one, zero, zero.
+
+12
+00:00:43,140 --> 00:00:46,820
+The key for cup is one, zero, zero, zero.
+
+13
+00:00:47,270 --> 00:00:51,320
+The key for fell is
+zero, zero, zero, zero.
+
+14
+00:00:51,770 --> 00:00:54,670
+Now follow the token fell
+through its query network.
+
+15
+00:00:55,120 --> 00:01:00,140
+The network produces four
+numbers: two, zero, zero, zero.
+
+16
+00:01:00,590 --> 00:01:03,330
+We place this query
+beside the key for cup.
+
+17
+00:01:03,780 --> 00:01:08,730
+Each query and each key has four
+positions, one for each circle.
+
+18
+00:01:09,180 --> 00:01:13,230
+We want to measure how much the numbers
+in matching positions work together.
+
+19
+00:01:13,680 --> 00:01:17,520
+To do this, we multiply the
+numbers in each matching position.
+
+20
+00:01:17,970 --> 00:01:22,400
+Draw a line between each query
+circle and its matching key circle.
+
+21
+00:01:22,850 --> 00:01:25,590
+In the first position,
+two times one makes two.
+
+22
+00:01:26,040 --> 00:01:29,930
+In the second position,
+zero times zero makes zero.
+
+23
+00:01:30,380 --> 00:01:34,170
+In the third position, zero
+times zero makes zero.
+
+24
+00:01:34,620 --> 00:01:38,290
+In the fourth position,
+zero times zero makes zero.
+
+25
+00:01:38,740 --> 00:01:42,940
+We now have four results:
+two, zero, zero, zero.
+
+26
+00:01:43,390 --> 00:01:45,110
+Add these four results together.
+
+27
+00:01:45,560 --> 00:01:48,880
+Two plus zero plus zero
+plus zero makes two.
+
+28
+00:01:49,330 --> 00:01:51,680
+This calculation is
+called the dot product.
+
+29
+00:01:52,130 --> 00:01:56,540
+The result is a score that measures how
+well the query and key work together.
+
+30
+00:01:56,990 --> 00:02:00,220
+Now let us compare the same
+query with the key for red.
+
+31
+00:02:00,670 --> 00:02:04,220
+In the first position,
+two times zero makes zero.
+
+32
+00:02:04,670 --> 00:02:08,110
+In the second position,
+zero times one makes zero.
+
+33
+00:02:08,560 --> 00:02:11,140
+The last two positions also give zero.
+
+34
+00:02:11,590 --> 00:02:14,270
+Adding these four results
+gives a score of zero.
+
+35
+00:02:14,720 --> 00:02:18,410
+Repeat the calculation for the key
+for the, and the score is zero.
+
+36
+00:02:18,860 --> 00:02:23,520
+Repeat the calculation for the key
+for fell, and the score is also zero.
+
+37
+00:02:23,970 --> 00:02:29,020
+We now have four scores in token
+order: zero, zero, two, zero.
+
+38
+00:02:29,470 --> 00:02:31,270
+Notice that cup has the highest score.
+
+39
+00:02:31,720 --> 00:02:34,850
+But there is one more step before
+the model uses these scores.
+
+40
+00:02:35,300 --> 00:02:39,930
+Real models often use queries and keys
+with many more than four numbers.
+
+41
+00:02:40,380 --> 00:02:44,048
+Adding many results can produce
+scores that are too large.
+
+42
+00:02:44,048 --> 00:02:49,171
+Very large scores would later make the
+model give almost all its attention to one
+
+43
+00:02:49,171 --> 00:02:49,550
+token.
+
+44
+00:02:50,000 --> 00:02:53,530
+The model reduces this problem by
+dividing each score by a number.
+
+45
+00:02:53,980 --> 00:02:58,180
+This number depends on how many
+numbers each query and key contains.
+
+46
+00:02:58,630 --> 00:03:01,870
+Our queries and keys each
+contain four numbers.
+
+47
+00:03:02,320 --> 00:03:05,560
+We need the number that gives
+four when multiplied by itself.
+
+48
+00:03:06,010 --> 00:03:08,780
+Two times two makes four,
+so our number is two.
+
+49
+00:03:09,230 --> 00:03:11,480
+This number is called
+the square root of four.
+
+50
+00:03:11,930 --> 00:03:13,890
+Divide each of our four scores by two.
+
+51
+00:03:14,340 --> 00:03:17,920
+The scores become zero, zero, one, zero.
+
+52
+00:03:18,370 --> 00:03:22,010
+We call these scaled dot-product
+scores because we adjust their size.
+
+53
+00:03:22,460 --> 00:03:25,440
+Now we can write the whole
+calculation as a short formula.
+
+54
+00:03:25,890 --> 00:03:29,549
+Scaled score equals the dot
+product of the query and key,
+
+55
+00:03:29,549 --> 00:03:33,530
+divided by the square root of
+how many numbers each one holds.
+
+56
+00:03:33,980 --> 00:03:38,757
+The model uses these scores to decide
+how much information to receive from each
+
+57
+00:03:38,757 --> 00:03:39,120
+token.
+
+58
+00:03:39,570 --> 00:03:44,310
+But a score of zero does not mean the model
+receives no information from that token.
+
+59
+00:03:44,760 --> 00:03:48,540
+In the next lesson, we will turn
+these scores into shares of attention.
+
+60
+00:03:48,990 --> 00:03:52,592
+Remember: multiply matching
+numbers, add the results,
+
+61
+00:03:52,592 --> 00:03:55,650
+then divide to control
+the size of the score.

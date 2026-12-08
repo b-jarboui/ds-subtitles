@@ -1,0 +1,301 @@
+1
+00:00:00,800 --> 00:00:05,565
+Imagine our language model grows larger
+as we prepare to train it on more campus
+
+2
+00:00:05,565 --> 00:00:06,280
+newsletters.
+
+3
+00:00:06,730 --> 00:00:11,870
+Eventually, the model contains too many
+numbers to fit inside one computer chip.
+
+4
+00:00:12,320 --> 00:00:16,110
+Can two chips work together to
+hold and run this larger model?
+
+5
+00:00:16,560 --> 00:00:20,680
+Let's follow the word nine as our
+language model processes a newsletter.
+
+6
+00:00:21,130 --> 00:00:25,210
+Inside the model, information
+about this word travels as numbers.
+
+7
+00:00:25,660 --> 00:00:30,130
+At one point, our small example
+contains two numbers: one and two.
+
+8
+00:00:30,580 --> 00:00:33,900
+Draw these numbers inside
+two glowing circles.
+
+9
+00:00:34,350 --> 00:00:37,720
+Beside them, draw another
+column containing four circles.
+
+10
+00:00:38,170 --> 00:00:42,500
+Each circle in the first column connects
+to every circle in the second column.
+
+11
+00:00:42,950 --> 00:00:47,680
+Remember: a column of neurons that work
+at the same stage is called a layer.
+
+12
+00:00:48,130 --> 00:00:48,674
+Remember:
+
+13
+00:00:48,674 --> 00:00:53,330
+each connection carries a weight that
+multiplies the number passing along it.
+
+14
+00:00:53,780 --> 00:00:58,370
+Our two input circles connect to four
+output circles through eight weights.
+
+15
+00:00:58,820 --> 00:01:03,600
+Let's arrange these eight weights in a
+table with two rows and four columns.
+
+16
+00:01:04,050 --> 00:01:07,950
+A table of numbers arranged in rows
+and columns is called a matrix.
+
+17
+00:01:08,400 --> 00:01:12,130
+The first row contains
+one, zero, two and one.
+
+18
+00:01:12,580 --> 00:01:16,300
+The second row contains
+zero, one, one and three.
+
+19
+00:01:16,750 --> 00:01:21,030
+Each column contains the two weights
+leading to one output circle.
+
+20
+00:01:21,480 --> 00:01:25,132
+But imagine each of our two
+computer chips, or devices,
+
+21
+00:01:25,132 --> 00:01:27,190
+has room for only four weights.
+
+22
+00:01:27,640 --> 00:01:30,910
+Neither device can hold
+all eight weights at once.
+
+23
+00:01:31,360 --> 00:01:35,120
+Imagine a large bookshelf that
+cannot fit inside one room.
+
+24
+00:01:35,570 --> 00:01:39,610
+You can divide the books between two
+rooms and still keep the whole collection.
+
+25
+00:01:40,060 --> 00:01:41,970
+We can do something
+similar with our network.
+
+26
+00:01:42,420 --> 00:01:46,500
+Give the first two output circles
+and their four weights to device A.
+
+27
+00:01:46,950 --> 00:01:51,490
+Give the remaining two output circles
+and their four weights to device B.
+
+28
+00:01:51,940 --> 00:01:55,660
+Together, the devices still
+hold all eight weights.
+
+29
+00:01:56,110 --> 00:02:00,250
+Splitting a model across several
+devices is called model parallelism.
+
+30
+00:02:00,700 --> 00:02:04,170
+Now let's see whether our divided
+layer produces the correct answer.
+
+31
+00:02:04,620 --> 00:02:08,810
+Send the same two input numbers,
+one and two, to both devices.
+
+32
+00:02:09,260 --> 00:02:13,950
+On device A, follow the glowing
+connections toward the first output circle.
+
+33
+00:02:14,400 --> 00:02:17,990
+Multiply the first input,
+one, by its weight of one.
+
+34
+00:02:18,440 --> 00:02:21,920
+Multiply the second input,
+two, by its weight of zero.
+
+35
+00:02:22,370 --> 00:02:25,590
+Add the two results:
+one plus zero makes one.
+
+36
+00:02:26,040 --> 00:02:29,040
+The first output circle now contains one.
+
+37
+00:02:29,490 --> 00:02:34,030
+For the second output circle,
+multiply one by zero and two by one.
+
+38
+00:02:34,480 --> 00:02:36,590
+Add zero and two to get two.
+
+39
+00:02:37,040 --> 00:02:40,620
+Device A now has two output
+numbers: one and two.
+
+40
+00:02:41,070 --> 00:02:45,550
+At the same time, device B performs the
+calculations for its two output circles.
+
+41
+00:02:46,000 --> 00:02:50,200
+For the third output circle,
+multiply one by two and two by one.
+
+42
+00:02:50,650 --> 00:02:52,760
+Add two and two to get four.
+
+43
+00:02:53,210 --> 00:02:57,670
+For the fourth output circle,
+multiply one by one and two by three.
+
+44
+00:02:58,120 --> 00:03:00,220
+Add one and six to get seven.
+
+45
+00:03:00,670 --> 00:03:04,680
+Device B now has two output
+numbers: four and seven.
+
+46
+00:03:05,130 --> 00:03:08,340
+Join the results from both
+devices in their original order.
+
+47
+00:03:08,790 --> 00:03:13,110
+Our complete output contains
+one, two, four and seven.
+
+48
+00:03:13,560 --> 00:03:17,740
+This is exactly the answer we get when
+one device holds the entire layer.
+
+49
+00:03:18,190 --> 00:03:22,410
+We can describe each output
+calculation using one short formula.
+
+50
+00:03:22,860 --> 00:03:27,580
+Output equals the sum of each input number
+multiplied by its connecting weight.
+
+51
+00:03:28,030 --> 00:03:29,488
+In the previous lesson,
+
+52
+00:03:29,488 --> 00:03:34,560
+data parallelism gives each device a
+complete model and different training text.
+
+53
+00:03:35,010 --> 00:03:35,316
+Here,
+
+54
+00:03:35,316 --> 00:03:40,451
+model parallelism gives each device a
+different part of the model and the same input
+
+55
+00:03:40,451 --> 00:03:40,940
+numbers.
+
+56
+00:03:41,390 --> 00:03:46,880
+Use model parallelism when a language
+model is too large to fit on one device.
+
+57
+00:03:47,330 --> 00:03:52,220
+But notice that our devices need to exchange
+numbers to complete the calculation.
+
+58
+00:03:52,670 --> 00:03:57,430
+If the connection between devices is
+slow, the devices spend more time waiting.
+
+59
+00:03:57,880 --> 00:04:02,720
+Dividing a model across more devices
+therefore does not always make the model
+
+60
+00:04:02,720 --> 00:04:03,160
+faster.
+
+61
+00:04:03,610 --> 00:04:04,203
+Remember:
+
+62
+00:04:04,203 --> 00:04:09,737
+model parallelism divides a large model
+across devices that calculate separate parts
+
+63
+00:04:09,737 --> 00:04:11,450
+and combine their results.

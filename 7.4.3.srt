@@ -1,0 +1,368 @@
+1
+00:00:00,800 --> 00:00:05,460
+Back at our cookie bakery, three shifts
+bake cookies meant to weigh thirty grams.
+
+2
+00:00:05,910 --> 00:00:09,680
+Earlier, we chose a test that
+compares the shifts' average weights.
+
+3
+00:00:10,130 --> 00:00:14,070
+An average is what each cookie would weigh
+if the total were shared out equally.
+
+4
+00:00:14,520 --> 00:00:18,910
+That test quietly assumes each shift's
+weights spread out in a certain shape.
+
+5
+00:00:19,360 --> 00:00:22,230
+So you check that shape
+first, one shift at a time.
+
+6
+00:00:22,680 --> 00:00:24,530
+But how much can such a
+check really tell you?
+
+7
+00:00:24,980 --> 00:00:28,840
+Start with the night shift: three
+cookies on a line marked in grams.
+
+8
+00:00:29,290 --> 00:00:32,930
+Twenty-six grams. Thirty. And thirty-four.
+
+9
+00:00:33,380 --> 00:00:37,770
+These are a sample: the few we weighed,
+out of all the cookies that shift bakes.
+
+10
+00:00:38,220 --> 00:00:41,480
+That count is the sample
+size. Here, three.
+
+11
+00:00:41,930 --> 00:00:45,710
+Now imagine stacking thousands of
+cookies, each above its weight.
+
+12
+00:00:46,160 --> 00:00:51,110
+The stacks are tallest in the middle and
+shrink evenly on both sides, like a bell.
+
+13
+00:00:51,560 --> 00:00:56,110
+This shape is called normal. That is
+just a name; it does not mean ordinary.
+
+14
+00:00:56,560 --> 00:00:59,020
+Checking for it is called
+a normality check.
+
+15
+00:00:59,470 --> 00:01:04,180
+Here is the idea. Take a perfect
+bell and centre it on your average.
+
+16
+00:01:04,630 --> 00:01:08,280
+Then widen or narrow it to match
+how spread out your values are.
+
+17
+00:01:08,730 --> 00:01:12,912
+Now cut the bell into slices that
+each hold the same number of cookies,
+
+18
+00:01:12,912 --> 00:01:14,090
+one slice per value.
+
+19
+00:01:14,540 --> 00:01:16,218
+Most cookies sit in the middle,
+
+20
+00:01:16,218 --> 00:01:19,520
+so the middle slices are narrow
+and the edge slices are wide.
+
+21
+00:01:19,970 --> 00:01:21,904
+Mark the centre of each slice.
+
+22
+00:01:21,904 --> 00:01:26,030
+These spots bunch in the middle
+and spread out toward the edges.
+
+23
+00:01:26,480 --> 00:01:30,812
+Sort your values and lay them over
+those spots. The closer they sit,
+
+24
+00:01:30,812 --> 00:01:32,150
+the better the match.
+
+25
+00:01:32,600 --> 00:01:35,669
+One popular check is
+the Shapiro–Wilk test.
+
+26
+00:01:35,669 --> 00:01:38,810
+Shapiro and Wilk are
+just its two inventors.
+
+27
+00:01:39,260 --> 00:01:44,430
+Its match score is called W, just the
+letter W. It runs from zero to one.
+
+28
+00:01:44,880 --> 00:01:50,760
+W of one means your values sit exactly on
+the spots. Below one means some mismatch.
+
+29
+00:01:51,210 --> 00:01:56,380
+It also gives a p-value. Picture a
+true bell, sampled again and again.
+
+30
+00:01:56,830 --> 00:02:01,470
+The p-value is how often those samples
+show a mismatch this big or bigger.
+
+31
+00:02:01,920 --> 00:02:04,490
+The usual cut-off is five in a hundred.
+
+32
+00:02:04,940 --> 00:02:09,850
+Below that, a true bell would seldom
+look this far off. So the check fails.
+
+33
+00:02:10,300 --> 00:02:14,180
+That is evidence, not proof,
+that the shape is not a bell.
+
+34
+00:02:14,630 --> 00:02:17,680
+Back to the night cookies,
+each four grams from the next.
+
+35
+00:02:18,130 --> 00:02:21,852
+With only three values, the spots
+are always one in the middle,
+
+36
+00:02:21,852 --> 00:02:23,920
+and one an equal step to each side.
+
+37
+00:02:24,370 --> 00:02:30,484
+So any three evenly spaced values fit
+perfectly. Our cookies sit exactly there:
+
+38
+00:02:30,484 --> 00:02:31,180
+W is one.
+
+39
+00:02:31,630 --> 00:02:36,406
+There is no mismatch at all, and every
+bell sample shows at least that much.
+
+40
+00:02:36,406 --> 00:02:38,040
+So the p-value is one too.
+
+41
+00:02:38,490 --> 00:02:41,764
+Now nudge the last cookie
+to thirty-two grams.
+
+42
+00:02:41,764 --> 00:02:44,540
+W drops to about ninety-six hundredths.
+
+43
+00:02:44,990 --> 00:02:49,015
+The p-value is about sixty-four
+hundredths, far above the cut-off.
+
+44
+00:02:49,015 --> 00:02:50,600
+So the check still passes.
+
+45
+00:02:51,050 --> 00:02:57,330
+Here is the short version. W: from zero
+to one, where one is a perfect match.
+
+46
+00:02:57,780 --> 00:03:01,560
+And the p-value: below five in
+a hundred, the check fails.
+
+47
+00:03:02,010 --> 00:03:06,110
+But how close to one is close enough?
+That depends on the sample size.
+
+48
+00:03:06,560 --> 00:03:11,500
+The p-value already takes the size
+into account, so W alone can mislead.
+
+49
+00:03:11,950 --> 00:03:16,090
+Back to that perfect pass. What
+did three cookies really show us?
+
+50
+00:03:16,540 --> 00:03:20,993
+Three evenly spaced cookies could just
+as easily come from this flat shape,
+
+51
+00:03:20,993 --> 00:03:23,190
+where every weight is equally likely.
+
+52
+00:03:23,640 --> 00:03:29,000
+Three values say almost nothing about shape,
+like judging a song from three notes.
+
+53
+00:03:29,450 --> 00:03:34,410
+So tiny samples rarely fail, even when
+the true shape is far from a bell.
+
+54
+00:03:34,860 --> 00:03:39,190
+Now the other extreme: a full week of
+the night shift, two thousand cookies.
+
+55
+00:03:39,640 --> 00:03:41,399
+We draw them as a histogram:
+
+56
+00:03:41,399 --> 00:03:44,980
+bars counting the cookies in
+each small range of weights.
+
+57
+00:03:45,430 --> 00:03:49,560
+It looks almost like a bell, but one
+side stretches a tiny bit further.
+
+58
+00:03:50,010 --> 00:03:51,610
+That small lean is called a skew.
+
+59
+00:03:52,060 --> 00:03:55,610
+W is about ninety-nine
+hundredths, very close to one.
+
+60
+00:03:55,610 --> 00:03:58,490
+Yet the p-value is
+about one in a thousand.
+
+61
+00:03:58,940 --> 00:04:03,446
+So the check fails. With so many
+cookies, the test has sharp eyes,
+
+62
+00:04:03,446 --> 00:04:05,290
+and even a tiny gap counts.
+
+63
+00:04:05,740 --> 00:04:11,192
+But does this lean hurt our test of averages?
+Imagine many big handfuls of cookies,
+
+64
+00:04:11,192 --> 00:04:12,900
+each with its own average.
+
+65
+00:04:13,350 --> 00:04:17,580
+In each big handful, the heavier and
+lighter cookies mostly cancel out.
+
+66
+00:04:18,030 --> 00:04:22,610
+So those averages pile up in a bell,
+even when single cookies lean a little.
+
+67
+00:04:23,060 --> 00:04:28,661
+Our test compares averages, so with this
+many cookies, a small lean does no harm.
+
+68
+00:04:28,661 --> 00:04:30,390
+A later lesson shows why.
+
+69
+00:04:30,840 --> 00:04:33,262
+That is what a normality check is for:
+
+70
+00:04:33,262 --> 00:04:37,470
+a warning light to look closer
+before trusting a test of averages.
+
+71
+00:04:37,920 --> 00:04:40,750
+So read it with the sample size
+and a picture of the data.
+
+72
+00:04:41,200 --> 00:04:45,077
+In the picture, look for one
+side stretching clearly further,
+
+73
+00:04:45,077 --> 00:04:46,920
+or cookies far from the rest.
+
+74
+00:04:47,370 --> 00:04:52,216
+The common trap is letting the p-value
+decide alone: a pass is not proof,
+
+75
+00:04:52,216 --> 00:04:54,540
+and a fail is not always a problem.
+
+76
+00:04:54,990 --> 00:05:00,157
+In one sentence: small samples pass
+too easily, huge ones fail too easily,
+
+77
+00:05:00,157 --> 00:05:02,670
+so always check the size and a plot.
+
+78
+00:05:03,120 --> 00:05:06,710
+Next, we meet another trap:
+running many tests at once.

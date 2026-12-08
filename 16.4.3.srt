@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:05,570
+Imagine our city wants to know whether
+nearby streets have similar temperatures.
+
+2
+00:00:06,020 --> 00:00:08,080
+Let's look at our four
+sensors along the street.
+
+3
+00:00:08,530 --> 00:00:11,650
+Sensor A reads eighteen degrees Celsius.
+
+4
+00:00:12,100 --> 00:00:15,160
+Sensor B reads eighteen degrees Celsius.
+
+5
+00:00:15,610 --> 00:00:18,660
+Sensor C reads twenty-two degrees Celsius.
+
+6
+00:00:19,110 --> 00:00:22,440
+Sensor D reads twenty-two degrees Celsius.
+
+7
+00:00:22,890 --> 00:00:26,710
+A and B are close together, and
+both have the same temperature.
+
+8
+00:00:27,160 --> 00:00:31,030
+C and D are also close together,
+and both have the same temperature.
+
+9
+00:00:31,480 --> 00:00:36,320
+On our map, the cooler sensors form one
+group and the warmer sensors form another.
+
+10
+00:00:36,770 --> 00:00:38,910
+We want one number that
+describes this pattern.
+
+11
+00:00:39,360 --> 00:00:43,060
+First, let's find the mean
+temperature of all four sensors.
+
+12
+00:00:43,510 --> 00:00:47,640
+We add eighteen, eighteen, twenty-two
+and twenty-two to get eighty.
+
+13
+00:00:48,090 --> 00:00:51,530
+We divide eighty by four to
+get twenty degrees Celsius.
+
+14
+00:00:51,980 --> 00:00:54,970
+Let's draw a line at twenty
+degrees on our temperature picture.
+
+15
+00:00:55,420 --> 00:00:57,940
+A and B are both two
+degrees below the mean.
+
+16
+00:00:58,390 --> 00:01:01,100
+C and D are both two
+degrees above the mean.
+
+17
+00:01:01,550 --> 00:01:05,330
+We write minus two for a reading
+two degrees below the mean.
+
+18
+00:01:05,780 --> 00:01:09,570
+We write plus two for a reading
+two degrees above the mean.
+
+19
+00:01:10,020 --> 00:01:13,500
+The difference between a reading
+and the mean is called a deviation.
+
+20
+00:01:13,950 --> 00:01:16,920
+Now let's decide which sensors
+are close enough to compare.
+
+21
+00:01:17,370 --> 00:01:18,329
+For this example,
+
+22
+00:01:18,329 --> 00:01:22,110
+sensors are neighbors if they are
+one hundred meters apart or less.
+
+23
+00:01:22,560 --> 00:01:25,880
+A and B are neighbors, so we
+draw a line between them.
+
+24
+00:01:26,330 --> 00:01:29,390
+C and D are also neighbors,
+so we connect them.
+
+25
+00:01:29,840 --> 00:01:34,120
+B and C are two hundred meters
+apart, so we do not connect them.
+
+26
+00:01:34,570 --> 00:01:37,850
+Notice that each sensor has a neighbor
+on the same side of the mean.
+
+27
+00:01:38,300 --> 00:01:42,972
+The tendency for nearby places to have
+similar or different readings is called
+
+28
+00:01:42,972 --> 00:01:44,410
+spatial autocorrelation.
+
+29
+00:01:44,860 --> 00:01:48,210
+One number we can use to measure
+this pattern is called Moran's I.
+
+30
+00:01:48,660 --> 00:01:51,780
+Let's calculate Moran's
+I using our four sensors.
+
+31
+00:01:52,230 --> 00:01:56,700
+First, we multiply each sensor's
+deviation by its neighbor's deviation.
+
+32
+00:01:57,150 --> 00:02:02,350
+For A and its neighbor B, minus two
+times minus two gives plus four.
+
+33
+00:02:02,800 --> 00:02:06,020
+For B and its neighbor A,
+we also get plus four.
+
+34
+00:02:06,470 --> 00:02:11,260
+For C and its neighbor D, plus two
+times plus two gives plus four.
+
+35
+00:02:11,710 --> 00:02:14,840
+For D and its neighbor C,
+we also get plus four.
+
+36
+00:02:15,290 --> 00:02:19,150
+Multiplying two numbers with the
+same sign gives a positive number.
+
+37
+00:02:19,600 --> 00:02:23,460
+Multiplying two numbers with different
+signs gives a negative number.
+
+38
+00:02:23,910 --> 00:02:26,900
+The mean of our four neighbor
+comparisons is four.
+
+39
+00:02:27,350 --> 00:02:31,390
+Next, we need a number that describes
+how far all readings are from the mean.
+
+40
+00:02:31,840 --> 00:02:34,880
+We multiply each sensor's
+deviation by itself.
+
+41
+00:02:35,330 --> 00:02:38,420
+Multiplying a number by
+itself is called squaring.
+
+42
+00:02:38,870 --> 00:02:40,950
+All four squared deviations are four.
+
+43
+00:02:41,400 --> 00:02:42,690
+Their mean is also four.
+
+44
+00:02:43,140 --> 00:02:45,470
+We now divide the first
+mean by the second mean.
+
+45
+00:02:45,920 --> 00:02:48,140
+Four divided by four gives one.
+
+46
+00:02:48,590 --> 00:02:52,120
+For our neighbor rule, we can write
+these steps as a short formula.
+
+47
+00:02:52,570 --> 00:02:57,166
+Moran's I equals the mean of the neighbor
+products divided by the mean of the
+
+48
+00:02:57,166 --> 00:02:58,300
+squared deviations.
+
+49
+00:02:58,750 --> 00:03:03,774
+Our result of plus one shows that neighboring
+sensors have matching deviations in
+
+50
+00:03:03,774 --> 00:03:04,580
+this example.
+
+51
+00:03:05,030 --> 00:03:10,063
+Now let's exchange the temperature readings
+of sensors B and C without moving the
+
+52
+00:03:10,063 --> 00:03:10,560
+sensors.
+
+53
+00:03:11,010 --> 00:03:13,970
+Each sensor now has a neighbor on
+the opposite side of the mean.
+
+54
+00:03:14,420 --> 00:03:17,028
+Every neighbor product becomes minus four,
+
+55
+00:03:17,028 --> 00:03:19,760
+while every squared
+deviation stays at four.
+
+56
+00:03:20,210 --> 00:03:23,100
+Minus four divided by
+four gives minus one.
+
+57
+00:03:23,550 --> 00:03:27,740
+A positive Moran's I suggests that
+neighbors tend to have similar readings.
+
+58
+00:03:28,190 --> 00:03:32,520
+A negative Moran's I suggests that
+neighbors tend to have different readings.
+
+59
+00:03:32,970 --> 00:03:37,000
+The city can use Moran's I to study how
+temperatures are arranged across the map.
+
+60
+00:03:37,450 --> 00:03:41,530
+But changing the distance we use to
+define neighbors can change the result.
+
+61
+00:03:41,980 --> 00:03:42,573
+Remember:
+
+62
+00:03:42,573 --> 00:03:47,717
+spatial autocorrelation tells us whether
+nearby places tend to have similar or
+
+63
+00:03:47,717 --> 00:03:48,970
+different readings.

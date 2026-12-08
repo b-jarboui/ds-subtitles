@@ -1,0 +1,245 @@
+1
+00:00:00,800 --> 00:00:03,330
+Let's go back to our
+twenty-four library visitors.
+
+2
+00:00:03,780 --> 00:00:07,560
+This time, the librarian
+asks: how long do people stay?
+
+3
+00:00:08,010 --> 00:00:10,410
+The library timed each visit in minutes.
+
+4
+00:00:10,860 --> 00:00:12,480
+The shortest was five minutes.
+
+5
+00:00:12,930 --> 00:00:17,170
+The longest was one hundred and
+sixty: two hours and forty minutes.
+
+6
+00:00:17,620 --> 00:00:20,590
+Last time, we lined up
+separate bars for each reason.
+
+7
+00:00:21,040 --> 00:00:23,760
+With times, some stretches
+have no visitors.
+
+8
+00:00:24,210 --> 00:00:29,130
+Side-by-side bars for only recorded
+times would hide those empty stretches.
+
+9
+00:00:29,580 --> 00:00:34,060
+Instead, draw a line like a ruler,
+from zero to one hundred and sixty.
+
+10
+00:00:34,510 --> 00:00:39,130
+Every ten minutes gets equal space:
+short stays left, long stays right.
+
+11
+00:00:39,580 --> 00:00:43,120
+Each visitor keeps their glowing
+dot and colour from last time.
+
+12
+00:00:43,570 --> 00:00:48,510
+Start with four borrowers: five,
+eight, ten, and ten minutes.
+
+13
+00:00:48,960 --> 00:00:52,990
+Put one dot above five, one
+above eight, and one above ten.
+
+14
+00:00:53,440 --> 00:00:56,970
+Another stayed ten minutes, so
+stack their dot above the first.
+
+15
+00:00:57,420 --> 00:00:59,110
+Read across the line for minutes.
+
+16
+00:00:59,560 --> 00:01:02,330
+Count the dots in a stack
+for how many visitors.
+
+17
+00:01:02,780 --> 00:01:05,550
+This picture on a number
+line is called a dot plot.
+
+18
+00:01:06,000 --> 00:01:06,870
+Now add the rest.
+
+19
+00:01:07,320 --> 00:01:12,020
+Three more borrowers arrive: one at
+twelve, and two stacking at fifteen.
+
+20
+00:01:12,470 --> 00:01:17,480
+Five computer users spread from twenty to
+thirty-five, with two stacking at thirty.
+
+21
+00:01:17,930 --> 00:01:21,874
+Eight of the nine study visitors
+spread from forty to ninety,
+
+22
+00:01:21,874 --> 00:01:23,620
+with two stacking at sixty.
+
+23
+00:01:24,070 --> 00:01:27,470
+The ninth stayed all afternoon,
+way out at one hundred and sixty.
+
+24
+00:01:27,920 --> 00:01:33,130
+Last, three event visitors:
+eighty-five, ninety, and ninety-five.
+
+25
+00:01:33,580 --> 00:01:35,390
+A study dot already sits at ninety.
+
+26
+00:01:35,840 --> 00:01:37,970
+Where does the ninety-minute event dot go?
+
+27
+00:01:38,420 --> 00:01:39,550
+Right on top of the study dot.
+
+28
+00:01:40,000 --> 00:01:43,380
+Different colours, same
+time, so they share a stack.
+
+29
+00:01:43,830 --> 00:01:46,330
+Twenty-four dots in all, one per visitor.
+
+30
+00:01:46,780 --> 00:01:49,230
+How long a visit lasts
+is called its duration.
+
+31
+00:01:49,680 --> 00:01:53,230
+Because duration varies from person
+to person, it is a variable.
+
+32
+00:01:53,680 --> 00:01:57,680
+Last time, the variable was a
+reason, like borrowing or studying.
+
+33
+00:01:58,130 --> 00:02:02,830
+Here, duration is a number, so
+it is a numerical variable.
+
+34
+00:02:03,280 --> 00:02:06,570
+Age, height, and price are
+numerical variables too.
+
+35
+00:02:07,020 --> 00:02:08,530
+Step back and look at the pattern.
+
+36
+00:02:08,980 --> 00:02:12,320
+Seven dots crowd under twenty
+minutes: the quick borrows.
+
+37
+00:02:12,770 --> 00:02:16,440
+From twenty to seventy-five,
+dots spread across the middle.
+
+38
+00:02:16,890 --> 00:02:19,430
+Four gather from
+eighty-five to ninety-five.
+
+39
+00:02:19,880 --> 00:02:23,730
+Then a wide gap leads to one lonely
+dot at one hundred and sixty.
+
+40
+00:02:24,180 --> 00:02:26,730
+A number far from the rest
+is called an outlier.
+
+41
+00:02:27,180 --> 00:02:28,690
+That is what a dot plot is for.
+
+42
+00:02:29,140 --> 00:02:34,340
+It shows where numbers bunch, how
+they spread, and if any sit far away.
+
+43
+00:02:34,790 --> 00:02:37,440
+It works best for a small
+group, like our twenty-four.
+
+44
+00:02:37,890 --> 00:02:38,890
+Now, a common trap.
+
+45
+00:02:39,340 --> 00:02:43,020
+Imagine two thousand visitors,
+timed to the exact second.
+
+46
+00:02:43,470 --> 00:02:45,830
+One stays ten minutes and two seconds.
+
+47
+00:02:46,280 --> 00:02:48,860
+Another stays ten
+minutes and five seconds.
+
+48
+00:02:49,310 --> 00:02:53,550
+Their times differ, so their dots
+sit side by side instead of stacking.
+
+49
+00:02:54,000 --> 00:02:58,160
+Two thousand dots blur together
+along the line, hiding the pattern.
+
+50
+00:02:58,610 --> 00:03:02,570
+Next, we group nearby times so
+even a huge crowd looks clear.
+
+51
+00:03:03,020 --> 00:03:07,445
+Recap: a dot plot puts one dot
+per visitor above a number line,
+
+52
+00:03:07,445 --> 00:03:09,060
+stacking equal numbers.

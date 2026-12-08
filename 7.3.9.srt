@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:06,450
+Every customer rated the help they got,
+from one, very unhappy, to ten, delighted.
+
+2
+00:00:06,900 --> 00:00:11,790
+Here are ten customers. Five were helped
+with the old script, five with the new one.
+
+3
+00:00:12,240 --> 00:00:16,770
+They are different people, so these are
+two separate groups. Nothing is paired.
+
+4
+00:00:17,220 --> 00:00:21,660
+Old script ratings: one,
+two, three, four and seven.
+
+5
+00:00:22,110 --> 00:00:26,400
+New script ratings: five,
+six, eight, nine and ten.
+
+6
+00:00:26,850 --> 00:00:30,000
+Your question: do customers
+rate the new script higher?
+
+7
+00:00:30,450 --> 00:00:34,771
+Ratings are tricky numbers. Is a
+four exactly twice as good as a two?
+
+8
+00:00:34,771 --> 00:00:35,710
+Nobody can say.
+
+9
+00:00:36,160 --> 00:00:39,520
+We only trust the order: a
+four is better than a two.
+
+10
+00:00:39,970 --> 00:00:41,330
+So let's work with the order only.
+
+11
+00:00:41,780 --> 00:00:46,595
+Step one: pour both groups into
+one line, from lowest to highest.
+
+12
+00:00:46,595 --> 00:00:49,040
+Amber dots for old, cyan for new.
+
+13
+00:00:49,490 --> 00:00:55,833
+One, two, three, four, all amber. Then
+five and six, cyan. Then seven, amber.
+
+14
+00:00:55,833 --> 00:00:58,140
+Then eight, nine, ten, cyan.
+
+15
+00:00:58,590 --> 00:01:02,597
+Step two: give each dot its
+rank, its place in this line.
+
+16
+00:01:02,597 --> 00:01:05,760
+Here the ranks match
+the ratings, one to ten.
+
+17
+00:01:06,210 --> 00:01:10,430
+Look at the line. Amber crowds the
+low end. Cyan crowds the high end.
+
+18
+00:01:10,880 --> 00:01:13,320
+To measure this, let's
+hold a small contest.
+
+19
+00:01:13,770 --> 00:01:17,217
+Pair every old customer
+with every new customer.
+
+20
+00:01:17,217 --> 00:01:20,090
+Five times five makes twenty-five pairs.
+
+21
+00:01:20,540 --> 00:01:22,880
+In each pair, who gave the higher rating?
+
+22
+00:01:23,330 --> 00:01:28,150
+Old ratings one, two, three and
+four lose against every new rating.
+
+23
+00:01:28,600 --> 00:01:32,810
+Old rating seven beats two
+new ratings: five and six.
+
+24
+00:01:33,260 --> 00:01:38,030
+So old wins only two of twenty-five
+pairs. New wins the other twenty-three.
+
+25
+00:01:38,480 --> 00:01:42,000
+This count of wins is
+called U. Here, U is two.
+
+26
+00:01:42,450 --> 00:01:46,504
+If the scripts were equally liked,
+wins would split about evenly,
+
+27
+00:01:46,504 --> 00:01:48,250
+near twelve and a half each.
+
+28
+00:01:48,700 --> 00:01:51,493
+How rare is a split as lopsided as two?
+
+29
+00:01:51,493 --> 00:01:56,290
+Imagine shuffling the ten ranks
+into two groups of five, at random.
+
+30
+00:01:56,740 --> 00:01:59,750
+There are two hundred and
+fifty-two ways to split them.
+
+31
+00:02:00,200 --> 00:02:04,100
+Only four of those ways give
+the old group two wins or fewer.
+
+32
+00:02:04,550 --> 00:02:09,251
+The new group winning that rarely would be
+just as extreme, so we count both sides:
+
+33
+00:02:09,251 --> 00:02:11,460
+eight out of two hundred and fifty-two.
+
+34
+00:02:11,910 --> 00:02:16,740
+The p-value is about zero point zero
+three two. Below five in a hundred.
+
+35
+00:02:17,190 --> 00:02:21,450
+So we reject the null. Customers do
+tend to rate the new script higher.
+
+36
+00:02:21,900 --> 00:02:27,000
+This is called the Mann–Whitney test. It
+is also called the Wilcoxon rank-sum test.
+
+37
+00:02:27,450 --> 00:02:30,713
+There is a shortcut. Add
+the ranks of the old group:
+
+38
+00:02:30,713 --> 00:02:34,540
+one plus two plus three plus
+four plus seven makes seventeen.
+
+39
+00:02:34,990 --> 00:02:39,567
+U equals that rank sum, minus the
+smallest sum five people could have:
+
+40
+00:02:39,567 --> 00:02:43,620
+one plus two plus three plus four
+plus five, which is fifteen.
+
+41
+00:02:44,070 --> 00:02:48,140
+Seventeen minus fifteen gives
+two: the same U as our contest.
+
+42
+00:02:48,590 --> 00:02:52,430
+Read it: how far the group's
+ranks sit above the very bottom.
+
+43
+00:02:52,880 --> 00:02:53,780
+What is it for?
+
+44
+00:02:53,780 --> 00:02:58,220
+Comparing two separate groups when you
+trust only the order of the values.
+
+45
+00:02:58,670 --> 00:03:03,350
+Ratings, rankings, and skewed numbers
+like waiting times or incomes.
+
+46
+00:03:03,800 --> 00:03:07,130
+It is the rank version of Welch's
+t-test from the last chapter.
+
+47
+00:03:07,580 --> 00:03:11,160
+Here is a common trap:
+thinking it compares medians.
+
+48
+00:03:11,610 --> 00:03:16,330
+It really asks: if you pick one person
+from each group, who tends to rate higher?
+
+49
+00:03:16,780 --> 00:03:20,990
+It matches a comparison of medians only
+when the two groups have the same shape.
+
+50
+00:03:21,440 --> 00:03:25,975
+Another trap: many tied values, like
+ratings that are all sevens and eights,
+
+51
+00:03:25,975 --> 00:03:28,720
+need a correction. Software
+does this for you.
+
+52
+00:03:29,170 --> 00:03:30,232
+In one sentence:
+
+53
+00:03:30,232 --> 00:03:35,411
+the Mann–Whitney test ranks two groups
+together and asks if one group wins the
+
+54
+00:03:35,411 --> 00:03:37,270
+pairings too often for luck.

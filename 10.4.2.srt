@@ -1,0 +1,274 @@
+1
+00:00:00,800 --> 00:00:04,030
+Do the two reminder groups
+need separate miss chances?
+
+2
+00:00:04,480 --> 00:00:07,440
+Here are the forty
+appointments, with ten missed.
+
+3
+00:00:07,890 --> 00:00:11,170
+Model A puts one chance
+tag beside all the dots.
+
+4
+00:00:11,620 --> 00:00:15,330
+Model B puts a separate chance
+tag beside each reminder group.
+
+5
+00:00:15,780 --> 00:00:18,350
+Set B's two chances equal to get A back.
+
+6
+00:00:18,800 --> 00:00:22,380
+When one model can copy the other
+like this, we call them nested.
+
+7
+00:00:22,830 --> 00:00:25,760
+Each adjustable chance is a
+setting called a parameter.
+
+8
+00:00:26,210 --> 00:00:31,130
+Separate tags can improve the fit even
+when the groups differ only by chance.
+
+9
+00:00:31,580 --> 00:00:34,110
+How big a gain can chance alone give us?
+
+10
+00:00:34,560 --> 00:00:38,400
+Picture a replay of the same
+groups with fresh random outcomes.
+
+11
+00:00:38,850 --> 00:00:42,670
+For each replay, give both groups
+A's chance of one in four.
+
+12
+00:00:43,120 --> 00:00:45,510
+The two groups can still
+get different miss counts.
+
+13
+00:00:45,960 --> 00:00:49,810
+Fit A and B to each replay and
+measure the gain from using B.
+
+14
+00:00:50,260 --> 00:00:53,340
+Compare the real gain with
+the gains from those replays.
+
+15
+00:00:53,790 --> 00:00:55,880
+This is called a likelihood-ratio test.
+
+16
+00:00:56,330 --> 00:01:00,180
+Call the starting claim of equal
+chances the null hypothesis.
+
+17
+00:01:00,630 --> 00:01:04,020
+Use deviance bars, where
+shorter bars mean a closer fit.
+
+18
+00:01:04,470 --> 00:01:06,810
+Model A's bar is about forty-five.
+
+19
+00:01:07,260 --> 00:01:10,070
+Model B's bar is about
+thirty-nine point nine.
+
+20
+00:01:10,520 --> 00:01:12,750
+B's bar is shorter by
+about five point one.
+
+21
+00:01:13,200 --> 00:01:16,440
+Put smaller gains on the left
+and larger gains on the right.
+
+22
+00:01:16,890 --> 00:01:19,060
+The model treats
+appointments as independent.
+
+23
+00:01:19,510 --> 00:01:23,440
+That means knowing an outcome gives no
+clue about another appointment's outcome.
+
+24
+00:01:23,890 --> 00:01:25,481
+With enough appointments,
+
+25
+00:01:25,481 --> 00:01:29,680
+a curve called chi-square approximates
+how often each gain occurs.
+
+26
+00:01:30,130 --> 00:01:33,510
+B adds one parameter, so
+use one degree of freedom.
+
+27
+00:01:33,960 --> 00:01:36,310
+Here, that count decides
+the curve's shape.
+
+28
+00:01:36,760 --> 00:01:40,880
+Shade the part of the curve with the
+largest five gains out of every hundred.
+
+29
+00:01:41,330 --> 00:01:44,370
+The shaded part begins at
+about three point eight four.
+
+30
+00:01:44,820 --> 00:01:47,900
+Our gain of about five point
+one is beyond that line.
+
+31
+00:01:48,350 --> 00:01:50,780
+Our gain leaves about two
+in a hundred to its right.
+
+32
+00:01:51,230 --> 00:01:55,090
+That's the chance of this gain or
+larger under equal miss chances.
+
+33
+00:01:55,540 --> 00:01:57,180
+That chance is called the p-value.
+
+34
+00:01:57,630 --> 00:02:01,080
+The gain is above the cutoff,
+so we reject equal chances.
+
+35
+00:02:01,530 --> 00:02:04,740
+The data suggest the reminder
+groups have different miss chances.
+
+36
+00:02:05,190 --> 00:02:09,740
+C adds separate morning and afternoon
+chances within each reminder group.
+
+37
+00:02:10,190 --> 00:02:13,230
+Set both time tags equal
+in each group to get B.
+
+38
+00:02:13,680 --> 00:02:18,120
+C adds two parameters, so we use the
+curve with two degrees of freedom.
+
+39
+00:02:18,570 --> 00:02:23,660
+C's deviance is thirty-nine point one,
+about zero point eight below B's.
+
+40
+00:02:24,110 --> 00:02:27,810
+This time the five-in-a-hundred line
+is at about five point nine nine.
+
+41
+00:02:28,260 --> 00:02:33,740
+If B is right, about sixty-six in a
+hundred gains are this large or larger.
+
+42
+00:02:34,190 --> 00:02:37,460
+This gain gives too little
+evidence to add the time split.
+
+43
+00:02:37,910 --> 00:02:40,620
+Now use the log-likelihoods
+behind the two bars.
+
+44
+00:02:41,070 --> 00:02:44,490
+B's log-likelihood is minus
+nineteen point nine six.
+
+45
+00:02:44,940 --> 00:02:47,230
+A's is minus twenty-two point four nine.
+
+46
+00:02:47,680 --> 00:02:49,810
+The gain is about two point five three.
+
+47
+00:02:50,260 --> 00:02:52,320
+Double that gain to get
+about five point one.
+
+48
+00:02:52,770 --> 00:02:55,940
+The test statistic is twice
+the log-likelihood gain.
+
+49
+00:02:56,390 --> 00:02:58,700
+This is the number we
+compare with the curve.
+
+50
+00:02:59,150 --> 00:03:01,670
+A ratio is one number divided by another.
+
+51
+00:03:02,120 --> 00:03:05,340
+Here we divide B's fitted
+likelihood by A's.
+
+52
+00:03:05,790 --> 00:03:08,820
+Subtracting their logs
+gives the log of that ratio.
+
+53
+00:03:09,270 --> 00:03:13,900
+Use the test to judge whether extra settings
+help beyond what chance might explain.
+
+54
+00:03:14,350 --> 00:03:18,530
+The trap is to use this test when
+neither model can reproduce the other.
+
+55
+00:03:18,980 --> 00:03:21,880
+Think of a time-only model
+and a reminder-only model.
+
+56
+00:03:22,330 --> 00:03:27,105
+A likelihood-ratio test compares a nested
+model's gain in fit with gains we could
+
+57
+00:03:27,105 --> 00:03:27,930
+get by chance.

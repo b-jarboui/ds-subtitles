@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:01,538
+Last lesson,
+
+2
+00:00:01,538 --> 00:00:06,580
+a walker wandered over the posterior hill
+and its footprints drew the hill for us.
+
+3
+00:00:07,030 --> 00:00:10,750
+But how do we know the walker explored
+the whole hill, and did not get stuck?
+
+4
+00:00:11,200 --> 00:00:14,500
+In real problems, we cannot
+compare with an exact answer.
+
+5
+00:00:14,500 --> 00:00:16,410
+We have to check the walk itself.
+
+6
+00:00:16,860 --> 00:00:22,200
+Here is the idea: send several walkers,
+starting from very different places.
+
+7
+00:00:22,650 --> 00:00:25,197
+If they all end up wandering
+over the same ground,
+
+8
+00:00:25,197 --> 00:00:26,980
+they probably found the whole hill.
+
+9
+00:00:27,430 --> 00:00:29,360
+Each walker's path is called a chain.
+
+10
+00:00:29,810 --> 00:00:34,071
+Let's start four chains on our
+repair shop hill: at five, thirty,
+
+11
+00:00:34,071 --> 00:00:35,710
+sixty and ninety percent.
+
+12
+00:00:36,160 --> 00:00:40,356
+Now let's draw a picture for each chain.
+Step number goes along the bottom.
+
+13
+00:00:40,356 --> 00:00:41,810
+The rate goes up the side.
+
+14
+00:00:42,260 --> 00:00:47,170
+This picture is called a trace plot. It
+traces where the walker stood at each step.
+
+15
+00:00:47,620 --> 00:00:51,599
+First, a good run. Each step moves
+the rate by about ten percent,
+
+16
+00:00:51,599 --> 00:00:56,680
+for example from twenty to thirty percent,
+and each chain takes two thousand steps.
+
+17
+00:00:57,130 --> 00:01:00,570
+Look at the traces. The chain
+from ninety drops quickly.
+
+18
+00:01:00,570 --> 00:01:02,720
+The chain from five climbs quickly.
+
+19
+00:01:03,170 --> 00:01:08,268
+After a short while, all four colours
+wiggle up and down over the same band,
+
+20
+00:01:08,268 --> 00:01:10,280
+roughly five to sixty percent.
+
+21
+00:01:10,730 --> 00:01:14,682
+They overlap so well that they
+look like one fuzzy caterpillar.
+
+22
+00:01:14,682 --> 00:01:16,940
+That is what good mixing looks like.
+
+23
+00:01:17,390 --> 00:01:20,653
+The four chain means are
+twenty four, twenty five,
+
+24
+00:01:20,653 --> 00:01:23,720
+twenty six and twenty
+five percent. They agree.
+
+25
+00:01:24,170 --> 00:01:28,745
+Now, a bad run. The steps are tiny,
+about half of one percent each,
+
+26
+00:01:28,745 --> 00:01:31,750
+and each chain takes
+only two hundred steps.
+
+27
+00:01:32,200 --> 00:01:36,380
+Look at these traces. Each chain
+crawls slowly, like a snail.
+
+28
+00:01:36,830 --> 00:01:39,617
+The chain from ninety is
+still up near eighty.
+
+29
+00:01:39,617 --> 00:01:41,980
+The chain from five is still near five.
+
+30
+00:01:42,430 --> 00:01:46,789
+The four lines never meet. The
+chain means are five, sixteen,
+
+31
+00:01:46,789 --> 00:01:49,290
+fifty six and eighty three percent.
+
+32
+00:01:49,740 --> 00:01:52,870
+Each chain describes a different
+hill. None of them is right.
+
+33
+00:01:53,320 --> 00:01:56,820
+To put this in one number, we
+compare two kinds of spread.
+
+34
+00:01:57,270 --> 00:02:01,140
+The spread within each chain:
+how much one walker moves around.
+
+35
+00:02:01,590 --> 00:02:05,610
+The spread between chains: how far
+apart the walkers' averages are.
+
+36
+00:02:06,060 --> 00:02:08,246
+If all chains explore the same hill,
+
+37
+00:02:08,246 --> 00:02:11,890
+the between spread is small
+compared with the within spread.
+
+38
+00:02:12,340 --> 00:02:16,820
+This comparison is called R-hat: a
+letter R with a small hat on top.
+
+39
+00:02:17,270 --> 00:02:21,930
+R-hat is one when the chains agree, and
+grows bigger than one when they disagree.
+
+40
+00:02:22,380 --> 00:02:25,770
+For the good run, R-hat
+is one point zero zero,
+
+41
+00:02:25,770 --> 00:02:29,160
+after we drop each chain's
+first short stretch.
+
+42
+00:02:29,610 --> 00:02:32,320
+For the bad run, R-hat is about seven.
+
+43
+00:02:32,770 --> 00:02:34,298
+A common rule of thumb:
+
+44
+00:02:34,298 --> 00:02:38,750
+trust the chains only when R-hat
+is below about one point zero one.
+
+45
+00:02:39,200 --> 00:02:41,630
+Here is the short version, in words.
+
+46
+00:02:42,080 --> 00:02:46,368
+R-hat compares the spread between
+chains with the spread within chains.
+
+47
+00:02:46,368 --> 00:02:48,120
+Close to one means agreement.
+
+48
+00:02:48,570 --> 00:02:53,591
+In everyday words: if walkers who started
+far apart now tell the same story,
+
+49
+00:02:53,591 --> 00:02:54,780
+believe the story.
+
+50
+00:02:55,230 --> 00:02:59,876
+What can you do if the check fails? Run
+longer chains, change the step size,
+
+51
+00:02:59,876 --> 00:03:01,160
+or rethink the model.
+
+52
+00:03:01,610 --> 00:03:04,193
+And throw away the first
+stretch of each chain,
+
+53
+00:03:04,193 --> 00:03:08,700
+while the walkers were still travelling
+from their starts. This is called warm-up.
+
+54
+00:03:09,150 --> 00:03:13,959
+What is it for? These checks tell you
+whether your MCMC draws can be trusted,
+
+55
+00:03:13,959 --> 00:03:15,770
+before you report any number.
+
+56
+00:03:16,220 --> 00:03:20,750
+Here is a common trap. Passing the checks
+does not prove the chains are right.
+
+57
+00:03:21,200 --> 00:03:24,542
+If every walker misses the
+same hidden part of the hill,
+
+58
+00:03:24,542 --> 00:03:26,630
+they will agree and still be wrong.
+
+59
+00:03:27,080 --> 00:03:31,397
+So start chains far apart, look at
+the trace plots with your own eyes,
+
+60
+00:03:31,397 --> 00:03:34,480
+and use R-hat as a warning
+light, not a guarantee.
+
+61
+00:03:34,930 --> 00:03:38,857
+In one sentence: run several
+chains from different starts,
+
+62
+00:03:38,857 --> 00:03:43,190
+and trust them only when their
+traces mix and R-hat is near one.

@@ -1,0 +1,323 @@
+1
+00:00:00,800 --> 00:00:05,032
+Imagine you have grouped your six bicycle
+stations and are ready to plan their
+
+2
+00:00:05,032 --> 00:00:05,520
+services.
+
+3
+00:00:05,970 --> 00:00:09,740
+But what if one station had not been
+included in your collected numbers?
+
+4
+00:00:10,190 --> 00:00:13,290
+Would the remaining stations
+still form the same groups?
+
+5
+00:00:13,740 --> 00:00:18,170
+Let's bring back our six station dots,
+with departures across and returns up.
+
+6
+00:00:18,620 --> 00:00:22,830
+Run k-means with two starting
+centres, one at D and one at F.
+
+7
+00:00:23,280 --> 00:00:28,770
+When the centres stop moving, A,
+B, C, D and E belong together,
+
+8
+00:00:28,770 --> 00:00:30,600
+while F stands alone.
+
+9
+00:00:31,050 --> 00:00:35,396
+Our final inertia, the total squared
+distance to assigned centres,
+
+10
+00:00:35,396 --> 00:00:36,910
+is forty-one point six.
+
+11
+00:00:37,360 --> 00:00:41,810
+Imagine putting six cards into a bag,
+with one station's letter on each card.
+
+12
+00:00:42,260 --> 00:00:45,760
+Shake the bag and draw five
+cards without putting any back.
+
+13
+00:00:46,210 --> 00:00:50,150
+We now have a smaller collection
+containing five different stations.
+
+14
+00:00:50,600 --> 00:00:55,690
+Taking smaller collections from our original
+data in this way is called subsampling.
+
+15
+00:00:56,140 --> 00:00:59,800
+We can use these smaller collections to
+check whether our groups keep appearing.
+
+16
+00:01:00,250 --> 00:01:05,451
+How consistently our stations group together
+when the data changes is called cluster
+
+17
+00:01:05,451 --> 00:01:06,070
+stability.
+
+18
+00:01:06,520 --> 00:01:11,290
+Let's perform our first trial, meaning
+one complete attempt to check our groups.
+
+19
+00:01:11,740 --> 00:01:15,190
+Our first five cards contain
+every station except A.
+
+20
+00:01:15,640 --> 00:01:19,830
+Hide A's dot and return both centres
+to their original starting positions.
+
+21
+00:01:20,280 --> 00:01:26,690
+In round one, B, C, D and E join
+blue, while F joins orange.
+
+22
+00:01:27,140 --> 00:01:30,490
+The blue centre moves to five
+departures and two returns.
+
+23
+00:01:30,940 --> 00:01:35,110
+The orange centre stays at nine
+departures and six returns.
+
+24
+00:01:35,560 --> 00:01:37,020
+Our inertia is twenty-eight.
+
+25
+00:01:37,470 --> 00:01:41,160
+In round two, neither the
+groups nor the centres change.
+
+26
+00:01:41,610 --> 00:01:44,820
+Save these groups and bring
+all six station dots back.
+
+27
+00:01:45,270 --> 00:01:50,240
+In our second trial, the five cards
+contain every station except B.
+
+28
+00:01:50,690 --> 00:01:54,710
+Reset the centres to the same
+starting positions as before.
+
+29
+00:01:55,160 --> 00:02:01,660
+In round one, A, C, D and E join
+blue, while F joins orange.
+
+30
+00:02:02,110 --> 00:02:06,839
+The blue centre moves to four point seven
+five departures and one point seven five
+
+31
+00:02:06,839 --> 00:02:07,300
+returns.
+
+32
+00:02:07,750 --> 00:02:12,930
+The orange centre stays at F, and our
+inertia is thirty-five point five.
+
+33
+00:02:13,380 --> 00:02:16,970
+In round two, nothing changes,
+so save these groups too.
+
+34
+00:02:17,420 --> 00:02:22,190
+In our third trial, the five cards
+contain every station except D.
+
+35
+00:02:22,640 --> 00:02:27,960
+Although D is missing, we keep its original
+position as our blue starting centre.
+
+36
+00:02:28,410 --> 00:02:34,600
+In round one, A, B, C and E join
+blue, while F joins orange.
+
+37
+00:02:35,050 --> 00:02:39,230
+The blue centre moves to three point
+five departures and two returns.
+
+38
+00:02:39,680 --> 00:02:44,050
+The orange centre stays at F,
+and our inertia is thirty-one.
+
+39
+00:02:44,500 --> 00:02:48,900
+But in round two, E discovers that
+the orange centre is now closer.
+
+40
+00:02:49,350 --> 00:02:53,380
+E changes groups, leaving A,
+B and C together in blue.
+
+41
+00:02:53,830 --> 00:02:57,390
+The blue centre moves to two
+departures and two returns.
+
+42
+00:02:57,840 --> 00:03:02,300
+The orange centre moves to eight point
+five departures and four returns.
+
+43
+00:03:02,750 --> 00:03:05,173
+Our inertia falls to twelve point five,
+
+44
+00:03:05,173 --> 00:03:08,030
+and round three confirms
+that nothing changes.
+
+45
+00:03:08,480 --> 00:03:11,400
+Place our three finished
+groupings side by side.
+
+46
+00:03:11,850 --> 00:03:16,070
+Stations C and E were both
+present in all three trials.
+
+47
+00:03:16,520 --> 00:03:21,000
+They belonged to the same group twice,
+but the third trial separated them.
+
+48
+00:03:21,450 --> 00:03:25,445
+Divide two by three and express
+the result as a percentage,
+
+49
+00:03:25,445 --> 00:03:27,680
+giving about sixty-seven percent.
+
+50
+00:03:28,130 --> 00:03:32,586
+Stations E and F belonged together
+only once in three trials,
+
+51
+00:03:32,586 --> 00:03:35,070
+giving about thirty-three percent.
+
+52
+00:03:35,520 --> 00:03:39,830
+Now look at A and C, which were
+both present in only two trials.
+
+53
+00:03:40,280 --> 00:03:43,570
+They stayed together both times,
+giving one hundred percent.
+
+54
+00:03:44,020 --> 00:03:46,160
+We can write our rule as a short formula.
+
+55
+00:03:46,610 --> 00:03:51,322
+Together-rate equals the number of trials
+sharing a group divided by the number of
+
+56
+00:03:51,322 --> 00:03:53,620
+trials where both stations were present.
+
+57
+00:03:54,070 --> 00:03:58,580
+Multiply that result by one hundred
+to express it as a percentage.
+
+58
+00:03:59,030 --> 00:04:04,290
+Now let the computer draw new collections
+and discover their groups many times.
+
+59
+00:04:04,740 --> 00:04:08,490
+Watch our table of together-rates
+update as more trials finish.
+
+60
+00:04:08,940 --> 00:04:13,747
+Pairs with consistently high together-rates
+are less sensitive to which stations we
+
+61
+00:04:13,747 --> 00:04:14,210
+include.
+
+62
+00:04:14,660 --> 00:04:18,415
+This helps you find groups that are more
+dependable when your collected data
+
+63
+00:04:18,415 --> 00:04:18,810
+changes.
+
+64
+00:04:19,260 --> 00:04:19,961
+Be careful:
+
+65
+00:04:19,961 --> 00:04:25,190
+even a grouping that appears repeatedly
+may not be useful for your real situation.
+
+66
+00:04:25,640 --> 00:04:26,134
+Remember:
+
+67
+00:04:26,134 --> 00:04:30,740
+cluster stability checks whether stations
+keep belonging together when we change the
+
+68
+00:04:30,740 --> 00:04:32,660
+data and discover the groups again.

@@ -1,0 +1,321 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:08,990
+Now imagine that we change the
+order to: the cup red fell.
+
+3
+00:00:09,440 --> 00:00:14,750
+Both sentences contain the same four tokens,
+but the second sentence sounds wrong.
+
+4
+00:00:15,200 --> 00:00:17,430
+How does the model know
+that the order has changed?
+
+5
+00:00:17,880 --> 00:00:21,320
+Let us place both sentences on
+the screen, one above the other.
+
+6
+00:00:21,770 --> 00:00:27,160
+Below each token, draw its original vector
+as four circles containing numbers.
+
+7
+00:00:27,610 --> 00:00:33,170
+Red contains zero, one,
+zero, zero in both sentences.
+
+8
+00:00:33,620 --> 00:00:38,910
+Cup contains zero, zero,
+one, zero in both sentences.
+
+9
+00:00:39,360 --> 00:00:43,850
+Watch these two tokens exchange places
+while keeping their original numbers.
+
+10
+00:00:44,300 --> 00:00:47,630
+Their positions change, but
+their vectors do not change.
+
+11
+00:00:48,080 --> 00:00:51,438
+Now follow fell through our
+familiar attention network,
+
+12
+00:00:51,438 --> 00:00:53,270
+using head one without a mask.
+
+13
+00:00:53,720 --> 00:00:58,930
+In the first sentence, its scaled
+scores are zero, zero, one, zero.
+
+14
+00:00:59,380 --> 00:01:04,730
+In the second sentence, its scaled
+scores are zero, one, zero, zero.
+
+15
+00:01:05,180 --> 00:01:10,320
+Cup still receives approximately forty-seven
+point five percent of the attention.
+
+16
+00:01:10,770 --> 00:01:13,690
+Both sentences produce
+the same output for fell.
+
+17
+00:01:14,140 --> 00:01:19,740
+That output contains approximately zero
+point nine five one and zero point three
+
+18
+00:01:19,740 --> 00:01:20,440
+five zero.
+
+19
+00:01:20,890 --> 00:01:23,867
+The attention network
+mixes the same information,
+
+20
+00:01:23,867 --> 00:01:26,480
+even though the tokens
+have changed places.
+
+21
+00:01:26,930 --> 00:01:30,330
+Imagine four people sitting
+in four numbered seats.
+
+22
+00:01:30,780 --> 00:01:34,460
+Each person has a name, but each
+seat also has its own number.
+
+23
+00:01:34,910 --> 00:01:38,021
+When someone changes seats,
+their name stays the same,
+
+24
+00:01:38,021 --> 00:01:39,750
+but their seat number changes.
+
+25
+00:01:40,200 --> 00:01:44,120
+We can give our model similar information
+about where each token appears.
+
+26
+00:01:44,570 --> 00:01:46,290
+This is called position information.
+
+27
+00:01:46,740 --> 00:01:50,260
+Let us give each position its
+own vector of four numbers.
+
+28
+00:01:50,710 --> 00:01:55,070
+The first position contains
+zero, zero, zero, zero.
+
+29
+00:01:55,520 --> 00:01:59,660
+The second position contains
+zero, zero, one, zero.
+
+30
+00:02:00,110 --> 00:02:04,150
+The third position contains
+zero, zero, two, zero.
+
+31
+00:02:04,600 --> 00:02:08,730
+The fourth position contains
+zero, zero, three, zero.
+
+32
+00:02:09,180 --> 00:02:11,870
+These groups of numbers are
+called position vectors.
+
+33
+00:02:12,320 --> 00:02:16,750
+Watch each position vector appear above
+the token sitting in that position.
+
+34
+00:02:17,200 --> 00:02:20,496
+We add each position vector
+to the original token vector,
+
+35
+00:02:20,496 --> 00:02:22,230
+one matching number at a time.
+
+36
+00:02:22,680 --> 00:02:25,720
+In our first sentence, red
+sits in the second position.
+
+37
+00:02:26,170 --> 00:02:30,290
+Adding its two vectors gives
+zero, one, one, zero. Careful:
+
+38
+00:02:30,290 --> 00:02:34,270
+the third place now mixes two
+meanings, cup and position.
+
+39
+00:02:34,720 --> 00:02:40,300
+Cup sits in the third position, so its
+new vector is zero, zero, three, zero.
+
+40
+00:02:40,750 --> 00:02:46,390
+Fell sits in the fourth position, so its
+new vector is zero, zero, three, one.
+
+41
+00:02:46,840 --> 00:02:51,979
+The first token keeps its original vector
+because its position vector contains only
+
+42
+00:02:51,979 --> 00:02:52,350
+zeros.
+
+43
+00:02:52,800 --> 00:02:57,380
+Send these new vectors through the same
+networks that create queries and keys.
+
+44
+00:02:57,830 --> 00:03:02,130
+The new query for fell
+contains two, six, zero, zero.
+
+45
+00:03:02,580 --> 00:03:06,830
+The new key for red contains
+one, one, zero, zero.
+
+46
+00:03:07,280 --> 00:03:12,220
+Multiply the matching numbers and add
+the results: two plus six makes eight.
+
+47
+00:03:12,670 --> 00:03:15,200
+Divide eight by two to get
+a scaled score of four.
+
+48
+00:03:15,650 --> 00:03:19,740
+The four scaled scores are
+now zero, four, three, three.
+
+49
+00:03:20,190 --> 00:03:24,440
+Now exchange red and cup, but leave
+the position vectors in their places.
+
+50
+00:03:24,890 --> 00:03:30,470
+Cup moves to the second position, giving
+it the new vector zero, zero, two, zero.
+
+51
+00:03:30,920 --> 00:03:36,240
+Red moves to the third position, giving
+it the new vector zero, one, two, zero.
+
+52
+00:03:36,690 --> 00:03:41,300
+The query for fell stays the same,
+but the keys for red and cup change.
+
+53
+00:03:41,750 --> 00:03:45,870
+The new key for red contains
+two, one, zero, zero.
+
+54
+00:03:46,320 --> 00:03:51,250
+Multiply the matching numbers and add
+the results: four plus six makes ten.
+
+55
+00:03:51,700 --> 00:03:54,510
+Divide ten by two to get
+a scaled score of five.
+
+56
+00:03:54,960 --> 00:03:59,370
+Our four scaled scores are
+now zero, two, five, three.
+
+57
+00:03:59,820 --> 00:04:02,646
+Softmax now gives different
+attention weights,
+
+58
+00:04:02,646 --> 00:04:05,840
+so fell receives a different
+mixture of information.
+
+59
+00:04:06,290 --> 00:04:09,850
+We can write our position
+calculation as one short formula.
+
+60
+00:04:10,300 --> 00:04:15,210
+New input vector equals original
+token vector plus position vector.
+
+61
+00:04:15,660 --> 00:04:20,481
+Position information helps the model
+distinguish sentences containing the same
+
+62
+00:04:20,481 --> 00:04:22,150
+tokens in different orders.
+
+63
+00:04:22,600 --> 00:04:26,273
+Real models use different methods
+for adding position information,
+
+64
+00:04:26,273 --> 00:04:29,000
+and our small numbers are
+only teaching examples.
+
+65
+00:04:29,450 --> 00:04:33,523
+Remember: position information
+tells the model where tokens appear,
+
+66
+00:04:33,523 --> 00:04:35,590
+not just which tokens are present.

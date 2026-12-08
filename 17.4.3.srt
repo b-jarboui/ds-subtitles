@@ -1,0 +1,266 @@
+1
+00:00:00,800 --> 00:00:04,580
+Imagine you watch Central train
+station's temperature every ten minutes.
+
+2
+00:00:05,020 --> 00:00:09,570
+Sometimes an earlier reading helps predict
+the next temperature, and sometimes not.
+
+3
+00:00:10,020 --> 00:00:12,660
+How can a computer choose
+which old numbers to keep?
+
+4
+00:00:13,110 --> 00:00:18,480
+Central's three light-blue reading cards
+sit in time order, making a sequence.
+
+5
+00:00:18,930 --> 00:00:22,910
+At nine o'clock, Central reads
+twenty-one degrees Celsius.
+
+6
+00:00:23,360 --> 00:00:27,950
+At nine ten, twenty-two, and at
+nine twenty, twenty-one again.
+
+7
+00:00:28,400 --> 00:00:34,711
+To keep numbers small, subtract twenty
+to count degrees above twenty: one, two,
+
+8
+00:00:34,711 --> 00:00:35,350
+and one.
+
+9
+00:00:35,800 --> 00:00:39,200
+Imagine carrying one memory
+number from reading to reading.
+
+10
+00:00:39,650 --> 00:00:41,920
+It is a running summary,
+not a temperature.
+
+11
+00:00:42,370 --> 00:00:46,250
+At each reading, choose how much
+of it to keep, from zero to one.
+
+12
+00:00:46,700 --> 00:00:51,950
+One keeps everything, zero point
+five keeps half, and zero clears it.
+
+13
+00:00:52,400 --> 00:00:54,330
+Then add a fresh amount
+from the new reading.
+
+14
+00:00:54,780 --> 00:00:58,340
+A network built this way keeps
+short-term clues for a long time.
+
+15
+00:00:58,790 --> 00:01:02,100
+We call it a long short-term
+memory network, or LSTM.
+
+16
+00:01:02,550 --> 00:01:06,440
+Below the cards, circles called
+neurons form this neural network.
+
+17
+00:01:06,890 --> 00:01:11,250
+Three columns make the input layer,
+the hidden layer, and the output layer.
+
+18
+00:01:11,700 --> 00:01:16,700
+Lines link these layers left to right, with
+weights that multiply passing numbers.
+
+19
+00:01:17,150 --> 00:01:18,960
+Cyan lines are positive weights,
+
+20
+00:01:18,960 --> 00:01:22,070
+and pink lines are negative
+weights that flip the sign.
+
+21
+00:01:22,520 --> 00:01:24,360
+Thicker lines mean bigger weights.
+
+22
+00:01:24,810 --> 00:01:28,450
+One top circle holds our memory
+number: the memory cell.
+
+23
+00:01:28,900 --> 00:01:33,980
+Hidden neurons called gates give a value
+from zero to one that sets how much passes.
+
+24
+00:01:34,430 --> 00:01:38,340
+The gate that sets how much old
+memory stays is the forget gate.
+
+25
+00:01:38,790 --> 00:01:43,620
+Be careful with the name: one keeps
+everything, and zero clears the cell.
+
+26
+00:01:44,070 --> 00:01:49,420
+Another gate, the input gate, usually
+scales each reading into the fresh amount.
+
+27
+00:01:49,870 --> 00:01:54,770
+Here, the fresh amount matches
+each reading: one, two, and one.
+
+28
+00:01:55,220 --> 00:01:56,900
+Start the memory cell at zero.
+
+29
+00:01:57,350 --> 00:02:01,770
+At nine o'clock, the first reading,
+one, enters the input layer.
+
+30
+00:02:02,220 --> 00:02:06,510
+The forget gate value is
+one: zero times one is zero.
+
+31
+00:02:06,960 --> 00:02:10,160
+Add the fresh amount, one,
+and the cell holds one.
+
+32
+00:02:10,610 --> 00:02:14,880
+The cell passes one forward to nine
+ten, where the reading is two.
+
+33
+00:02:15,330 --> 00:02:19,600
+In our example, the forget gate's
+learned weights give a value of one here.
+
+34
+00:02:20,050 --> 00:02:21,480
+One times one keeps one.
+
+35
+00:02:21,930 --> 00:02:25,110
+Add the fresh amount, two,
+and the cell holds three.
+
+36
+00:02:25,560 --> 00:02:30,270
+The cell passes three forward to nine
+twenty, where the reading is one.
+
+37
+00:02:30,720 --> 00:02:35,070
+Here the forget gate's learned weights
+give a value of zero point five, or half.
+
+38
+00:02:35,520 --> 00:02:40,420
+Half of three, or three times zero
+point five, keeps one point five.
+
+39
+00:02:40,870 --> 00:02:44,920
+Add the fresh amount, one, and
+the cell holds two point five.
+
+40
+00:02:45,370 --> 00:02:48,293
+The cell holds one, three,
+and two point five:
+
+41
+00:02:48,293 --> 00:02:52,550
+a different memory rule from the
+last lesson, so different numbers.
+
+42
+00:02:53,000 --> 00:02:54,738
+A third gate, the output gate,
+
+43
+00:02:54,738 --> 00:02:59,140
+chooses how much of the cell goes on to
+the output layer for the prediction.
+
+44
+00:02:59,590 --> 00:03:04,180
+As a formula, first multiply the old
+memory cell by the forget gate value.
+
+45
+00:03:04,630 --> 00:03:07,380
+Then add the fresh amount
+to get the new memory cell.
+
+46
+00:03:07,830 --> 00:03:12,290
+Use an LSTM when early clues
+still matter many steps later.
+
+47
+00:03:12,740 --> 00:03:18,000
+That fits temperatures, speech, or text
+where earlier events shape the next step.
+
+48
+00:03:18,450 --> 00:03:23,491
+A common trap is thinking a forget gate
+value of zero always leaves the cell at
+
+49
+00:03:23,491 --> 00:03:23,810
+zero.
+
+50
+00:03:24,260 --> 00:03:27,190
+Test that at nine twenty,
+starting from three.
+
+51
+00:03:27,640 --> 00:03:30,520
+Three times zero clears
+the old cell to zero.
+
+52
+00:03:30,970 --> 00:03:34,630
+Still, adding the fresh amount,
+one, leaves the cell at one.
+
+53
+00:03:35,080 --> 00:03:36,620
+Over long sequences,
+
+54
+00:03:36,620 --> 00:03:41,550
+repeated forget gate values below
+one can also fade early clues.
+
+55
+00:03:42,000 --> 00:03:47,950
+An LSTM uses a forget gate to keep useful
+old memory, then adds a fresh amount.

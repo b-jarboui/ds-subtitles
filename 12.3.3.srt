@@ -1,0 +1,381 @@
+1
+00:00:00,800 --> 00:00:03,020
+Imagine you run the used-bike shop again.
+
+2
+00:00:03,470 --> 00:00:05,873
+Your price rule still makes mistakes,
+
+3
+00:00:05,873 --> 00:00:08,990
+and a friend offers you
+many more sales records.
+
+4
+00:00:09,440 --> 00:00:12,713
+Collecting them would take
+weeks. So here is the question:
+
+5
+00:00:12,713 --> 00:00:14,350
+will more data actually help?
+
+6
+00:00:14,800 --> 00:00:16,470
+Let's find out before you spend the time.
+
+7
+00:00:16,920 --> 00:00:22,000
+In the last lesson we met two rules. The
+stiff rule is a straight yellow line.
+
+8
+00:00:22,450 --> 00:00:26,000
+The bendy rule is pink, and
+it wiggles through every dot.
+
+9
+00:00:26,450 --> 00:00:30,946
+We will train each rule on six bikes,
+then twelve, then twenty-four,
+
+10
+00:00:30,946 --> 00:00:32,070
+then forty-eight.
+
+11
+00:00:32,520 --> 00:00:34,690
+Each time, we measure two errors.
+
+12
+00:00:35,140 --> 00:00:37,122
+The first is the training error.
+
+13
+00:00:37,122 --> 00:00:40,900
+It shows how badly the rule
+misses the bikes it learned from.
+
+14
+00:00:41,350 --> 00:00:46,744
+We square each miss, which means we multiply
+it by itself, so big misses count more.
+
+15
+00:00:46,744 --> 00:00:48,350
+Then we take the average.
+
+16
+00:00:48,800 --> 00:00:52,910
+The second error checks the rule on
+bikes we kept aside, which it never saw.
+
+17
+00:00:53,360 --> 00:00:56,670
+We call it the validation error.
+To validate means to check.
+
+18
+00:00:57,120 --> 00:00:59,940
+It tells you how the rule will
+do on your customers' new bikes.
+
+19
+00:01:00,390 --> 00:01:04,636
+Here is the picture. Along the
+bottom is the number of bikes.
+
+20
+00:01:04,636 --> 00:01:07,560
+Up the side is the error. Lower is better.
+
+21
+00:01:08,010 --> 00:01:12,320
+A dashed line sits at one. This is
+the noise floor from the last lesson.
+
+22
+00:01:12,770 --> 00:01:16,296
+Noise is the part of a price
+that no rule can predict,
+
+23
+00:01:16,296 --> 00:01:18,320
+like hidden wear or plain luck.
+
+24
+00:01:18,770 --> 00:01:21,800
+So on new bikes, no rule
+can get an error below one.
+
+25
+00:01:22,250 --> 00:01:24,890
+Think of a student with a
+pile of practice questions.
+
+26
+00:01:25,340 --> 00:01:29,473
+With only a few questions, the
+student can memorize every answer.
+
+27
+00:01:29,473 --> 00:01:31,380
+Then the real exam goes badly.
+
+28
+00:01:31,830 --> 00:01:34,667
+With many questions,
+memorizing no longer works.
+
+29
+00:01:34,667 --> 00:01:37,150
+The student has to learn the real pattern.
+
+30
+00:01:37,600 --> 00:01:42,752
+A picture that tracks both errors as the
+pile of examples grows is called a learning
+
+31
+00:01:42,752 --> 00:01:43,120
+curve.
+
+32
+00:01:43,570 --> 00:01:47,329
+Let's draw one for the bendy
+rule first. It gets two lines:
+
+33
+00:01:47,329 --> 00:01:49,750
+a training line and a validation line.
+
+34
+00:01:50,200 --> 00:01:55,320
+With six bikes, its training error is
+zero, because it passes through every dot.
+
+35
+00:01:55,770 --> 00:01:59,720
+But its validation error is five.
+That is five times the floor.
+
+36
+00:02:00,170 --> 00:02:04,740
+The distance between the two lines is
+called the gap. Here the gap is five.
+
+37
+00:02:05,190 --> 00:02:10,110
+Now add more bikes. The training line creeps
+up, and the validation line comes down.
+
+38
+00:02:10,560 --> 00:02:11,927
+With forty-eight bikes,
+
+39
+00:02:11,927 --> 00:02:16,680
+the training error is zero point six and
+the validation error is one point four.
+
+40
+00:02:17,130 --> 00:02:19,290
+The gap is only zero point eight.
+
+41
+00:02:19,740 --> 00:02:22,602
+Why does the training error
+go up? With more bikes,
+
+42
+00:02:22,602 --> 00:02:25,240
+the rule cannot pass
+through every dot anymore.
+
+43
+00:02:25,690 --> 00:02:29,680
+Why does the validation error go
+down? The rule can no longer memorize,
+
+44
+00:02:29,680 --> 00:02:31,760
+so it has to follow the real pattern.
+
+45
+00:02:32,210 --> 00:02:35,860
+Notice that the training line sits
+below the floor. That is allowed.
+
+46
+00:02:36,310 --> 00:02:39,329
+The rule has memorized
+the luck in its own bikes.
+
+47
+00:02:39,329 --> 00:02:42,040
+Only on new bikes is
+the floor a hard limit.
+
+48
+00:02:42,490 --> 00:02:44,895
+The validation line, at one point four,
+
+49
+00:02:44,895 --> 00:02:49,890
+is near the floor of one and still coming
+down. More bikes would bring it closer.
+
+50
+00:02:50,340 --> 00:02:52,460
+Now the stiff rule gets its two lines.
+
+51
+00:02:52,910 --> 00:02:55,529
+With our six bikes, its
+training error is two,
+
+52
+00:02:55,529 --> 00:02:58,490
+and its validation error is
+about three point eight.
+
+53
+00:02:58,940 --> 00:03:03,186
+With forty-eight bikes, both are
+two point one. The two lines meet,
+
+54
+00:03:03,186 --> 00:03:04,390
+so there is no gap.
+
+55
+00:03:04,840 --> 00:03:08,430
+But look at where they meet: at two
+point one, about twice the floor.
+
+56
+00:03:08,880 --> 00:03:12,140
+And both lines have gone flat. More
+bikes will not bring them down.
+
+57
+00:03:12,590 --> 00:03:15,942
+The real prices bend, and a
+straight line cannot bend.
+
+58
+00:03:15,942 --> 00:03:17,990
+It is too stiff for this pattern.
+
+59
+00:03:18,440 --> 00:03:19,826
+So at forty-eight bikes,
+
+60
+00:03:19,826 --> 00:03:23,810
+the bendy rule's one point four
+beats the stiff rule's two point one.
+
+61
+00:03:24,260 --> 00:03:28,460
+In short, the gap equals the validation
+error minus the training error.
+
+62
+00:03:28,910 --> 00:03:31,375
+For the bendy rule at forty-eight bikes,
+
+63
+00:03:31,375 --> 00:03:35,010
+one point four minus zero point
+six gives zero point eight.
+
+64
+00:03:35,460 --> 00:03:38,670
+So what are learning curves for? They
+tell you where to spend your effort.
+
+65
+00:03:39,120 --> 00:03:42,539
+Say the gap is big, and it
+shrinks as you add bikes.
+
+66
+00:03:42,539 --> 00:03:46,550
+The rule is memorizing its bikes.
+This is called overfitting.
+
+67
+00:03:47,000 --> 00:03:48,300
+More data will help.
+
+68
+00:03:48,750 --> 00:03:53,430
+Now say the two lines meet early, go
+flat and stay high above the floor.
+
+69
+00:03:53,430 --> 00:03:56,810
+The rule is too simple. This
+is called underfitting.
+
+70
+00:03:57,260 --> 00:04:00,710
+More data will not help.
+Use a bendier rule instead.
+
+71
+00:04:01,160 --> 00:04:01,890
+Now, the trap.
+
+72
+00:04:02,340 --> 00:04:07,720
+A closed gap feels like success. But the
+stiff rule closed its gap at a poor level.
+
+73
+00:04:08,170 --> 00:04:12,990
+Always compare where the lines end up
+with the floor, not just with each other.
+
+74
+00:04:13,440 --> 00:04:16,526
+There is one more catch. To
+keep our picture smooth,
+
+75
+00:04:16,526 --> 00:04:18,840
+we averaged many random draws of bikes.
+
+76
+00:04:19,290 --> 00:04:22,120
+A real shop has only one
+set of kept-aside bikes.
+
+77
+00:04:22,570 --> 00:04:28,140
+With few bikes, that one set can be lucky
+or unlucky, so your lines can jump around.
+
+78
+00:04:28,140 --> 00:04:29,930
+The next lesson fixes that.
+
+79
+00:04:30,380 --> 00:04:32,842
+In Try it, slide the number of bikes.
+
+80
+00:04:32,842 --> 00:04:37,700
+Find where the bendy rule's validation
+line drops below the stiff rule's.
+
+81
+00:04:38,150 --> 00:04:42,412
+Recap: a learning curve tracks training
+and validation error as data grows,
+
+82
+00:04:42,412 --> 00:04:45,310
+and tells you whether more
+data will fix your rule.

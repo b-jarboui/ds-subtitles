@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:04,209
+Back on the foggy hillside. You
+want to reach the valley floor,
+
+2
+00:00:04,209 --> 00:00:05,400
+but you cannot see it.
+
+3
+00:00:05,850 --> 00:00:11,509
+A sensible plan: feel which way is steepest
+uphill, take a small step the other way,
+
+4
+00:00:11,509 --> 00:00:12,250
+and repeat.
+
+5
+00:00:12,700 --> 00:00:14,530
+Let's do exactly that on our loss map.
+
+6
+00:00:14,980 --> 00:00:20,160
+We start at the flat line: step price
+zero, middle rent ten. The loss is eleven.
+
+7
+00:00:20,610 --> 00:00:25,270
+The gradient here is minus eight,
+minus six. It points uphill.
+
+8
+00:00:25,720 --> 00:00:30,120
+So we step the opposite way: the step
+price goes up, and the middle rent goes up.
+
+9
+00:00:30,570 --> 00:00:35,120
+How big a step? We choose a small one:
+one tenth of each number in the gradient.
+
+10
+00:00:35,570 --> 00:00:40,830
+One tenth of eight is zero point eight.
+One tenth of six is zero point six.
+
+11
+00:00:41,280 --> 00:00:45,740
+The new step price is zero plus
+zero point eight: zero point eight.
+
+12
+00:00:46,190 --> 00:00:50,570
+The new middle rent is ten plus
+zero point six: ten point six.
+
+13
+00:00:51,020 --> 00:00:54,535
+Let's check the new line. Its
+guesses are nine point eight,
+
+14
+00:00:54,535 --> 00:00:56,680
+ten point six and eleven point four.
+
+15
+00:00:57,130 --> 00:01:02,520
+The misses are plus zero point eight, minus
+zero point four and minus one point six.
+
+16
+00:01:02,970 --> 00:01:08,620
+Squared, they are zero point six four,
+zero point one six and two point five six.
+
+17
+00:01:09,060 --> 00:01:13,850
+The loss is three point three six. One
+step took it from eleven to about three.
+
+18
+00:01:14,300 --> 00:01:19,340
+On the rent picture, the flat line has tilted
+up and moved closer to all three dots.
+
+19
+00:01:19,790 --> 00:01:21,320
+Now repeat from the new spot.
+
+20
+00:01:21,770 --> 00:01:25,174
+We feel the ground again,
+the same way as before.
+
+21
+00:01:25,174 --> 00:01:29,690
+The gradient is now minus four
+point eight, minus two point four.
+
+22
+00:01:30,140 --> 00:01:33,640
+It is shorter than before, because
+the ground here is less steep.
+
+23
+00:01:34,090 --> 00:01:39,089
+One tenth of it is zero point four eight
+and zero point two four. We add them,
+
+24
+00:01:39,089 --> 00:01:39,730
+as before.
+
+25
+00:01:40,180 --> 00:01:44,410
+That moves us to step price one point two
+eight, middle rent ten point eight four.
+
+26
+00:01:44,860 --> 00:01:46,870
+The loss falls to about one point one.
+
+27
+00:01:47,320 --> 00:01:51,090
+The third step brings it to about
+zero point four. The fourth,
+
+28
+00:01:51,090 --> 00:01:52,550
+to about zero point one.
+
+29
+00:01:53,000 --> 00:01:56,480
+After ten steps, the loss is
+less than one thousandth.
+
+30
+00:01:56,930 --> 00:02:01,116
+The step price is almost two, and
+the middle rent is almost eleven:
+
+31
+00:02:01,116 --> 00:02:03,990
+the line almost passes
+through all three dots.
+
+32
+00:02:04,440 --> 00:02:09,383
+Notice: the steps got shorter on their own.
+Near the bottom the ground is flatter,
+
+33
+00:02:09,383 --> 00:02:11,010
+so the gradient is shorter.
+
+34
+00:02:11,460 --> 00:02:15,330
+This method is called gradient
+descent. Descent means going down.
+
+35
+00:02:15,780 --> 00:02:19,340
+The fraction we used, one tenth,
+is called the learning rate.
+
+36
+00:02:19,790 --> 00:02:23,556
+In a formula, for each knob:
+new value equals old value,
+
+37
+00:02:23,556 --> 00:02:27,390
+minus learning rate times that
+knob's partial derivative.
+
+38
+00:02:27,840 --> 00:02:32,770
+In words: read the uphill arrow, then step
+a small fraction of it the other way.
+
+39
+00:02:33,220 --> 00:02:36,720
+The minus sign is what
+turns uphill into downhill.
+
+40
+00:02:37,170 --> 00:02:42,446
+This is what it is for: almost every modern
+model, from a rent line to a chatbot,
+
+41
+00:02:42,446 --> 00:02:44,270
+learns its numbers this way.
+
+42
+00:02:44,720 --> 00:02:48,371
+A model with millions of knobs
+cannot try every setting.
+
+43
+00:02:48,371 --> 00:02:51,110
+But it can always feel the slope and step.
+
+44
+00:02:51,560 --> 00:02:55,540
+Here is a trap. Gradient descent
+stops wherever the ground is flat.
+
+45
+00:02:55,990 --> 00:02:59,090
+Our bowl has only one flat
+spot, the true bottom.
+
+46
+00:02:59,090 --> 00:03:01,430
+But some loss maps have several dips.
+
+47
+00:03:01,880 --> 00:03:04,750
+There, the walk can stop in a
+dip that is not the lowest one.
+
+48
+00:03:05,200 --> 00:03:09,440
+And the size of the learning rate
+matters a lot, as the next lesson shows.
+
+49
+00:03:09,890 --> 00:03:10,470
+In Try it,
+
+50
+00:03:10,470 --> 00:03:15,340
+press step and watch the dot walk down the
+map while the rent line swings toward the
+
+51
+00:03:15,340 --> 00:03:15,630
+dots.
+
+52
+00:03:16,080 --> 00:03:20,657
+Then start from a new spot and count how
+many steps it takes to get the loss under
+
+53
+00:03:20,657 --> 00:03:20,880
+one.
+
+54
+00:03:21,330 --> 00:03:21,693
+Recap:
+
+55
+00:03:21,693 --> 00:03:26,472
+gradient descent lowers the loss by
+repeatedly stepping a small fraction of the
+
+56
+00:03:26,472 --> 00:03:28,590
+gradient in the opposite direction.

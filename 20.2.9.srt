@@ -1,0 +1,384 @@
+1
+00:00:00,800 --> 00:00:05,423
+Imagine your campus writing assistant
+gives useful answers but needs a powerful
+
+2
+00:00:05,423 --> 00:00:05,950
+computer.
+
+3
+00:00:06,400 --> 00:00:11,870
+Can we teach a smaller model to give similar
+answers using fewer computer resources?
+
+4
+00:00:12,320 --> 00:00:16,820
+Here is our announcement: the library
+closes at six on Friday for cleaning.
+
+5
+00:00:17,270 --> 00:00:20,530
+A student asks: when does
+the library close on Friday?
+
+6
+00:00:20,980 --> 00:00:23,640
+Our larger model begins its
+answer with the word at.
+
+7
+00:00:24,090 --> 00:00:26,010
+Now the model must choose what comes next.
+
+8
+00:00:26,460 --> 00:00:31,900
+Look at three possible choices: the word
+six, the digit six, and the word seven.
+
+9
+00:00:32,350 --> 00:00:36,660
+The larger model gives the word six
+a probability of seventy percent.
+
+10
+00:00:37,110 --> 00:00:39,710
+The digit six receives twenty percent.
+
+11
+00:00:40,160 --> 00:00:43,090
+And the word seven receives ten percent.
+
+12
+00:00:43,540 --> 00:00:47,900
+Notice that the model gives us more
+information than just its most likely choice.
+
+13
+00:00:48,350 --> 00:00:52,130
+It also shows that another way of
+writing six is a reasonable answer.
+
+14
+00:00:52,580 --> 00:00:56,807
+Imagine a teacher helping a student
+understand several possible answers,
+
+15
+00:00:56,807 --> 00:00:58,510
+rather than showing only one.
+
+16
+00:00:58,960 --> 00:01:01,980
+We can use a larger model as
+a teacher in the same way.
+
+17
+00:01:02,430 --> 00:01:07,200
+Teaching a smaller model to imitate a
+larger model is called distillation.
+
+18
+00:01:07,650 --> 00:01:11,210
+We call the larger model the teacher
+and the smaller model the student.
+
+19
+00:01:11,660 --> 00:01:15,790
+Draw both models as columns of
+connected circles called neurons.
+
+20
+00:01:16,240 --> 00:01:20,330
+Our teacher has one billion weights,
+which are the numbers on its connections.
+
+21
+00:01:20,780 --> 00:01:25,120
+Our student has one hundred million
+weights, ten times fewer than the teacher.
+
+22
+00:01:25,570 --> 00:01:29,010
+Send the same announcement and
+question through both networks.
+
+23
+00:01:29,460 --> 00:01:32,840
+The teacher's weights remain
+unchanged while the student learns.
+
+24
+00:01:33,290 --> 00:01:36,420
+If we teach only the word
+six as the correct choice,
+
+25
+00:01:36,420 --> 00:01:39,310
+we give it a probability
+of one hundred percent.
+
+26
+00:01:39,760 --> 00:01:42,370
+This single correct choice
+is called a hard label.
+
+27
+00:01:42,820 --> 00:01:47,740
+But the teacher gives us three probabilities:
+seventy, twenty and ten percent.
+
+28
+00:01:48,190 --> 00:01:50,713
+These probabilities
+are called soft labels,
+
+29
+00:01:50,713 --> 00:01:53,530
+because they show more
+than one possible choice.
+
+30
+00:01:53,980 --> 00:01:54,777
+At the start,
+
+31
+00:01:54,777 --> 00:01:59,499
+our student gives all three choices
+equal probabilities of about thirty-three
+
+32
+00:01:59,499 --> 00:01:59,990
+percent.
+
+33
+00:02:00,440 --> 00:02:05,070
+Draw the student's probability bars
+beside the teacher's probability bars.
+
+34
+00:02:05,520 --> 00:02:10,180
+We want the student's bars to match the
+teacher's bars as closely as possible.
+
+35
+00:02:10,630 --> 00:02:11,987
+Remember KL divergence,
+
+36
+00:02:11,987 --> 00:02:15,880
+a measure of the difference between
+two probability distributions.
+
+37
+00:02:16,330 --> 00:02:16,632
+Here,
+
+38
+00:02:16,632 --> 00:02:21,458
+the KL divergence between the teacher and
+the student starts at about zero point
+
+39
+00:02:21,458 --> 00:02:21,820
+three.
+
+40
+00:02:22,270 --> 00:02:26,660
+This difference becomes our loss, the
+number we want to reduce during learning.
+
+41
+00:02:27,110 --> 00:02:28,376
+During real training,
+
+42
+00:02:28,376 --> 00:02:33,200
+gradients travel backwards through the
+student's network and change its weights.
+
+43
+00:02:33,650 --> 00:02:37,860
+In our small example, we change the
+student's three logits directly.
+
+44
+00:02:38,310 --> 00:02:39,458
+For our first step,
+
+45
+00:02:39,458 --> 00:02:43,810
+subtract each student probability from
+the matching teacher probability.
+
+46
+00:02:44,260 --> 00:02:45,323
+For the word six,
+
+47
+00:02:45,323 --> 00:02:50,325
+zero point seven minus about zero point
+three three gives about zero point three
+
+48
+00:02:50,325 --> 00:02:50,700
+seven.
+
+49
+00:02:51,150 --> 00:02:54,375
+Multiply this difference by
+our learning rate of two,
+
+50
+00:02:54,375 --> 00:02:57,660
+to increase the logit by
+about zero point seven three.
+
+51
+00:02:58,110 --> 00:03:02,680
+For the digit six, the logit decreases
+by about zero point two seven.
+
+52
+00:03:03,130 --> 00:03:07,580
+For the word seven, the logit decreases
+by about zero point four seven.
+
+53
+00:03:08,030 --> 00:03:13,333
+Use softmax to turn these new logits into
+probabilities that add to one hundred
+
+54
+00:03:13,333 --> 00:03:13,870
+percent.
+
+55
+00:03:14,320 --> 00:03:17,539
+The student now gives the
+three choices about sixty,
+
+56
+00:03:17,539 --> 00:03:19,520
+twenty-two and eighteen percent.
+
+57
+00:03:19,970 --> 00:03:23,990
+Our loss falls from about zero point
+three to zero point zero three.
+
+58
+00:03:24,440 --> 00:03:25,428
+In our second step,
+
+59
+00:03:25,428 --> 00:03:29,120
+compare these new probabilities with
+the teacher's probabilities again.
+
+60
+00:03:29,570 --> 00:03:34,758
+The three logits change by about zero
+point two, negative zero point zero four,
+
+61
+00:03:34,758 --> 00:03:36,860
+and negative zero point one six.
+
+62
+00:03:37,310 --> 00:03:42,580
+The student now gives the choices about
+sixty-seven, nineteen and fourteen percent.
+
+63
+00:03:43,030 --> 00:03:46,520
+Our loss falls to about
+zero point zero zero seven.
+
+64
+00:03:46,970 --> 00:03:50,864
+In our third step, the logits change
+by about zero point zero seven,
+
+65
+00:03:50,864 --> 00:03:54,070
+zero point zero one, and
+negative zero point zero eight.
+
+66
+00:03:54,520 --> 00:03:59,330
+The student's probabilities reach about
+sixty-nine, nineteen and twelve percent.
+
+67
+00:03:59,780 --> 00:04:03,740
+Our loss falls again, to about
+zero point zero zero three.
+
+68
+00:04:04,190 --> 00:04:08,667
+Now repeat the steps faster and watch
+the student's bars approach the teacher's
+
+69
+00:04:08,667 --> 00:04:10,480
+seventy, twenty and ten percent.
+
+70
+00:04:10,930 --> 00:04:15,621
+The loss curve approaches zero as the two
+probability distributions become nearly
+
+71
+00:04:15,621 --> 00:04:16,200
+identical.
+
+72
+00:04:16,650 --> 00:04:21,700
+Our formula: first find the teacher
+probability minus the student probability.
+
+73
+00:04:21,700 --> 00:04:25,520
+Then multiply by the learning
+rate to get the logit change.
+
+74
+00:04:25,970 --> 00:04:31,166
+Distillation helps us build smaller models
+that need less memory and can produce
+
+75
+00:04:31,166 --> 00:04:32,140
+answers faster.
+
+76
+00:04:32,590 --> 00:04:36,750
+But notice that the teacher gives
+the wrong answer, the word seven,
+
+77
+00:04:36,750 --> 00:04:38,550
+a probability of ten percent.
+
+78
+00:04:39,000 --> 00:04:43,891
+The student learns this mistake too because
+our training asks the student to imitate
+
+79
+00:04:43,891 --> 00:04:44,590
+the teacher.
+
+80
+00:04:45,040 --> 00:04:45,654
+Remember:
+
+81
+00:04:45,654 --> 00:04:51,311
+distillation teaches a smaller model to
+imitate a larger model by learning from all
+
+82
+00:04:51,311 --> 00:04:53,220
+its predicted probabilities.

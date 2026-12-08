@@ -1,0 +1,236 @@
+1
+00:00:00,800 --> 00:00:03,640
+Imagine a town library
+on a quiet Saturday.
+
+2
+00:00:04,090 --> 00:00:07,550
+Twenty-four visitors arrive,
+each with a reason for coming.
+
+3
+00:00:08,000 --> 00:00:11,070
+The librarian wonders: which
+reason was most common?
+
+4
+00:00:11,520 --> 00:00:14,320
+Each visitor appears as one glowing dot.
+
+5
+00:00:14,770 --> 00:00:16,970
+Some came to borrow a book, in light blue.
+
+6
+00:00:17,420 --> 00:00:19,560
+Some to use a computer, in purple.
+
+7
+00:00:20,010 --> 00:00:21,490
+Some to study, in gold.
+
+8
+00:00:21,940 --> 00:00:24,450
+And some for an event,
+like a talk, in pink.
+
+9
+00:00:24,900 --> 00:00:27,000
+Mixed together, it is
+hard to compare them.
+
+10
+00:00:27,450 --> 00:00:29,350
+Let's sort the dots into rows by colour.
+
+11
+00:00:29,800 --> 00:00:32,040
+Each visitor's dot goes into one row.
+
+12
+00:00:32,490 --> 00:00:34,580
+Now count each row, dot by dot.
+
+13
+00:00:35,030 --> 00:00:36,110
+Borrow: seven.
+
+14
+00:00:36,560 --> 00:00:37,870
+Computer: five.
+
+15
+00:00:38,320 --> 00:00:38,980
+Study: nine.
+
+16
+00:00:39,430 --> 00:00:40,390
+Event: three.
+
+17
+00:00:40,840 --> 00:00:43,700
+Altogether, that is all
+twenty-four visitors.
+
+18
+00:00:44,150 --> 00:00:46,470
+Each of these four groups
+is called a category.
+
+19
+00:00:46,920 --> 00:00:48,570
+Study is one category.
+
+20
+00:00:49,020 --> 00:00:51,430
+Nine tells you how many
+visitors came to study.
+
+21
+00:00:51,880 --> 00:00:54,250
+The number in a category
+is called its count.
+
+22
+00:00:54,700 --> 00:00:58,410
+Now draw a line along the bottom,
+like a ruler starting at zero.
+
+23
+00:00:58,860 --> 00:01:00,690
+Each step stands for one visitor.
+
+24
+00:01:01,140 --> 00:01:02,940
+This numbered line is called a scale.
+
+25
+00:01:03,390 --> 00:01:04,390
+Look at the study row.
+
+26
+00:01:04,840 --> 00:01:08,610
+Its nine dots merge into a
+solid bar, from zero to nine.
+
+27
+00:01:09,060 --> 00:01:13,520
+The other three rows do the same,
+each bar ending right at its count.
+
+28
+00:01:13,970 --> 00:01:16,550
+Every bar's length now shows its count.
+
+29
+00:01:17,000 --> 00:01:18,590
+This picture is called a bar chart.
+
+30
+00:01:19,040 --> 00:01:21,630
+Now order the bars, longest to shortest.
+
+31
+00:01:22,080 --> 00:01:25,240
+Study slides to the top, and
+event stays at the bottom.
+
+32
+00:01:25,690 --> 00:01:28,310
+Right away, you see that
+study was most common.
+
+33
+00:01:28,760 --> 00:01:30,920
+Your eye compares lengths in a moment.
+
+34
+00:01:31,370 --> 00:01:34,490
+Use a bar chart to compare
+how many are in each category.
+
+35
+00:01:34,940 --> 00:01:36,440
+Now watch out for a common trap.
+
+36
+00:01:36,890 --> 00:01:40,810
+Compare study and event:
+nine visitors against three.
+
+37
+00:01:41,260 --> 00:01:44,660
+Three event bars, end to
+end, match the study bar.
+
+38
+00:01:45,110 --> 00:01:47,870
+So the study group is
+three times as large.
+
+39
+00:01:48,320 --> 00:01:51,000
+Sometimes a chart cuts off
+the start of the scale.
+
+40
+00:01:51,450 --> 00:01:54,880
+People do this to save space,
+or to make a gap look bigger.
+
+41
+00:01:55,330 --> 00:01:58,620
+Watch what happens if our scale
+starts at two instead of zero.
+
+42
+00:01:59,070 --> 00:02:01,230
+The real visitor counts have not changed.
+
+43
+00:02:01,680 --> 00:02:03,710
+Both bars lose two steps on the left.
+
+44
+00:02:04,160 --> 00:02:07,870
+The study bar still ends at nine,
+leaving it seven steps long.
+
+45
+00:02:08,320 --> 00:02:12,400
+The event bar still ends at three,
+leaving it just one step long.
+
+46
+00:02:12,850 --> 00:02:17,120
+Now seven short event bars, end
+to end, match the study bar.
+
+47
+00:02:17,570 --> 00:02:20,060
+So the study bar looks
+seven times as long.
+
+48
+00:02:20,510 --> 00:02:24,080
+Yet the real study group is
+still only three times as large.
+
+49
+00:02:24,530 --> 00:02:28,860
+Slide the scale back to zero, and the
+bars return to their true lengths.
+
+50
+00:02:29,310 --> 00:02:31,680
+Always check for zero
+before you trust the bars.
+
+51
+00:02:32,130 --> 00:02:35,309
+A bar chart turns each
+category's count into a bar,
+
+52
+00:02:35,309 --> 00:02:37,740
+letting you compare groups at a glance.

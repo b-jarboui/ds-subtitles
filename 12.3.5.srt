@@ -1,0 +1,272 @@
+1
+00:00:00,800 --> 00:00:04,370
+Imagine you want to test how well
+your model predicts used-bike prices.
+
+2
+00:00:04,820 --> 00:00:06,620
+Your shop sells two types of bikes.
+
+3
+00:00:07,070 --> 00:00:09,640
+Commuter bikes are for everyday trips.
+
+4
+00:00:10,090 --> 00:00:12,630
+Cargo bikes are designed
+to carry heavy loads.
+
+5
+00:00:13,080 --> 00:00:14,560
+Let's look at our six bikes again.
+
+6
+00:00:15,010 --> 00:00:18,280
+Bikes one, two, four and
+five are commuter bikes.
+
+7
+00:00:18,730 --> 00:00:21,170
+Bikes three and six are cargo bikes.
+
+8
+00:00:21,620 --> 00:00:25,470
+We draw commuter bikes as circles
+and cargo bikes as squares.
+
+9
+00:00:25,920 --> 00:00:28,580
+Look: four circles and two squares.
+
+10
+00:00:29,030 --> 00:00:31,370
+Cargo bikes are less common in our data.
+
+11
+00:00:31,820 --> 00:00:34,140
+Two of our six bikes are cargo bikes.
+
+12
+00:00:34,590 --> 00:00:37,810
+That means one in every
+three bikes is a cargo bike.
+
+13
+00:00:38,260 --> 00:00:41,960
+Now imagine we divide these six
+bikes into two groups of three.
+
+14
+00:00:42,410 --> 00:00:44,980
+Remember, each group is called a fold.
+
+15
+00:00:45,430 --> 00:00:48,750
+Let's place bikes one, three
+and six in the first fold.
+
+16
+00:00:49,200 --> 00:00:52,480
+Let's place bikes two, four
+and five in the second fold.
+
+17
+00:00:52,930 --> 00:00:56,730
+Look at the first fold: one
+commuter bike and two cargo bikes.
+
+18
+00:00:57,180 --> 00:01:01,230
+Look at the second fold: three
+commuter bikes and no cargo bikes.
+
+19
+00:01:01,680 --> 00:01:03,840
+Both folds contain the
+same number of bikes.
+
+20
+00:01:04,290 --> 00:01:07,280
+But the two folds contain very
+different types of bikes.
+
+21
+00:01:07,730 --> 00:01:11,680
+When the model learns from the
+second fold, it sees no cargo bikes.
+
+22
+00:01:12,130 --> 00:01:16,500
+When the model learns from the first
+fold, it sees only one commuter bike.
+
+23
+00:01:16,950 --> 00:01:21,290
+This makes it harder to test how well
+the model predicts prices for both types.
+
+24
+00:01:21,740 --> 00:01:23,660
+Can we divide the bikes more carefully?
+
+25
+00:01:24,110 --> 00:01:27,320
+Imagine dealing two types
+of cards to two players.
+
+26
+00:01:27,770 --> 00:01:30,670
+We share each type of card
+equally between the players.
+
+27
+00:01:31,120 --> 00:01:32,610
+Let's do the same with our bikes.
+
+28
+00:01:33,060 --> 00:01:36,610
+First, separate the four commuter
+bikes from the two cargo bikes.
+
+29
+00:01:37,060 --> 00:01:38,980
+Give each fold two commuter bikes.
+
+30
+00:01:39,430 --> 00:01:41,260
+Then give each fold one cargo bike.
+
+31
+00:01:41,710 --> 00:01:45,640
+The first fold now contains
+bikes one, two and three.
+
+32
+00:01:46,090 --> 00:01:49,450
+The second fold contains
+bikes four, five and six.
+
+33
+00:01:49,900 --> 00:01:53,320
+Look: each fold has two
+circles and one square.
+
+34
+00:01:53,770 --> 00:01:57,660
+Each fold contains the same mix of
+bike types as our original data.
+
+35
+00:01:58,110 --> 00:02:02,351
+Keeping the share of each type nearly
+the same in every fold is called
+
+36
+00:02:02,351 --> 00:02:03,260
+stratification.
+
+37
+00:02:03,710 --> 00:02:07,160
+Groups created in this way
+are called stratified folds.
+
+38
+00:02:07,610 --> 00:02:11,820
+Let's check the share of cargo bikes
+before and after we divide the data.
+
+39
+00:02:12,270 --> 00:02:15,980
+In the original data, two
+divided by six gives one third.
+
+40
+00:02:16,430 --> 00:02:20,410
+In the first fold, one divided
+by three also gives one third.
+
+41
+00:02:20,860 --> 00:02:24,880
+In the second fold, one divided
+by three gives the same result.
+
+42
+00:02:25,330 --> 00:02:27,870
+We can write this calculation
+as a short formula.
+
+43
+00:02:28,320 --> 00:02:32,627
+The share of cargo bikes equals the number
+of cargo bikes divided by the total
+
+44
+00:02:32,627 --> 00:02:33,510
+number of bikes.
+
+45
+00:02:33,960 --> 00:02:36,000
+Let's try the same idea with twelve bikes.
+
+46
+00:02:36,450 --> 00:02:39,400
+Nine are commuter bikes,
+and three are cargo bikes.
+
+47
+00:02:39,850 --> 00:02:41,510
+This time, we want three folds.
+
+48
+00:02:41,960 --> 00:02:45,830
+We share the nine commuter bikes
+equally, giving each fold three.
+
+49
+00:02:46,280 --> 00:02:50,200
+We share the three cargo bikes
+equally, giving each fold one.
+
+50
+00:02:50,650 --> 00:02:55,060
+Each fold now contains four
+bikes, including one cargo bike.
+
+51
+00:02:55,510 --> 00:02:59,630
+One in every four bikes is a cargo
+bike, just as in the original data.
+
+52
+00:03:00,080 --> 00:03:04,000
+When each fold takes a turn as the test
+group, both bike types are present.
+
+53
+00:03:04,450 --> 00:03:08,540
+This is especially useful when some
+types are much less common than others.
+
+54
+00:03:08,990 --> 00:03:13,130
+But imagine making three folds when
+you have only two cargo bikes.
+
+55
+00:03:13,580 --> 00:03:16,590
+At least one fold must
+contain no cargo bikes.
+
+56
+00:03:17,040 --> 00:03:20,280
+Stratification cannot create
+bikes that you do not have.
+
+57
+00:03:20,730 --> 00:03:25,993
+Stratified folds help you test a model on
+groups that represent the original mix of
+
+58
+00:03:25,993 --> 00:03:26,310
+data.

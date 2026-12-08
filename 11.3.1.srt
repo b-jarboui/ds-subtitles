@@ -1,0 +1,204 @@
+1
+00:00:00,800 --> 00:00:03,530
+Imagine you order bottled
+water for a small grocer.
+
+2
+00:00:03,980 --> 00:00:06,920
+You need to know how many cases
+to order for North next week.
+
+3
+00:00:07,370 --> 00:00:10,290
+How well would your ordering
+guess have worked on past weeks?
+
+4
+00:00:10,740 --> 00:00:13,510
+Draw twelve slots for
+twelve weeks at North.
+
+5
+00:00:13,960 --> 00:00:18,760
+Each filled dot shows demand, the number
+of cases customers wanted that week.
+
+6
+00:00:19,210 --> 00:00:21,200
+Cover the last four slots with a card.
+
+7
+00:00:21,650 --> 00:00:25,450
+The visible dots are everything you would
+have known at the end of week eight.
+
+8
+00:00:25,900 --> 00:00:28,910
+The last visible dot
+shows forty-six cases.
+
+9
+00:00:29,360 --> 00:00:32,770
+Draw a hollow dot at forty-six
+in the week nine slot.
+
+10
+00:00:33,220 --> 00:00:37,170
+That hollow dot is your forecast,
+the number of cases you expect.
+
+11
+00:00:37,620 --> 00:00:42,060
+Copying the last known count is the
+rule we call the naive forecast.
+
+12
+00:00:42,510 --> 00:00:46,470
+The last week you could see, week
+eight, is the forecast origin.
+
+13
+00:00:46,920 --> 00:00:50,200
+Slide the card to reveal the
+actual count for week nine.
+
+14
+00:00:50,650 --> 00:00:52,830
+Customers wanted forty-nine cases.
+
+15
+00:00:53,280 --> 00:00:55,840
+The gap between the dots is three cases.
+
+16
+00:00:56,290 --> 00:00:58,280
+Move the cutoff to the end of week nine.
+
+17
+00:00:58,730 --> 00:01:01,730
+Copy forty-nine into week
+ten as a hollow dot.
+
+18
+00:01:02,180 --> 00:01:05,020
+Reveal the week ten count of forty-eight.
+
+19
+00:01:05,470 --> 00:01:08,440
+This time the forecast
+is one case too high.
+
+20
+00:01:08,890 --> 00:01:12,780
+With week ten visible, copy
+forty-eight into week eleven.
+
+21
+00:01:13,230 --> 00:01:15,660
+Reveal the week eleven count of fifty.
+
+22
+00:01:16,110 --> 00:01:17,690
+The gap is two cases.
+
+23
+00:01:18,140 --> 00:01:22,150
+With week eleven visible,
+copy fifty into week twelve.
+
+24
+00:01:22,600 --> 00:01:25,460
+Reveal the week twelve count of fifty-two.
+
+25
+00:01:25,910 --> 00:01:27,730
+That gap is two cases too.
+
+26
+00:01:28,180 --> 00:01:31,720
+Line up the four gaps:
+three, one, two and two.
+
+27
+00:01:32,170 --> 00:01:35,300
+We use the size of each gap,
+whichever dot was higher.
+
+28
+00:01:35,750 --> 00:01:37,700
+That is what absolute means in this score.
+
+29
+00:01:38,150 --> 00:01:40,310
+The gaps add to eight cases.
+
+30
+00:01:40,760 --> 00:01:44,780
+Share those eight cases
+equally across four forecasts.
+
+31
+00:01:45,230 --> 00:01:47,770
+Each forecast gets a share of two cases.
+
+32
+00:01:48,220 --> 00:01:51,090
+That average gap is called
+the mean absolute error.
+
+33
+00:01:51,540 --> 00:01:55,830
+In words, add the sizes of the misses
+and divide by the number of forecasts.
+
+34
+00:01:56,280 --> 00:01:59,630
+The cutoff moves forward after
+each forecast is checked.
+
+35
+00:02:00,080 --> 00:02:04,160
+This replay of past decisions is
+called rolling-origin validation.
+
+36
+00:02:04,610 --> 00:02:09,694
+Validation means checking the rule against
+weeks that were still hidden when it made
+
+37
+00:02:09,694 --> 00:02:10,360
+each guess.
+
+38
+00:02:10,810 --> 00:02:14,530
+The average miss helps you choose
+between rules tested on the same weeks.
+
+39
+00:02:14,980 --> 00:02:17,620
+A trap is to shuffle the
+weeks before testing.
+
+40
+00:02:18,070 --> 00:02:21,890
+A rule could learn from week twelve
+before being asked to guess week ten.
+
+41
+00:02:22,340 --> 00:02:25,550
+That would give it information you
+could never use in a real order.
+
+42
+00:02:26,000 --> 00:02:26,366
+Recap:
+
+43
+00:02:26,366 --> 00:02:31,312
+roll the cutoff forward and score each
+forecast using only what you knew when you
+
+44
+00:02:31,312 --> 00:02:31,800
+made it.

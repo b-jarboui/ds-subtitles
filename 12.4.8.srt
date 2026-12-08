@@ -1,0 +1,323 @@
+1
+00:00:00,800 --> 00:00:04,590
+Imagine your repair team is planning
+its work for the next ten hours.
+
+2
+00:00:05,040 --> 00:00:09,450
+Your prediction tool tells you that a pump
+has a thirty percent chance of failure.
+
+3
+00:00:09,900 --> 00:00:13,060
+You might use this number to decide
+whether to prepare a replacement.
+
+4
+00:00:13,510 --> 00:00:15,610
+But can you trust the chance
+that the tool gives you?
+
+5
+00:00:16,060 --> 00:00:18,090
+Let's bring back our
+twelve water pump cards.
+
+6
+00:00:18,540 --> 00:00:22,160
+Pump one has a predicted failure
+chance of ninety percent.
+
+7
+00:00:22,610 --> 00:00:26,160
+Pumps two and three each
+have a sixty percent chance.
+
+8
+00:00:26,610 --> 00:00:30,540
+Pumps four, five, and six each
+have a thirty percent chance.
+
+9
+00:00:30,990 --> 00:00:34,150
+The remaining six pumps each
+have a ten percent chance.
+
+10
+00:00:34,600 --> 00:00:38,500
+During the next ten hours, pumps
+two and four actually fail.
+
+11
+00:00:38,950 --> 00:00:43,570
+We mark those two pumps with red diamonds
+and the other ten with green circles.
+
+12
+00:00:44,020 --> 00:00:46,910
+Now let's imagine a much
+larger group of pumps,
+
+13
+00:00:46,910 --> 00:00:49,800
+each with a predicted
+chance of thirty percent.
+
+14
+00:00:50,250 --> 00:00:52,609
+If those predictions are trustworthy,
+
+15
+00:00:52,609 --> 00:00:56,880
+about thirty out of every hundred
+pumps should fail over ten hours.
+
+16
+00:00:57,330 --> 00:00:59,520
+That is about three out of every ten.
+
+17
+00:00:59,970 --> 00:01:03,370
+We cannot know in advance which
+particular pumps will fail.
+
+18
+00:01:03,820 --> 00:01:05,036
+But across many pumps,
+
+19
+00:01:05,036 --> 00:01:08,740
+we expect the share that fails to
+be close to the predicted chance.
+
+20
+00:01:09,190 --> 00:01:13,564
+When predicted chances agree with what
+happens across many similar cases,
+
+21
+00:01:13,564 --> 00:01:16,080
+we call this good probability calibration.
+
+22
+00:01:16,530 --> 00:01:20,250
+Let's see how closely the predictions agree
+with what happened to our twelve pumps.
+
+23
+00:01:20,700 --> 00:01:24,750
+We sort the pump cards into four groups
+according to their predicted chances.
+
+24
+00:01:25,200 --> 00:01:29,060
+First, look at the six pumps with
+a predicted chance of ten percent.
+
+25
+00:01:29,510 --> 00:01:30,890
+None of these six pumps failed.
+
+26
+00:01:31,340 --> 00:01:35,360
+Zero out of six gives an actual
+failure rate of zero percent.
+
+27
+00:01:35,810 --> 00:01:39,820
+A failure rate is the share of pumps that
+failed during the time we are studying.
+
+28
+00:01:40,270 --> 00:01:45,328
+So this group has a predicted chance of
+ten percent and an actual failure rate of
+
+29
+00:01:45,328 --> 00:01:46,140
+zero percent.
+
+30
+00:01:46,590 --> 00:01:50,380
+Now look at the three pumps with a
+predicted chance of thirty percent.
+
+31
+00:01:50,830 --> 00:01:52,110
+Only pump four failed.
+
+32
+00:01:52,560 --> 00:01:56,740
+One out of three gives an actual failure
+rate of about thirty-three percent.
+
+33
+00:01:57,190 --> 00:01:59,850
+That is quite close to the
+predicted thirty percent.
+
+34
+00:02:00,300 --> 00:02:04,270
+Next, look at the two pumps with a
+predicted chance of sixty percent.
+
+35
+00:02:04,720 --> 00:02:06,060
+Only pump two failed.
+
+36
+00:02:06,510 --> 00:02:10,400
+One out of two gives an actual
+failure rate of fifty percent.
+
+37
+00:02:10,850 --> 00:02:15,220
+Finally, look at pump one, with its
+predicted chance of ninety percent.
+
+38
+00:02:15,670 --> 00:02:20,230
+It did not fail, so this group has an
+actual failure rate of zero percent.
+
+39
+00:02:20,680 --> 00:02:24,667
+Let's draw a picture to compare these
+predicted chances with the actual failure
+
+40
+00:02:24,667 --> 00:02:24,970
+rates.
+
+41
+00:02:25,420 --> 00:02:28,640
+The horizontal line shows the
+predicted chance of failure.
+
+42
+00:02:29,090 --> 00:02:32,630
+The vertical line shows the actual
+share of pumps that failed.
+
+43
+00:02:33,080 --> 00:02:37,210
+We place our first dot at ten
+percent across and zero percent up.
+
+44
+00:02:37,660 --> 00:02:41,950
+Our second dot sits at thirty percent
+across and about thirty-three percent up.
+
+45
+00:02:42,400 --> 00:02:46,680
+Our third dot sits at sixty percent
+across and fifty percent up.
+
+46
+00:02:47,130 --> 00:02:51,190
+Our final dot sits at ninety
+percent across and zero percent up.
+
+47
+00:02:51,640 --> 00:02:55,920
+Now we draw a straight line from the
+bottom-left corner to the upper-right corner.
+
+48
+00:02:56,370 --> 00:02:58,128
+Everywhere along this line,
+
+49
+00:02:58,128 --> 00:03:02,100
+the actual failure rate matches
+the predicted chance exactly.
+
+50
+00:03:02,550 --> 00:03:04,760
+This picture is called a calibration plot.
+
+51
+00:03:05,210 --> 00:03:09,370
+Each dot shows the actual failure
+rate for one group of predictions.
+
+52
+00:03:09,820 --> 00:03:13,890
+We can write the calculation behind
+each dot as a short formula.
+
+53
+00:03:14,340 --> 00:03:17,525
+Actual failure rate equals the
+number of failures in the group,
+
+54
+00:03:17,525 --> 00:03:19,800
+divided by the number
+of pumps in that group.
+
+55
+00:03:20,250 --> 00:03:22,382
+With enough pumps in each group,
+
+56
+00:03:22,382 --> 00:03:26,180
+dots close to the diagonal
+line suggest good calibration.
+
+57
+00:03:26,630 --> 00:03:31,370
+Use calibration when decisions depend on
+how trustworthy the predicted chances are.
+
+58
+00:03:31,820 --> 00:03:36,210
+But be careful: our ninety percent
+group contains only one pump.
+
+59
+00:03:36,660 --> 00:03:41,162
+Even a trustworthy prediction of ninety
+percent leaves a ten percent chance that the
+
+60
+00:03:41,162 --> 00:03:42,180
+pump will not fail.
+
+61
+00:03:42,630 --> 00:03:46,820
+One pump surviving does not prove
+that its predicted chance was wrong.
+
+62
+00:03:47,270 --> 00:03:53,120
+Let's write the number of pumps beside
+each dot: six, three, two, and one.
+
+63
+00:03:53,570 --> 00:03:57,758
+These groups are too small to tell us
+confidently whether our tool is well
+
+64
+00:03:57,758 --> 00:03:58,380
+calibrated.
+
+65
+00:03:58,830 --> 00:04:03,560
+We need many comparable predictions and
+their real outcomes to make that judgment.
+
+66
+00:04:04,010 --> 00:04:04,570
+Remember:
+
+67
+00:04:04,570 --> 00:04:09,795
+probability calibration checks whether
+predicted chances agree with how often events
+
+68
+00:04:09,795 --> 00:04:10,790
+actually happen.

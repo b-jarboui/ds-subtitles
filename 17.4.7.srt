@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:04,480
+Imagine you want to understand how
+temperatures change at Central station.
+
+2
+00:00:04,930 --> 00:00:08,030
+A single reading tells you
+how warm the platform is now.
+
+3
+00:00:08,480 --> 00:00:12,250
+But earlier readings can help you
+understand how the temperature is changing.
+
+4
+00:00:12,700 --> 00:00:16,240
+Let's place five temperature readings
+on a line, ten minutes apart.
+
+5
+00:00:16,690 --> 00:00:19,820
+At nine o'clock, the temperature
+is twenty-one degrees.
+
+6
+00:00:20,270 --> 00:00:23,810
+At nine ten, the temperature
+is twenty-two degrees.
+
+7
+00:00:24,260 --> 00:00:27,740
+At nine twenty, the temperature
+is twenty-one degrees.
+
+8
+00:00:28,190 --> 00:00:31,640
+At nine thirty, the temperature
+is twenty-three degrees.
+
+9
+00:00:32,090 --> 00:00:35,630
+At nine forty, the temperature
+is twenty-four degrees.
+
+10
+00:00:36,080 --> 00:00:39,740
+We subtract twenty from each temperature
+to work with smaller numbers.
+
+11
+00:00:40,190 --> 00:00:44,530
+Our five numbers are now one,
+two, one, three and four.
+
+12
+00:00:44,980 --> 00:00:49,280
+Imagine looking at these readings
+through a window with two small openings.
+
+13
+00:00:49,730 --> 00:00:52,270
+Through each opening,
+you can see one reading.
+
+14
+00:00:52,720 --> 00:00:56,940
+You can move the window along the line
+to see different pairs of readings.
+
+15
+00:00:57,390 --> 00:01:02,040
+At each position, you combine the two
+visible readings into one new number.
+
+16
+00:01:02,490 --> 00:01:06,360
+In our example, we give each
+reading an equal share of one half.
+
+17
+00:01:06,810 --> 00:01:09,350
+The share given to a reading
+is called its weight.
+
+18
+00:01:09,800 --> 00:01:14,270
+Let's draw a network with the five readings
+inside circles in the first layer.
+
+19
+00:01:14,720 --> 00:01:19,600
+Two glowing lines connect the selected
+readings to a new circle in the next layer.
+
+20
+00:01:20,050 --> 00:01:23,540
+Each line carries half of its
+reading to the new circle.
+
+21
+00:01:23,990 --> 00:01:27,990
+This small pattern of connections
+and weights is called a filter.
+
+22
+00:01:28,440 --> 00:01:31,490
+Each position where the filter
+reads a number is called a tap.
+
+23
+00:01:31,940 --> 00:01:36,340
+Moving the same filter across readings
+in time is called temporal convolution.
+
+24
+00:01:36,790 --> 00:01:41,140
+Let's place the filter at nine forty,
+with its two taps next to each other.
+
+25
+00:01:41,590 --> 00:01:43,800
+The first tap reads four at nine forty.
+
+26
+00:01:44,250 --> 00:01:46,840
+The second tap reads three at nine thirty.
+
+27
+00:01:47,290 --> 00:01:48,580
+Half of four gives us two.
+
+28
+00:01:49,030 --> 00:01:51,430
+Half of three gives us one point five.
+
+29
+00:01:51,880 --> 00:01:54,400
+Adding these parts gives
+us three point five.
+
+30
+00:01:54,850 --> 00:01:58,230
+But what if we want our filter
+to reach further into the past?
+
+31
+00:01:58,680 --> 00:02:02,610
+Imagine moving the two openings
+apart without adding another opening.
+
+32
+00:02:03,060 --> 00:02:06,460
+Our filter now skips one
+reading between its two taps.
+
+33
+00:02:06,910 --> 00:02:11,320
+The distance between taps, measured
+in reading steps, is called dilation.
+
+34
+00:02:11,770 --> 00:02:16,170
+Our new filter has a dilation of two because
+its taps are two reading steps apart.
+
+35
+00:02:16,620 --> 00:02:20,350
+Let's move this filter across our
+readings, starting at nine twenty.
+
+36
+00:02:20,800 --> 00:02:24,370
+The filter reads one at nine
+twenty and one at nine o'clock.
+
+37
+00:02:24,820 --> 00:02:27,660
+Half of each reading
+gives us zero point five.
+
+38
+00:02:28,110 --> 00:02:29,920
+Adding these parts gives us one.
+
+39
+00:02:30,370 --> 00:02:32,650
+Now move the filter to nine thirty.
+
+40
+00:02:33,100 --> 00:02:36,860
+The filter reads three at nine
+thirty and two at nine ten.
+
+41
+00:02:37,310 --> 00:02:40,910
+Half of three plus half of
+two gives us two point five.
+
+42
+00:02:41,360 --> 00:02:43,900
+Finally, move the filter to nine forty.
+
+43
+00:02:44,350 --> 00:02:47,920
+The filter reads four at nine
+forty and one at nine twenty.
+
+44
+00:02:48,370 --> 00:02:52,740
+Half of four gives us two, and half
+of one gives us zero point five.
+
+45
+00:02:53,190 --> 00:02:55,510
+Adding these parts
+gives us two point five.
+
+46
+00:02:55,960 --> 00:03:00,210
+Notice that the filter only uses readings
+from the current time or earlier.
+
+47
+00:03:00,660 --> 00:03:04,620
+A filter that never uses future
+readings is called a causal filter.
+
+48
+00:03:05,070 --> 00:03:08,120
+We can now write our
+calculation as a short formula.
+
+49
+00:03:08,570 --> 00:03:13,552
+Filter result equals half the current
+reading plus half the reading two steps
+
+50
+00:03:13,552 --> 00:03:14,070
+earlier.
+
+51
+00:03:14,520 --> 00:03:18,700
+In real networks, the filter learns
+useful weights during training.
+
+52
+00:03:19,150 --> 00:03:24,130
+Temporal convolutions help networks find
+useful patterns in readings collected over
+
+53
+00:03:24,130 --> 00:03:24,430
+time.
+
+54
+00:03:24,880 --> 00:03:29,656
+Dilation helps the network reach older
+readings without adding more taps to a
+
+55
+00:03:29,656 --> 00:03:30,090
+filter.
+
+56
+00:03:30,540 --> 00:03:34,970
+But large gaps can make a filter miss
+important changes between its taps.
+
+57
+00:03:35,420 --> 00:03:39,353
+Remember: temporal convolutions
+combine readings across time,
+
+58
+00:03:39,353 --> 00:03:42,900
+and dilation controls how
+far apart those readings are.

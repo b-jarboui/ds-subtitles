@@ -1,0 +1,318 @@
+1
+00:00:00,800 --> 00:00:03,790
+Imagine your study app wants to
+change how it chooses prompts.
+
+2
+00:00:04,240 --> 00:00:07,740
+Prompt A offers a quiz, and
+prompt B offers a reminder.
+
+3
+00:00:08,190 --> 00:00:12,130
+Until now, the app chooses
+between A and B at random.
+
+4
+00:00:12,580 --> 00:00:16,010
+Your new idea is to choose A
+for learners who studied today.
+
+5
+00:00:16,460 --> 00:00:19,450
+For learners who did not study
+today, you want to choose B.
+
+6
+00:00:19,900 --> 00:00:24,640
+Can we estimate how well this new idea
+works without testing it on new learners?
+
+7
+00:00:25,090 --> 00:00:28,040
+Let's look at our recorded
+results from twenty learners.
+
+8
+00:00:28,490 --> 00:00:31,950
+Ten of these learners studied
+today before receiving a prompt.
+
+9
+00:00:32,400 --> 00:00:35,660
+Five receive A, and four of
+them return the next day.
+
+10
+00:00:36,110 --> 00:00:39,030
+Five receive B, and three of them return.
+
+11
+00:00:39,480 --> 00:00:42,020
+The other ten learners
+did not study today.
+
+12
+00:00:42,470 --> 00:00:45,050
+Five receive A, and one of them returns.
+
+13
+00:00:45,500 --> 00:00:48,140
+Five receive B, and four of them return.
+
+14
+00:00:48,590 --> 00:00:51,940
+Now let's mark the recorded
+choices that match our new rule.
+
+15
+00:00:52,390 --> 00:00:56,150
+We keep the results from learners
+who studied today and receive A.
+
+16
+00:00:56,600 --> 00:01:01,010
+We also keep the results from learners
+who did not study today and receive B.
+
+17
+00:01:01,460 --> 00:01:05,190
+The other results come from choices
+that our new rule would never make.
+
+18
+00:01:05,640 --> 00:01:10,540
+But our matching results represent only
+half of the original twenty learners.
+
+19
+00:01:10,990 --> 00:01:15,320
+Imagine that you randomly select half
+of a class to answer a question.
+
+20
+00:01:15,770 --> 00:01:20,540
+You can count each selected answer twice to
+estimate the result for the whole class.
+
+21
+00:01:20,990 --> 00:01:23,800
+We use a similar idea with
+our recorded results.
+
+22
+00:01:24,250 --> 00:01:27,000
+A rule for choosing
+actions is called a policy.
+
+23
+00:01:27,450 --> 00:01:32,579
+Estimating how a new policy performs using
+results from another policy is called
+
+24
+00:01:32,579 --> 00:01:33,990
+off-policy evaluation.
+
+25
+00:01:34,440 --> 00:01:38,299
+Let's give each recorded result a number
+that tells us how much to count that
+
+26
+00:01:38,299 --> 00:01:38,650
+result.
+
+27
+00:01:39,100 --> 00:01:40,350
+This number is called a weight.
+
+28
+00:01:40,800 --> 00:01:45,880
+Our original policy gives each prompt
+a fifty percent chance of being chosen.
+
+29
+00:01:46,330 --> 00:01:51,019
+Our new policy gives the matching prompt
+a one hundred percent chance of being
+
+30
+00:01:51,019 --> 00:01:51,440
+chosen.
+
+31
+00:01:51,890 --> 00:01:54,350
+So matching choices
+receive a weight of two.
+
+32
+00:01:54,800 --> 00:01:57,720
+Choices that do not match
+receive a weight of zero.
+
+33
+00:01:58,170 --> 00:02:01,030
+Let's calculate the result
+for each of our four groups.
+
+34
+00:02:01,480 --> 00:02:06,170
+Among learners who studied today
+and receive A, four learners return.
+
+35
+00:02:06,620 --> 00:02:10,320
+Each return has a weight of two,
+giving a weighted reward of eight.
+
+36
+00:02:10,770 --> 00:02:15,620
+Among learners who studied today
+and receive B, our weight is zero.
+
+37
+00:02:16,070 --> 00:02:18,530
+Their weighted reward is therefore zero.
+
+38
+00:02:18,980 --> 00:02:24,570
+Among learners who did not study and
+receive A, our weight is also zero.
+
+39
+00:02:25,020 --> 00:02:26,980
+Their weighted reward is zero.
+
+40
+00:02:27,430 --> 00:02:31,670
+Among learners who did not study
+and receive B, four learners return.
+
+41
+00:02:32,120 --> 00:02:36,400
+Each return has a weight of two, giving
+another weighted reward of eight.
+
+42
+00:02:36,850 --> 00:02:41,130
+We add eight, zero, zero,
+and eight to get sixteen.
+
+43
+00:02:41,580 --> 00:02:44,700
+We divide sixteen by all
+twenty recorded learners.
+
+44
+00:02:45,150 --> 00:02:49,280
+The estimated return rate for
+our new policy is eighty percent.
+
+45
+00:02:49,730 --> 00:02:51,125
+Using the same method,
+
+46
+00:02:51,125 --> 00:02:55,120
+we estimate seventy percent for
+a policy that always chooses B.
+
+47
+00:02:55,570 --> 00:02:58,490
+Now let's write our
+calculation as two short rules.
+
+48
+00:02:58,940 --> 00:03:03,640
+Weight equals the new chance of the recorded
+choice divided by its original chance.
+
+49
+00:03:04,090 --> 00:03:09,193
+Estimated return rate equals total weighted
+reward divided by the number of recorded
+
+50
+00:03:09,193 --> 00:03:09,740
+learners.
+
+51
+00:03:10,190 --> 00:03:12,969
+This method is called
+inverse propensity weighting,
+
+52
+00:03:12,969 --> 00:03:16,130
+because propensity means the
+chance of choosing an action.
+
+53
+00:03:16,580 --> 00:03:21,356
+This method helps us estimate how new
+policies perform before testing them on real
+
+54
+00:03:21,356 --> 00:03:21,880
+learners.
+
+55
+00:03:22,330 --> 00:03:27,200
+But imagine the original policy never
+chooses A for learners who studied today.
+
+56
+00:03:27,650 --> 00:03:29,930
+We would have no recorded
+results for that choice.
+
+57
+00:03:30,380 --> 00:03:35,352
+Giving more weight to other results cannot
+tell us how well that missing choice
+
+58
+00:03:35,352 --> 00:03:35,730
+works.
+
+59
+00:03:36,180 --> 00:03:40,562
+Every choice the new policy might make
+must have some chance under the original
+
+60
+00:03:40,562 --> 00:03:40,950
+policy.
+
+61
+00:03:41,400 --> 00:03:43,080
+We call this requirement overlap.
+
+62
+00:03:43,530 --> 00:03:46,662
+We must also know the original
+choice probabilities,
+
+63
+00:03:46,662 --> 00:03:48,770
+meaning the chances of each choice.
+
+64
+00:03:49,220 --> 00:03:52,124
+Very small original chances
+create large weights,
+
+65
+00:03:52,124 --> 00:03:55,680
+which can make our estimate
+change greatly with new results.
+
+66
+00:03:56,130 --> 00:04:01,063
+Remember: off-policy evaluation uses
+weighted past results to estimate,
+
+67
+00:04:01,063 --> 00:04:04,190
+not guarantee, how a
+new policy will perform.

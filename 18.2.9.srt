@@ -1,0 +1,302 @@
+1
+00:00:00,800 --> 00:00:05,478
+Imagine our pottery studio wants to teach
+a computer to create shapes from random
+
+2
+00:00:05,478 --> 00:00:05,940
+numbers.
+
+3
+00:00:06,390 --> 00:00:11,430
+To do this, we first study what happens when
+we gradually disturb an original shape.
+
+4
+00:00:11,880 --> 00:00:15,650
+Look at our first bowl, with
+measurements of one, three and four.
+
+5
+00:00:16,100 --> 00:00:19,360
+We keep the bottom and middle
+fixed throughout this example.
+
+6
+00:00:19,810 --> 00:00:21,830
+Only the rim measurement can change.
+
+7
+00:00:22,280 --> 00:00:26,530
+Imagine a small random change that
+moves the rim inward or outward.
+
+8
+00:00:26,980 --> 00:00:30,050
+A positive change moves the rim outward.
+
+9
+00:00:30,500 --> 00:00:33,350
+A negative change moves the rim inward.
+
+10
+00:00:33,800 --> 00:00:37,040
+Remember: random changes
+like this are called noise.
+
+11
+00:00:37,490 --> 00:00:41,520
+What happens if we add fresh noise
+to the same shape again and again?
+
+12
+00:00:41,970 --> 00:00:45,710
+Look at this bell-shaped distribution
+of possible noise numbers.
+
+13
+00:00:46,160 --> 00:00:49,680
+Its mean is zero, so the noise
+has no preferred direction.
+
+14
+00:00:50,130 --> 00:00:55,590
+Its standard deviation is one, which describes
+the spread of possible noise numbers.
+
+15
+00:00:56,040 --> 00:00:59,360
+Remember: this is the
+standard normal distribution.
+
+16
+00:00:59,810 --> 00:01:03,890
+In this lesson, every noise number
+is drawn from this distribution.
+
+17
+00:01:04,340 --> 00:01:07,510
+Now return to our original bowl
+with a rim measurement of four.
+
+18
+00:01:07,960 --> 00:01:11,730
+We call this our clean shape
+because we have not added any noise.
+
+19
+00:01:12,180 --> 00:01:16,130
+In the first step, imagine that our
+random noise number is positive one.
+
+20
+00:01:16,580 --> 00:01:19,210
+Four plus one gives a new
+rim measurement of five.
+
+21
+00:01:19,660 --> 00:01:22,500
+Watch the rim move outward by one unit.
+
+22
+00:01:22,950 --> 00:01:26,830
+In the second step, we choose a
+fresh noise number of negative two.
+
+23
+00:01:27,280 --> 00:01:30,770
+Five plus negative two gives a
+new rim measurement of three.
+
+24
+00:01:31,220 --> 00:01:33,980
+Watch the rim move inward by two units.
+
+25
+00:01:34,430 --> 00:01:37,970
+In the third step, our fresh
+noise number is negative one.
+
+26
+00:01:38,420 --> 00:01:41,830
+Three plus negative one gives
+a new rim measurement of two.
+
+27
+00:01:42,280 --> 00:01:44,820
+Our original bowl now looks like a vase.
+
+28
+00:01:45,270 --> 00:01:49,030
+These noise numbers are rounded
+examples of possible random choices.
+
+29
+00:01:49,480 --> 00:01:55,060
+Adding fresh random noise through repeated
+steps is one form of diffusion noising.
+
+30
+00:01:55,510 --> 00:02:00,150
+Now reset the bowl and repeat these three
+steps using different noise numbers.
+
+31
+00:02:00,600 --> 00:02:04,170
+Each run follows a different path
+because the noise numbers change.
+
+32
+00:02:04,620 --> 00:02:09,226
+Let us repeat the process many times and
+place the resulting rim measurements on a
+
+33
+00:02:09,226 --> 00:02:09,900
+number line.
+
+34
+00:02:10,350 --> 00:02:14,540
+Before adding noise, every rim
+measurement is exactly four.
+
+35
+00:02:14,990 --> 00:02:18,610
+After one step, the measurements
+begin to spread around four.
+
+36
+00:02:19,060 --> 00:02:22,180
+After two steps, the
+measurements spread further.
+
+37
+00:02:22,630 --> 00:02:26,280
+After three steps, the
+distribution becomes even wider.
+
+38
+00:02:26,730 --> 00:02:31,207
+The mean of the possible measurements
+remains four because the noise has a mean of
+
+39
+00:02:31,207 --> 00:02:31,480
+zero.
+
+40
+00:02:31,930 --> 00:02:36,350
+But predicting the next rim measurement
+becomes harder as more noise collects.
+
+41
+00:02:36,800 --> 00:02:39,610
+We can measure this growing
+spread using variance.
+
+42
+00:02:40,060 --> 00:02:44,430
+Variance is the average squared distance
+of possible measurements from their mean.
+
+43
+00:02:44,880 --> 00:02:49,900
+Before adding noise, the variance is
+zero because every measurement is four.
+
+44
+00:02:50,350 --> 00:02:52,733
+Each fresh noise number is independent,
+
+45
+00:02:52,733 --> 00:02:56,460
+meaning earlier noise numbers
+do not affect its distribution.
+
+46
+00:02:56,910 --> 00:02:59,130
+Each noise number has a variance of one.
+
+47
+00:02:59,580 --> 00:03:03,650
+When we add independent noise,
+the variances add together.
+
+48
+00:03:04,100 --> 00:03:06,520
+After one step, the variance is one.
+
+49
+00:03:06,970 --> 00:03:09,690
+After two steps, the variance is two.
+
+50
+00:03:10,140 --> 00:03:13,170
+After three steps, the variance is three.
+
+51
+00:03:13,620 --> 00:03:16,930
+We can now describe our repeated
+process with a short formula.
+
+52
+00:03:17,380 --> 00:03:21,250
+New measurement equals previous
+measurement plus fresh noise.
+
+53
+00:03:21,700 --> 00:03:25,510
+In this example, the variance
+equals the number of noise steps.
+
+54
+00:03:25,960 --> 00:03:30,268
+Real diffusion systems add noise
+to many measurements together,
+
+55
+00:03:30,268 --> 00:03:32,730
+gradually hiding the original shape.
+
+56
+00:03:33,180 --> 00:03:37,170
+These noisy examples help train a
+network to learn how to remove noise.
+
+57
+00:03:37,620 --> 00:03:42,371
+But adding noise does not always move an
+individual measurement further from its
+
+58
+00:03:42,371 --> 00:03:43,440
+original position.
+
+59
+00:03:43,890 --> 00:03:47,067
+A random change may bring
+the rim closer to four,
+
+60
+00:03:47,067 --> 00:03:50,180
+even while the overall
+distribution grows wider.
+
+61
+00:03:50,630 --> 00:03:51,768
+In the next lesson,
+
+62
+00:03:51,768 --> 00:03:56,140
+we will see how a network uses noisy
+measurements to generate new shapes.
+
+63
+00:03:56,590 --> 00:04:01,194
+Remember: diffusion noising adds
+fresh noise through repeated steps,
+
+64
+00:04:01,194 --> 00:04:04,580
+making the original
+information harder to recover.

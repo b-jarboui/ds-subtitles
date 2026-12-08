@@ -1,0 +1,256 @@
+1
+00:00:00,800 --> 00:00:05,000
+Which branch of our clinic is likely
+to have the longest waiting-room wait?
+
+2
+00:00:05,450 --> 00:00:09,270
+Put North and South on separate
+rows, each with forty patients.
+
+3
+00:00:09,720 --> 00:00:11,980
+North's average wait is twenty minutes.
+
+4
+00:00:12,430 --> 00:00:14,280
+South's average is thirty minutes.
+
+5
+00:00:14,730 --> 00:00:18,840
+Put East and West on two more
+rows, each with four patients.
+
+6
+00:00:19,290 --> 00:00:21,250
+East's average is forty minutes.
+
+7
+00:00:21,700 --> 00:00:23,380
+West's average is ten minutes.
+
+8
+00:00:23,830 --> 00:00:26,910
+Mark each average with a colored
+dot on the same minutes line.
+
+9
+00:00:27,360 --> 00:00:31,030
+East looks longest, but its average
+comes from very few patients.
+
+10
+00:00:31,480 --> 00:00:36,280
+With so few patients, one unusually
+long wait can move that average a lot.
+
+11
+00:00:36,730 --> 00:00:40,550
+A change caused by who happens to
+visit is called random variation.
+
+12
+00:00:41,000 --> 00:00:44,660
+If we keep each branch separate,
+East stays at forty minutes.
+
+13
+00:00:45,110 --> 00:00:47,292
+If we put all eighty-eight
+patients together,
+
+14
+00:00:47,292 --> 00:00:49,280
+we get an average of twenty-five minutes.
+
+15
+00:00:49,730 --> 00:00:51,980
+Mark twenty-five as the shared average.
+
+16
+00:00:52,430 --> 00:00:55,770
+We can blend each branch average
+with the shared average instead.
+
+17
+00:00:56,220 --> 00:01:00,430
+Picture the two averages joined by a
+line that can pull the dots together.
+
+18
+00:01:00,880 --> 00:01:05,060
+Moving a branch estimate partway along
+that line is called partial pooling.
+
+19
+00:01:05,510 --> 00:01:08,260
+A weight tells us how much a
+number counts in that blend.
+
+20
+00:01:08,710 --> 00:01:12,270
+For this clinic, the shared average
+counts like four more patients.
+
+21
+00:01:12,720 --> 00:01:14,830
+Look at East, with four patients.
+
+22
+00:01:15,280 --> 00:01:17,560
+Add the four from the shared
+average to get eight.
+
+23
+00:01:18,010 --> 00:01:21,210
+East's own average gets four out of
+eight parts, or half the weight.
+
+24
+00:01:21,660 --> 00:01:24,660
+East is fifteen minutes
+above the shared average.
+
+25
+00:01:25,110 --> 00:01:28,030
+Keep half that gap, which is
+seven and a half minutes.
+
+26
+00:01:28,480 --> 00:01:32,960
+Add it to twenty-five and East moves
+to thirty-two and a half minutes.
+
+27
+00:01:33,410 --> 00:01:36,470
+West is fifteen minutes
+below the shared average.
+
+28
+00:01:36,920 --> 00:01:38,300
+It keeps half that gap too.
+
+29
+00:01:38,750 --> 00:01:41,800
+Its estimate moves to
+seventeen and a half minutes.
+
+30
+00:01:42,250 --> 00:01:47,060
+North has forty patients, so its own
+average gets forty out of forty-four parts.
+
+31
+00:01:47,510 --> 00:01:51,240
+Its average moves only a little, to
+about twenty and a half minutes.
+
+32
+00:01:51,690 --> 00:01:56,090
+South also moves only a little, to
+about twenty-nine and a half minutes.
+
+33
+00:01:56,540 --> 00:02:01,420
+East still has the largest estimate, but
+the gap between East and South is smaller.
+
+34
+00:02:01,870 --> 00:02:05,530
+The shared starting value for the
+branches is called a fixed effect.
+
+35
+00:02:05,980 --> 00:02:09,250
+Each branch then has its own
+shift from that shared value.
+
+36
+00:02:09,700 --> 00:02:14,456
+Each branch shift is called a random effect
+because the model treats the shifts as
+
+37
+00:02:14,456 --> 00:02:16,080
+coming from a shared spread.
+
+38
+00:02:16,530 --> 00:02:19,680
+A rule that uses both kinds
+is a mixed-effects model.
+
+39
+00:02:20,130 --> 00:02:22,590
+Here is the recipe for
+the branch's weight.
+
+40
+00:02:23,040 --> 00:02:26,910
+Divide the branch's patient count
+by its patient count plus four.
+
+41
+00:02:27,360 --> 00:02:29,860
+Multiply the branch average by its weight.
+
+42
+00:02:30,310 --> 00:02:33,430
+Multiply the shared average
+by the weight that is left.
+
+43
+00:02:33,880 --> 00:02:36,160
+Add the two parts to
+get the branch estimate.
+
+44
+00:02:36,610 --> 00:02:41,040
+Suppose individual waits have a spread
+of ten minutes within a branch.
+
+45
+00:02:41,490 --> 00:02:45,480
+Suppose lasting branch differences
+have a spread of five minutes.
+
+46
+00:02:45,930 --> 00:02:47,570
+Ten divided by five is two.
+
+47
+00:02:48,020 --> 00:02:51,600
+Multiply two by itself to get
+the four in the weight rule.
+
+48
+00:02:52,050 --> 00:02:56,220
+With more spread within each branch,
+the shared average gets more weight.
+
+49
+00:02:56,670 --> 00:02:59,241
+Use this model when your
+records come in groups,
+
+50
+00:02:59,241 --> 00:03:01,170
+such as patients at the same branch.
+
+51
+00:03:01,620 --> 00:03:07,690
+One trap is pulling a truly unusual small
+branch too close to the shared average.
+
+52
+00:03:08,140 --> 00:03:12,040
+Collecting more waits at that branch
+gives its own average more weight.
+
+53
+00:03:12,490 --> 00:03:17,408
+A mixed-effects model shares information
+across branches and pulls smaller groups
+
+54
+00:03:17,408 --> 00:03:19,290
+more toward the shared average.

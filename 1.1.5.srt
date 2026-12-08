@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:05,220
+Imagine you own a small café, and you
+keep a notebook of the morning's orders.
+
+2
+00:00:05,670 --> 00:00:09,287
+Between eight and nine o'clock,
+six orders were written down.
+
+3
+00:00:09,287 --> 00:00:10,710
+Each order is one drink.
+
+4
+00:00:11,160 --> 00:00:15,900
+You ask two questions. How many drinks
+did we sell? And how long did people wait?
+
+5
+00:00:16,350 --> 00:00:20,428
+Each answer is a number. But they are
+two very different kinds of number.
+
+6
+00:00:20,428 --> 00:00:21,210
+Let's see why.
+
+7
+00:00:21,660 --> 00:00:26,180
+Start with the drinks. We sell them one
+whole cup at a time, and keep a tally.
+
+8
+00:00:26,630 --> 00:00:31,140
+One. Two. Three. Four. Five. Six.
+
+9
+00:00:31,590 --> 00:00:36,260
+The tally jumps one, two, three. It
+never shows anything in between.
+
+10
+00:00:36,710 --> 00:00:40,740
+Could it ever stop halfway, between
+two and three? Think for a moment.
+
+11
+00:00:41,190 --> 00:00:46,920
+No. Each cup adds exactly one. Between two
+and three, there is nothing to stop at.
+
+12
+00:00:47,370 --> 00:00:51,230
+Now the waits. The notebook
+gives each wait in seconds.
+
+13
+00:00:51,680 --> 00:00:56,140
+Let's place each wait as a dot on a
+line, with zero seconds on the left.
+
+14
+00:00:56,590 --> 00:00:59,250
+The first order waited one
+hundred and twenty seconds.
+
+15
+00:00:59,700 --> 00:01:01,810
+The second waited ninety seconds.
+
+16
+00:01:02,260 --> 00:01:03,810
+The third, one hundred and fifty.
+
+17
+00:01:04,260 --> 00:01:05,320
+The fourth, sixty.
+
+18
+00:01:05,770 --> 00:01:07,230
+The fifth, one hundred and eighty.
+
+19
+00:01:07,680 --> 00:01:11,450
+And the sixth, sixty again, so
+its dot stacks on the fourth one.
+
+20
+00:01:11,900 --> 00:01:16,060
+Now let's zoom in on the short stretch
+from ninety to ninety-one seconds.
+
+21
+00:01:16,510 --> 00:01:22,090
+Could a real wait end right in the
+middle, at ninety and a half seconds? Yes.
+
+22
+00:01:22,540 --> 00:01:26,410
+Zoom in again: ninety and a quarter
+seconds fits in between too.
+
+23
+00:01:26,860 --> 00:01:31,210
+Time flows without breaks. A wait
+can end anywhere along this line.
+
+24
+00:01:31,660 --> 00:01:36,020
+Think of a staircase. As you climb,
+your height jumps from step to step.
+
+25
+00:01:36,470 --> 00:01:40,690
+Now think of a ramp. As you walk
+up, your height can be any amount.
+
+26
+00:01:41,140 --> 00:01:44,180
+The drinks are the staircase.
+The wait is the ramp.
+
+27
+00:01:44,630 --> 00:01:49,340
+Now the names. Each number we write
+down, like one wait, is called a value.
+
+28
+00:01:49,790 --> 00:01:54,650
+Values that come in separate steps, with
+nothing in between, are called discrete.
+
+29
+00:01:55,100 --> 00:01:56,740
+Discrete means separate.
+
+30
+00:01:57,190 --> 00:02:02,470
+Values that can be any amount along a
+line, with no gaps, are called continuous.
+
+31
+00:02:02,920 --> 00:02:04,890
+Continuous means unbroken.
+
+32
+00:02:05,340 --> 00:02:10,230
+Here is a test you can use. Pick two possible
+values, as close together as you can.
+
+33
+00:02:10,680 --> 00:02:13,410
+Ask yourself: can another
+amount fit between them?
+
+34
+00:02:13,860 --> 00:02:18,540
+Drinks: two and three are as close as
+they get. Nothing fits between them.
+
+35
+00:02:18,990 --> 00:02:20,940
+So the number of drinks is discrete.
+
+36
+00:02:21,390 --> 00:02:26,360
+Waits: however close two waits are,
+another amount still fits between them.
+
+37
+00:02:26,810 --> 00:02:28,610
+So a wait is continuous.
+
+38
+00:02:29,060 --> 00:02:32,540
+A handy guide: discrete values
+usually come from counting.
+
+39
+00:02:32,540 --> 00:02:35,300
+Continuous values usually
+come from measuring.
+
+40
+00:02:35,750 --> 00:02:39,140
+Why does this matter? First,
+it helps you spot mistakes.
+
+41
+00:02:39,590 --> 00:02:43,170
+If a note says six and a half orders
+came in, that cannot be right.
+
+42
+00:02:43,620 --> 00:02:47,150
+But a wait of ninety and a half
+seconds makes perfect sense.
+
+43
+00:02:47,600 --> 00:02:52,940
+Second, later in the course, the kind of
+number decides which charts and tools fit.
+
+44
+00:02:53,390 --> 00:02:58,590
+For example, counts are often drawn as
+separate bars, one for each whole number.
+
+45
+00:02:59,040 --> 00:03:04,290
+Now a common trap. Our notebook shows
+only whole seconds, like ninety or sixty.
+
+46
+00:03:04,740 --> 00:03:07,857
+That is only because the
+clock shows whole seconds.
+
+47
+00:03:07,857 --> 00:03:10,730
+A finer stopwatch could
+show ninety and a half.
+
+48
+00:03:11,180 --> 00:03:15,950
+The wait itself is still continuous. Do
+not decide by how the number is written.
+
+49
+00:03:16,400 --> 00:03:20,395
+Recap: drinks come in separate
+steps, so they are discrete.
+
+50
+00:03:20,395 --> 00:03:23,510
+A wait can be any amount,
+so it is continuous.

@@ -1,0 +1,300 @@
+1
+00:00:00,800 --> 00:00:03,400
+Imagine a plant that
+fills bottles of water.
+
+2
+00:00:03,850 --> 00:00:06,850
+The label on each bottle says
+five hundred millilitres.
+
+3
+00:00:07,300 --> 00:00:10,800
+A millilitre is a tiny amount
+of liquid, about twenty drops.
+
+4
+00:00:11,250 --> 00:00:16,016
+The machine never fills two bottles
+exactly alike. Some get a bit more,
+
+5
+00:00:16,016 --> 00:00:17,090
+some a bit less.
+
+6
+00:00:17,540 --> 00:00:20,474
+So the plant asks a simple
+question: on average,
+
+7
+00:00:20,474 --> 00:00:23,530
+how much does this machine
+really put in a bottle?
+
+8
+00:00:23,980 --> 00:00:28,860
+Let's picture every bottle this machine
+fills, today, tomorrow and next month.
+
+9
+00:00:29,310 --> 00:00:33,290
+That whole group is the population:
+all the bottles we want to know about.
+
+10
+00:00:33,740 --> 00:00:36,998
+The average fill of all those
+bottles is one single number.
+
+11
+00:00:36,998 --> 00:00:38,710
+We call it the population mean.
+
+12
+00:00:39,160 --> 00:00:42,870
+Nobody can measure every bottle.
+So nobody knows this number.
+
+13
+00:00:43,320 --> 00:00:47,100
+In this chapter, we will peek at
+it, only to check our methods.
+
+14
+00:00:47,100 --> 00:00:49,440
+It is five hundred and one millilitres.
+
+15
+00:00:49,890 --> 00:00:54,870
+We draw it as a gold dashed line.
+Remember: in real life, it is hidden.
+
+16
+00:00:55,320 --> 00:01:00,230
+Now meet the inspector. Each day, she
+picks four bottles and measures them.
+
+17
+00:01:00,680 --> 00:01:04,970
+These four bottles are a sample: a
+few bottles taken from the population.
+
+18
+00:01:05,420 --> 00:01:08,961
+Her first sample: five hundred
+and three, five hundred and one,
+
+19
+00:01:08,961 --> 00:01:11,210
+five hundred and four, and five hundred.
+
+20
+00:01:11,660 --> 00:01:13,680
+She adds them: two thousand and eight.
+
+21
+00:01:14,130 --> 00:01:17,819
+She shares the total over four
+bottles: five hundred and two.
+
+22
+00:01:17,819 --> 00:01:21,810
+This is the sample mean: the average
+of the bottles in the sample.
+
+23
+00:01:22,260 --> 00:01:26,850
+We mark it as a cyan dot on a line of
+millilitres, next to the gold line.
+
+24
+00:01:27,300 --> 00:01:31,025
+Another four bottles give a second
+sample: four hundred and ninety-nine,
+
+25
+00:01:31,025 --> 00:01:35,060
+five hundred and one, four hundred and
+ninety-eight, and five hundred and two.
+
+26
+00:01:35,510 --> 00:01:41,200
+Their total is two thousand. Their mean
+is five hundred. A second cyan dot.
+
+27
+00:01:41,650 --> 00:01:43,475
+She does the same twice more.
+
+28
+00:01:43,475 --> 00:01:47,000
+A third sample has mean five
+hundred and one and a half.
+
+29
+00:01:47,450 --> 00:01:50,100
+A fourth sample has mean
+five hundred and a half.
+
+30
+00:01:50,550 --> 00:01:54,209
+Look at the four cyan dots: five
+hundred and two, five hundred,
+
+31
+00:01:54,209 --> 00:01:57,520
+five hundred and one and a
+half, five hundred and a half.
+
+32
+00:01:57,970 --> 00:02:00,770
+They jump around. The
+gold line does not move.
+
+33
+00:02:01,220 --> 00:02:02,860
+So there are two kinds of numbers here.
+
+34
+00:02:03,310 --> 00:02:08,280
+The gold line is a number about the whole
+population. It is fixed, but unknown.
+
+35
+00:02:08,730 --> 00:02:10,570
+This kind of number is called a parameter.
+
+36
+00:02:11,020 --> 00:02:14,246
+Each cyan dot is a number
+we compute from a sample.
+
+37
+00:02:14,246 --> 00:02:18,230
+It changes from sample to sample,
+but we can always compute it.
+
+38
+00:02:18,680 --> 00:02:23,763
+This kind of number is called a statistic.
+Careful: a statistic, without an s,
+
+39
+00:02:23,763 --> 00:02:26,370
+means one number computed from a sample.
+
+40
+00:02:26,820 --> 00:02:31,120
+The sample mean is a statistic.
+The population mean is a parameter.
+
+41
+00:02:31,570 --> 00:02:35,990
+On screen, the formula box shows
+the recipe for our statistic:
+
+42
+00:02:35,990 --> 00:02:40,410
+sample mean equals the sum of
+the four fills, divided by four.
+
+43
+00:02:40,860 --> 00:02:44,662
+In words: the population mean is
+the average of all the bottles;
+
+44
+00:02:44,662 --> 00:02:47,930
+the sample mean is the average
+of the four we measured.
+
+45
+00:02:48,380 --> 00:02:50,860
+How far did each sample
+miss the gold line?
+
+46
+00:02:51,310 --> 00:02:56,230
+Sample one missed by one millilitre
+too high. Sample two by one too low.
+
+47
+00:02:56,680 --> 00:03:01,600
+Samples three and four missed by half
+a millilitre, one high, one low.
+
+48
+00:03:02,050 --> 00:03:03,406
+These misses are expected.
+
+49
+00:03:03,406 --> 00:03:06,690
+A different four bottles always
+give a slightly different mean.
+
+50
+00:03:07,140 --> 00:03:11,540
+What is it for? We cannot see the parameter,
+so we use a statistic to guess it.
+
+51
+00:03:11,990 --> 00:03:17,154
+Every survey, poll and quality check
+works this way: a few measured cases,
+
+52
+00:03:17,154 --> 00:03:18,410
+one hidden number.
+
+53
+00:03:18,860 --> 00:03:20,015
+Here is a common trap.
+
+54
+00:03:20,015 --> 00:03:23,480
+Do not confuse the parameter with
+the number written on the label.
+
+55
+00:03:23,930 --> 00:03:25,570
+The label says five hundred.
+
+56
+00:03:25,570 --> 00:03:28,850
+Our peek shows the true average
+is five hundred and one.
+
+57
+00:03:29,300 --> 00:03:33,170
+The label is a promise. The
+parameter is what really happens.
+
+58
+00:03:33,620 --> 00:03:38,469
+A second trap: one sample mean is not
+the parameter. It is only one guess,
+
+59
+00:03:38,469 --> 00:03:40,500
+and the next guess will differ.
+
+60
+00:03:40,950 --> 00:03:44,327
+In the next lesson, we
+compare recipes for guessing,
+
+61
+00:03:44,327 --> 00:03:47,120
+and ask whether a recipe
+leans to one side.
+
+62
+00:03:47,570 --> 00:03:51,793
+In one sentence: a parameter is a fixed
+hidden number about the population,
+
+63
+00:03:51,793 --> 00:03:55,510
+and a statistic is a number from
+a sample that we use to guess it.

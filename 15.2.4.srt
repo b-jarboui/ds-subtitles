@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:05,430
+Our delivery cart can start a delivery
+from any cell except the dock.
+
+2
+00:00:05,880 --> 00:00:08,140
+Imagine you want to choose
+the best place to start.
+
+3
+00:00:08,590 --> 00:00:11,830
+Is it better to start in cell A, B or C?
+
+4
+00:00:12,280 --> 00:00:15,050
+Let's keep the same policy
+we used in the last lesson.
+
+5
+00:00:15,500 --> 00:00:20,770
+In cells A and B, each available
+move has a fifty percent chance.
+
+6
+00:00:21,220 --> 00:00:24,710
+In cell C, the cart always
+moves right to the dock.
+
+7
+00:00:25,160 --> 00:00:27,640
+Let's begin in cell C
+and watch one delivery.
+
+8
+00:00:28,090 --> 00:00:31,240
+The cart moves right and
+immediately earns ten points.
+
+9
+00:00:31,690 --> 00:00:35,720
+The discounted return is ten because we
+receive the reward on the first move.
+
+10
+00:00:36,170 --> 00:00:39,830
+Every delivery from cell
+C follows this same route.
+
+11
+00:00:40,280 --> 00:00:41,590
+Now let's start in cell A.
+
+12
+00:00:42,040 --> 00:00:44,400
+This time, the cart moves right to cell B.
+
+13
+00:00:44,850 --> 00:00:46,820
+The cart then moves down to the dock.
+
+14
+00:00:47,270 --> 00:00:49,090
+The discounted return is five.
+
+15
+00:00:49,540 --> 00:00:53,170
+Let's start another delivery from
+cell A, using the same policy.
+
+16
+00:00:53,620 --> 00:00:56,810
+The cart moves right to cell
+B, then left to cell A.
+
+17
+00:00:57,260 --> 00:00:59,100
+The cart then moves down to cell C.
+
+18
+00:00:59,550 --> 00:01:02,010
+Finally, the cart moves right to the dock.
+
+19
+00:01:02,460 --> 00:01:06,440
+This longer route has a discounted
+return of one point two five.
+
+20
+00:01:06,890 --> 00:01:10,120
+Notice that the same starting cell
+can give us different returns.
+
+21
+00:01:10,570 --> 00:01:13,800
+Imagine you take the same
+bus to work every morning.
+
+22
+00:01:14,250 --> 00:01:17,830
+Your journey time can change, even
+when you follow the same route.
+
+23
+00:01:18,280 --> 00:01:22,970
+You can describe your usual journey time
+by finding the mean of many journeys.
+
+24
+00:01:23,420 --> 00:01:25,930
+We can do something similar
+with the cart's returns.
+
+25
+00:01:26,380 --> 00:01:30,405
+The long-run mean return from a
+cell, under a particular policy,
+
+26
+00:01:30,405 --> 00:01:32,040
+is called its state value.
+
+27
+00:01:32,490 --> 00:01:36,870
+Let's estimate the state value of
+cell A by watching four deliveries.
+
+28
+00:01:37,320 --> 00:01:41,380
+An estimate is a number we use when
+we do not yet know the exact answer.
+
+29
+00:01:41,830 --> 00:01:46,070
+After each delivery, we return the
+cart to cell A and start again.
+
+30
+00:01:46,520 --> 00:01:50,130
+The first delivery takes two
+moves and gives a return of five.
+
+31
+00:01:50,580 --> 00:01:54,830
+The second delivery also takes two
+moves and gives a return of five.
+
+32
+00:01:55,280 --> 00:01:56,850
+Our mean is still five.
+
+33
+00:01:57,300 --> 00:02:01,660
+The third delivery takes four moves and
+gives a return of one point two five.
+
+34
+00:02:02,110 --> 00:02:03,780
+Let's add the three returns.
+
+35
+00:02:04,230 --> 00:02:08,710
+Five plus five plus one point two
+five makes eleven point two five.
+
+36
+00:02:09,160 --> 00:02:13,350
+We divide by three, giving us a
+new mean of three point seven five.
+
+37
+00:02:13,800 --> 00:02:17,430
+The fourth delivery takes two
+moves and gives a return of five.
+
+38
+00:02:17,880 --> 00:02:20,500
+Our total is now sixteen point two five.
+
+39
+00:02:20,950 --> 00:02:24,860
+We divide by four, giving us
+four point zero six two five.
+
+40
+00:02:25,310 --> 00:02:27,410
+We can write these steps
+as a short formula.
+
+41
+00:02:27,860 --> 00:02:31,685
+Estimated state value equals the
+sum of the discounted returns,
+
+42
+00:02:31,685 --> 00:02:33,870
+divided by the number of deliveries.
+
+43
+00:02:34,320 --> 00:02:38,350
+Now let's repeat the deliveries much
+faster and watch the mean change.
+
+44
+00:02:38,800 --> 00:02:42,840
+As we collect more returns, the
+mean tends to get closer to four.
+
+45
+00:02:43,290 --> 00:02:46,930
+Four is the exact state value of
+cell A under our current policy.
+
+46
+00:02:47,380 --> 00:02:50,810
+We will learn how to calculate this
+exact value in the next lesson.
+
+47
+00:02:51,260 --> 00:02:53,890
+The exact state value of cell B is six.
+
+48
+00:02:54,340 --> 00:02:57,220
+The exact state value of cell C is ten.
+
+49
+00:02:57,670 --> 00:03:02,910
+Cell D has a state value of zero because
+no future rewards remain after delivery.
+
+50
+00:03:03,360 --> 00:03:07,898
+We use state values to compare different
+starting situations under a particular
+
+51
+00:03:07,898 --> 00:03:08,300
+policy.
+
+52
+00:03:08,750 --> 00:03:12,650
+Under our current policy, cell C
+offers the highest state value.
+
+53
+00:03:13,100 --> 00:03:17,560
+But be careful: a state value is not a
+promise of what the cart will receive.
+
+54
+00:03:18,010 --> 00:03:21,346
+Changing the policy can also
+change the state values,
+
+55
+00:03:21,346 --> 00:03:23,800
+even when the warehouse stays the same.
+
+56
+00:03:24,250 --> 00:03:24,805
+Remember:
+
+57
+00:03:24,805 --> 00:03:29,679
+a state value tells us the long-run mean
+discounted return from a state under a
+
+58
+00:03:29,679 --> 00:03:30,790
+particular policy.

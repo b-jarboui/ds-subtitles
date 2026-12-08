@@ -1,0 +1,346 @@
+1
+00:00:00,800 --> 00:00:05,290
+Imagine you are building a decision tree
+using our eight past loan applications.
+
+2
+00:00:05,740 --> 00:00:10,590
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+3
+00:00:11,040 --> 00:00:14,250
+Let's place all eight application
+cards together on the screen.
+
+4
+00:00:14,700 --> 00:00:18,630
+We want to find questions that separate
+the two kinds of repayment outcomes.
+
+5
+00:00:19,080 --> 00:00:23,420
+Remember how we used entropy to
+measure uncertainty within a group?
+
+6
+00:00:23,870 --> 00:00:27,910
+Today, we will discover another way
+to measure how mixed a group is.
+
+7
+00:00:28,360 --> 00:00:32,250
+Imagine closing your eyes and picking
+one card from our eight cards.
+
+8
+00:00:32,700 --> 00:00:35,950
+Look at its repayment outcome,
+then return the card to the group.
+
+9
+00:00:36,400 --> 00:00:38,620
+Mix the cards again
+and pick a second card.
+
+10
+00:00:39,070 --> 00:00:43,040
+What is the chance that these two cards
+show different repayment outcomes?
+
+11
+00:00:43,490 --> 00:00:47,940
+In our original group, either outcome
+is equally likely on each pick.
+
+12
+00:00:48,390 --> 00:00:52,670
+There are four possible combinations of
+repayment outcomes across the two picks.
+
+13
+00:00:53,120 --> 00:00:57,150
+Two combinations have matching outcomes,
+and two have different outcomes.
+
+14
+00:00:57,600 --> 00:01:00,060
+All four combinations are equally likely,
+
+15
+00:01:00,060 --> 00:01:02,940
+so the chance of different
+outcomes is one half.
+
+16
+00:01:03,390 --> 00:01:08,130
+Now look at applications three and four,
+where both borrowers repaid everything.
+
+17
+00:01:08,580 --> 00:01:12,030
+No matter which cards you pick,
+their outcomes will always match.
+
+18
+00:01:12,480 --> 00:01:15,530
+The chance of getting
+different outcomes is now zero.
+
+19
+00:01:15,980 --> 00:01:19,660
+This measure of how mixed the
+outcomes are is called Gini impurity.
+
+20
+00:01:20,110 --> 00:01:23,920
+The word impurity here describes
+a mixture of different outcomes.
+
+21
+00:01:24,370 --> 00:01:27,780
+It says nothing about whether the
+borrowers themselves are good or bad.
+
+22
+00:01:28,230 --> 00:01:32,230
+Let's calculate Gini impurity
+using our original eight cards.
+
+23
+00:01:32,680 --> 00:01:37,420
+The probability of picking a full repayment
+is four out of eight, or one half.
+
+24
+00:01:37,870 --> 00:01:42,756
+The probability of picking two full
+repayments is one half times one half,
+
+25
+00:01:42,756 --> 00:01:44,010
+giving one quarter.
+
+26
+00:01:44,460 --> 00:01:48,780
+The probability of picking two partial
+repayments is also one quarter.
+
+27
+00:01:49,230 --> 00:01:53,890
+Add these probabilities to get one half,
+the chance that both outcomes match.
+
+28
+00:01:54,340 --> 00:01:57,870
+Subtract this from one to find the
+chance that the outcomes differ.
+
+29
+00:01:58,320 --> 00:02:02,040
+Our original group's Gini
+impurity is zero point five.
+
+30
+00:02:02,490 --> 00:02:05,980
+Now split the cards by asking whether
+each borrower has a steady income.
+
+31
+00:02:06,430 --> 00:02:11,210
+The yes group contains three full
+repayments and one partial repayment.
+
+32
+00:02:11,660 --> 00:02:14,930
+Their probabilities are three
+quarters and one quarter.
+
+33
+00:02:15,380 --> 00:02:19,080
+Three quarters times three
+quarters gives nine sixteenths,
+
+34
+00:02:19,080 --> 00:02:21,760
+the chance of picking two full repayments.
+
+35
+00:02:22,210 --> 00:02:25,426
+One quarter times one
+quarter gives one sixteenth,
+
+36
+00:02:25,426 --> 00:02:28,320
+the chance of picking
+two partial repayments.
+
+37
+00:02:28,770 --> 00:02:33,360
+Together, these give ten sixteenths,
+the chance of matching outcomes.
+
+38
+00:02:33,810 --> 00:02:38,010
+Subtract ten sixteenths from
+one, leaving six sixteenths.
+
+39
+00:02:38,460 --> 00:02:42,830
+This gives a Gini impurity of
+zero point three seven five.
+
+40
+00:02:43,280 --> 00:02:47,030
+The no group has the opposite
+mixture, giving the same impurity.
+
+41
+00:02:47,480 --> 00:02:49,660
+Each group contains half our cards,
+
+42
+00:02:49,660 --> 00:02:53,710
+so each receives half the importance
+in our combined calculation.
+
+43
+00:02:54,160 --> 00:02:57,150
+This combined measure is
+called weighted impurity,
+
+44
+00:02:57,150 --> 00:02:59,960
+and here it equals zero
+point three seven five.
+
+45
+00:03:00,410 --> 00:03:05,410
+Our impurity has fallen from zero point
+five to zero point three seven five.
+
+46
+00:03:05,860 --> 00:03:08,640
+The reduction is zero point one two five.
+
+47
+00:03:09,090 --> 00:03:13,786
+Asking about requested reminders instead
+creates two equally mixed groups,
+
+48
+00:03:13,786 --> 00:03:15,500
+giving no reduction at all.
+
+49
+00:03:15,950 --> 00:03:21,366
+Asking about savings or previous repayment
+gives the same reduction as asking about
+
+50
+00:03:21,366 --> 00:03:22,280
+steady income.
+
+51
+00:03:22,730 --> 00:03:26,750
+Following our agreed question order,
+we choose steady income first.
+
+52
+00:03:27,200 --> 00:03:30,751
+Next, ask about savings within
+the steady-income group,
+
+53
+00:03:30,751 --> 00:03:34,560
+reducing weighted impurity by
+zero point zero six two five.
+
+54
+00:03:35,010 --> 00:03:39,610
+Our weighted impurity is now
+zero point three one two five.
+
+55
+00:03:40,060 --> 00:03:44,313
+Then separate applications two
+and five using previous repayment,
+
+56
+00:03:44,313 --> 00:03:47,780
+reducing impurity by another
+zero point one two five.
+
+57
+00:03:48,230 --> 00:03:53,050
+Our weighted impurity is now
+zero point one eight seven five.
+
+58
+00:03:53,500 --> 00:03:59,008
+Complete the other branch, and watch the
+impurity fall to zero point one two five,
+
+59
+00:03:59,008 --> 00:03:59,680
+then zero.
+
+60
+00:04:00,130 --> 00:04:03,770
+We can now write our calculations
+as two short formulas.
+
+61
+00:04:04,220 --> 00:04:10,169
+Gini impurity equals one minus the sum of
+each outcome probability multiplied by
+
+62
+00:04:10,169 --> 00:04:10,690
+itself.
+
+63
+00:04:11,140 --> 00:04:16,706
+Impurity reduction equals the original
+impurity minus the weighted impurity of the
+
+64
+00:04:16,706 --> 00:04:17,860
+resulting groups.
+
+65
+00:04:18,310 --> 00:04:23,289
+Decision trees use this reduction to
+choose questions that best separate the
+
+66
+00:04:23,289 --> 00:04:25,320
+recorded outcomes at each step.
+
+67
+00:04:25,770 --> 00:04:31,029
+But one perfectly matching group is not
+enough if most cards remain in another,
+
+68
+00:04:31,029 --> 00:04:32,360
+heavily mixed group.
+
+69
+00:04:32,810 --> 00:04:38,231
+And zero impurity in our past data does
+not guarantee correct predictions for new
+
+70
+00:04:38,231 --> 00:04:38,900
+borrowers.
+
+71
+00:04:39,350 --> 00:04:42,750
+Remember: Gini impurity measures
+how mixed outcomes are,
+
+72
+00:04:42,750 --> 00:04:46,150
+and a tree looks for questions
+that reduce this mixture.

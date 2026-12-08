@@ -1,0 +1,235 @@
+1
+00:00:00,800 --> 00:00:03,971
+How long do patients at our
+clinic wait for a follow-up,
+
+2
+00:00:03,971 --> 00:00:05,670
+a visit after their first one?
+
+3
+00:00:06,120 --> 00:00:08,500
+Eight patients start
+waiting on the same day.
+
+4
+00:00:08,950 --> 00:00:12,880
+Give each patient a bar that grows
+to the right as the weeks pass.
+
+5
+00:00:13,330 --> 00:00:16,870
+Amal has a follow-up in week
+two, so close Amal's bar there.
+
+6
+00:00:17,320 --> 00:00:20,970
+Badr has a follow-up in week three,
+so close Badr's bar at three.
+
+7
+00:00:21,420 --> 00:00:23,300
+Dina has a follow-up in week six.
+
+8
+00:00:23,750 --> 00:00:25,440
+Farah has a follow-up in week nine.
+
+9
+00:00:25,890 --> 00:00:27,840
+Close both of their bars at those weeks.
+
+10
+00:00:28,290 --> 00:00:32,440
+Now look at Chen, who moves away in week
+four without a follow-up we can see.
+
+11
+00:00:32,890 --> 00:00:37,450
+Chen's bar stops at four, but we leave
+the end open and draw a right arrow.
+
+12
+00:00:37,900 --> 00:00:40,660
+The arrow means the wait
+lasts at least four weeks.
+
+13
+00:00:41,110 --> 00:00:45,053
+Eli changes clinics in week
+seven with no follow-up seen,
+
+14
+00:00:45,053 --> 00:00:46,990
+so leave Eli's bar open too.
+
+15
+00:00:47,440 --> 00:00:51,290
+Gus and Hana are still waiting when
+the study ends in week twelve.
+
+16
+00:00:51,740 --> 00:00:54,530
+Their bars also have open ends, at twelve.
+
+17
+00:00:54,980 --> 00:00:59,560
+We know how far the open bars reach,
+but we cannot see where those waits end.
+
+18
+00:01:00,010 --> 00:01:02,710
+A record with that missing
+end is called censored.
+
+19
+00:01:03,160 --> 00:01:07,914
+We call this right censoring because
+the unseen time lies to the right on the
+
+20
+00:01:07,914 --> 00:01:08,470
+timeline.
+
+21
+00:01:08,920 --> 00:01:13,320
+The known time is a lower bound,
+the shortest the full wait could be.
+
+22
+00:01:13,770 --> 00:01:16,640
+What happens if we use only
+the bars with closed ends?
+
+23
+00:01:17,090 --> 00:01:21,490
+Start with Amal and Badr: two
+weeks plus three makes five.
+
+24
+00:01:21,940 --> 00:01:23,940
+Five plus six gives eleven.
+
+25
+00:01:24,390 --> 00:01:26,430
+Eleven plus nine gives twenty.
+
+26
+00:01:26,880 --> 00:01:31,780
+Divide that total by the four completed
+waits to get an average of five weeks.
+
+27
+00:01:32,230 --> 00:01:36,100
+That leaves out Gus and Hana, who have
+already waited twelve weeks each.
+
+28
+00:01:36,550 --> 00:01:39,830
+Five weeks makes the waits in
+this clinic look too short.
+
+29
+00:01:40,280 --> 00:01:45,110
+Now imagine closing each open bar
+where the clinic last sees the patient.
+
+30
+00:01:45,560 --> 00:01:49,860
+The open bars measure four,
+seven, twelve and twelve weeks.
+
+31
+00:01:50,310 --> 00:01:52,100
+Four plus seven gives eleven.
+
+32
+00:01:52,550 --> 00:01:54,970
+Add the first twelve to get twenty-three.
+
+33
+00:01:55,420 --> 00:01:57,880
+Add the other twelve to get thirty-five.
+
+34
+00:01:58,330 --> 00:02:01,630
+Add the twenty weeks from the
+closed bars to get fifty-five.
+
+35
+00:02:02,080 --> 00:02:05,280
+Divide fifty-five weeks
+by all eight patients.
+
+36
+00:02:05,730 --> 00:02:09,920
+The result is about six point nine weeks,
+a lower bound for the full average.
+
+37
+00:02:10,370 --> 00:02:14,620
+That average treats the known part
+of each open wait as the whole wait.
+
+38
+00:02:15,070 --> 00:02:19,300
+Any extra waiting after an open end
+would make the full average higher.
+
+39
+00:02:19,750 --> 00:02:22,410
+Instead, save two facts for each patient.
+
+40
+00:02:22,860 --> 00:02:26,340
+First, record how long the
+clinic sees the patient waiting.
+
+41
+00:02:26,790 --> 00:02:30,560
+Second, record whether the follow-up
+happens while the clinic is watching.
+
+42
+00:02:31,010 --> 00:02:34,230
+For Amal, write two
+weeks and follow-up seen.
+
+43
+00:02:34,680 --> 00:02:38,010
+For Chen, write four weeks
+and no follow-up seen.
+
+44
+00:02:38,460 --> 00:02:42,160
+You can mark Chen's open end
+with a plus sign after the four.
+
+45
+00:02:42,610 --> 00:02:45,690
+Here the plus sign means the
+wait is at least that long.
+
+46
+00:02:46,140 --> 00:02:49,150
+Use this record to study
+how long people wait,
+
+47
+00:02:49,150 --> 00:02:52,030
+even when some waits go
+beyond what you see.
+
+48
+00:02:52,480 --> 00:02:56,320
+One trap is making a missed observation
+look like the end of a wait.
+
+49
+00:02:56,770 --> 00:03:01,613
+Right censoring saves how much of the
+wait we see and tells us when the end is
+
+50
+00:03:01,613 --> 00:03:02,110
+missing.

@@ -1,0 +1,261 @@
+1
+00:00:00,800 --> 00:00:04,910
+The greenhouse has six plant beds.
+Each bed has its own small sensor.
+
+2
+00:00:05,360 --> 00:00:07,940
+At noon, each sensor sends one reading.
+
+3
+00:00:08,390 --> 00:00:10,270
+Bed one: nineteen degrees.
+
+4
+00:00:10,720 --> 00:00:13,330
+Bed two: missing. A random radio glitch.
+
+5
+00:00:13,780 --> 00:00:15,470
+Bed three: thirty-one.
+
+6
+00:00:15,920 --> 00:00:17,460
+Bed four: nineteen.
+
+7
+00:00:17,910 --> 00:00:20,610
+Bed five: missing, another random glitch.
+
+8
+00:00:21,060 --> 00:00:22,650
+Bed six: thirty-one.
+
+9
+00:00:23,100 --> 00:00:27,140
+Some beds are shady, some are sunny,
+so the readings differ a lot.
+
+10
+00:00:27,590 --> 00:00:30,851
+Many computer programs refuse
+to work with empty cells.
+
+11
+00:00:30,851 --> 00:00:32,570
+So people often fill them in.
+
+12
+00:00:33,020 --> 00:00:36,530
+Filling a gap with a reasonable
+guess is called imputation.
+
+13
+00:00:36,980 --> 00:00:39,810
+The simplest guess is the
+mean of the readings we have.
+
+14
+00:00:40,260 --> 00:00:44,340
+Nineteen plus thirty-one plus nineteen
+plus thirty-one is one hundred.
+
+15
+00:00:44,790 --> 00:00:47,370
+One hundred divided by
+four is twenty-five.
+
+16
+00:00:47,820 --> 00:00:52,017
+So we write twenty-five into bed
+two, and twenty-five into bed five.
+
+17
+00:00:52,017 --> 00:00:53,930
+This is called mean imputation.
+
+18
+00:00:54,380 --> 00:00:56,490
+The filled dots sit
+right on the mean line.
+
+19
+00:00:56,940 --> 00:00:58,840
+Let's check the mean of all six beds now.
+
+20
+00:00:59,290 --> 00:01:03,380
+One hundred plus twenty-five plus
+twenty-five is one hundred and fifty.
+
+21
+00:01:03,830 --> 00:01:09,080
+One hundred and fifty divided by six is
+twenty-five. The mean did not change. Good.
+
+22
+00:01:09,530 --> 00:01:13,080
+But now let's look at the spread: how
+far the readings sit from the mean.
+
+23
+00:01:13,530 --> 00:01:17,190
+Remember the standard deviation:
+a typical distance from the mean.
+
+24
+00:01:17,640 --> 00:01:22,091
+Before filling, every real reading
+is six degrees from the mean.
+
+25
+00:01:22,091 --> 00:01:25,360
+Nineteen is six below,
+thirty-one is six above.
+
+26
+00:01:25,810 --> 00:01:29,990
+We square each distance:
+six times six is thirty-six.
+
+27
+00:01:30,440 --> 00:01:32,883
+We have four readings, so four squares:
+
+28
+00:01:32,883 --> 00:01:36,140
+four times thirty-six is
+one hundred and forty-four.
+
+29
+00:01:36,590 --> 00:01:41,956
+As in the lesson on sample variance, we
+divide by the count minus one, so by three.
+
+30
+00:01:41,956 --> 00:01:45,770
+One hundred and forty-four
+divided by three is forty-eight.
+
+31
+00:01:46,220 --> 00:01:48,021
+Then we take the square root,
+
+32
+00:01:48,021 --> 00:01:51,500
+which undoes the squaring and
+brings us back to degrees.
+
+33
+00:01:51,950 --> 00:01:55,613
+The square root of forty-eight
+is about six point nine degrees.
+
+34
+00:01:55,613 --> 00:01:57,590
+That is the spread before filling.
+
+35
+00:01:58,040 --> 00:02:01,803
+After filling, the two new readings
+are zero degrees from the mean.
+
+36
+00:02:01,803 --> 00:02:03,600
+They add nothing to the squares.
+
+37
+00:02:04,050 --> 00:02:07,220
+The squares still total
+one hundred and forty-four.
+
+38
+00:02:07,670 --> 00:02:10,437
+But now we divide by six
+minus one, which is five.
+
+39
+00:02:10,437 --> 00:02:12,430
+That gives twenty-eight point eight.
+
+40
+00:02:12,880 --> 00:02:16,340
+The square root of twenty-eight point
+eight is about five point four degrees.
+
+41
+00:02:16,790 --> 00:02:20,390
+The spread shrank from about six
+point nine to about five point four.
+
+42
+00:02:20,840 --> 00:02:23,381
+Nothing real changed in the greenhouse.
+
+43
+00:02:23,381 --> 00:02:27,160
+We only added two guesses that
+sit exactly on the average.
+
+44
+00:02:27,610 --> 00:02:31,520
+The data now looks calmer and
+more certain than it really is.
+
+45
+00:02:31,970 --> 00:02:36,330
+We also pretend to have six readings,
+when we really measured only four.
+
+46
+00:02:36,780 --> 00:02:41,500
+In short: mean imputation writes
+the observed mean into every gap.
+
+47
+00:02:41,950 --> 00:02:44,700
+It keeps the mean the same,
+but it shrinks the spread.
+
+48
+00:02:45,150 --> 00:02:48,685
+What is it for? It is a quick
+fix when gaps are few and random,
+
+49
+00:02:48,685 --> 00:02:50,200
+and you only need the mean.
+
+50
+00:02:50,650 --> 00:02:55,340
+Here is a common trap: trusting the
+filled table as if it were real data.
+
+51
+00:02:55,790 --> 00:02:59,003
+Every later step, like an
+uncertainty interval on a chart,
+
+52
+00:02:59,003 --> 00:03:01,440
+will look narrower and
+surer than it should.
+
+53
+00:03:01,890 --> 00:03:05,043
+And if the gaps were not random,
+like sensor C in the heat,
+
+54
+00:03:05,043 --> 00:03:06,540
+even the mean will be wrong.
+
+55
+00:03:06,990 --> 00:03:10,792
+In one sentence: filling gaps
+with the mean keeps the average,
+
+56
+00:03:10,792 --> 00:03:13,490
+but hides how much the
+readings really vary.

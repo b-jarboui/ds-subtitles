@@ -1,0 +1,261 @@
+1
+00:00:00,800 --> 00:00:04,240
+Imagine you are still trying to help
+learners return to your study app.
+
+2
+00:00:04,690 --> 00:00:09,260
+You have the same two prompts: A
+for a quiz and B for a reminder.
+
+3
+00:00:09,710 --> 00:00:12,360
+You want to choose the prompt
+that helps more learners return.
+
+4
+00:00:12,810 --> 00:00:15,430
+But you must learn which prompt
+works better by trying them.
+
+5
+00:00:15,880 --> 00:00:18,550
+The app shows prompt A
+to its first learner.
+
+6
+00:00:19,000 --> 00:00:22,720
+The learner returns the next day,
+so A receives a reward of one.
+
+7
+00:00:23,170 --> 00:00:25,820
+The app shows prompt B
+to its second learner.
+
+8
+00:00:26,270 --> 00:00:30,250
+This learner does not return,
+so B receives a reward of zero.
+
+9
+00:00:30,700 --> 00:00:32,650
+Let's place the two results side by side.
+
+10
+00:00:33,100 --> 00:00:37,740
+A has one return from one learner, giving
+a return rate of one hundred percent.
+
+11
+00:00:38,190 --> 00:00:42,990
+B has zero returns from one learner,
+giving a return rate of zero percent.
+
+12
+00:00:43,440 --> 00:00:45,940
+So which prompt should the app
+choose for the next learner?
+
+13
+00:00:46,390 --> 00:00:49,700
+Imagine a restaurant where you
+have tried two different meals.
+
+14
+00:00:50,150 --> 00:00:52,790
+One meal was good, but
+the other meal was not.
+
+15
+00:00:53,240 --> 00:00:56,850
+You can order the meal you enjoyed because
+you expect to enjoy that meal again.
+
+16
+00:00:57,300 --> 00:01:01,762
+Or you can try the other meal again to
+learn whether your first experience was
+
+17
+00:01:01,762 --> 00:01:02,220
+unusual.
+
+18
+00:01:02,670 --> 00:01:05,040
+Our study app faces a similar choice.
+
+19
+00:01:05,490 --> 00:01:09,420
+Choosing the prompt that looks
+best now is called exploitation.
+
+20
+00:01:09,870 --> 00:01:13,510
+Trying a prompt to learn more
+about it is called exploration.
+
+21
+00:01:13,960 --> 00:01:17,200
+Let's see what happens when
+the app only uses exploitation.
+
+22
+00:01:17,650 --> 00:01:20,050
+A looks better, so the app chooses A.
+
+23
+00:01:20,500 --> 00:01:22,970
+This time, the learner does not return.
+
+24
+00:01:23,420 --> 00:01:25,870
+A now has one return from two learners.
+
+25
+00:01:26,320 --> 00:01:29,680
+Its estimated return rate
+falls to fifty percent.
+
+26
+00:01:30,130 --> 00:01:34,810
+Fifty percent is still higher than zero
+percent, so the app chooses A again.
+
+27
+00:01:35,260 --> 00:01:37,340
+The next learner does not return either.
+
+28
+00:01:37,790 --> 00:01:40,360
+A now has one return from three learners.
+
+29
+00:01:40,810 --> 00:01:44,630
+Its estimated return rate falls
+to about thirty-three percent.
+
+30
+00:01:45,080 --> 00:01:48,360
+A still looks better than B,
+so the app chooses A again.
+
+31
+00:01:48,810 --> 00:01:50,720
+This time, the learner returns.
+
+32
+00:01:51,170 --> 00:01:55,440
+A now has two returns from four
+learners, giving fifty percent.
+
+33
+00:01:55,890 --> 00:01:59,000
+Watch what happens as the
+app continues choosing A.
+
+34
+00:01:59,450 --> 00:02:02,770
+After ten choices of A, five
+learners have returned.
+
+35
+00:02:03,220 --> 00:02:06,950
+The estimated return rate
+for A is now fifty percent.
+
+36
+00:02:07,410 --> 00:02:09,340
+Remember how we calculate this estimate.
+
+37
+00:02:09,790 --> 00:02:14,913
+Estimated return rate equals total reward
+divided by the number of times we choose
+
+38
+00:02:14,913 --> 00:02:15,600
+the prompt.
+
+39
+00:02:16,050 --> 00:02:18,930
+But look at B: we still
+have only one result.
+
+40
+00:02:19,380 --> 00:02:24,510
+Its estimated return rate remains at zero
+percent because the app never tries B
+
+41
+00:02:24,510 --> 00:02:24,900
+again.
+
+42
+00:02:25,350 --> 00:02:27,850
+Now let's reveal something
+that the app does not know.
+
+43
+00:02:28,300 --> 00:02:33,820
+Over many choices, A actually brings back
+about fifty learners out of every hundred.
+
+44
+00:02:34,270 --> 00:02:37,540
+B brings back about seventy
+learners out of every hundred.
+
+45
+00:02:37,990 --> 00:02:41,590
+B is the better prompt, but
+the app never discovers this.
+
+46
+00:02:42,040 --> 00:02:46,590
+By trying B again, the app can collect
+more results and improve its estimate.
+
+47
+00:02:47,040 --> 00:02:51,630
+Of course, trying a prompt that looks
+worse may give us a lower reward today.
+
+48
+00:02:52,080 --> 00:02:56,660
+But the new information may help us make
+better choices for many future learners.
+
+49
+00:02:57,110 --> 00:03:00,870
+That is what exploration is for:
+learning which choices work well.
+
+50
+00:03:01,320 --> 00:03:05,630
+And exploitation is for using what
+we already know to earn rewards.
+
+51
+00:03:06,080 --> 00:03:10,860
+Too little exploration can leave us
+choosing a worse prompt for a long time.
+
+52
+00:03:11,310 --> 00:03:16,570
+Too much exploration can waste choices on
+prompts we already know work less well.
+
+53
+00:03:17,020 --> 00:03:21,320
+In the next lesson, we will give the app
+a rule for balancing these two needs.
+
+54
+00:03:21,770 --> 00:03:24,404
+Remember: exploitation uses what we know,
+
+55
+00:03:24,404 --> 00:03:27,810
+while exploration helps us
+learn what we do not know.

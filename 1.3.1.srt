@@ -1,0 +1,315 @@
+1
+00:00:00,800 --> 00:00:03,700
+Imagine a café that sends
+coffee beans by post.
+
+2
+00:00:04,150 --> 00:00:07,040
+It asks you: how spread
+out are its delivery times?
+
+3
+00:00:07,490 --> 00:00:11,800
+Here are seven parcels from a normal
+week, lined up fastest to slowest.
+
+4
+00:00:12,250 --> 00:00:15,060
+Each blue dot is one parcel
+on a line marked in days.
+
+5
+00:00:15,510 --> 00:00:19,570
+From left to right, their times in
+days are three, four, four, five.
+
+6
+00:00:20,020 --> 00:00:22,070
+Then six, six, and seven.
+
+7
+00:00:22,520 --> 00:00:26,030
+These seven times are our data:
+the measurements we collected.
+
+8
+00:00:26,480 --> 00:00:29,830
+First, measure from the
+fastest parcel to the slowest.
+
+9
+00:00:30,280 --> 00:00:33,860
+The fastest took three days,
+and the slowest took seven.
+
+10
+00:00:34,310 --> 00:00:36,850
+The gap from three to seven is four days.
+
+11
+00:00:37,300 --> 00:00:39,150
+This full span is called the range.
+
+12
+00:00:39,600 --> 00:00:44,390
+Notice it only uses the two ends,
+ignoring the five parcels in between.
+
+13
+00:00:44,840 --> 00:00:47,810
+To see how tight the middle
+is, we need a second measure.
+
+14
+00:00:48,260 --> 00:00:51,510
+Look along the seven dots
+from fastest to slowest.
+
+15
+00:00:51,960 --> 00:00:55,440
+The middle dot sits exactly
+in the center, at five days.
+
+16
+00:00:55,890 --> 00:01:00,500
+It has three faster parcels on its left,
+and three slower ones on its right.
+
+17
+00:01:00,950 --> 00:01:05,300
+Because this center dot sits on the
+dividing line, it belongs to neither side.
+
+18
+00:01:05,750 --> 00:01:08,920
+Leave it out, so the lower half
+and upper half stay equal.
+
+19
+00:01:09,370 --> 00:01:13,120
+With an even number of parcels, you just
+split the lineup straight down the middle.
+
+20
+00:01:13,570 --> 00:01:14,990
+Now find the middle of each half.
+
+21
+00:01:15,440 --> 00:01:19,680
+In order, the lower half is
+three, four, and four days.
+
+22
+00:01:20,130 --> 00:01:25,010
+Even though two parcels tie at four, the
+middle one of those three is four days.
+
+23
+00:01:25,460 --> 00:01:29,680
+In order, the upper half is
+six, six, and seven days.
+
+24
+00:01:30,130 --> 00:01:34,750
+Again, two parcels tie, and the middle
+one of those three is six days.
+
+25
+00:01:35,200 --> 00:01:39,960
+We now have three markers: the middle
+of each half, plus the center parcel.
+
+26
+00:01:40,410 --> 00:01:43,590
+Think of a ribbon: three
+cuts split it into quarters,
+
+27
+00:01:43,590 --> 00:01:45,750
+and these three markers do the same.
+
+28
+00:01:46,200 --> 00:01:50,910
+Around the three markers sit the other
+four parcels, one in each quarter.
+
+29
+00:01:51,360 --> 00:01:56,170
+Because they divide the lineup into
+quarters, these markers are called quartiles.
+
+30
+00:01:56,620 --> 00:02:00,340
+The center marker, at five
+days, is the middle quartile.
+
+31
+00:02:00,790 --> 00:02:03,790
+Its job was just to split
+the lineup into two halves.
+
+32
+00:02:04,240 --> 00:02:07,920
+The marker on the left, at four
+days, is the lower quartile.
+
+33
+00:02:08,370 --> 00:02:11,960
+The marker on the right, at six
+days, is the upper quartile.
+
+34
+00:02:12,410 --> 00:02:17,044
+Together, the lower and upper
+quartiles frame the middle stretch,
+
+35
+00:02:17,044 --> 00:02:19,040
+leaving out both outer ends.
+
+36
+00:02:19,490 --> 00:02:22,400
+From four days to six days
+is a gap of two days.
+
+37
+00:02:22,850 --> 00:02:25,710
+That two-day gap is the
+range between the quartiles.
+
+38
+00:02:26,160 --> 00:02:29,710
+The word inter means between, like
+international means between nations.
+
+39
+00:02:30,160 --> 00:02:34,500
+Put inter and quartile together,
+and you get the interquartile range.
+
+40
+00:02:34,950 --> 00:02:37,915
+So in a normal week,
+the range is four days,
+
+41
+00:02:37,915 --> 00:02:40,610
+and the interquartile range is two days.
+
+42
+00:02:41,060 --> 00:02:43,010
+Now test both measures on a bad week.
+
+43
+00:02:43,460 --> 00:02:47,210
+Suppose the last parcel gets
+lost and takes twenty-one days.
+
+44
+00:02:47,660 --> 00:02:50,580
+That dot turns pink and
+slides out to twenty-one.
+
+45
+00:02:51,030 --> 00:02:56,210
+The fastest parcel is still three days,
+while the slowest is now twenty-one.
+
+46
+00:02:56,660 --> 00:03:01,530
+Step back three from twenty-one:
+twenty, nineteen, eighteen days.
+
+47
+00:03:01,980 --> 00:03:05,960
+One late parcel stretched the
+range from four days to eighteen.
+
+48
+00:03:06,410 --> 00:03:07,970
+Now check the quartiles.
+
+49
+00:03:08,420 --> 00:03:10,700
+The center dot still sits at five days.
+
+50
+00:03:11,150 --> 00:03:15,630
+The lower half did not change, so the
+lower quartile is still four days.
+
+51
+00:03:16,080 --> 00:03:20,670
+In order, the upper half is now
+six, six, and twenty-one days.
+
+52
+00:03:21,120 --> 00:03:26,140
+The middle one of those three is still six
+days, so the upper quartile stays at six.
+
+53
+00:03:26,590 --> 00:03:29,160
+The gap from four to
+six is still two days.
+
+54
+00:03:29,610 --> 00:03:32,300
+The interquartile range
+did not move at all.
+
+55
+00:03:32,750 --> 00:03:36,150
+Notice that finding either
+gap is just one subtraction.
+
+56
+00:03:36,600 --> 00:03:40,240
+Range equals the largest number
+minus the smallest number.
+
+57
+00:03:40,690 --> 00:03:45,970
+Interquartile range equals the upper
+quartile minus the lower quartile.
+
+58
+00:03:46,420 --> 00:03:49,869
+Check the range when you must
+plan for the worst delay,
+
+59
+00:03:49,869 --> 00:03:51,750
+like promising a maximum wait.
+
+60
+00:03:52,200 --> 00:03:56,819
+Check the interquartile range when you
+want to see how consistent a normal week
+
+61
+00:03:56,819 --> 00:03:57,170
+feels.
+
+62
+00:03:57,620 --> 00:03:58,240
+Watch out:
+
+63
+00:03:58,240 --> 00:04:03,328
+using only the range can make a steady
+service look unreliable after one very rare
+
+64
+00:04:03,328 --> 00:04:03,700
+delay.
+
+65
+00:04:04,150 --> 00:04:07,317
+In short, the range gives
+the full end-to-end span,
+
+66
+00:04:07,317 --> 00:04:10,670
+while the interquartile range
+gives the middle spread.

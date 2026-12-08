@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:05,540
+This morning's batch gave a p-value
+below five percent. The machine drifted.
+
+2
+00:00:05,990 --> 00:00:09,790
+The manager asks the next question:
+by how much? Does it matter?
+
+3
+00:00:10,240 --> 00:00:14,540
+A p-value cannot answer that. It
+says how surprising, not how big.
+
+4
+00:00:14,990 --> 00:00:19,480
+So we measure the size of the drift
+directly, in units people understand.
+
+5
+00:00:19,930 --> 00:00:24,244
+The plainest unit is grams. The
+batch mean was five hundred and two:
+
+6
+00:00:24,244 --> 00:00:25,830
+two grams over the label.
+
+7
+00:00:26,280 --> 00:00:28,720
+Is two grams a lot?
+Compare it to the bottle.
+
+8
+00:00:29,170 --> 00:00:33,080
+Two out of five hundred grams is zero
+point four percent of the bottle.
+
+9
+00:00:33,530 --> 00:00:37,135
+A shopper would never notice
+that. But over a million bottles,
+
+10
+00:00:37,135 --> 00:00:40,100
+it adds up to two thousand
+kilograms of free juice.
+
+11
+00:00:40,550 --> 00:00:43,520
+Another useful unit is
+the machine's own spread.
+
+12
+00:00:43,970 --> 00:00:47,710
+Bottles spread with a standard
+deviation of four grams.
+
+13
+00:00:48,160 --> 00:00:51,230
+Two grams divided by
+four grams is one half.
+
+14
+00:00:51,680 --> 00:00:54,530
+So the drift is half of the
+machine's normal spread.
+
+15
+00:00:54,980 --> 00:00:55,620
+Picture it:
+
+16
+00:00:55,620 --> 00:01:00,160
+the whole cloud of bottle weights has
+slid over by half of its typical spread.
+
+17
+00:01:00,610 --> 00:01:04,499
+Any measure of how big a difference
+is, in meaningful units,
+
+18
+00:01:04,499 --> 00:01:06,120
+is called an effect size.
+
+19
+00:01:06,570 --> 00:01:11,340
+Grams, percent of the label, and "how
+many spreads" are all effect sizes.
+
+20
+00:01:11,790 --> 00:01:13,110
+Now a surprising case.
+
+21
+00:01:13,560 --> 00:01:18,641
+Another factory, with the same kind of
+machine and the same four-gram spread,
+
+22
+00:01:18,641 --> 00:01:21,280
+runs a huge audit: four hundred bottles.
+
+23
+00:01:21,730 --> 00:01:26,030
+Their batch mean is five hundred and
+a half grams: only half a gram over.
+
+24
+00:01:26,480 --> 00:01:29,442
+With four hundred bottles,
+the ruler is very fine.
+
+25
+00:01:29,442 --> 00:01:31,930
+The square root of four hundred is twenty.
+
+26
+00:01:32,380 --> 00:01:36,920
+So the standard error is four divided
+by twenty: zero point two grams.
+
+27
+00:01:37,370 --> 00:01:41,560
+Half a gram is two and a half
+steps. z equals two point five.
+
+28
+00:01:42,010 --> 00:01:45,985
+The two-sided p-value is
+about zero point zero one two:
+
+29
+00:01:45,985 --> 00:01:49,020
+smaller than our zero point zero four six.
+
+30
+00:01:49,470 --> 00:01:52,100
+So it looks "more significant"
+than our morning batch.
+
+31
+00:01:52,550 --> 00:01:57,130
+But look at the effect size. Half a gram
+is zero point one percent of the bottle.
+
+32
+00:01:57,580 --> 00:02:02,921
+In spreads: half a gram divided by
+four is about zero point one two five,
+
+33
+00:02:02,921 --> 00:02:04,530
+an eighth of a spread.
+
+34
+00:02:04,980 --> 00:02:08,580
+This drift is real, but tiny.
+Ours was four times bigger.
+
+35
+00:02:09,030 --> 00:02:14,360
+Huge samples can make tiny effects
+significant. Small samples can miss big ones.
+
+36
+00:02:14,810 --> 00:02:18,195
+In short, the "how many
+spreads" effect size is:
+
+37
+00:02:18,195 --> 00:02:21,580
+the departure divided by
+the standard deviation.
+
+38
+00:02:22,030 --> 00:02:25,680
+For us: two divided by
+four is zero point five.
+
+39
+00:02:26,130 --> 00:02:29,640
+This "how many spreads" measure
+is often called Cohen's d,
+
+40
+00:02:29,640 --> 00:02:32,060
+after the scientist who made it popular.
+
+41
+00:02:32,510 --> 00:02:36,338
+What is it for? It tells you whether
+a result matters in practice,
+
+42
+00:02:36,338 --> 00:02:38,310
+not only whether it is surprising.
+
+43
+00:02:38,760 --> 00:02:43,730
+Always report both: the p-value,
+and the effect size in real units.
+
+44
+00:02:44,180 --> 00:02:45,186
+Here is the trap:
+
+45
+00:02:45,186 --> 00:02:49,153
+"significant" in statistics means
+"unlikely if the null were true".
+
+46
+00:02:49,153 --> 00:02:50,870
+It does not mean "important".
+
+47
+00:02:51,320 --> 00:02:53,470
+A small p-value is not a big effect.
+
+48
+00:02:53,920 --> 00:02:56,795
+In the next lesson, we
+turn the question around:
+
+49
+00:02:56,795 --> 00:02:59,550
+can we show a drift is
+small enough to ignore?
+
+50
+00:03:00,000 --> 00:03:05,945
+In one sentence: an effect size says how
+big a departure is, in units that matter,
+
+51
+00:03:05,945 --> 00:03:07,830
+which a p-value cannot do.

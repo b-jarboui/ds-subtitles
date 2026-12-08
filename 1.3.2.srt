@@ -1,0 +1,247 @@
+1
+00:00:00,800 --> 00:00:05,570
+Imagine the café posts coffee beans and
+wants a realistic wait time to share.
+
+2
+00:00:06,020 --> 00:00:09,750
+How many days until at least
+eighty percent of parcels arrive?
+
+3
+00:00:10,200 --> 00:00:13,180
+Eighty percent means eighty
+out of every hundred.
+
+4
+00:00:13,630 --> 00:00:17,840
+Here are seven parcels from a normal
+week, lined up shortest to longest.
+
+5
+00:00:18,290 --> 00:00:24,620
+Each dot is one parcel: three, four,
+four, five, six, six, and seven days.
+
+6
+00:00:25,070 --> 00:00:28,830
+These seven delivery times are our
+data, the measurements we collected.
+
+7
+00:00:29,280 --> 00:00:32,290
+All seven parcels together
+make one hundred percent.
+
+8
+00:00:32,740 --> 00:00:38,070
+Seven times fourteen is ninety-eight, so
+each parcel is just over fourteen percent.
+
+9
+00:00:38,520 --> 00:00:40,280
+Let's check each delivery time in order.
+
+10
+00:00:40,730 --> 00:00:44,620
+By day three, one parcel has
+arrived, about fourteen percent.
+
+11
+00:00:45,070 --> 00:00:49,870
+By day four, two more arrive, making
+three parcels, still under half.
+
+12
+00:00:50,320 --> 00:00:54,110
+By day five, another arrives,
+making four parcels.
+
+13
+00:00:54,560 --> 00:00:59,680
+Four shares of just over fourteen make
+about fifty-seven percent, just over half.
+
+14
+00:01:00,130 --> 00:01:02,350
+That is still below our
+eighty-percent target.
+
+15
+00:01:02,800 --> 00:01:08,150
+On day six, two parcels tie, so
+count both: six of the seven parcels.
+
+16
+00:01:08,600 --> 00:01:12,700
+Two more shares bring fifty-seven
+up to about eighty-six percent.
+
+17
+00:01:13,150 --> 00:01:17,400
+So six days is the first wait time
+here reaching at least eighty percent.
+
+18
+00:01:17,850 --> 00:01:22,030
+When a cutoff marks a percentage of
+ordered data, we call it a percentile.
+
+19
+00:01:22,480 --> 00:01:25,430
+Here, six days is the
+eightieth percentile.
+
+20
+00:01:25,880 --> 00:01:28,830
+A cutoff can also use
+a fraction, like half.
+
+21
+00:01:29,280 --> 00:01:32,980
+Here, five days sits right in
+the middle as the halfway cutoff.
+
+22
+00:01:33,430 --> 00:01:37,310
+Any cutoff for a chosen share of
+ordered data is called a quantile.
+
+23
+00:01:37,760 --> 00:01:41,220
+So every percentile is a quantile
+named with a percentage.
+
+24
+00:01:41,670 --> 00:01:45,420
+With hundreds of parcels, checking
+day by day can take too long.
+
+25
+00:01:45,870 --> 00:01:46,357
+Instead,
+
+26
+00:01:46,357 --> 00:01:51,286
+jump straight there by finding how many
+parcels make eighty percent of the sorted
+
+27
+00:01:51,286 --> 00:01:51,590
+line.
+
+28
+00:01:52,040 --> 00:01:56,937
+Picture a hundred percent as one whole,
+so eighty percent is eight tenths,
+
+29
+00:01:56,937 --> 00:01:58,260
+or zero point eight.
+
+30
+00:01:58,710 --> 00:02:02,100
+Now multiply zero point
+eight by seven parcels.
+
+31
+00:02:02,550 --> 00:02:07,260
+Just as eight times seven is fifty-six,
+that gives five point six parcels.
+
+32
+00:02:07,710 --> 00:02:11,300
+Five parcels fall short, so
+round up to parcel six in line.
+
+33
+00:02:11,750 --> 00:02:15,500
+Move to that spot and read
+its delivery time: six days.
+
+34
+00:02:15,950 --> 00:02:21,040
+Here the spot and wait time share a
+number, though they mean different things.
+
+35
+00:02:21,490 --> 00:02:23,590
+Here is that rounding-up rule in short.
+
+36
+00:02:24,040 --> 00:02:28,990
+On a sorted list, multiply your share
+as a decimal by the number of items.
+
+37
+00:02:29,440 --> 00:02:31,750
+If that gives a whole
+number, stop at that spot.
+
+38
+00:02:32,200 --> 00:02:37,360
+For instance, eighty percent of ten parcels
+is eight, so check the eighth parcel.
+
+39
+00:02:37,810 --> 00:02:42,400
+If it falls between whole numbers, round up
+so at least your share meets the cutoff.
+
+40
+00:02:42,850 --> 00:02:44,270
+Then read the measurement there.
+
+41
+00:02:44,720 --> 00:02:48,719
+Quantiles help set realistic promises
+for wait times, test scores,
+
+42
+00:02:48,719 --> 00:02:49,870
+or download speeds.
+
+43
+00:02:50,320 --> 00:02:55,220
+Even if our last parcel took twenty-one
+days, the sixth parcel would stay six days.
+
+44
+00:02:55,670 --> 00:03:00,959
+So the eightieth percentile captures most
+cases without one extreme delay taking
+
+45
+00:03:00,959 --> 00:03:01,290
+over.
+
+46
+00:03:01,740 --> 00:03:02,432
+Watch out:
+
+47
+00:03:02,432 --> 00:03:08,034
+an eightieth percentile of six days does
+not mean eighty percent took exactly six
+
+48
+00:03:08,034 --> 00:03:08,380
+days.
+
+49
+00:03:08,830 --> 00:03:11,510
+Only two parcels took exactly six days.
+
+50
+00:03:11,960 --> 00:03:16,310
+Six parcels arrived by day
+six, taking six days or less.
+
+51
+00:03:16,760 --> 00:03:20,081
+A quantile is a cutoff for
+a share of ordered data,
+
+52
+00:03:20,081 --> 00:03:22,360
+and a percentile uses a percentage.

@@ -1,0 +1,187 @@
+1
+00:00:00,800 --> 00:00:04,240
+You run the bike station and want to
+see the busy hours for a whole week.
+
+2
+00:00:04,690 --> 00:00:05,970
+When should you bring extra bikes?
+
+3
+00:00:06,420 --> 00:00:09,090
+The station has a count
+for each hour it tracks.
+
+4
+00:00:09,540 --> 00:00:12,480
+First, draw a row of
+empty squares for Monday.
+
+5
+00:00:12,930 --> 00:00:16,350
+Put each hour in its own
+square, from early to late.
+
+6
+00:00:16,800 --> 00:00:20,070
+Put the rest of the days below
+Monday in the same order.
+
+7
+00:00:20,520 --> 00:00:23,340
+Across a row, you follow
+one day through time.
+
+8
+00:00:23,790 --> 00:00:26,980
+Down a column, you compare the
+same hour on different days.
+
+9
+00:00:27,430 --> 00:00:30,090
+Each square now has room for one number.
+
+10
+00:00:30,540 --> 00:00:35,380
+For Monday at eight in the morning, gather
+the counts for that hour across Mondays.
+
+11
+00:00:35,830 --> 00:00:36,810
+Add those counts.
+
+12
+00:00:37,260 --> 00:00:39,420
+Divide the total by the number of Mondays.
+
+13
+00:00:39,870 --> 00:00:41,054
+That gives the mean,
+
+14
+00:00:41,054 --> 00:00:44,960
+the number each Monday would get
+if the total were shared equally.
+
+15
+00:00:45,410 --> 00:00:49,550
+Fill the Monday square for that hour
+with a shade that matches the mean.
+
+16
+00:00:50,000 --> 00:00:51,570
+A low number gets a dark shade.
+
+17
+00:00:52,020 --> 00:00:53,420
+A high number gets a bright shade.
+
+18
+00:00:53,870 --> 00:00:57,710
+Think of tiles on a floor that glow
+more when the station is busier.
+
+19
+00:00:58,160 --> 00:01:01,810
+A strip beside the picture shows
+which number goes with each shade.
+
+20
+00:01:02,260 --> 00:01:03,970
+That strip is the color key.
+
+21
+00:01:04,420 --> 00:01:07,400
+Use the same key for
+every square with a count.
+
+22
+00:01:07,850 --> 00:01:12,080
+Show a square with no record as blank
+and explain the blank in the key.
+
+23
+00:01:12,530 --> 00:01:17,890
+To read one square, find Monday on the
+left and eight in the morning at the top.
+
+24
+00:01:18,340 --> 00:01:21,930
+Follow the row and column to
+the square where they meet.
+
+25
+00:01:22,380 --> 00:01:24,330
+Now follow the row for a weekday.
+
+26
+00:01:24,780 --> 00:01:26,860
+The square at eight in
+the morning is bright.
+
+27
+00:01:27,310 --> 00:01:29,800
+The square at six in the
+evening is bright too.
+
+28
+00:01:30,250 --> 00:01:31,440
+Look down those columns.
+
+29
+00:01:31,890 --> 00:01:34,890
+The bright spots form two
+bands across the weekdays.
+
+30
+00:01:35,340 --> 00:01:39,970
+The weekend rows show a wider glow from
+around noon to four in the afternoon.
+
+31
+00:01:40,420 --> 00:01:44,120
+The brightest weekend squares
+stand for about forty-five rentals.
+
+32
+00:01:44,570 --> 00:01:48,780
+We call this picture a heatmap, a
+grid that uses color to show numbers.
+
+33
+00:01:49,230 --> 00:01:50,770
+Here is the rule in words.
+
+34
+00:01:51,220 --> 00:01:54,224
+The row gives the day,
+the column gives the hour,
+
+35
+00:01:54,224 --> 00:01:56,370
+and the color gives the mean count.
+
+36
+00:01:56,820 --> 00:02:00,150
+A heatmap helps you find busy
+and quiet times in one view.
+
+37
+00:02:00,600 --> 00:02:04,700
+A common trap is to use the color
+alone to tell two close counts apart.
+
+38
+00:02:05,150 --> 00:02:07,430
+Close counts can have
+almost the same shade.
+
+39
+00:02:07,880 --> 00:02:10,860
+Use the numbers behind the grid
+when you need an exact count.
+
+40
+00:02:11,310 --> 00:02:16,480
+A heatmap turns a table of counts or means
+into colors so you can spot patterns.

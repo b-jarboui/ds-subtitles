@@ -1,0 +1,291 @@
+1
+00:00:00,800 --> 00:00:05,540
+Imagine our city wants to estimate the
+temperature at a place without a sensor.
+
+2
+00:00:05,990 --> 00:00:10,500
+Should the city trust nearby
+sensors more than distant sensors?
+
+3
+00:00:10,950 --> 00:00:13,000
+Let's look at our four
+sensors along the street.
+
+4
+00:00:13,450 --> 00:00:16,580
+Sensor A reads eighteen degrees Celsius.
+
+5
+00:00:17,030 --> 00:00:20,080
+Sensor B reads eighteen degrees Celsius.
+
+6
+00:00:20,530 --> 00:00:23,590
+Sensor C reads twenty-two degrees Celsius.
+
+7
+00:00:24,040 --> 00:00:27,370
+Sensor D reads twenty-two degrees Celsius.
+
+8
+00:00:27,820 --> 00:00:29,910
+Let's compare two sensors at a time.
+
+9
+00:00:30,360 --> 00:00:32,590
+Two sensors together form a pair.
+
+10
+00:00:33,040 --> 00:00:36,290
+For each pair, we measure the
+distance between the sensors.
+
+11
+00:00:36,740 --> 00:00:39,130
+We also measure the difference
+between their temperatures.
+
+12
+00:00:39,580 --> 00:00:41,480
+Let's start with sensors A and B.
+
+13
+00:00:41,930 --> 00:00:43,390
+They are one hundred meters apart.
+
+14
+00:00:43,840 --> 00:00:48,100
+Both read eighteen degrees, so their
+temperature difference is zero.
+
+15
+00:00:48,550 --> 00:00:50,390
+Now look at sensors C and D.
+
+16
+00:00:50,840 --> 00:00:52,660
+They are also one hundred meters apart.
+
+17
+00:00:53,110 --> 00:00:57,870
+Both read twenty-two degrees, so their
+temperature difference is also zero.
+
+18
+00:00:58,320 --> 00:01:00,600
+Next, look at sensors B and C.
+
+19
+00:01:01,050 --> 00:01:02,460
+They are two hundred meters apart.
+
+20
+00:01:02,910 --> 00:01:07,360
+One reads eighteen degrees, and
+the other reads twenty-two degrees.
+
+21
+00:01:07,810 --> 00:01:09,970
+Their temperature
+difference is four degrees.
+
+22
+00:01:10,420 --> 00:01:14,560
+Our first two pairs are closer together
+and have more similar temperatures.
+
+23
+00:01:15,010 --> 00:01:18,690
+Let's draw a picture that shows how
+temperature differences change with distance.
+
+24
+00:01:19,140 --> 00:01:21,450
+We place distance in
+meters along the bottom.
+
+25
+00:01:21,900 --> 00:01:25,190
+Up the side, we will measure how
+different the temperatures are.
+
+26
+00:01:25,640 --> 00:01:29,300
+We use a special measure that gives
+more importance to large temperature
+
+27
+00:01:29,300 --> 00:01:29,910
+differences.
+
+28
+00:01:30,360 --> 00:01:34,330
+We multiply each temperature difference
+by itself, which we call squaring.
+
+29
+00:01:34,780 --> 00:01:38,770
+We then find the mean of the squared
+differences for pairs at the same distance.
+
+30
+00:01:39,220 --> 00:01:41,150
+Finally, we take half of that mean.
+
+31
+00:01:41,600 --> 00:01:43,890
+This measure is called semivariance.
+
+32
+00:01:44,340 --> 00:01:48,530
+A graph of semivariance against distance
+is commonly called a variogram.
+
+33
+00:01:48,980 --> 00:01:52,670
+Let's build our variogram,
+counting each pair only once.
+
+34
+00:01:53,120 --> 00:01:56,850
+At one hundred meters, both
+temperature differences are zero.
+
+35
+00:01:57,300 --> 00:02:00,030
+Zero times zero gives zero for each pair.
+
+36
+00:02:00,480 --> 00:02:02,650
+Half of their mean is still zero.
+
+37
+00:02:03,100 --> 00:02:07,410
+We place our first dot at one
+hundred meters, at a height of zero.
+
+38
+00:02:07,860 --> 00:02:10,660
+At two hundred meters, we
+have the pair B and C.
+
+39
+00:02:11,110 --> 00:02:13,270
+Their temperature
+difference is four degrees.
+
+40
+00:02:13,720 --> 00:02:15,360
+Four times four gives sixteen.
+
+41
+00:02:15,810 --> 00:02:17,430
+Half of sixteen is eight.
+
+42
+00:02:17,880 --> 00:02:21,370
+We place our next dot at two hundred
+meters, at a height of eight.
+
+43
+00:02:21,820 --> 00:02:26,770
+At three hundred meters, we have
+two pairs: A with C, and B with D.
+
+44
+00:02:27,220 --> 00:02:30,038
+Both temperature differences
+are four degrees,
+
+45
+00:02:30,038 --> 00:02:32,610
+giving two squared differences of sixteen.
+
+46
+00:02:33,060 --> 00:02:36,130
+Their mean is sixteen, and
+half of sixteen is eight.
+
+47
+00:02:36,580 --> 00:02:41,400
+At four hundred meters, A and D also have
+a temperature difference of four degrees.
+
+48
+00:02:41,850 --> 00:02:45,530
+Squaring that difference and
+taking half gives eight again.
+
+49
+00:02:45,980 --> 00:02:47,525
+Our graph now has four dots,
+
+50
+00:02:47,525 --> 00:02:50,670
+showing how temperature
+differences change with distance.
+
+51
+00:02:51,120 --> 00:02:54,010
+We can write our calculation
+in one short formula.
+
+52
+00:02:54,460 --> 00:02:59,566
+Semivariance equals half the mean squared
+difference between readings at the chosen
+
+53
+00:02:59,566 --> 00:03:00,120
+distance.
+
+54
+00:03:00,570 --> 00:03:03,282
+Because we square temperature differences,
+
+55
+00:03:03,282 --> 00:03:07,930
+we measure semivariance in squared
+degrees Celsius, not degrees Celsius.
+
+56
+00:03:08,380 --> 00:03:13,234
+Our variogram suggests that nearby sensors
+have more similar temperatures than
+
+57
+00:03:13,234 --> 00:03:14,230
+distant sensors.
+
+58
+00:03:14,680 --> 00:03:19,021
+The city can use this pattern to decide
+how much to trust readings at different
+
+59
+00:03:19,021 --> 00:03:19,570
+distances.
+
+60
+00:03:20,020 --> 00:03:22,761
+But four sensors give us very few pairs,
+
+61
+00:03:22,761 --> 00:03:26,050
+so the pattern may not
+represent the whole city.
+
+62
+00:03:26,500 --> 00:03:27,003
+Remember:
+
+63
+00:03:27,003 --> 00:03:31,641
+a variogram shows how differences between
+readings change with the distance between
+
+64
+00:03:31,641 --> 00:03:31,920
+them.

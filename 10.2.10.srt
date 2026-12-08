@@ -1,0 +1,293 @@
+1
+00:00:00,800 --> 00:00:04,940
+Imagine you use six listings to
+compare small and large apartments.
+
+2
+00:00:05,390 --> 00:00:08,640
+How uncertain is the rent
+difference that your line predicts?
+
+3
+00:00:09,090 --> 00:00:12,900
+Draw four dots at forty square
+metres and two at sixty.
+
+4
+00:00:13,350 --> 00:00:16,040
+The small dots center on one
+thousand dollars a month.
+
+5
+00:00:16,490 --> 00:00:19,930
+The large dots center on one thousand
+four hundred dollars a month.
+
+6
+00:00:20,380 --> 00:00:22,687
+The straight line joins those centers,
+
+7
+00:00:22,687 --> 00:00:26,270
+so it rises four hundred dollars
+over twenty square metres.
+
+8
+00:00:26,720 --> 00:00:29,500
+This rise for one area step is the slope.
+
+9
+00:00:29,950 --> 00:00:32,320
+The small dots lie close to their center.
+
+10
+00:00:32,770 --> 00:00:36,740
+The two large dots are eighty
+dollars below and above their center.
+
+11
+00:00:37,190 --> 00:00:41,360
+Imagine repeating the search with
+six new listings of the same sizes.
+
+12
+00:00:41,810 --> 00:00:45,450
+Each group could have a different
+average, so the slope could change.
+
+13
+00:00:45,900 --> 00:00:50,838
+A standard error estimates how much a number
+like the slope varies across repeated
+
+14
+00:00:50,838 --> 00:00:51,380
+searches.
+
+15
+00:00:51,830 --> 00:00:55,820
+Picture two baskets, one for the small
+group and one for the large group.
+
+16
+00:00:56,270 --> 00:00:58,460
+Find each dot's gap from
+its group's center.
+
+17
+00:00:58,910 --> 00:01:01,690
+Multiply each gap by itself
+to get a squared gap.
+
+18
+00:01:02,140 --> 00:01:04,780
+Each basket holds the
+squared gaps from one group.
+
+19
+00:01:05,230 --> 00:01:07,820
+The small basket holds a
+total of eight hundred.
+
+20
+00:01:08,270 --> 00:01:11,750
+The large basket holds a total of
+twelve thousand eight hundred.
+
+21
+00:01:12,200 --> 00:01:16,640
+The usual method combines the baskets
+to estimate one common spread.
+
+22
+00:01:17,090 --> 00:01:20,200
+Together they hold thirteen
+thousand six hundred.
+
+23
+00:01:20,650 --> 00:01:23,010
+The six rents help set two group centers.
+
+24
+00:01:23,460 --> 00:01:26,960
+Use six minus two, or
+four, as the divider.
+
+25
+00:01:27,410 --> 00:01:31,280
+That gives a shared squared spread
+of three thousand four hundred.
+
+26
+00:01:31,730 --> 00:01:34,540
+The slope is the difference
+between the two group averages.
+
+27
+00:01:34,990 --> 00:01:38,470
+Each average varies less when
+its group has more listings.
+
+28
+00:01:38,920 --> 00:01:43,040
+For the usual method, divide the shared
+spread by four for the small group.
+
+29
+00:01:43,490 --> 00:01:45,050
+That gives eight hundred and fifty.
+
+30
+00:01:45,500 --> 00:01:48,320
+Divide the shared spread by
+two for the large group.
+
+31
+00:01:48,770 --> 00:01:50,900
+That gives one thousand seven hundred.
+
+32
+00:01:51,350 --> 00:01:53,302
+With independently chosen groups,
+
+33
+00:01:53,302 --> 00:01:56,320
+both spreads contribute to
+the slope's uncertainty.
+
+34
+00:01:56,770 --> 00:02:00,020
+Add the two parts to get two
+thousand five hundred and fifty.
+
+35
+00:02:00,470 --> 00:02:05,560
+This is the estimated slope variance,
+a measure of spread in squared dollars.
+
+36
+00:02:06,010 --> 00:02:09,936
+The square root of the variance is the
+number that gives the variance when
+
+37
+00:02:09,936 --> 00:02:11,050
+multiplied by itself.
+
+38
+00:02:11,500 --> 00:02:14,790
+The square root returns the
+squared spread to dollars.
+
+39
+00:02:15,240 --> 00:02:19,540
+Taking that root gives a usual
+standard error of about fifty dollars.
+
+40
+00:02:19,990 --> 00:02:25,178
+Now let each group supply its own spread
+before finding the uncertainty in its
+
+41
+00:02:25,178 --> 00:02:25,710
+average.
+
+42
+00:02:26,160 --> 00:02:30,600
+First divide each group's total by its
+count to measure its own squared spread.
+
+43
+00:02:31,050 --> 00:02:34,410
+Divide by the count again because
+we want the spread of an average.
+
+44
+00:02:34,860 --> 00:02:38,260
+For the small group, divide
+eight hundred by four twice.
+
+45
+00:02:38,710 --> 00:02:39,600
+That gives fifty.
+
+46
+00:02:40,050 --> 00:02:44,720
+For the large group, divide twelve thousand
+eight hundred by two, then by two again.
+
+47
+00:02:45,170 --> 00:02:47,240
+That gives three thousand two hundred.
+
+48
+00:02:47,690 --> 00:02:50,950
+Add the two parts to get three
+thousand two hundred and fifty.
+
+49
+00:02:51,400 --> 00:02:54,150
+The square root gives
+about fifty-seven dollars.
+
+50
+00:02:54,600 --> 00:02:58,710
+This way of allowing different error
+spreads is called a robust standard error.
+
+51
+00:02:59,160 --> 00:03:02,850
+H C zero is the name of this
+version of the calculation.
+
+52
+00:03:03,300 --> 00:03:04,283
+For this design,
+
+53
+00:03:04,283 --> 00:03:09,137
+the formula says robust slope variance
+equals the two group contributions added
+
+54
+00:03:09,137 --> 00:03:09,690
+together.
+
+55
+00:03:10,140 --> 00:03:15,110
+Each contribution is the group's total
+squared gaps divided by its count squared.
+
+56
+00:03:15,560 --> 00:03:21,059
+Use a robust standard error to estimate
+slope uncertainty when error spread may
+
+57
+00:03:21,059 --> 00:03:22,660
+differ across listings.
+
+58
+00:03:23,110 --> 00:03:26,540
+With so few listings, even
+this estimate can be shaky.
+
+59
+00:03:26,990 --> 00:03:29,725
+The slope stays four
+hundred dollars either way,
+
+60
+00:03:29,725 --> 00:03:33,770
+so changing the standard error leaves
+the predicted rents as they were.
+
+61
+00:03:34,220 --> 00:03:38,639
+A robust standard error changes how you
+measure uncertainty when different groups
+
+62
+00:03:38,639 --> 00:03:40,440
+can have different error spreads.

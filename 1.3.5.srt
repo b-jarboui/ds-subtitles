@@ -1,0 +1,288 @@
+1
+00:00:00,800 --> 00:00:04,740
+How much do delivery times vary
+across all the café's parcels?
+
+2
+00:00:05,190 --> 00:00:08,850
+You cannot check every parcel
+ever sent, so you study one week.
+
+3
+00:00:09,300 --> 00:00:15,340
+Here are seven delivery times: three,
+four, four, five, six, six, and seven days.
+
+4
+00:00:15,790 --> 00:00:18,360
+This small group you can
+measure is called a sample.
+
+5
+00:00:18,810 --> 00:00:24,830
+All the parcels the café sends form the
+population—here, parcels, not people.
+
+6
+00:00:25,280 --> 00:00:27,980
+Their average—called
+the mean—is five days.
+
+7
+00:00:28,430 --> 00:00:32,510
+The arrows show each parcel's gap
+from five—called its deviation.
+
+8
+00:00:32,960 --> 00:00:39,050
+Adding the gaps directly cancels out to
+zero, so we turn each gap into a square.
+
+9
+00:00:39,500 --> 00:00:43,870
+Every square has positive area, and
+larger gaps stand out even more.
+
+10
+00:00:44,320 --> 00:00:49,130
+A two-day gap makes a square two
+wide and two tall: four square days.
+
+11
+00:00:49,580 --> 00:00:54,200
+Square days just measure that area,
+like square meters measure floor space.
+
+12
+00:00:54,650 --> 00:00:58,900
+One-day gaps make squares of
+one, and a zero gap makes none.
+
+13
+00:00:59,350 --> 00:01:04,073
+Adding all seven squares—four,
+one, one, zero, one, one,
+
+14
+00:01:04,073 --> 00:01:06,940
+and four—gives twelve square days.
+
+15
+00:01:07,390 --> 00:01:12,450
+Last lesson, we measured spread—called
+variance—by dividing twelve by seven.
+
+16
+00:01:12,900 --> 00:01:16,750
+That gave a bit under two: about
+one point seven one square days.
+
+17
+00:01:17,200 --> 00:01:22,220
+When these seven parcels are only a
+sample, dividing by seven has a catch.
+
+18
+00:01:22,670 --> 00:01:26,230
+You do not know the true average
+of all the café's parcels.
+
+19
+00:01:26,680 --> 00:01:32,150
+Instead, you measured from five days—the
+balance point of these seven parcels alone.
+
+20
+00:01:32,600 --> 00:01:36,350
+Imagine the café's true
+average is six days, not five.
+
+21
+00:01:36,800 --> 00:01:39,560
+Slide the center line on
+screen from five to six.
+
+22
+00:01:40,010 --> 00:01:43,850
+Some squares shrink, yet farther
+squares grow much faster,
+
+23
+00:01:43,850 --> 00:01:46,630
+lifting the total from twelve to nineteen.
+
+24
+00:01:47,080 --> 00:01:52,190
+Measuring from a sample's own average always
+makes the total of its squares as small
+
+25
+00:01:52,190 --> 00:01:52,920
+as possible.
+
+26
+00:01:53,370 --> 00:01:56,427
+A sample average rarely
+matches the true average,
+
+27
+00:01:56,427 --> 00:01:59,920
+so measuring from the sample
+average shrinks that total.
+
+28
+00:02:00,370 --> 00:02:04,124
+One week can still catch
+unusually fast and slow parcels,
+
+29
+00:02:04,124 --> 00:02:06,560
+making that single estimate too high.
+
+30
+00:02:07,010 --> 00:02:12,660
+Yet across many random samples, dividing
+by seven guesses too low on average.
+
+31
+00:02:13,110 --> 00:02:18,388
+To lift a low estimate, divide by a smaller
+number—like sharing a cake among six,
+
+32
+00:02:18,388 --> 00:02:19,040
+not seven.
+
+33
+00:02:19,490 --> 00:02:21,400
+But why six, and not five or four?
+
+34
+00:02:21,850 --> 00:02:24,086
+Because five is the balance point,
+
+35
+00:02:24,086 --> 00:02:27,440
+the gaps below and above
+five must balance to zero.
+
+36
+00:02:27,890 --> 00:02:31,130
+Hide the seventh parcel on screen
+and look at the first six.
+
+37
+00:02:31,580 --> 00:02:34,674
+Both four-day parcels
+sit one day below five,
+
+38
+00:02:34,674 --> 00:02:37,630
+and both six-day parcels
+sit one day above.
+
+39
+00:02:38,080 --> 00:02:41,940
+They cancel out, and the five-day
+parcel sits on five with no gap.
+
+40
+00:02:42,390 --> 00:02:46,000
+Only the three-day parcel
+remains, two days below five.
+
+41
+00:02:46,450 --> 00:02:51,370
+Pause and predict: where must the seventh
+parcel sit to balance back to zero?
+
+42
+00:02:51,820 --> 00:02:56,560
+Two days above five, at seven days—so
+the last gap has no choice left.
+
+43
+00:02:57,010 --> 00:03:00,820
+Only six of the seven gaps
+are truly free to vary.
+
+44
+00:03:01,270 --> 00:03:06,260
+Statisticians call that count degrees
+of freedom—not temperature degrees,
+
+45
+00:03:06,260 --> 00:03:07,490
+just free choices.
+
+46
+00:03:07,940 --> 00:03:13,330
+Finding the sample average locked in
+one gap: seven minus one leaves six.
+
+47
+00:03:13,780 --> 00:03:14,470
+On average,
+
+48
+00:03:14,470 --> 00:03:19,740
+that locked-in gap shrinks the total of the
+squares by one parcel's worth of spread.
+
+49
+00:03:20,190 --> 00:03:24,880
+So all seven squares really hold six
+parcels' worth of spread, not seven.
+
+50
+00:03:25,330 --> 00:03:29,800
+To find the fair average spread, divide
+twelve by those six free choices.
+
+51
+00:03:30,250 --> 00:03:35,220
+Twelve divided by six is two square
+days—bigger than one point seven one.
+
+52
+00:03:35,670 --> 00:03:40,700
+Across many random samples, dividing
+by six fixes that average shortfall.
+
+53
+00:03:41,150 --> 00:03:44,140
+This adjusted spread is
+called the sample variance.
+
+54
+00:03:44,590 --> 00:03:49,240
+Its formula adds up the squared gaps,
+then divides by one less than the count.
+
+55
+00:03:49,690 --> 00:03:54,040
+Use sample variance when you have a sample
+and want to estimate a population's
+
+56
+00:03:54,040 --> 00:03:54,430
+spread.
+
+57
+00:03:54,880 --> 00:03:55,819
+One common trap:
+
+58
+00:03:55,819 --> 00:04:00,630
+divide by seven only when these seven
+parcels are the entire group you care about.
+
+59
+00:04:01,080 --> 00:04:05,659
+Sample variance divides the total of
+the squares by one less than the count,
+
+60
+00:04:05,659 --> 00:04:08,370
+keeping population
+estimates fair on average.

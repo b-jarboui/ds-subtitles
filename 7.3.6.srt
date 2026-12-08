@@ -1,0 +1,231 @@
+1
+00:00:00,800 --> 00:00:04,290
+So far, each ticket was
+answered with one script only.
+
+2
+00:00:04,740 --> 00:00:10,100
+Now the desk tries something else. Fifty
+practice tickets are each answered twice.
+
+3
+00:00:10,550 --> 00:00:13,383
+Once with the old script,
+once with the new one.
+
+4
+00:00:13,383 --> 00:00:15,920
+A grader marks each
+answer resolved or not.
+
+5
+00:00:16,370 --> 00:00:20,050
+Your question: does the new script
+resolve more of the same tickets?
+
+6
+00:00:20,500 --> 00:00:25,210
+Let's line up the fifty tickets. Each
+one gets two marks: old, then new.
+
+7
+00:00:25,660 --> 00:00:27,950
+Twenty tickets were resolved both times.
+
+8
+00:00:28,400 --> 00:00:30,710
+Fifteen tickets were
+resolved neither time.
+
+9
+00:00:31,160 --> 00:00:33,890
+Three tickets were resolved
+only by the old script.
+
+10
+00:00:34,340 --> 00:00:37,280
+Twelve tickets were resolved
+only by the new script.
+
+11
+00:00:37,730 --> 00:00:42,300
+Check: twenty plus fifteen plus
+three plus twelve makes fifty.
+
+12
+00:00:42,750 --> 00:00:47,000
+These pairs are matched. Matched means
+the two answers belong to the same ticket.
+
+13
+00:00:47,450 --> 00:00:52,050
+So we cannot use the two-group tests from
+before. Those need two separate groups.
+
+14
+00:00:52,500 --> 00:00:55,260
+Now look at the twenty
+tickets resolved both times.
+
+15
+00:00:55,260 --> 00:00:57,370
+Do they tell us which script is better?
+
+16
+00:00:57,820 --> 00:01:01,010
+No. Both scripts did fine.
+These tickets were easy.
+
+17
+00:01:01,460 --> 00:01:05,945
+The fifteen resolved neither time are
+just as silent. Both scripts failed.
+
+18
+00:01:05,945 --> 00:01:07,400
+These tickets were hard.
+
+19
+00:01:07,850 --> 00:01:11,260
+Only the tickets where the two
+marks disagree carry information.
+
+20
+00:01:11,710 --> 00:01:15,670
+These are called discordant pairs.
+Discordant means they disagree.
+
+21
+00:01:16,120 --> 00:01:19,680
+There are three plus twelve:
+fifteen discordant tickets.
+
+22
+00:01:20,130 --> 00:01:23,240
+The null hypothesis says the
+scripts are equally good.
+
+23
+00:01:23,690 --> 00:01:29,900
+Then each disagreement is like a coin
+flip: old wins or new wins, equally likely.
+
+24
+00:01:30,350 --> 00:01:33,960
+So out of fifteen, we expect
+about seven and a half each way.
+
+25
+00:01:34,410 --> 00:01:38,400
+We saw three for old and twelve
+for new. That is quite lopsided.
+
+26
+00:01:38,850 --> 00:01:43,010
+How lopsided? Take the difference,
+twelve minus three: nine.
+
+27
+00:01:43,460 --> 00:01:45,120
+Square it: eighty-one.
+
+28
+00:01:45,570 --> 00:01:50,590
+Divide by the number of disagreements,
+fifteen. The result is five point four.
+
+29
+00:01:51,040 --> 00:01:54,900
+This is called McNemar's statistic,
+after the psychologist McNemar.
+
+30
+00:01:55,350 --> 00:01:58,590
+We compare it with a chi-square
+curve with one degree of freedom.
+
+31
+00:01:59,040 --> 00:02:03,830
+On that curve, five point four or more
+happens by luck about two times in a hundred.
+
+32
+00:02:04,280 --> 00:02:08,620
+So we reject the null. On the same
+tickets, the new script resolves more.
+
+33
+00:02:09,070 --> 00:02:14,859
+Let's call the two disagreement counts
+b and c. b is only old resolved, three.
+
+34
+00:02:14,859 --> 00:02:17,160
+c is only new resolved, twelve.
+
+35
+00:02:17,610 --> 00:02:22,190
+The formula: b minus c,
+squared, divided by b plus c.
+
+36
+00:02:22,640 --> 00:02:27,240
+Read it: how lopsided the disagreements
+are, compared with how many there are.
+
+37
+00:02:27,690 --> 00:02:32,356
+Notice the overall results too:
+old resolved twenty-three of fifty,
+
+38
+00:02:32,356 --> 00:02:37,510
+new resolved thirty-two. But the test
+uses only the fifteen disagreements.
+
+39
+00:02:37,960 --> 00:02:43,186
+What is it for? Yes-or-no results measured
+twice on the same people or items.
+
+40
+00:02:43,186 --> 00:02:47,190
+Before and after training, or
+two raters on the same cases.
+
+41
+00:02:47,640 --> 00:02:52,250
+Here is a common trap: treating
+matched data as two separate groups.
+
+42
+00:02:52,700 --> 00:02:57,420
+That throws away the pairing, and mixes
+easy and hard tickets into the noise.
+
+43
+00:02:57,870 --> 00:03:01,524
+Another trap: with very few
+disagreements, say under ten,
+
+44
+00:03:01,524 --> 00:03:03,448
+the chi-square curve is rough.
+
+45
+00:03:03,448 --> 00:03:08,320
+Then use the exact binomial test from
+the first lesson on the disagreements.
+
+46
+00:03:08,770 --> 00:03:09,737
+In one sentence:
+
+47
+00:03:09,737 --> 00:03:14,391
+McNemar's test checks whether the
+disagreements between two matched yes-or-no
+
+48
+00:03:14,391 --> 00:03:15,660
+results lean one way.

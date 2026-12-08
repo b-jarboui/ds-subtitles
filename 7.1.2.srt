@@ -1,0 +1,264 @@
+1
+00:00:00,800 --> 00:00:04,280
+In the last lesson, we wrote two
+stories about our juice machine.
+
+2
+00:00:04,730 --> 00:00:08,750
+The null says the machine's long-run
+mean is still five hundred grams.
+
+3
+00:00:09,200 --> 00:00:11,700
+The alternative says it has drifted.
+
+4
+00:00:12,150 --> 00:00:14,330
+Now we weigh the sixteen
+bottles from this morning.
+
+5
+00:00:14,780 --> 00:00:19,730
+Here they are as dots on a line of grams,
+with the gold line at five hundred.
+
+6
+00:00:20,180 --> 00:00:22,775
+We add their weights
+and divide by sixteen.
+
+7
+00:00:22,775 --> 00:00:25,250
+Their mean is five hundred and two grams.
+
+8
+00:00:25,700 --> 00:00:30,120
+The mean, remember, is the fair
+share: the total split equally.
+
+9
+00:00:30,570 --> 00:00:34,360
+So this batch sits two grams
+above the target. Is that a lot?
+
+10
+00:00:34,810 --> 00:00:37,755
+It depends. Two grams can be huge or tiny,
+
+11
+00:00:37,755 --> 00:00:41,190
+depending on how much
+batch means usually wobble.
+
+12
+00:00:41,640 --> 00:00:45,280
+Think of a ruler. To say "far",
+we need a unit of distance.
+
+13
+00:00:45,730 --> 00:00:49,620
+Even a perfect machine gives batch means
+that wobble a little from five hundred.
+
+14
+00:00:50,070 --> 00:00:51,213
+We know how much.
+
+15
+00:00:51,213 --> 00:00:56,522
+Years of records show that one bottle
+typically lands about four grams from the
+
+16
+00:00:56,522 --> 00:00:57,060
+average.
+
+17
+00:00:57,510 --> 00:01:02,250
+This typical distance is the standard
+deviation, met earlier in the course.
+
+18
+00:01:02,250 --> 00:01:03,640
+Here it is four grams.
+
+19
+00:01:04,090 --> 00:01:08,460
+The records are long, so in this chapter
+we treat these four grams as known.
+
+20
+00:01:08,910 --> 00:01:12,284
+A mean of sixteen bottles
+wobbles less than one bottle,
+
+21
+00:01:12,284 --> 00:01:14,370
+because highs and lows cancel out.
+
+22
+00:01:14,820 --> 00:01:17,088
+Earlier in the course, we met the rule:
+
+23
+00:01:17,088 --> 00:01:21,390
+divide the standard deviation by the
+square root of the number of bottles.
+
+24
+00:01:21,840 --> 00:01:26,420
+The square root of sixteen is four,
+because four times four is sixteen.
+
+25
+00:01:26,870 --> 00:01:29,530
+Four grams divided by four is one gram.
+
+26
+00:01:29,980 --> 00:01:33,492
+So a sixteen-bottle mean typically
+wobbles by about one gram.
+
+27
+00:01:33,492 --> 00:01:35,450
+This is called the standard error.
+
+28
+00:01:35,900 --> 00:01:40,580
+Now we have our ruler: one step on it
+is one standard error, here one gram.
+
+29
+00:01:41,030 --> 00:01:43,100
+Let's measure the
+departure with this ruler.
+
+30
+00:01:43,550 --> 00:01:46,509
+The departure is the batch
+mean minus the target:
+
+31
+00:01:46,509 --> 00:01:49,710
+five hundred and two minus
+five hundred is two grams.
+
+32
+00:01:50,160 --> 00:01:53,780
+Two grams divided by one
+gram per step is two steps.
+
+33
+00:01:54,230 --> 00:01:57,410
+So the batch mean sits two
+standard errors above the target.
+
+34
+00:01:57,860 --> 00:02:01,010
+This single number, two, is
+called the test statistic.
+
+35
+00:02:01,460 --> 00:02:06,320
+A test statistic squeezes the whole sample
+into one number that measures distance
+
+36
+00:02:06,320 --> 00:02:07,160
+from the null.
+
+37
+00:02:07,610 --> 00:02:11,810
+The sign matters. Plus means above
+the target, minus means below.
+
+38
+00:02:12,260 --> 00:02:13,057
+Another day,
+
+39
+00:02:13,057 --> 00:02:18,370
+a batch mean of four hundred ninety-eight
+and a half gives minus one and a half.
+
+40
+00:02:18,820 --> 00:02:21,640
+That means one and a half
+standard errors below the target.
+
+41
+00:02:22,090 --> 00:02:25,210
+Now the formula, which is the
+short version of what we just did.
+
+42
+00:02:25,660 --> 00:02:30,040
+z equals the batch mean minus the
+target, divided by the standard error.
+
+43
+00:02:30,490 --> 00:02:35,401
+We call it z by tradition. It is the
+standardizing we met earlier in the course,
+
+44
+00:02:35,401 --> 00:02:36,690
+now for a batch mean.
+
+45
+00:02:37,140 --> 00:02:42,970
+For us: z equals five hundred two minus
+five hundred, over one, which is plus two.
+
+46
+00:02:43,420 --> 00:02:46,500
+What is it for? It puts
+any test on the same ruler.
+
+47
+00:02:46,950 --> 00:02:52,050
+Grams, minutes or euros all become
+"how many standard errors away".
+
+48
+00:02:52,500 --> 00:02:58,600
+A z near zero is ordinary. A z far
+from zero, either side, is surprising.
+
+49
+00:02:59,050 --> 00:03:00,366
+Here is a common trap.
+
+50
+00:03:00,366 --> 00:03:05,150
+Do not compare the raw two grams across
+tests with different numbers of bottles.
+
+51
+00:03:05,600 --> 00:03:09,390
+With sixty-four bottles, the
+standard error is half a gram,
+
+52
+00:03:09,390 --> 00:03:12,280
+and the same two grams
+becomes z equals four.
+
+53
+00:03:12,730 --> 00:03:16,340
+The same departure is more
+surprising when the ruler is finer.
+
+54
+00:03:16,790 --> 00:03:21,570
+In the next lesson, we ask exactly
+how surprising z equals two is.
+
+55
+00:03:22,020 --> 00:03:27,457
+In one sentence: a test statistic measures
+how far the sample is from the null,
+
+56
+00:03:27,457 --> 00:03:29,660
+in standard errors, with a sign.

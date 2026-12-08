@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:05,080
+Imagine your depot uses a model to
+estimate the chance of late delivery.
+
+2
+00:00:05,530 --> 00:00:08,810
+Your team builds a new model that
+may give better predictions.
+
+3
+00:00:09,260 --> 00:00:13,540
+But how can you test the new model
+without changing real delivery decisions?
+
+4
+00:00:13,990 --> 00:00:16,640
+Let's look at two parcels
+waiting to leave the depot.
+
+5
+00:00:17,090 --> 00:00:19,380
+Here is Nell, booked on the North route.
+
+6
+00:00:19,830 --> 00:00:22,110
+And here is Sage, booked
+on the South route.
+
+7
+00:00:22,560 --> 00:00:25,880
+The current model gives Nell
+a score of forty percent.
+
+8
+00:00:26,330 --> 00:00:29,560
+The current model gives Sage
+a score of sixty percent.
+
+9
+00:00:30,010 --> 00:00:34,110
+Remember, each score estimates the
+parcel's chance of late delivery.
+
+10
+00:00:34,560 --> 00:00:38,730
+The depot reviews every parcel with
+a score of fifty percent or higher.
+
+11
+00:00:39,180 --> 00:00:43,200
+A review means a worker checks whether
+the delivery plan needs a change.
+
+12
+00:00:43,650 --> 00:00:46,940
+Draw a line at fifty percent
+on our scale of scores.
+
+13
+00:00:47,390 --> 00:00:51,280
+Nell's score is below the line, so
+the rule does not request a review.
+
+14
+00:00:51,730 --> 00:00:55,430
+Sage's score is above the line,
+so the rule requests a review.
+
+15
+00:00:55,880 --> 00:00:58,630
+Now let's place the new model
+beside the current model.
+
+16
+00:00:59,080 --> 00:01:01,900
+We send the same parcel
+information to both models.
+
+17
+00:01:02,350 --> 00:01:04,500
+Both models receive
+information about Nell.
+
+18
+00:01:04,950 --> 00:01:07,840
+Both models also receive
+information about Sage.
+
+19
+00:01:08,290 --> 00:01:11,320
+But only the current model
+guides the depot's decisions.
+
+20
+00:01:11,770 --> 00:01:14,650
+The new model gives scores
+that we save for comparison.
+
+21
+00:01:15,100 --> 00:01:20,029
+Think of a second worker who writes down
+suggestions without changing the delivery
+
+22
+00:01:20,029 --> 00:01:20,390
+plans.
+
+23
+00:01:20,840 --> 00:01:25,463
+Testing a new model alongside the
+current model this way is called shadow
+
+24
+00:01:25,463 --> 00:01:26,160
+deployment.
+
+25
+00:01:26,610 --> 00:01:29,610
+Deployment means making a
+model available for use.
+
+26
+00:01:30,060 --> 00:01:34,314
+We call the new model the candidate
+because we are considering it as a possible
+
+27
+00:01:34,314 --> 00:01:34,960
+replacement.
+
+28
+00:01:35,410 --> 00:01:37,370
+Let's compare the scores from both models.
+
+29
+00:01:37,820 --> 00:01:40,980
+For Nell, the current
+model gives forty percent.
+
+30
+00:01:41,430 --> 00:01:43,600
+The candidate gives sixty percent.
+
+31
+00:01:44,050 --> 00:01:46,930
+The current model does not
+request a review for Nell.
+
+32
+00:01:47,380 --> 00:01:49,830
+The candidate would
+request a review for Nell.
+
+33
+00:01:50,280 --> 00:01:53,960
+But Nell's real delivery decision
+still follows the current model.
+
+34
+00:01:54,410 --> 00:01:55,370
+Now look at Sage.
+
+35
+00:01:55,820 --> 00:01:58,150
+The current model gives sixty percent.
+
+36
+00:01:58,600 --> 00:02:00,980
+The candidate also gives sixty percent.
+
+37
+00:02:01,430 --> 00:02:03,750
+Both models would request
+a review for Sage.
+
+38
+00:02:04,200 --> 00:02:08,460
+Let's place a small tag beside every
+parcel that a model would send for review.
+
+39
+00:02:08,910 --> 00:02:10,260
+We call this tag a flag.
+
+40
+00:02:10,710 --> 00:02:12,320
+Count the flags from the current model.
+
+41
+00:02:12,770 --> 00:02:15,470
+Only Sage has a flag, so the count is one.
+
+42
+00:02:15,920 --> 00:02:17,940
+Now count the flags from the candidate.
+
+43
+00:02:18,390 --> 00:02:21,760
+Nell and Sage both have
+flags, so the count is two.
+
+44
+00:02:22,210 --> 00:02:25,110
+Two minus one equals one extra flag.
+
+45
+00:02:25,560 --> 00:02:28,080
+We can write this comparison
+as a short formula.
+
+46
+00:02:28,530 --> 00:02:33,680
+Difference in flag counts equals candidate
+flag count minus current flag count.
+
+47
+00:02:34,130 --> 00:02:37,470
+Here, the candidate would send
+one more parcel for review.
+
+48
+00:02:37,920 --> 00:02:42,439
+Shadow deployment helps you see how a new
+model might change decisions before you
+
+49
+00:02:42,439 --> 00:02:42,830
+use it.
+
+50
+00:02:43,280 --> 00:02:47,320
+It also helps you test the new model
+with real, current parcel information.
+
+51
+00:02:47,770 --> 00:02:51,200
+But more flags do not necessarily
+mean better predictions.
+
+52
+00:02:51,650 --> 00:02:54,690
+You need to compare the predictions
+with actual delivery results.
+
+53
+00:02:55,140 --> 00:02:59,460
+You also need to consider that changing
+a route may change the delivery result.
+
+54
+00:02:59,910 --> 00:03:00,503
+Remember:
+
+55
+00:03:00,503 --> 00:03:05,836
+shadow deployment tests a new model
+alongside the current model without giving it
+
+56
+00:03:05,836 --> 00:03:07,680
+control over real decisions.

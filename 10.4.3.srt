@@ -1,0 +1,217 @@
+1
+00:00:00,800 --> 00:00:04,340
+The clinic wants to pick one of its
+three models for future appointments.
+
+2
+00:00:04,790 --> 00:00:08,600
+Look at the same forty
+appointment dots above three bars.
+
+3
+00:00:09,050 --> 00:00:10,442
+These are deviance bars,
+
+4
+00:00:10,442 --> 00:00:14,270
+so each height is twice the
+log-likelihood gap from a perfect fit.
+
+5
+00:00:14,720 --> 00:00:18,320
+A shorter bar means a closer
+fit to these forty appointments.
+
+6
+00:00:18,770 --> 00:00:22,170
+Model C has the shortest bar
+before we add any blocks.
+
+7
+00:00:22,620 --> 00:00:26,690
+Extra settings can improve a model's fit
+just by picking up chance differences.
+
+8
+00:00:27,140 --> 00:00:31,660
+Picture stacking a small block on the
+bar for each chance the model can adjust.
+
+9
+00:00:32,110 --> 00:00:33,870
+Each setting is called a parameter.
+
+10
+00:00:34,320 --> 00:00:37,310
+Each block is a fee in points
+for using one parameter.
+
+11
+00:00:37,760 --> 00:00:41,400
+A new setting helps if the bar
+shrinks by more than its block adds.
+
+12
+00:00:41,850 --> 00:00:44,510
+One rule makes each block two units tall.
+
+13
+00:00:44,960 --> 00:00:46,750
+Let's stack the blocks
+one model at a time.
+
+14
+00:00:47,200 --> 00:00:50,730
+Model A starts at forty-five
+and has one parameter.
+
+15
+00:00:51,180 --> 00:00:53,950
+Add one block of two to get forty-seven.
+
+16
+00:00:54,400 --> 00:00:58,130
+Model B starts at thirty-nine
+point nine and has two parameters.
+
+17
+00:00:58,580 --> 00:01:02,510
+Two blocks add four, for a
+total of forty-three point nine.
+
+18
+00:01:02,960 --> 00:01:06,700
+Model C starts at thirty-nine
+point one and has four parameters.
+
+19
+00:01:07,150 --> 00:01:11,050
+Four blocks add eight, for a
+total of forty-seven point one.
+
+20
+00:01:11,500 --> 00:01:13,160
+Now compare the full heights.
+
+21
+00:01:13,610 --> 00:01:16,950
+Model B has the shortest bar
+at forty-three point nine.
+
+22
+00:01:17,400 --> 00:01:20,690
+From A to B, the bar shrinks
+by about five point one.
+
+23
+00:01:21,140 --> 00:01:22,960
+The new block adds only two.
+
+24
+00:01:23,410 --> 00:01:27,050
+From B to C, the bar shrinks
+by about zero point eight.
+
+25
+00:01:27,500 --> 00:01:28,700
+The new blocks add four.
+
+26
+00:01:29,150 --> 00:01:33,220
+This score is the Akaike
+information criterion, or AIC.
+
+27
+00:01:33,670 --> 00:01:36,050
+Criterion means a rule for choosing.
+
+28
+00:01:36,500 --> 00:01:42,160
+AIC adds two times the number of parameters
+to the deviance in this clinic example.
+
+29
+00:01:42,610 --> 00:01:45,830
+Here, the perfect fit has
+a log-likelihood of zero.
+
+30
+00:01:46,280 --> 00:01:49,862
+Read that formula as minus
+two times the log-likelihood,
+
+31
+00:01:49,862 --> 00:01:52,420
+plus two times the number of parameters.
+
+32
+00:01:52,870 --> 00:01:57,021
+A model can fit the appointments it
+learned from more closely than fresh
+
+33
+00:01:57,021 --> 00:01:57,770
+appointments.
+
+34
+00:01:58,220 --> 00:02:02,720
+Extra settings give it more ways to match
+chance differences in its own record.
+
+35
+00:02:03,170 --> 00:02:06,750
+The fee adjusts for some of that
+extra fit to the same appointments.
+
+36
+00:02:07,200 --> 00:02:11,670
+The lowest AIC suggests whose chances
+may work best for fresh appointments.
+
+37
+00:02:12,120 --> 00:02:16,360
+Use it to rank models that learn from
+the same set of appointment outcomes.
+
+38
+00:02:16,810 --> 00:02:21,070
+One rule can use only reminders
+while another uses only time of day.
+
+39
+00:02:21,520 --> 00:02:24,625
+AIC can compare those rules
+on the same appointments,
+
+40
+00:02:24,625 --> 00:02:26,910
+even though neither can copy the other.
+
+41
+00:02:27,360 --> 00:02:31,710
+The trap is to treat forty-three point
+nine as a grade with a passing mark.
+
+42
+00:02:32,160 --> 00:02:36,620
+Compare that number with scores for other
+models fitted to the same appointments.
+
+43
+00:02:37,070 --> 00:02:38,953
+A and C differ by about a tenth,
+
+44
+00:02:38,953 --> 00:02:42,720
+so their scores give little reason
+to prefer one over the other.
+
+45
+00:02:43,170 --> 00:02:47,960
+The two-unit fee stays the same however
+many appointments the clinic records.
+
+46
+00:02:48,410 --> 00:02:53,420
+AIC compares models by adding a fee of
+two per parameter to their fit score.

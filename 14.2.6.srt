@@ -1,0 +1,349 @@
+1
+00:00:00,800 --> 00:00:04,480
+Imagine you are checking a new
+vibration reading in the workshop.
+
+2
+00:00:04,930 --> 00:00:08,680
+The reading is five, and you want
+to know whether it is unusual.
+
+3
+00:00:09,130 --> 00:00:12,200
+Let's place our six normal
+vibration readings on a line.
+
+4
+00:00:12,650 --> 00:00:13,000
+Two.
+
+5
+00:00:13,450 --> 00:00:13,900
+Three.
+
+6
+00:00:14,350 --> 00:00:14,750
+Four.
+
+7
+00:00:15,200 --> 00:00:15,760
+Six.
+
+8
+00:00:16,210 --> 00:00:16,690
+Seven.
+
+9
+00:00:17,140 --> 00:00:17,700
+And eight.
+
+10
+00:00:18,150 --> 00:00:21,540
+Now let's place our new reading
+of five between the two groups.
+
+11
+00:00:21,990 --> 00:00:24,400
+Imagine people standing in a street,
+
+12
+00:00:24,400 --> 00:00:28,150
+some in crowded groups and
+others in smaller gatherings.
+
+13
+00:00:28,600 --> 00:00:32,652
+Standing two steps away from
+someone might be unusual in a crowd,
+
+14
+00:00:32,652 --> 00:00:34,460
+but normal in a quiet street.
+
+15
+00:00:34,910 --> 00:00:38,920
+In the same way, we can judge a reading
+by comparing it with nearby readings.
+
+16
+00:00:39,370 --> 00:00:43,832
+A reading that stands unusually far apart
+from its neighbors is called a local
+
+17
+00:00:43,832 --> 00:00:44,290
+outlier.
+
+18
+00:00:44,740 --> 00:00:47,830
+The word local means we are looking
+at its immediate surroundings.
+
+19
+00:00:48,280 --> 00:00:52,640
+We measure how much it stands apart using
+a number called the local outlier factor.
+
+20
+00:00:53,090 --> 00:00:56,840
+Let's choose the two closest
+normal readings as our neighbors.
+
+21
+00:00:57,290 --> 00:01:01,360
+If several readings tie for the
+last place, we include all of them.
+
+22
+00:01:01,810 --> 00:01:05,860
+Our new reading of five has
+two neighbors, at four and six.
+
+23
+00:01:06,310 --> 00:01:08,310
+Each neighbor is one unit away.
+
+24
+00:01:08,760 --> 00:01:13,224
+But measuring these distances alone does
+not tell us how crowded the surrounding
+
+25
+00:01:13,224 --> 00:01:13,670
+area is.
+
+26
+00:01:14,120 --> 00:01:18,440
+Let's look at the normal reading at four
+and find its own second-closest neighbor.
+
+27
+00:01:18,890 --> 00:01:21,670
+Its second-closest neighbor
+is two units away.
+
+28
+00:01:22,120 --> 00:01:26,710
+The normal reading at six also has its
+second-closest neighbor two units away.
+
+29
+00:01:27,160 --> 00:01:29,323
+When measuring the distance to a neighbor,
+
+30
+00:01:29,323 --> 00:01:32,620
+we never use less than that
+neighbor's second-neighbor distance.
+
+31
+00:01:33,070 --> 00:01:37,396
+This prevents very short distances from
+making a small area appear excessively
+
+32
+00:01:37,396 --> 00:01:37,840
+crowded.
+
+33
+00:01:38,290 --> 00:01:41,920
+This adjusted distance is called
+the reachability distance.
+
+34
+00:01:42,370 --> 00:01:47,460
+Our actual distance to four is one,
+but our reachability distance is two.
+
+35
+00:01:47,910 --> 00:01:51,100
+Our reachability distance
+to six is also two.
+
+36
+00:01:51,550 --> 00:01:56,520
+Adding these two distances and dividing
+by two gives a mean distance of two.
+
+37
+00:01:56,970 --> 00:02:00,080
+We want a larger number to
+describe a more crowded area,
+
+38
+00:02:00,080 --> 00:02:02,580
+and a smaller number
+for a less crowded area.
+
+39
+00:02:03,030 --> 00:02:07,830
+So we divide one by this mean distance
+to get one half, or zero point five.
+
+40
+00:02:08,280 --> 00:02:12,860
+This number measures how closely our
+reading is surrounded by its neighbors.
+
+41
+00:02:13,310 --> 00:02:15,560
+We call it the local reachability density.
+
+42
+00:02:16,010 --> 00:02:20,230
+Now let's calculate the local reachability
+density of our neighbor at four.
+
+43
+00:02:20,680 --> 00:02:23,212
+Its neighbors are at two, three and six,
+
+44
+00:02:23,212 --> 00:02:26,630
+because two readings tie for
+the second-closest place.
+
+45
+00:02:27,080 --> 00:02:30,760
+Their reachability distances
+are two, one and two.
+
+46
+00:02:31,210 --> 00:02:35,710
+Their total is five, which we divide
+by three to find the mean distance.
+
+47
+00:02:36,160 --> 00:02:40,780
+Dividing one by that mean gives
+three fifths, or zero point six.
+
+48
+00:02:41,220 --> 00:02:44,970
+The neighbor at six gives the
+same result, zero point six.
+
+49
+00:02:45,420 --> 00:02:49,172
+So our neighbors have a mean
+local density of zero point six,
+
+50
+00:02:49,172 --> 00:02:51,510
+while our reading has zero point five.
+
+51
+00:02:51,960 --> 00:02:54,621
+Divide zero point six by zero point five,
+
+52
+00:02:54,621 --> 00:02:57,930
+and we get a local outlier
+factor of one point two.
+
+53
+00:02:58,380 --> 00:03:02,780
+A score of one means the reading and its
+neighbors have the same local density.
+
+54
+00:03:03,230 --> 00:03:07,799
+Our score of one point two means the
+neighbors' mean density is twenty percent
+
+55
+00:03:07,799 --> 00:03:09,790
+higher than our reading's density.
+
+56
+00:03:10,240 --> 00:03:11,573
+Using the same steps,
+
+57
+00:03:11,573 --> 00:03:15,890
+the new reading at ten receives a
+score of about one point four six.
+
+58
+00:03:16,340 --> 00:03:20,840
+The new reading at twelve receives a
+higher score of about two point six three.
+
+59
+00:03:21,290 --> 00:03:23,890
+Now we can write our
+comparison as a short formula.
+
+60
+00:03:24,340 --> 00:03:28,530
+Local outlier factor equals the mean
+local density of the neighbors,
+
+61
+00:03:28,530 --> 00:03:31,180
+divided by the reading's
+own local density.
+
+62
+00:03:31,630 --> 00:03:35,644
+This tool is useful for finding unusual
+readings when different groups have
+
+63
+00:03:35,644 --> 00:03:37,250
+different amounts of crowding.
+
+64
+00:03:37,700 --> 00:03:41,367
+Be careful: changing the number of
+neighbors can change the score,
+
+65
+00:03:41,367 --> 00:03:43,590
+and a high score does not prove a fault.
+
+66
+00:03:44,040 --> 00:03:49,088
+In Try it, drag the new reading and
+watch its neighbors, adjusted distances,
+
+67
+00:03:49,088 --> 00:03:51,280
+local densities and score change.
+
+68
+00:03:51,730 --> 00:03:56,340
+First, place the new reading at five and
+check that its score is one point two.
+
+69
+00:03:56,790 --> 00:04:01,425
+Next, predict whether moving the reading
+from ten to twelve will increase its score,
+
+70
+00:04:01,425 --> 00:04:02,860
+then test your prediction.
+
+71
+00:04:03,310 --> 00:04:08,521
+Press New data and change the number of
+neighbors to explore how the score depends
+
+72
+00:04:08,521 --> 00:04:10,300
+on the surrounding readings.
+
+73
+00:04:10,750 --> 00:04:11,285
+Remember:
+
+74
+00:04:11,285 --> 00:04:16,096
+the local outlier factor finds unusual
+readings by comparing how closely they are
+
+75
+00:04:16,096 --> 00:04:19,600
+surrounded with how closely
+their neighbors are surrounded.

@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:05,430
+The help desk also has a small specialist
+team for rare hardware problems.
+
+2
+00:00:05,880 --> 00:00:08,550
+In the trial, they saw only ten tickets.
+
+3
+00:00:09,000 --> 00:00:12,190
+Five tickets got the new
+script. All five were resolved.
+
+4
+00:00:12,640 --> 00:00:15,560
+Five tickets got the old
+script. Only one was resolved.
+
+5
+00:00:16,010 --> 00:00:21,730
+Let's put this in a small table. Rows:
+new and old. Columns: resolved and not.
+
+6
+00:00:22,180 --> 00:00:25,460
+New: five and zero. Old: one and four.
+
+7
+00:00:25,910 --> 00:00:30,270
+Your question: with so few
+tickets, is this real, or luck?
+
+8
+00:00:30,720 --> 00:00:34,830
+Last lesson, we would compute expected
+counts and a chi-square total.
+
+9
+00:00:35,280 --> 00:00:39,880
+But look at the margins: six resolved
+and four not, five new and five old.
+
+10
+00:00:40,330 --> 00:00:45,920
+The expected counts are three, two, three
+and two. All of them are below five.
+
+11
+00:00:46,370 --> 00:00:50,890
+So the chi-square curve would be a poor
+guide here. We need an exact count instead.
+
+12
+00:00:51,340 --> 00:00:56,582
+Here is the idea. Keep the margins fixed.
+Six of the ten tickets are resolved,
+
+13
+00:00:56,582 --> 00:00:57,590
+no matter what.
+
+14
+00:00:58,040 --> 00:01:02,304
+Why fix them? We take the number of tickets
+per script, and the number resolved,
+
+15
+00:01:02,304 --> 00:01:04,490
+as given. We only ask how the ticks fell.
+
+16
+00:01:04,940 --> 00:01:09,780
+Imagine ten cards on the table, five
+cyan for new and five amber for old.
+
+17
+00:01:10,230 --> 00:01:12,894
+Under the null, the
+script does not matter.
+
+18
+00:01:12,894 --> 00:01:15,620
+Six cards get a green
+tick purely at random.
+
+19
+00:01:16,070 --> 00:01:19,820
+How many ways are there to choose six
+cards out of ten? Two hundred and ten.
+
+20
+00:01:20,270 --> 00:01:24,120
+Each of these ways is equally
+likely, if the null is true.
+
+21
+00:01:24,570 --> 00:01:27,270
+Now let's group them by how
+many new cards get a tick.
+
+22
+00:01:27,720 --> 00:01:32,001
+It can be one, two, three, four
+or five. It cannot be zero,
+
+23
+00:01:32,001 --> 00:01:36,210
+because only five old cards
+exist and six ticks must land.
+
+24
+00:01:36,660 --> 00:01:38,440
+One new tick: five ways.
+
+25
+00:01:38,890 --> 00:01:40,140
+Two: fifty ways.
+
+26
+00:01:40,590 --> 00:01:45,320
+Three: one hundred ways. This is the most
+likely, because it is the even split.
+
+27
+00:01:45,770 --> 00:01:46,900
+Four: fifty ways.
+
+28
+00:01:47,350 --> 00:01:49,990
+Five: five ways. This is what we saw.
+
+29
+00:01:50,440 --> 00:01:50,797
+Check:
+
+30
+00:01:50,797 --> 00:01:55,550
+five plus fifty plus one hundred plus
+fifty plus five makes two hundred and ten.
+
+31
+00:01:56,000 --> 00:01:58,501
+So our table, all five
+new tickets resolved,
+
+32
+00:01:58,501 --> 00:02:01,230
+happens in five ways out
+of two hundred and ten.
+
+33
+00:02:01,680 --> 00:02:03,400
+That is about two and a half in a hundred.
+
+34
+00:02:03,850 --> 00:02:06,193
+We did not fix a direction in advance.
+
+35
+00:02:06,193 --> 00:02:11,373
+So we also count the table on the other side
+that is just as unlikely: one new tick,
+
+36
+00:02:11,373 --> 00:02:11,990
+five ways.
+
+37
+00:02:12,440 --> 00:02:15,420
+Together: ten ways out
+of two hundred and ten.
+
+38
+00:02:15,420 --> 00:02:18,530
+The p-value is about zero
+point zero four eight.
+
+39
+00:02:18,980 --> 00:02:23,967
+Just under five in a hundred. So, at the
+five percent line, we reject the null,
+
+40
+00:02:23,967 --> 00:02:25,040
+though only just.
+
+41
+00:02:25,490 --> 00:02:30,030
+This is called Fisher's exact test, after
+the statistician Fisher, who designed it.
+
+42
+00:02:30,480 --> 00:02:35,356
+In the picture: five bars for the five
+possible tables, heights five, fifty,
+
+43
+00:02:35,356 --> 00:02:38,820
+one hundred, fifty, five.
+Our bar is at the far right.
+
+44
+00:02:39,270 --> 00:02:41,310
+The formula is the counting we just did.
+
+45
+00:02:41,760 --> 00:02:46,463
+The chance of a table equals: the ways
+to place the ticks among the new cards,
+
+46
+00:02:46,463 --> 00:02:50,080
+times the ways among the old
+cards, divided by all the ways.
+
+47
+00:02:50,530 --> 00:02:54,409
+You met this counting before, as
+the hypergeometric distribution:
+
+48
+00:02:54,409 --> 00:02:56,140
+drawing without putting back.
+
+49
+00:02:56,590 --> 00:03:01,370
+Then the p-value adds the chances of
+all tables as extreme as ours, or more.
+
+50
+00:03:01,820 --> 00:03:05,145
+What is it for? Two-by-two
+tables with small counts,
+
+51
+00:03:05,145 --> 00:03:07,830
+where the chi-square shortcut is not safe.
+
+52
+00:03:08,280 --> 00:03:12,130
+For example, a rare side effect
+in a small medical trial.
+
+53
+00:03:12,580 --> 00:03:17,260
+Here is a common trap: thinking an
+exact test can rescue too little data.
+
+54
+00:03:17,710 --> 00:03:19,414
+It gives an honest p-value,
+
+55
+00:03:19,414 --> 00:03:23,390
+but with ten tickets it can only
+detect very large differences.
+
+56
+00:03:23,840 --> 00:03:27,770
+Here, even five out of five against
+one out of five was only just enough.
+
+57
+00:03:28,220 --> 00:03:33,628
+In one sentence: Fisher's exact test
+counts every table with the same margins,
+
+58
+00:03:33,628 --> 00:03:35,570
+to see how unusual yours is.

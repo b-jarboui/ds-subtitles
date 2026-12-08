@@ -1,0 +1,227 @@
+1
+00:00:00,800 --> 00:00:03,780
+The hotel has been busier
+as Christmas gets closer.
+
+2
+00:00:04,230 --> 00:00:08,770
+Can you use how the count has been
+changing to plan the next two Saturdays?
+
+3
+00:00:09,220 --> 00:00:11,600
+Look at our cyan dots through week six.
+
+4
+00:00:12,050 --> 00:00:13,990
+Keep Christmas and New Year hidden.
+
+5
+00:00:14,440 --> 00:00:16,910
+Draw arrows from one dot to the next.
+
+6
+00:00:17,360 --> 00:00:19,890
+The first arrow goes from
+twenty to twenty-four.
+
+7
+00:00:20,340 --> 00:00:21,910
+That's a rise of four rooms.
+
+8
+00:00:22,360 --> 00:00:24,850
+The storm week brings
+a drop of four rooms.
+
+9
+00:00:25,300 --> 00:00:26,600
+The next rises three.
+
+10
+00:00:27,050 --> 00:00:28,110
+The next rises one.
+
+11
+00:00:28,560 --> 00:00:29,860
+The last rises five.
+
+12
+00:00:30,310 --> 00:00:32,990
+Put those changes in their
+own row in week order.
+
+13
+00:00:33,440 --> 00:00:38,180
+For each arrow, take the new count
+and subtract the count just before it.
+
+14
+00:00:38,630 --> 00:00:41,860
+Making a row of changes this
+way is called differencing.
+
+15
+00:00:42,310 --> 00:00:46,810
+We have changed the question from how many
+rooms to how many more or fewer rooms.
+
+16
+00:00:47,260 --> 00:00:50,070
+Let's use the last arrow as
+a guide for the next arrow.
+
+17
+00:00:50,520 --> 00:00:52,960
+Draw the five-room rise as a stack.
+
+18
+00:00:53,410 --> 00:00:56,950
+Split the five-room rise
+into ten equal pieces.
+
+19
+00:00:57,400 --> 00:01:00,080
+Keep four pieces, or four
+tenths of the stack.
+
+20
+00:01:00,530 --> 00:01:03,910
+The hotel uses past changes
+to choose that share.
+
+21
+00:01:04,360 --> 00:01:07,950
+Choosing a rule’s numbers from past
+records is called fitting the rule.
+
+22
+00:01:08,400 --> 00:01:12,499
+Reusing the last change this way
+is called an autoregressive rule,
+
+23
+00:01:12,499 --> 00:01:14,300
+just as when we reuse counts.
+
+24
+00:01:14,750 --> 00:01:17,410
+Four tenths of five rooms
+gives a rise of two.
+
+25
+00:01:17,860 --> 00:01:21,680
+Add the rise to the last known
+room count of twenty-nine.
+
+26
+00:01:22,130 --> 00:01:24,860
+The Christmas forecast
+is thirty-one rooms.
+
+27
+00:01:25,310 --> 00:01:28,680
+Stay at the end of week six and
+make the New Year forecast too.
+
+28
+00:01:29,130 --> 00:01:32,670
+Use the predicted rise of two
+as the latest change you have.
+
+29
+00:01:33,120 --> 00:01:35,740
+Four tenths of two gives
+zero point eight rooms.
+
+30
+00:01:36,190 --> 00:01:39,820
+Add that rise to the Christmas
+forecast of thirty-one.
+
+31
+00:01:40,270 --> 00:01:43,700
+The New Year forecast is
+thirty-one point eight rooms.
+
+32
+00:01:44,150 --> 00:01:48,690
+Compare the three rises of five,
+two and zero point eight rooms.
+
+33
+00:01:49,140 --> 00:01:52,580
+The rule carries a smaller part
+of the rise into each week ahead.
+
+34
+00:01:53,030 --> 00:01:56,870
+A forecast can sit between whole
+room counts because it is a guess.
+
+35
+00:01:57,320 --> 00:02:01,890
+In words, next change equals four
+tenths times the previous change.
+
+36
+00:02:02,340 --> 00:02:06,700
+Next room count equals the previous
+count plus the predicted change.
+
+37
+00:02:07,150 --> 00:02:11,536
+A rule that combines changes with this
+kind of prediction belongs to the ARIMA
+
+38
+00:02:11,536 --> 00:02:11,930
+family.
+
+39
+00:02:12,380 --> 00:02:14,920
+We call this one ARIMA one, one, zero.
+
+40
+00:02:15,370 --> 00:02:18,220
+The first one means we
+use one past change.
+
+41
+00:02:18,670 --> 00:02:22,320
+The second one means we took
+differences once to get the changes.
+
+42
+00:02:22,770 --> 00:02:26,160
+The zero means past surprises have
+no separate part in this rule.
+
+43
+00:02:26,610 --> 00:02:30,895
+Use this approach when the week-to-week
+changes are easier to predict than the
+
+44
+00:02:30,895 --> 00:02:31,280
+counts.
+
+45
+00:02:31,730 --> 00:02:35,230
+Now reveal the real Christmas
+dot at thirty-five rooms.
+
+46
+00:02:35,680 --> 00:02:38,840
+The forecast of thirty-one
+falls four rooms short.
+
+47
+00:02:39,290 --> 00:02:43,370
+The trap is to expect the weekly changes
+alone to warn you about a holiday.
+
+48
+00:02:43,820 --> 00:02:48,310
+This ARIMA forecast predicts the change
+and adds it back to the room count.

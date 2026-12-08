@@ -1,0 +1,252 @@
+1
+00:00:00,800 --> 00:00:02,425
+The urgent expert is busy.
+
+2
+00:00:02,425 --> 00:00:07,050
+The manager decides to call a second
+expert after the third urgent ticket.
+
+3
+00:00:07,500 --> 00:00:11,170
+She asks: on which ticket will
+the third urgent one arrive?
+
+4
+00:00:11,620 --> 00:00:15,910
+Each ticket is urgent with a chance
+of one in five, independently.
+
+5
+00:00:16,360 --> 00:00:20,610
+The earliest possible answer is
+ticket three: three urgent in a row.
+
+6
+00:00:21,060 --> 00:00:25,850
+One fifth, three times: one in one
+hundred and twenty-five. Very rare.
+
+7
+00:00:26,300 --> 00:00:28,440
+Let's try ticket five. What must happen?
+
+8
+00:00:28,890 --> 00:00:32,090
+Ticket five must be urgent.
+It is the third one.
+
+9
+00:00:32,540 --> 00:00:37,020
+So among the first four tickets,
+exactly two are urgent and two are calm.
+
+10
+00:00:37,470 --> 00:00:42,860
+How many ways can two urgent sit in
+four slots? Four choose two is six.
+
+11
+00:00:43,310 --> 00:00:45,120
+Here they are, six rows of cards.
+
+12
+00:00:45,570 --> 00:00:49,170
+Each full row has three urgent
+tickets and two calm ones.
+
+13
+00:00:49,620 --> 00:00:53,600
+Its chance: one fifth three
+times, four fifths twice.
+
+14
+00:00:54,050 --> 00:00:59,266
+On top, one times one times one times four
+times four makes sixteen. Underneath,
+
+15
+00:00:59,266 --> 00:01:02,070
+three thousand one
+hundred and twenty-five.
+
+16
+00:01:02,520 --> 00:01:06,720
+Six rows, each with that chance:
+about three in a hundred.
+
+17
+00:01:07,170 --> 00:01:12,240
+So the third urgent ticket lands exactly
+on ticket five about three times in a
+
+18
+00:01:12,240 --> 00:01:12,760
+hundred.
+
+19
+00:01:13,210 --> 00:01:16,480
+Doing the same for every ticket
+number gives a row of bars.
+
+20
+00:01:16,930 --> 00:01:20,940
+The bars rise slowly, peak
+around tickets ten and eleven,
+
+21
+00:01:20,940 --> 00:01:22,910
+then fade away to the right.
+
+22
+00:01:23,360 --> 00:01:26,770
+The ticket number of the third yes
+is called a negative binomial count.
+
+23
+00:01:27,220 --> 00:01:32,270
+The name is strange. The binomial fixes
+the number of trials and counts the yeses.
+
+24
+00:01:32,720 --> 00:01:37,760
+This one does the reverse: it fixes the
+number of yeses and counts the trials.
+
+25
+00:01:38,210 --> 00:01:44,180
+How long is the wait on average? Think of
+three geometric waits, one after another.
+
+26
+00:01:44,630 --> 00:01:49,330
+Because tickets have no memory, each wait
+starts fresh after an urgent ticket.
+
+27
+00:01:49,780 --> 00:01:55,098
+Wait for the first urgent ticket: five
+on average. Then the second: five more.
+
+28
+00:01:55,098 --> 00:01:56,870
+Then the third: five more.
+
+29
+00:01:57,320 --> 00:02:00,450
+Five plus five plus five
+makes fifteen tickets.
+
+30
+00:02:00,900 --> 00:02:06,180
+In words, the mean wait is r divided by p,
+where r is the number of yeses we want.
+
+31
+00:02:06,630 --> 00:02:10,040
+Here, three divided by
+one fifth is fifteen.
+
+32
+00:02:10,490 --> 00:02:13,070
+Now the short version of
+what we did for ticket five.
+
+33
+00:02:13,520 --> 00:02:17,540
+Let k be the trial where the
+r-th yes lands, here five.
+
+34
+00:02:17,990 --> 00:02:21,976
+First, choose where the
+earlier r minus one yeses sit,
+
+35
+00:02:21,976 --> 00:02:24,560
+among the first k minus one trials.
+
+36
+00:02:25,010 --> 00:02:28,800
+Then multiply by p to the
+power r, for the yeses.
+
+37
+00:02:29,250 --> 00:02:34,180
+And multiply by one minus p to
+the power k minus r, for the nos.
+
+38
+00:02:34,630 --> 00:02:38,870
+Read it: arrange r minus one
+yeses among the earlier trials,
+
+39
+00:02:38,870 --> 00:02:41,060
+then make the last trial a yes.
+
+40
+00:02:41,510 --> 00:02:47,026
+For k equals five: four choose two
+is six, times one fifth three times,
+
+41
+00:02:47,026 --> 00:02:48,890
+times four fifths twice.
+
+42
+00:02:49,340 --> 00:02:53,230
+With r equal to one, this is the
+geometric count from the last lesson.
+
+43
+00:02:53,680 --> 00:02:56,960
+What is it for? It plans for
+a target number of successes.
+
+44
+00:02:57,410 --> 00:02:59,642
+How many calls to make three sales.
+
+45
+00:02:59,642 --> 00:03:03,850
+How many tickets until the third
+urgent one needs a second expert.
+
+46
+00:03:04,300 --> 00:03:08,740
+Here is the common trap. Do not forget
+that the last trial must be a yes.
+
+47
+00:03:09,190 --> 00:03:12,896
+If you only ask for three urgent
+tickets among the first five,
+
+48
+00:03:12,896 --> 00:03:14,450
+you also count other rows.
+
+49
+00:03:14,900 --> 00:03:19,920
+In those rows, the third urgent ticket
+came earlier, on ticket three or four.
+
+50
+00:03:20,370 --> 00:03:24,510
+That answers a different question:
+by ticket five, not on ticket five.
+
+51
+00:03:24,960 --> 00:03:30,200
+In the next lesson, we leave endless
+arrivals and audit a small fixed batch.
+
+52
+00:03:30,650 --> 00:03:35,762
+In one sentence: the negative binomial
+counts the trials needed for r yeses,
+
+53
+00:03:35,762 --> 00:03:37,780
+and the mean wait is r over p.

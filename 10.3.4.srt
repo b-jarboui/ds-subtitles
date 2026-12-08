@@ -1,0 +1,256 @@
+1
+00:00:00,800 --> 00:00:05,011
+How many visits should our clinic expect
+from patients with different long-term
+
+2
+00:00:05,011 --> 00:00:05,970
+health conditions?
+
+3
+00:00:06,420 --> 00:00:09,750
+The clinic follows thirty
+patients for one full year.
+
+4
+00:00:10,200 --> 00:00:13,500
+A long-term condition is a
+health problem that lasts.
+
+5
+00:00:13,950 --> 00:00:17,440
+Draw a row for the ten patients
+with no long-term conditions.
+
+6
+00:00:17,890 --> 00:00:20,820
+Place each patient's dot at
+the number of visits they make.
+
+7
+00:00:21,270 --> 00:00:23,710
+Together these patients make ten visits.
+
+8
+00:00:24,160 --> 00:00:28,270
+Share those visits equally to get
+one visit per patient on average.
+
+9
+00:00:28,720 --> 00:00:32,690
+The ten patients with one condition
+make twenty visits altogether.
+
+10
+00:00:33,140 --> 00:00:35,110
+Their average is two visits.
+
+11
+00:00:35,560 --> 00:00:39,790
+The ten patients with two conditions
+make forty visits altogether.
+
+12
+00:00:40,240 --> 00:00:42,360
+Their average is four visits.
+
+13
+00:00:42,810 --> 00:00:46,000
+Mark the three averages:
+one, two and four.
+
+14
+00:00:46,450 --> 00:00:51,100
+The gaps between the averages grow,
+but each average is double the last.
+
+15
+00:00:51,550 --> 00:00:55,320
+Give the clinic a second picture with
+room for a number called a score.
+
+16
+00:00:55,770 --> 00:01:00,610
+Start its straight line at zero and add
+the same score step for each condition.
+
+17
+00:01:01,060 --> 00:01:04,960
+Then use a growth curve to turn
+each score into an expected count.
+
+18
+00:01:05,410 --> 00:01:09,360
+An expected count is the predicted
+average number of visits per patient.
+
+19
+00:01:09,810 --> 00:01:10,671
+On this curve,
+
+20
+00:01:10,671 --> 00:01:15,100
+equal steps to the right multiply the
+expected count by the same amount.
+
+21
+00:01:15,550 --> 00:01:17,750
+This growth curve is
+called the exponential.
+
+22
+00:01:18,200 --> 00:01:22,960
+It keeps the expected count above
+zero, even for a score below zero.
+
+23
+00:01:23,410 --> 00:01:27,821
+A model that uses this curve and a
+Poisson rule for counts is called Poisson
+
+24
+00:01:27,821 --> 00:01:28,460
+regression.
+
+25
+00:01:28,910 --> 00:01:32,400
+The Poisson rule describes how
+likely each whole-number count is.
+
+26
+00:01:32,850 --> 00:01:35,262
+Let's see how the
+multiplier can be fitted,
+
+27
+00:01:35,262 --> 00:01:38,010
+starting at one expected
+visit for no conditions.
+
+28
+00:01:38,460 --> 00:01:41,950
+First try a multiplier of
+one for each extra condition.
+
+29
+00:01:42,400 --> 00:01:46,780
+That predicts one visit in each group,
+much too low for the last group.
+
+30
+00:01:47,230 --> 00:01:51,610
+Loss is a cost for predictions that
+make the observed counts less likely.
+
+31
+00:01:52,060 --> 00:01:56,400
+This guess costs about twenty-nine points
+more than the best possible predictions.
+
+32
+00:01:56,850 --> 00:01:59,770
+Raise the multiplier by
+half, to one and a half.
+
+33
+00:02:00,220 --> 00:02:03,460
+With two conditions, we
+use the multiplier twice.
+
+34
+00:02:03,910 --> 00:02:08,280
+One and a half times one and a half gives
+two and a quarter, still below four.
+
+35
+00:02:08,730 --> 00:02:12,900
+The loss drops to about six points
+above the smallest possible loss.
+
+36
+00:02:13,350 --> 00:02:16,070
+Raise the multiplier by
+another half, to two.
+
+37
+00:02:16,520 --> 00:02:18,660
+The last group's prediction reaches four,
+
+38
+00:02:18,660 --> 00:02:21,060
+and the middle group's
+prediction reaches two.
+
+39
+00:02:21,510 --> 00:02:25,120
+Now the loss reaches its minimum
+and the curve stops falling.
+
+40
+00:02:25,570 --> 00:02:28,820
+Here is the formula, a
+short way to write the rule.
+
+41
+00:02:29,270 --> 00:02:32,320
+Expected count equals e to
+the power of the score.
+
+42
+00:02:32,770 --> 00:02:36,130
+The letter e stands for a fixed
+number near two point seven.
+
+43
+00:02:36,580 --> 00:02:40,860
+A calculator has a button for
+using e with the power you enter.
+
+44
+00:02:41,310 --> 00:02:45,910
+Score equals the starting score plus
+the step times the number of conditions.
+
+45
+00:02:46,360 --> 00:02:50,680
+A score step of about zero point six
+nine gives a multiplier of about two.
+
+46
+00:02:51,130 --> 00:02:55,670
+Use Poisson regression to predict the mean
+of a count, such as visits per patient.
+
+47
+00:02:56,120 --> 00:03:00,400
+Read the effect of one more condition
+as a multiplier of that mean.
+
+48
+00:03:00,850 --> 00:03:04,660
+One trap is assuming the Poisson
+rule suits every set of counts.
+
+49
+00:03:05,110 --> 00:03:07,560
+Poisson makes the mean
+and the variance equal.
+
+50
+00:03:08,010 --> 00:03:12,060
+Variance measures spread by squaring
+each count's distance from the average.
+
+51
+00:03:12,510 --> 00:03:15,410
+We can check how closely the
+clinic's counts follow that rule.
+
+52
+00:03:15,860 --> 00:03:20,893
+Poisson regression uses a growth curve to
+turn a straight score into an expected
+
+53
+00:03:20,893 --> 00:03:21,270
+count.

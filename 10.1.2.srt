@@ -1,0 +1,222 @@
+1
+00:00:00,800 --> 00:00:04,960
+Here are our twelve apartments again,
+with the four stars for the mean rents.
+
+2
+00:00:05,410 --> 00:00:07,050
+The stars sit on a straight line.
+
+3
+00:00:07,500 --> 00:00:10,970
+Can we describe that whole
+line with only two numbers?
+
+4
+00:00:11,420 --> 00:00:12,270
+Let's walk along it.
+
+5
+00:00:12,720 --> 00:00:14,696
+From forty to sixty square metres,
+
+6
+00:00:14,696 --> 00:00:18,300
+the mean rent goes from eight
+hundred to one thousand dollars.
+
+7
+00:00:18,750 --> 00:00:21,860
+That is two hundred dollars more
+for twenty more square metres.
+
+8
+00:00:22,310 --> 00:00:25,110
+Share the two hundred dollars
+over the twenty square metres.
+
+9
+00:00:25,560 --> 00:00:27,460
+Each square metre gets ten dollars.
+
+10
+00:00:27,910 --> 00:00:30,530
+Check the next step. From sixty to eighty,
+
+11
+00:00:30,530 --> 00:00:33,400
+one thousand becomes one
+thousand two hundred.
+
+12
+00:00:33,850 --> 00:00:38,690
+Again, two hundred dollars over twenty
+square metres: ten dollars per square metre.
+
+13
+00:00:39,140 --> 00:00:42,500
+On a straight line, every
+step gives the same rise.
+
+14
+00:00:42,950 --> 00:00:46,470
+The rise in rent for one extra
+square metre is called the slope.
+
+15
+00:00:46,920 --> 00:00:49,400
+Our slope is ten dollars per square metre.
+
+16
+00:00:49,850 --> 00:00:50,922
+Said another way:
+
+17
+00:00:50,922 --> 00:00:55,460
+every extra ten square metres adds
+one hundred dollars to the mean rent.
+
+18
+00:00:55,910 --> 00:00:59,210
+Now let's walk backwards,
+toward an area of zero.
+
+19
+00:00:59,660 --> 00:01:03,020
+Start at forty square metres
+and eight hundred dollars.
+
+20
+00:01:03,470 --> 00:01:07,120
+Each step of ten square metres back
+takes away one hundred dollars.
+
+21
+00:01:07,570 --> 00:01:09,810
+Thirty square metres: seven hundred.
+
+22
+00:01:10,260 --> 00:01:11,630
+Twenty: six hundred.
+
+23
+00:01:12,080 --> 00:01:13,310
+Ten: five hundred.
+
+24
+00:01:13,760 --> 00:01:14,970
+Zero: four hundred.
+
+25
+00:01:15,420 --> 00:01:19,900
+The rent axis is the upright scale
+on the left, where the area is zero.
+
+26
+00:01:20,350 --> 00:01:24,090
+The place where the line meets the
+rent axis is called the intercept.
+
+27
+00:01:24,540 --> 00:01:26,970
+Our intercept is four hundred dollars.
+
+28
+00:01:27,420 --> 00:01:30,626
+The slope and the intercept are
+the two numbers of the line.
+
+29
+00:01:30,626 --> 00:01:32,390
+They are called its coefficients.
+
+30
+00:01:32,840 --> 00:01:34,960
+Now the short version, called a formula.
+
+31
+00:01:35,410 --> 00:01:39,050
+Mean rent equals four hundred,
+plus ten times the area.
+
+32
+00:01:39,500 --> 00:01:42,081
+In words: start at four hundred dollars,
+
+33
+00:01:42,081 --> 00:01:44,920
+then add ten dollars
+for every square metre.
+
+34
+00:01:45,370 --> 00:01:47,360
+Let's check it at eighty square metres.
+
+35
+00:01:47,810 --> 00:01:50,090
+Ten times eighty is eight hundred.
+
+36
+00:01:50,540 --> 00:01:54,920
+Plus four hundred makes one thousand
+two hundred: the same as the star.
+
+37
+00:01:55,370 --> 00:01:56,470
+What is each number for?
+
+38
+00:01:56,920 --> 00:02:02,320
+The slope answers: how much more rent,
+on average, for each extra square metre?
+
+39
+00:02:02,770 --> 00:02:07,430
+The intercept only fixes the height of
+the line, so the line lands on the stars.
+
+40
+00:02:07,880 --> 00:02:12,810
+Here is the trap. The intercept is
+not the rent of a tiny apartment.
+
+41
+00:02:13,260 --> 00:02:15,549
+No apartment has zero floor area,
+
+42
+00:02:15,549 --> 00:02:19,850
+and our data only run from forty
+to one hundred square metres.
+
+43
+00:02:20,300 --> 00:02:23,810
+So four hundred dollars is a point
+on the drawing, not a real price.
+
+44
+00:02:24,260 --> 00:02:27,140
+Reading a line far
+outside the data is risky.
+
+45
+00:02:27,140 --> 00:02:29,700
+The straight pattern may not hold there.
+
+46
+00:02:30,150 --> 00:02:32,370
+Real dots rarely line up so neatly.
+
+47
+00:02:32,820 --> 00:02:35,940
+In lesson four, you will see how
+the two numbers are found then.
+
+48
+00:02:36,390 --> 00:02:40,484
+In one sentence: the slope is
+the rent added per square metre;
+
+49
+00:02:40,484 --> 00:02:43,060
+the intercept is where the line starts.

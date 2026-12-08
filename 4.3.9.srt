@@ -1,0 +1,254 @@
+1
+00:00:00,800 --> 00:00:04,840
+The booth owner now compares three
+versions of the two-round game.
+
+2
+00:00:05,290 --> 00:00:10,770
+In all three, each round pays zero,
+two or four, with the same chances.
+
+3
+00:00:11,220 --> 00:00:14,780
+So each round has expected
+value two and variance two.
+
+4
+00:00:15,230 --> 00:00:17,800
+And the expected total is always four.
+
+5
+00:00:18,250 --> 00:00:21,660
+The question: how much does the
+total swing in each version?
+
+6
+00:00:22,110 --> 00:00:26,000
+Version one, the normal
+game: two independent spins.
+
+7
+00:00:26,450 --> 00:00:29,640
+Its totals run from zero to
+eight, mostly near four.
+
+8
+00:00:30,090 --> 00:00:34,600
+Take each total's squared distance from
+four, and weight it by the joint table.
+
+9
+00:00:35,050 --> 00:00:40,340
+That gives sixty-four sixteenths, so the
+variance is four. That is two plus two.
+
+10
+00:00:40,790 --> 00:00:44,980
+Version two, the repeat rule:
+round two copies round one.
+
+11
+00:00:45,430 --> 00:00:48,030
+The totals are zero, four or eight.
+
+12
+00:00:48,480 --> 00:00:52,650
+Distances from four: minus
+four, zero, plus four.
+
+13
+00:00:53,100 --> 00:00:56,080
+Squared: sixteen, zero, sixteen.
+
+14
+00:00:56,530 --> 00:01:02,260
+Weighted by a quarter, a half, a quarter:
+four plus zero plus four makes eight.
+
+15
+00:01:02,710 --> 00:01:06,040
+The variance is eight, twice
+as much as the normal game.
+
+16
+00:01:06,490 --> 00:01:12,000
+Version three, the mirror rule: grey
+pairs with gold, and blue pairs with blue.
+
+17
+00:01:12,450 --> 00:01:18,060
+If round one pays zero, round two
+pays four. If round one pays four,
+
+18
+00:01:18,060 --> 00:01:19,710
+round two pays zero.
+
+19
+00:01:20,160 --> 00:01:25,540
+Round two still pays zero, two or
+four, with the same chances as before.
+
+20
+00:01:25,990 --> 00:01:31,530
+But every total is exactly four.
+Nothing swings. The variance is zero.
+
+21
+00:01:31,980 --> 00:01:36,670
+Same rounds, same average, but
+variance four, eight or zero.
+
+22
+00:01:37,120 --> 00:01:39,210
+What changes is how the
+rounds move together.
+
+23
+00:01:39,660 --> 00:01:43,260
+You met a number for this in an
+earlier chapter: the covariance.
+
+24
+00:01:43,710 --> 00:01:47,370
+Covariance is positive when
+two things go up together.
+
+25
+00:01:47,820 --> 00:01:51,000
+It is negative when one goes
+up as the other goes down.
+
+26
+00:01:51,450 --> 00:01:53,280
+For our rounds, here is how to find it.
+
+27
+00:01:53,730 --> 00:01:57,530
+Take round one's distance from two,
+and round two's distance from two.
+
+28
+00:01:57,980 --> 00:02:03,160
+Multiply the two distances. Then weight
+the products by their chances, and add.
+
+29
+00:02:03,610 --> 00:02:09,305
+In the repeat rule, the two distances
+always match: minus two with minus two,
+
+30
+00:02:09,305 --> 00:02:11,450
+zero with zero, two with two.
+
+31
+00:02:11,900 --> 00:02:17,710
+The products are four, zero and four, with
+chances a quarter, a half, a quarter.
+
+32
+00:02:18,160 --> 00:02:23,125
+Four times a quarter, plus zero, plus
+four times a quarter, makes two.
+
+33
+00:02:23,125 --> 00:02:25,040
+The covariance is plus two.
+
+34
+00:02:25,490 --> 00:02:30,569
+In the mirror rule, the distances are
+opposite: minus two with plus two,
+
+35
+00:02:30,569 --> 00:02:33,390
+zero with zero, plus two with minus two.
+
+36
+00:02:33,840 --> 00:02:39,340
+The products are minus four, zero and
+minus four. The same steps give minus two.
+
+37
+00:02:39,790 --> 00:02:44,470
+In the normal game, the rounds are
+independent, and the covariance is zero.
+
+38
+00:02:44,920 --> 00:02:46,960
+Now the short version, in one line.
+
+39
+00:02:47,410 --> 00:02:49,950
+Remember, Var is short for variance.
+
+40
+00:02:50,400 --> 00:02:54,059
+Var of X plus Y equals
+Var of X, plus Var of Y,
+
+41
+00:02:54,059 --> 00:02:57,250
+plus two times the covariance of X and Y.
+
+42
+00:02:57,700 --> 00:03:00,923
+Read it: the spread of the
+total is the two spreads,
+
+43
+00:03:00,923 --> 00:03:03,340
+plus twice how much they move together.
+
+44
+00:03:03,790 --> 00:03:06,740
+Normal: two plus two plus zero makes four.
+
+45
+00:03:07,190 --> 00:03:11,250
+Repeat: two plus two plus
+two times two makes eight.
+
+46
+00:03:11,700 --> 00:03:15,980
+Mirror: two plus two minus
+two times two makes zero.
+
+47
+00:03:16,430 --> 00:03:19,600
+What is it for? It
+explains risk in totals.
+
+48
+00:03:20,050 --> 00:03:25,080
+Mixing things that move apart, like the
+mirror rule, makes the total steadier.
+
+49
+00:03:25,530 --> 00:03:30,480
+This is the idea behind spreading risk,
+for example across different savings.
+
+50
+00:03:30,930 --> 00:03:32,532
+Here is a common trap.
+
+51
+00:03:32,532 --> 00:03:37,120
+Variances add up on their own
+only when the covariance is zero.
+
+52
+00:03:37,570 --> 00:03:41,450
+Unlike the means in the last lesson,
+you must check the link before you add.
+
+53
+00:03:41,900 --> 00:03:46,570
+In one sentence: the variance of a
+total is the sum of the variances,
+
+54
+00:03:46,570 --> 00:03:48,330
+plus twice the covariance.

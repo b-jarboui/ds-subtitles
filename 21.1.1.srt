@@ -1,0 +1,280 @@
+1
+00:00:00,800 --> 00:00:03,840
+Imagine a small town library
+with a guide of six pages.
+
+2
+00:00:04,290 --> 00:00:08,201
+Page one gives the opening hours,
+page two explains borrowing,
+
+3
+00:00:08,201 --> 00:00:10,030
+page three explains renewals.
+
+4
+00:00:10,480 --> 00:00:14,840
+The library wants an assistant that answers
+visitors' questions from this guide.
+
+5
+00:00:15,290 --> 00:00:19,190
+The assistant is a language model,
+the kind of model from the last unit.
+
+6
+00:00:19,640 --> 00:00:24,208
+It writes text one token at a time.
+A token is a small piece of text,
+
+7
+00:00:24,208 --> 00:00:26,260
+often a word or part of a word.
+
+8
+00:00:26,710 --> 00:00:29,750
+The text we give the model before
+it writes is called the prompt.
+
+9
+00:00:30,200 --> 00:00:33,380
+A visitor asks: how many
+times can I renew a loan?
+
+10
+00:00:33,830 --> 00:00:37,460
+The library wants a short answer,
+plus the page where it comes from.
+
+11
+00:00:37,910 --> 00:00:40,860
+Let's first put only the question
+in the prompt, with nothing else.
+
+12
+00:00:41,310 --> 00:00:45,390
+The model writes a long, friendly
+paragraph about libraries in general.
+
+13
+00:00:45,840 --> 00:00:50,120
+It never names a page. Being friendly is
+fine, but this is not what we wanted.
+
+14
+00:00:50,570 --> 00:00:54,350
+We could describe the wish in
+words: be short, name the page.
+
+15
+00:00:54,800 --> 00:00:57,950
+But words can be read in many
+ways. How short is short?
+
+16
+00:00:58,400 --> 00:01:01,780
+There is a clearer way: show the
+model what a good answer looks like.
+
+17
+00:01:02,230 --> 00:01:06,022
+Think of teaching a new helper at
+the desk. You do not give a speech.
+
+18
+00:01:06,022 --> 00:01:08,330
+You answer two questions in front of them.
+
+19
+00:01:08,780 --> 00:01:12,710
+So we put two worked examples into
+the prompt, before the real question.
+
+20
+00:01:13,160 --> 00:01:17,090
+Example one. Question: when does
+the library open on Saturday?
+
+21
+00:01:17,540 --> 00:01:19,890
+Answer: at ten. Page one.
+
+22
+00:01:20,340 --> 00:01:23,580
+Example two. Question: how
+many books can I borrow?
+
+23
+00:01:24,030 --> 00:01:26,200
+Answer: five. Page two.
+
+24
+00:01:26,650 --> 00:01:30,390
+Now we add the real question: how
+many times can I renew a loan?
+
+25
+00:01:30,840 --> 00:01:34,430
+The model sees the pattern:
+a short fact, then the page.
+
+26
+00:01:34,880 --> 00:01:37,580
+It writes: twice. Page three.
+
+27
+00:01:38,030 --> 00:01:40,152
+The model has not learned anything new.
+
+28
+00:01:40,152 --> 00:01:43,580
+The inner numbers it learned in
+training did not change at all.
+
+29
+00:01:44,030 --> 00:01:48,040
+The examples only steer what it
+writes next, inside this one prompt.
+
+30
+00:01:48,490 --> 00:01:51,610
+Each worked example in a prompt
+is called a demonstration.
+
+31
+00:01:52,060 --> 00:01:56,760
+People also call each demonstration a
+shot. A shot means one try at the task.
+
+32
+00:01:57,210 --> 00:02:01,585
+A prompt with a few demonstrations
+is called few-shot prompting. Here,
+
+33
+00:02:01,585 --> 00:02:02,710
+we used two shots.
+
+34
+00:02:03,160 --> 00:02:06,570
+A prompt with no demonstration
+at all is called zero-shot.
+
+35
+00:02:07,020 --> 00:02:09,470
+So the recipe has three parts, in order.
+
+36
+00:02:09,920 --> 00:02:14,611
+First, the demonstrations.
+Second, the real question. Third,
+
+37
+00:02:14,611 --> 00:02:17,660
+an empty space where the model answers.
+
+38
+00:02:18,110 --> 00:02:22,271
+In words: a few-shot prompt is a
+few question-and-answer examples,
+
+39
+00:02:22,271 --> 00:02:24,100
+followed by the new question.
+
+40
+00:02:24,550 --> 00:02:27,856
+This is what few-shot prompting
+is for: fixing the shape,
+
+41
+00:02:27,856 --> 00:02:30,060
+the length and the style of an answer.
+
+42
+00:02:30,510 --> 00:02:33,910
+It is quick. You change a few
+lines of text, not the model.
+
+43
+00:02:34,360 --> 00:02:37,363
+But each example takes
+up room in the prompt,
+
+44
+00:02:37,363 --> 00:02:41,500
+and the model can only read so
+much at once. So keep them few.
+
+45
+00:02:41,950 --> 00:02:46,593
+Here is a common trap. The model
+copies everything the examples share,
+
+46
+00:02:46,593 --> 00:02:47,720
+even by accident.
+
+47
+00:02:48,170 --> 00:02:50,910
+Both of our examples answer
+with one short fact.
+
+48
+00:02:51,360 --> 00:02:55,310
+Now a visitor asks: what do I
+pay for a late children's book?
+
+49
+00:02:55,760 --> 00:02:58,981
+Page four says: a late book
+costs twenty cents a day.
+
+50
+00:02:58,981 --> 00:03:01,290
+But children's books have no late fee.
+
+51
+00:03:01,740 --> 00:03:07,229
+The model, copying the pattern, may answer
+with one short fact: twenty cents a day.
+
+52
+00:03:07,229 --> 00:03:07,890
+Page four.
+
+53
+00:03:08,340 --> 00:03:12,138
+It dropped the exception, the case
+where the rule does not apply,
+
+54
+00:03:12,138 --> 00:03:14,300
+because none of our examples had one.
+
+55
+00:03:14,750 --> 00:03:16,610
+The right answer is: nothing.
+
+56
+00:03:17,060 --> 00:03:20,405
+So choose demonstrations that
+look like the real questions,
+
+57
+00:03:20,405 --> 00:03:22,730
+including a tricky one with an exception.
+
+58
+00:03:23,180 --> 00:03:27,980
+Next, we will see how to make the answer
+fit an exact form that a computer can read.
+
+59
+00:03:28,430 --> 00:03:32,841
+In one sentence: few-shot prompting
+shows the model a few worked examples,
+
+60
+00:03:32,841 --> 00:03:34,450
+so it copies their pattern.

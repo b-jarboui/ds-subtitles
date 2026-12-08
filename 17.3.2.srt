@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:04,430
+Imagine that our camera needs to
+find a chip on a ceramic tile.
+
+2
+00:00:04,880 --> 00:00:08,990
+How can the computer find where
+the smooth surface meets the chip?
+
+3
+00:00:09,440 --> 00:00:12,820
+Look again at our picture with
+four rows and four columns.
+
+4
+00:00:13,270 --> 00:00:16,500
+All three color channels have the
+same readings in this example.
+
+5
+00:00:16,950 --> 00:00:18,700
+So we can work with just one channel.
+
+6
+00:00:19,150 --> 00:00:21,490
+Bright parts of the tile
+have a reading of four.
+
+7
+00:00:21,940 --> 00:00:24,340
+Dark parts of the tile
+have a reading of one.
+
+8
+00:00:24,790 --> 00:00:26,490
+Let's look closely at the second row.
+
+9
+00:00:26,940 --> 00:00:30,470
+From left to right, the readings
+are four, four, one and one.
+
+10
+00:00:30,920 --> 00:00:33,850
+Notice where the bright
+surface meets the dark chip.
+
+11
+00:00:34,300 --> 00:00:36,380
+We call this change in brightness an edge.
+
+12
+00:00:36,830 --> 00:00:40,750
+To find this edge, we can compare
+two neighboring pixels at a time.
+
+13
+00:00:41,200 --> 00:00:45,180
+Imagine a small window that covers
+two pixels next to each other.
+
+14
+00:00:45,630 --> 00:00:49,900
+We give each pixel inside the window a
+number that controls its contribution.
+
+15
+00:00:50,350 --> 00:00:51,830
+These numbers are called weights.
+
+16
+00:00:52,280 --> 00:00:56,050
+Our network has already learned
+two weights from earlier examples.
+
+17
+00:00:56,500 --> 00:01:00,670
+The left weight is one, and the
+right weight is negative one.
+
+18
+00:01:01,120 --> 00:01:05,323
+This small arrangement of weights
+is called a filter, or a kernel.
+
+19
+00:01:05,323 --> 00:01:09,590
+Real filters are usually small
+squares, for example three by three,
+
+20
+00:01:09,590 --> 00:01:11,310
+that slide across and down.
+
+21
+00:01:11,760 --> 00:01:14,200
+Let's see how this filter finds an edge.
+
+22
+00:01:14,650 --> 00:01:18,010
+Place the window over the
+first two pixels in row two.
+
+23
+00:01:18,460 --> 00:01:20,240
+Both pixels have a reading of four.
+
+24
+00:01:20,690 --> 00:01:25,140
+Now draw each reading inside a circle
+in the first column of our network.
+
+25
+00:01:25,590 --> 00:01:29,310
+Draw another circle to the right,
+with a line from each reading.
+
+26
+00:01:29,760 --> 00:01:33,730
+The upper line carries the left
+weight of one, shown in cyan.
+
+27
+00:01:34,180 --> 00:01:38,650
+The lower line carries the right
+weight of negative one, shown in pink.
+
+28
+00:01:39,100 --> 00:01:43,410
+Each reading travels along its line
+and is multiplied by its weight.
+
+29
+00:01:43,860 --> 00:01:45,280
+Four times one gives four.
+
+30
+00:01:45,730 --> 00:01:48,490
+Four times negative one
+gives negative four.
+
+31
+00:01:48,940 --> 00:01:52,600
+The circle on the right receives
+both results and adds them together.
+
+32
+00:01:53,050 --> 00:01:55,370
+Four plus negative four gives zero.
+
+33
+00:01:55,820 --> 00:01:57,900
+We call this result the filter score.
+
+34
+00:01:58,350 --> 00:02:01,630
+A score of zero means the two
+pixels have equal brightness.
+
+35
+00:02:02,080 --> 00:02:04,660
+Now move the window
+one pixel to the right.
+
+36
+00:02:05,110 --> 00:02:08,290
+The readings inside the
+window are four and one.
+
+37
+00:02:08,740 --> 00:02:10,250
+We keep the same two weights.
+
+38
+00:02:10,700 --> 00:02:12,120
+Four times one gives four.
+
+39
+00:02:12,570 --> 00:02:14,950
+One times negative one gives negative one.
+
+40
+00:02:15,400 --> 00:02:17,640
+Four plus negative one gives three.
+
+41
+00:02:18,090 --> 00:02:21,110
+This positive score shows a
+change from bright to dark.
+
+42
+00:02:21,560 --> 00:02:24,410
+Now move the window one
+more pixel to the right.
+
+43
+00:02:24,860 --> 00:02:26,290
+The readings are one and one.
+
+44
+00:02:26,740 --> 00:02:28,060
+One times one gives one.
+
+45
+00:02:28,510 --> 00:02:30,890
+One times negative one gives negative one.
+
+46
+00:02:31,340 --> 00:02:33,840
+One plus negative one gives zero.
+
+47
+00:02:34,290 --> 00:02:39,510
+Our three filter scores, from left
+to right, are zero, three and zero.
+
+48
+00:02:39,960 --> 00:02:43,130
+Let's repeat this process across
+every row of the picture.
+
+49
+00:02:43,580 --> 00:02:47,020
+We get a new grid of scores that
+shows where brightness changes.
+
+50
+00:02:47,470 --> 00:02:49,429
+This grid is called a feature map,
+
+51
+00:02:49,429 --> 00:02:52,310
+and the sliding calculation
+is called convolution.
+
+52
+00:02:52,760 --> 00:02:55,650
+We can write our calculation
+in one short formula.
+
+53
+00:02:56,100 --> 00:02:59,011
+Filter score equals left
+reading times left weight,
+
+54
+00:02:59,011 --> 00:03:01,180
+plus right reading times right weight.
+
+55
+00:03:01,630 --> 00:03:05,488
+Convolution helps neural networks
+find patterns, such as edges,
+
+56
+00:03:05,488 --> 00:03:07,570
+wherever they appear in a picture.
+
+57
+00:03:08,020 --> 00:03:11,330
+But what happens if the dark pixel
+comes before the bright pixel?
+
+58
+00:03:11,780 --> 00:03:15,813
+With readings of one and four,
+our filter gives one minus four,
+
+59
+00:03:15,813 --> 00:03:17,350
+which is negative three.
+
+60
+00:03:17,800 --> 00:03:21,710
+A negative score can also show an
+edge, but in the opposite direction.
+
+61
+00:03:22,160 --> 00:03:25,978
+Remember: a convolution
+filter moves across an image,
+
+62
+00:03:25,978 --> 00:03:28,860
+using the same weights to find patterns.

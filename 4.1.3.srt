@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:02,650
+Back to our bag of eight tiles.
+
+2
+00:00:03,100 --> 00:00:08,380
+Tiles one to five are blue. Tiles
+six, seven and eight are orange.
+
+3
+00:00:08,830 --> 00:00:11,750
+Last time, we drew a ring
+around the blue tiles.
+
+4
+00:00:11,750 --> 00:00:13,940
+The chance of blue was five eighths.
+
+5
+00:00:14,390 --> 00:00:16,170
+Now your friend changes the game.
+
+6
+00:00:16,620 --> 00:00:19,100
+You win a coffee only if
+your tile is not blue.
+
+7
+00:00:19,550 --> 00:00:21,980
+Your question: what is my
+chance of winning now?
+
+8
+00:00:22,430 --> 00:00:27,110
+Let's look at the row of eight tiles
+again, with the blue ring still glowing.
+
+9
+00:00:27,560 --> 00:00:30,430
+Which tiles win? Every
+tile outside the ring.
+
+10
+00:00:30,880 --> 00:00:35,070
+Tile six, tile seven and tile eight.
+Let's light them up in orange.
+
+11
+00:00:35,520 --> 00:00:40,433
+The ring and the tiles outside it cover
+the whole row. No tile is left out,
+
+12
+00:00:40,433 --> 00:00:41,940
+and no tile is in both.
+
+13
+00:00:42,390 --> 00:00:45,210
+Everything outside an event
+is called its complement.
+
+14
+00:00:45,660 --> 00:00:48,220
+Complement means the part
+that completes the whole.
+
+15
+00:00:48,670 --> 00:00:54,400
+So the complement of "blue" is "not
+blue": tiles six, seven and eight.
+
+16
+00:00:54,850 --> 00:00:59,220
+We can count it directly: three tiles
+out of eight. That is three eighths.
+
+17
+00:00:59,670 --> 00:01:02,680
+But there is another way,
+and it is often faster.
+
+18
+00:01:03,130 --> 00:01:06,640
+Picture the whole chance as
+one bar, cut into eight pieces.
+
+19
+00:01:07,090 --> 00:01:09,000
+The blue part takes five pieces.
+
+20
+00:01:09,450 --> 00:01:11,856
+The rest of the bar
+must be the complement,
+
+21
+00:01:11,856 --> 00:01:14,150
+because together they make the whole bar.
+
+22
+00:01:14,600 --> 00:01:19,440
+The whole bar is one. Take away the five
+blue pieces, and three pieces are left.
+
+23
+00:01:19,890 --> 00:01:23,410
+Taking away is called
+subtracting. We say "minus".
+
+24
+00:01:23,860 --> 00:01:29,200
+One whole bar is eight eighths. Eight
+eighths minus five eighths is three eighths.
+
+25
+00:01:29,650 --> 00:01:32,380
+The same answer, without
+counting the orange tiles.
+
+26
+00:01:32,830 --> 00:01:37,070
+So the chance of blue plus the chance
+of not blue always makes one whole.
+
+27
+00:01:37,520 --> 00:01:42,660
+In percent, the whole bar is one hundred
+percent. Blue takes sixty-two and a half.
+
+28
+00:01:43,110 --> 00:01:47,830
+So "not blue" gets the rest:
+thirty-seven and a half percent.
+
+29
+00:01:48,280 --> 00:01:50,330
+Now the short version, in one line.
+
+30
+00:01:50,780 --> 00:01:56,900
+Probability of "not the event" equals
+one, minus the probability of the event.
+
+31
+00:01:57,350 --> 00:02:02,150
+In everyday words: the chance it does not
+happen is whatever is left of the whole.
+
+32
+00:02:02,600 --> 00:02:04,904
+Here is where this shortcut really helps.
+
+33
+00:02:04,904 --> 00:02:07,490
+What is the chance you
+do not pull tile seven?
+
+34
+00:02:07,940 --> 00:02:12,270
+"Not tile seven" holds seven
+tiles: one to six, and eight.
+
+35
+00:02:12,270 --> 00:02:14,360
+Counting them takes a while.
+
+36
+00:02:14,810 --> 00:02:18,870
+The shortcut is quicker. The chance
+of tile seven is one eighth.
+
+37
+00:02:19,320 --> 00:02:22,160
+Eight eighths minus one
+eighth is seven eighths.
+
+38
+00:02:22,610 --> 00:02:26,222
+So the chance of not pulling
+tile seven is seven eighths:
+
+39
+00:02:26,222 --> 00:02:28,250
+eighty-seven and a half percent.
+
+40
+00:02:28,700 --> 00:02:32,940
+What is the complement for? When "not"
+is hard to count, count the event,
+
+41
+00:02:32,940 --> 00:02:34,450
+and take it away from one.
+
+42
+00:02:34,900 --> 00:02:40,081
+Here is a common trap. A complement must
+hold every outcome outside the event,
+
+43
+00:02:40,081 --> 00:02:41,210
+and nothing else.
+
+44
+00:02:41,660 --> 00:02:47,227
+Take the event "a number above five".
+It holds tiles six, seven and eight:
+
+45
+00:02:47,227 --> 00:02:48,280
+three eighths.
+
+46
+00:02:48,730 --> 00:02:52,730
+What is its complement? Many
+people say: "a number below five".
+
+47
+00:02:53,180 --> 00:02:58,970
+But look at the row. "Below five" holds
+only tiles one, two, three and four.
+
+48
+00:02:59,420 --> 00:03:02,700
+Tile five is in neither
+group. It has been forgotten.
+
+49
+00:03:03,150 --> 00:03:05,218
+And the chances do not fill the bar:
+
+50
+00:03:05,218 --> 00:03:08,320
+three eighths plus four
+eighths is only seven eighths.
+
+51
+00:03:08,770 --> 00:03:13,780
+The true complement is "five or less":
+tiles one to five. Five eighths.
+
+52
+00:03:14,230 --> 00:03:18,060
+Now three eighths plus five eighths
+makes eight eighths, the whole bar.
+
+53
+00:03:18,510 --> 00:03:22,880
+So always check: does the event plus
+its complement make exactly one?
+
+54
+00:03:23,330 --> 00:03:27,780
+In the next lesson, we will look at two
+rings at once, and where they overlap.
+
+55
+00:03:28,230 --> 00:03:33,220
+In one sentence: the chance of "not"
+is one minus the chance of the event.

@@ -1,0 +1,317 @@
+1
+00:00:00,800 --> 00:00:05,020
+Imagine you want our library website to
+group reviews by what readers talk about.
+
+2
+00:00:05,470 --> 00:00:07,354
+Some readers talk about the story,
+
+3
+00:00:07,354 --> 00:00:10,180
+while others talk about
+how slowly the story moves.
+
+4
+00:00:10,630 --> 00:00:12,770
+But what happens when a
+reader talks about both?
+
+5
+00:00:13,220 --> 00:00:14,470
+Let's look at our fifth review.
+
+6
+00:00:14,920 --> 00:00:16,940
+A great plot but a slow ending.
+
+7
+00:00:17,390 --> 00:00:21,540
+For this example, we set aside
+the small words a, a, and but.
+
+8
+00:00:21,990 --> 00:00:26,370
+We keep four tokens: great,
+plot, slow, and ending.
+
+9
+00:00:26,820 --> 00:00:28,655
+Let's imagine two baskets,
+
+10
+00:00:28,655 --> 00:00:32,750
+one for the story and one for
+how quickly the story moves.
+
+11
+00:00:33,200 --> 00:00:34,960
+We call this second basket pace.
+
+12
+00:00:35,410 --> 00:00:38,590
+Plot and ending belong
+naturally in the story basket.
+
+13
+00:00:39,040 --> 00:00:41,280
+Slow belongs naturally in the pace basket.
+
+14
+00:00:41,730 --> 00:00:45,090
+But great could describe
+either the story or the pace.
+
+15
+00:00:45,540 --> 00:00:48,490
+Each subject that a reader
+talks about is called a topic.
+
+16
+00:00:48,940 --> 00:00:54,090
+Instead of choosing just one topic, we can
+describe a review as a mixture of topics.
+
+17
+00:00:54,540 --> 00:00:58,950
+A method that represents text using
+such mixtures is called a topic model.
+
+18
+00:00:59,400 --> 00:01:02,720
+Let's give each topic a list of
+words and their probabilities.
+
+19
+00:01:03,170 --> 00:01:06,180
+Imagine the story basket
+contains ten word cards.
+
+20
+00:01:06,630 --> 00:01:10,350
+Four say plot, four say
+ending, and two say great.
+
+21
+00:01:10,800 --> 00:01:15,684
+So the probabilities of plot, ending,
+and great are zero point four,
+
+22
+00:01:15,684 --> 00:01:18,270
+zero point four, and zero point two.
+
+23
+00:01:18,720 --> 00:01:21,320
+The pace basket also contains ten cards.
+
+24
+00:01:21,770 --> 00:01:25,750
+Six say slow, two say
+boring, and two say great.
+
+25
+00:01:26,200 --> 00:01:31,110
+Their probabilities are zero point six,
+zero point two, and zero point two.
+
+26
+00:01:31,560 --> 00:01:35,970
+Each topic gives zero probability
+to words outside its own list.
+
+27
+00:01:36,420 --> 00:01:40,360
+Now let's find the mixture of topics
+that best describes our four tokens.
+
+28
+00:01:40,810 --> 00:01:44,170
+We start with a first mixture:
+half story and half pace.
+
+29
+00:01:44,620 --> 00:01:47,230
+We draw our four tokens
+between the two baskets.
+
+30
+00:01:47,680 --> 00:01:51,040
+Plot and ending go entirely
+into the story basket.
+
+31
+00:01:51,490 --> 00:01:54,180
+Slow goes entirely into the pace basket.
+
+32
+00:01:54,630 --> 00:01:57,615
+Great has the same
+probability in both topics,
+
+33
+00:01:57,615 --> 00:02:01,250
+and our starting mixture gives
+both topics equal shares.
+
+34
+00:02:01,700 --> 00:02:05,130
+So we divide great into two
+equal parts in our picture.
+
+35
+00:02:05,580 --> 00:02:09,350
+The story basket now contains
+two and a half tokens.
+
+36
+00:02:09,800 --> 00:02:12,550
+The pace basket contains
+one and a half tokens.
+
+37
+00:02:13,000 --> 00:02:16,560
+We divide the story count by
+four, the total number of tokens.
+
+38
+00:02:17,010 --> 00:02:21,200
+Two point five divided by four
+equals zero point six two five.
+
+39
+00:02:21,650 --> 00:02:26,440
+Our new mixture gives sixty-two point
+five percent of the review to the story.
+
+40
+00:02:26,890 --> 00:02:31,461
+We also measure how poorly our mixture
+predicts the words using a number called
+
+41
+00:02:31,461 --> 00:02:31,750
+loss.
+
+42
+00:02:32,200 --> 00:02:36,770
+A mixture that gives our observed words
+higher probabilities has a smaller loss.
+
+43
+00:02:37,220 --> 00:02:40,290
+Our first mixture has a loss
+of about six point zero three.
+
+44
+00:02:40,740 --> 00:02:44,530
+After our first change, the loss
+falls to about five point eight seven.
+
+45
+00:02:44,980 --> 00:02:47,730
+Now we repeat the same
+steps using our new mixture.
+
+46
+00:02:48,180 --> 00:02:52,770
+Great now gives zero point six two
+five of a token to the story basket.
+
+47
+00:02:53,220 --> 00:02:56,040
+The story count becomes
+two point six two five.
+
+48
+00:02:56,490 --> 00:03:02,180
+Dividing by four gives zero point six five
+six two five as our next story share.
+
+49
+00:03:02,630 --> 00:03:05,780
+The loss falls again, to
+about five point eight six.
+
+50
+00:03:06,230 --> 00:03:07,591
+In our third step,
+
+51
+00:03:07,591 --> 00:03:12,810
+great gives zero point six five six
+two five of a token to the story.
+
+52
+00:03:13,260 --> 00:03:16,810
+The story count becomes two
+point six five six two five.
+
+53
+00:03:17,260 --> 00:03:21,970
+Dividing by four gives a story share
+of about zero point six six four.
+
+54
+00:03:22,420 --> 00:03:26,966
+Let's repeat these steps faster and watch
+the mixture and the loss change less each
+
+55
+00:03:26,966 --> 00:03:27,240
+time.
+
+56
+00:03:27,690 --> 00:03:31,620
+The mixture settles at about two
+thirds story and one third pace.
+
+57
+00:03:32,070 --> 00:03:34,808
+We can write our rule as a short formula:
+
+58
+00:03:34,808 --> 00:03:39,150
+new topic share equals topic token
+count divided by total tokens.
+
+59
+00:03:39,600 --> 00:03:40,886
+In a full topic model,
+
+60
+00:03:40,886 --> 00:03:45,740
+the computer also learns the word probabilities
+of each topic from all the reviews.
+
+61
+00:03:46,190 --> 00:03:51,259
+Topic models help us discover common
+subjects and organise large collections of
+
+62
+00:03:51,259 --> 00:03:51,580
+text.
+
+63
+00:03:52,030 --> 00:03:54,022
+But a topic is a pattern of words,
+
+64
+00:03:54,022 --> 00:03:57,010
+not a perfect understanding
+of what a reader means.
+
+65
+00:03:57,460 --> 00:04:01,770
+A person still needs to examine the
+words to understand and name each topic.
+
+66
+00:04:02,220 --> 00:04:06,659
+A topic model describes a piece of text
+as a mixture of subjects rather than
+
+67
+00:04:06,659 --> 00:04:07,710
+choosing just one.

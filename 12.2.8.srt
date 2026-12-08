@@ -1,0 +1,312 @@
+1
+00:00:00,800 --> 00:00:04,560
+Imagine you want to know how well your
+model predicts the price of a used bike.
+
+2
+00:00:05,010 --> 00:00:06,350
+You have eight sold bikes,
+
+3
+00:00:06,350 --> 00:00:09,340
+but you cannot test the model
+on the bikes it learns from.
+
+4
+00:00:09,790 --> 00:00:12,340
+Let's place our eight bike
+cards into two groups.
+
+5
+00:00:12,790 --> 00:00:14,690
+Bikes one to four form fold A.
+
+6
+00:00:15,140 --> 00:00:17,010
+Bikes five to eight form fold B.
+
+7
+00:00:17,460 --> 00:00:20,350
+Remember, a fold is one part of our data.
+
+8
+00:00:20,800 --> 00:00:24,530
+We use fold A to teach the
+model and fold B to test it.
+
+9
+00:00:24,980 --> 00:00:28,770
+During the test, we compare the
+predicted prices with the real prices.
+
+10
+00:00:29,220 --> 00:00:32,450
+But before our model can learn,
+we need to prepare the data.
+
+11
+00:00:32,900 --> 00:00:34,325
+We fill missing numbers,
+
+12
+00:00:34,325 --> 00:00:38,780
+standardize mileage and turn brand
+names and condition grades into numbers.
+
+13
+00:00:39,230 --> 00:00:41,420
+These steps prepare
+the data for our model.
+
+14
+00:00:41,870 --> 00:00:44,140
+We call this preparation preprocessing.
+
+15
+00:00:44,590 --> 00:00:49,160
+Imagine these steps as a recipe, where
+we follow each step in a fixed order.
+
+16
+00:00:49,610 --> 00:00:51,710
+Let's place the model at
+the end of this recipe.
+
+17
+00:00:52,160 --> 00:00:56,460
+We call this complete chain of steps
+a preprocessing and model pipeline.
+
+18
+00:00:56,910 --> 00:01:00,510
+But there is an important rule about
+what each step is allowed to learn.
+
+19
+00:01:00,960 --> 00:01:04,030
+Let's look at the mileage of all
+eight bikes on a number line.
+
+20
+00:01:04,480 --> 00:01:08,840
+Their mileages range from one
+thousand to four thousand kilometres.
+
+21
+00:01:09,290 --> 00:01:14,175
+Remember, standardization measures
+how far each mileage is from the mean,
+
+22
+00:01:14,175 --> 00:01:15,580
+using a common scale.
+
+23
+00:01:16,030 --> 00:01:20,710
+If we use all eight bikes, the mean
+mileage is three thousand kilometres.
+
+24
+00:01:21,160 --> 00:01:25,570
+The scale, called the standard
+deviation, is one thousand kilometres.
+
+25
+00:01:26,020 --> 00:01:30,810
+Look at bike six in fold B, with a
+mileage of four thousand kilometres.
+
+26
+00:01:31,260 --> 00:01:34,700
+Four thousand minus three
+thousand gives us one thousand.
+
+27
+00:01:35,150 --> 00:01:37,360
+Divide by our scale of one thousand,
+
+28
+00:01:37,360 --> 00:01:40,430
+and bike six receives a
+standardized value of one.
+
+29
+00:01:40,880 --> 00:01:44,170
+But wait: bike six is one of
+the bikes we want to test on.
+
+30
+00:01:44,620 --> 00:01:47,400
+Its mileage helped us choose
+the mean and the scale.
+
+31
+00:01:47,850 --> 00:01:51,210
+Information from our test bikes
+has entered the training process.
+
+32
+00:01:51,660 --> 00:01:53,790
+This is another example of data leakage.
+
+33
+00:01:54,240 --> 00:01:57,820
+Let's start again, keeping fold B
+separate while we learn our rules.
+
+34
+00:01:58,270 --> 00:02:01,933
+Fold A contains mileages of
+one thousand, two thousand,
+
+35
+00:02:01,933 --> 00:02:04,930
+three thousand and three
+thousand kilometres.
+
+36
+00:02:05,380 --> 00:02:09,060
+Add these four mileages, and we
+get nine thousand kilometres.
+
+37
+00:02:09,510 --> 00:02:14,400
+Divide by four, and our new mean is two
+thousand two hundred and fifty kilometres.
+
+38
+00:02:14,850 --> 00:02:18,290
+Let's measure the distances of
+these four mileages from their mean.
+
+39
+00:02:18,740 --> 00:02:22,960
+We square each distance, find their
+mean, and take the square root.
+
+40
+00:02:23,410 --> 00:02:27,170
+These are the steps we learned earlier
+for finding the standard deviation.
+
+41
+00:02:27,620 --> 00:02:30,870
+Our new scale is about eight
+hundred and twenty-nine kilometres.
+
+42
+00:02:31,320 --> 00:02:33,990
+Let's save this mean and
+scale inside our pipeline.
+
+43
+00:02:34,440 --> 00:02:38,260
+We also learn any other preparation
+rules using only fold A.
+
+44
+00:02:38,710 --> 00:02:42,070
+Now our model can learn from
+the prepared bikes in fold A.
+
+45
+00:02:42,520 --> 00:02:44,440
+It is time to test the model on fold B.
+
+46
+00:02:44,890 --> 00:02:49,220
+We use our saved rules without learning
+anything new from these four bikes.
+
+47
+00:02:49,670 --> 00:02:52,850
+Let's calculate the standardized
+mileage of bike six again.
+
+48
+00:02:53,300 --> 00:02:58,384
+Four thousand minus two thousand two hundred
+and fifty gives us one thousand seven
+
+49
+00:02:58,384 --> 00:02:59,500
+hundred and fifty.
+
+50
+00:02:59,950 --> 00:03:03,520
+Divide by eight hundred and twenty-nine,
+and we get about two point one.
+
+51
+00:03:03,970 --> 00:03:07,120
+Before, bike six received a value of one.
+
+52
+00:03:07,570 --> 00:03:11,642
+Now we can see how high its mileage is
+compared with the bikes our model learns
+
+53
+00:03:11,642 --> 00:03:11,900
+from.
+
+54
+00:03:12,350 --> 00:03:17,180
+Our formula is still mileage minus the
+training mean, divided by the training scale.
+
+55
+00:03:17,630 --> 00:03:22,450
+Now let's change roles and use fold B
+for training and fold A for testing.
+
+56
+00:03:22,900 --> 00:03:27,418
+We start with a fresh pipeline and
+learn every preparation rule again,
+
+57
+00:03:27,418 --> 00:03:28,580
+using only fold B.
+
+58
+00:03:29,030 --> 00:03:32,720
+We test the new model on fold
+A without changing those rules.
+
+59
+00:03:33,170 --> 00:03:38,810
+Each test now gives us a fairer picture of
+how our model may perform on new bikes.
+
+60
+00:03:39,260 --> 00:03:43,470
+After testing, we can train a final
+pipeline using all eight bikes.
+
+61
+00:03:43,920 --> 00:03:45,465
+When a new bike arrives,
+
+62
+00:03:45,465 --> 00:03:49,650
+we use the saved rules to prepare
+its data and predict its price.
+
+63
+00:03:50,100 --> 00:03:54,752
+A pipeline helps us keep every preparation
+step in order and prevent information
+
+64
+00:03:54,752 --> 00:03:56,380
+from leaking between groups.
+
+65
+00:03:56,830 --> 00:04:01,110
+Remember: split the data first,
+learn the rules from training bikes,
+
+66
+00:04:01,110 --> 00:04:03,250
+and reuse those rules for testing.

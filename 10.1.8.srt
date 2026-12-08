@@ -1,0 +1,233 @@
+1
+00:00:00,800 --> 00:00:03,330
+Our slope says ten
+dollars per square metre.
+
+2
+00:00:03,780 --> 00:00:05,870
+But it comes from only twelve apartments.
+
+3
+00:00:06,320 --> 00:00:09,390
+Twelve different apartments would
+give a slightly different slope.
+
+4
+00:00:09,840 --> 00:00:13,550
+Picture many samples of twelve.
+Each one gives its own line.
+
+5
+00:00:14,000 --> 00:00:18,850
+The lines tilt up and down, roughly around
+the centre of the data, like a seesaw.
+
+6
+00:00:19,300 --> 00:00:22,250
+How big is that wobble?
+It depends on two things.
+
+7
+00:00:22,700 --> 00:00:26,930
+First, the noise. More noise
+around the line means more wobble.
+
+8
+00:00:27,380 --> 00:00:31,100
+Our noise is the residual
+standard error: fifty dollars.
+
+9
+00:00:31,550 --> 00:00:34,030
+Second, how spread out the areas are.
+
+10
+00:00:34,480 --> 00:00:36,353
+Think of holding a ruler steady.
+
+11
+00:00:36,353 --> 00:00:39,690
+Hands far apart hold it better
+than hands close together.
+
+12
+00:00:40,140 --> 00:00:43,690
+Areas far apart hold the line
+steadier, in the same way.
+
+13
+00:00:44,140 --> 00:00:47,280
+Let's measure the spread of areas
+around their mean of seventy.
+
+14
+00:00:47,730 --> 00:00:51,360
+Forty is thirty below.
+Squared, that is nine hundred.
+
+15
+00:00:51,810 --> 00:00:54,560
+Sixty is ten below. Squared, one hundred.
+
+16
+00:00:55,010 --> 00:01:00,160
+Eighty is ten above: one hundred. One
+hundred is thirty above: nine hundred.
+
+17
+00:01:00,610 --> 00:01:04,860
+Each size appears three times,
+so the total is six thousand.
+
+18
+00:01:05,310 --> 00:01:08,320
+Now divide the noise by the
+square root of this spread.
+
+19
+00:01:08,770 --> 00:01:12,860
+The square root of six thousand is
+about seventy-seven and a half.
+
+20
+00:01:13,310 --> 00:01:17,890
+Fifty divided by seventy-seven and
+a half is about zero point six five.
+
+21
+00:01:18,340 --> 00:01:22,590
+So the slope's typical wobble is about
+sixty-five cents per square metre.
+
+22
+00:01:23,040 --> 00:01:27,340
+The typical wobble of an estimate is
+its standard error, from chapter six.
+
+23
+00:01:27,790 --> 00:01:28,812
+From chapter six,
+
+24
+00:01:28,812 --> 00:01:33,320
+a confidence interval is a range of
+plausible values for an unknown number.
+
+25
+00:01:33,770 --> 00:01:38,670
+It is the estimate, plus or minus a
+multiplier times the standard error.
+
+26
+00:01:39,120 --> 00:01:43,780
+The multiplier comes from the t distribution,
+the reference curve from chapter six.
+
+27
+00:01:44,230 --> 00:01:48,690
+With ten degrees of freedom, it gives a
+multiplier of about two point two three.
+
+28
+00:01:49,140 --> 00:01:50,636
+It is a bit more than two,
+
+29
+00:01:50,636 --> 00:01:54,030
+because the noise itself was
+estimated from few apartments.
+
+30
+00:01:54,480 --> 00:01:59,740
+Two point two three times zero point
+six five is about one point four four.
+
+31
+00:02:00,190 --> 00:02:04,010
+Ten minus one point four four
+is eight point five six.
+
+32
+00:02:04,460 --> 00:02:07,810
+Ten plus one point four four
+is eleven point four four.
+
+33
+00:02:08,260 --> 00:02:12,680
+So the ninety-five percent confidence
+interval runs from about eight and a half
+
+34
+00:02:13,130 --> 00:02:15,740
+to eleven and a half
+dollars per square metre.
+
+35
+00:02:16,190 --> 00:02:19,840
+The true slope is the one we would get
+from every apartment in the neighbourhood.
+
+36
+00:02:20,290 --> 00:02:25,832
+Intervals made this way catch the true slope
+in about ninety-five out of one hundred
+
+37
+00:02:25,832 --> 00:02:26,360
+samples.
+
+38
+00:02:26,810 --> 00:02:31,990
+In words: the slope, plus or minus the
+multiplier times the standard error.
+
+39
+00:02:32,440 --> 00:02:37,320
+And the standard error is the noise, divided
+by the square root of the area spread.
+
+40
+00:02:37,770 --> 00:02:38,704
+What is it for?
+
+41
+00:02:38,704 --> 00:02:43,500
+It tells you how precisely the data pin
+down the rent added per square metre.
+
+42
+00:02:43,950 --> 00:02:48,610
+Zero is far outside the interval, so
+rent clearly rises with area here.
+
+43
+00:02:49,060 --> 00:02:53,850
+That is a link, not proof that the extra
+space itself causes the higher rent.
+
+44
+00:02:54,300 --> 00:02:58,358
+Here is the trap. The interval
+is about the mean rent change,
+
+45
+00:02:58,358 --> 00:03:00,420
+not about any single apartment.
+
+46
+00:03:00,870 --> 00:03:04,890
+And it rests on promises about the
+data, which we check in the next lesson.
+
+47
+00:03:05,340 --> 00:03:06,275
+In one sentence:
+
+48
+00:03:06,275 --> 00:03:11,069
+the slope's confidence interval shows the
+range of plausible rent added per square
+
+49
+00:03:11,069 --> 00:03:11,420
+metre.

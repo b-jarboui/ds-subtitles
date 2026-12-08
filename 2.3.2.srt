@@ -1,0 +1,244 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine the dashboard now shows
+how often buses arrive on time.
+
+2
+00:00:05,430 --> 00:00:08,910
+On time means the bus arrives
+when the timetable says it will.
+
+3
+00:00:09,360 --> 00:00:12,425
+Let's look at the numbers
+first. Each one is a percent:
+
+4
+00:00:12,425 --> 00:00:14,320
+how many out of one hundred buses.
+
+5
+00:00:14,770 --> 00:00:17,800
+Route A is on time ninety-six
+percent of the time.
+
+6
+00:00:18,250 --> 00:00:20,300
+Route B, ninety-four percent.
+
+7
+00:00:20,750 --> 00:00:22,870
+Route C, ninety-two percent.
+
+8
+00:00:23,320 --> 00:00:26,455
+These three numbers are
+close. Between A and C,
+
+9
+00:00:26,455 --> 00:00:29,390
+the gap is only four
+buses out of a hundred.
+
+10
+00:00:29,840 --> 00:00:32,670
+Now a manager shows you a
+bar chart of these numbers.
+
+11
+00:00:33,120 --> 00:00:38,480
+In it, route C's bar is tiny. It is only
+one third as tall as route A's bar.
+
+12
+00:00:38,930 --> 00:00:41,550
+Who is right: the numbers or the picture?
+
+13
+00:00:42,000 --> 00:00:46,640
+To find out, let's look at the axis. The
+axis is the ruler on the side of the chart.
+
+14
+00:00:47,090 --> 00:00:51,590
+The bottom of that ruler is called the
+baseline. It is where every bar starts.
+
+15
+00:00:52,040 --> 00:00:54,780
+Let's first draw the bars
+with the baseline at zero.
+
+16
+00:00:55,230 --> 00:00:57,430
+Route A rises to ninety-six.
+
+17
+00:00:57,880 --> 00:00:59,760
+Route B rises to ninety-four.
+
+18
+00:01:00,210 --> 00:01:02,060
+Route C rises to ninety-two.
+
+19
+00:01:02,510 --> 00:01:05,374
+The three bars look almost
+equal. That is true:
+
+20
+00:01:05,374 --> 00:01:07,750
+the routes are almost equally reliable.
+
+21
+00:01:08,200 --> 00:01:12,260
+Here is the idea. With a bar,
+your eye reads its length.
+
+22
+00:01:12,710 --> 00:01:17,490
+Think of three people standing on the same
+floor. You compare their heights fairly.
+
+23
+00:01:17,940 --> 00:01:22,470
+Now let's move the baseline up to ninety.
+Watch the bottom of the bars disappear.
+
+24
+00:01:22,920 --> 00:01:27,640
+It is like the three people standing in a
+pool, with only their heads above water.
+
+25
+00:01:28,090 --> 00:01:32,610
+Route A now shows only the part
+above ninety: six steps on the ruler.
+
+26
+00:01:33,060 --> 00:01:34,580
+Route B shows four steps.
+
+27
+00:01:35,030 --> 00:01:36,700
+Route C shows two steps.
+
+28
+00:01:37,150 --> 00:01:41,770
+Two is one third of six. So route
+C looks like one third of route A.
+
+29
+00:01:42,220 --> 00:01:47,520
+But the real numbers are ninety-two and
+ninety-six. The real gap is still four.
+
+30
+00:01:47,970 --> 00:01:51,000
+Nothing in the data changed.
+Only the baseline moved.
+
+31
+00:01:51,450 --> 00:01:55,490
+Moving the baseline above zero
+is called truncating the axis.
+
+32
+00:01:55,490 --> 00:01:57,410
+Truncating means cutting off.
+
+33
+00:01:57,860 --> 00:02:01,260
+Let's measure how much the cut
+axis stretched the difference.
+
+34
+00:02:01,710 --> 00:02:05,340
+On the cut chart, A's bar is
+three times as tall as C's bar.
+
+35
+00:02:05,790 --> 00:02:10,940
+In real numbers, route A is only four
+more than route C, out of a hundred.
+
+36
+00:02:11,390 --> 00:02:15,630
+So the picture shouts a big gap,
+while the numbers whisper a small one.
+
+37
+00:02:16,080 --> 00:02:17,890
+The short version is one line.
+
+38
+00:02:18,340 --> 00:02:21,420
+Bar length equals the
+number, minus the baseline.
+
+39
+00:02:21,870 --> 00:02:26,370
+Let's check it on route C: ninety-two
+minus ninety is two steps.
+
+40
+00:02:26,820 --> 00:02:30,750
+In words: the bar only shows the part
+of the number above the baseline.
+
+41
+00:02:31,200 --> 00:02:35,040
+When the baseline is zero, bar
+length equals the whole number.
+
+42
+00:02:35,040 --> 00:02:36,960
+Then the eye is told the truth.
+
+43
+00:02:37,410 --> 00:02:42,620
+This is what the rule is for: bars compare
+amounts, so bars should start at zero.
+
+44
+00:02:43,070 --> 00:02:47,400
+If you need to show small changes,
+use dots or a line instead of bars.
+
+45
+00:02:47,850 --> 00:02:53,280
+With dots or a line, your eye reads where
+each point sits, not how long it is.
+
+46
+00:02:53,730 --> 00:02:56,790
+So their ruler can start near
+the numbers without fooling you.
+
+47
+00:02:57,240 --> 00:03:00,720
+And always read the axis numbers
+before you trust the bar sizes.
+
+48
+00:03:01,170 --> 00:03:04,863
+Here is a common trap. A cut
+axis is not always a lie,
+
+49
+00:03:04,863 --> 00:03:07,120
+but it makes small gaps look big.
+
+50
+00:03:07,570 --> 00:03:11,888
+A small gap may still matter. The
+chart should show its true size,
+
+51
+00:03:11,888 --> 00:03:13,720
+then explain why it matters.
+
+52
+00:03:14,170 --> 00:03:19,620
+In one sentence: bars should start at zero,
+so their length matches the real number.

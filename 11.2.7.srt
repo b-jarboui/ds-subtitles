@@ -1,0 +1,185 @@
+1
+00:00:00,800 --> 00:00:05,480
+Would you expect the hotel's busy Saturday
+to carry over into Christmas week?
+
+2
+00:00:05,930 --> 00:00:09,580
+Look at the cyan dots through week
+six and leave Christmas hidden.
+
+3
+00:00:10,030 --> 00:00:11,960
+Draw a guide at twenty-two rooms.
+
+4
+00:00:12,410 --> 00:00:15,393
+That is the average across
+two years of records,
+
+5
+00:00:15,393 --> 00:00:17,630
+as if every week got an equal share.
+
+6
+00:00:18,080 --> 00:00:20,250
+Use that line as the usual count.
+
+7
+00:00:20,700 --> 00:00:22,710
+Week six had twenty-nine rooms.
+
+8
+00:00:23,160 --> 00:00:24,690
+Week five had twenty-four.
+
+9
+00:00:25,140 --> 00:00:28,160
+Draw an upright bar from the
+guide to each of those dots.
+
+10
+00:00:28,610 --> 00:00:30,590
+The last bar is seven rooms high.
+
+11
+00:00:31,040 --> 00:00:32,830
+The bar before it is two rooms high.
+
+12
+00:00:33,280 --> 00:00:36,540
+Picture taking a piece of each
+bar to build next week's guess.
+
+13
+00:00:36,990 --> 00:00:40,010
+Give the most recent week a
+larger share in this rule.
+
+14
+00:00:40,460 --> 00:00:42,870
+The number of weeks you step
+back is called the lag.
+
+15
+00:00:43,320 --> 00:00:46,110
+Week six is one lag back
+from Christmas week.
+
+16
+00:00:46,560 --> 00:00:48,620
+Week five is two lags back.
+
+17
+00:00:49,070 --> 00:00:51,980
+A model is a rule for using
+what we know to make a guess.
+
+18
+00:00:52,430 --> 00:00:57,145
+A rule that uses earlier counts to predict
+a new count is called an autoregressive
+
+19
+00:00:57,145 --> 00:00:57,490
+model.
+
+20
+00:00:57,940 --> 00:01:00,880
+This one uses two lags, so we say A R two.
+
+21
+00:01:01,330 --> 00:01:04,990
+The hotel used its past counts to
+choose how much of each bar to take.
+
+22
+00:01:05,440 --> 00:01:09,010
+Each share is called a weight, which
+tells you how much of a gap to use.
+
+23
+00:01:09,460 --> 00:01:11,400
+Start from the usual twenty-two rooms.
+
+24
+00:01:11,850 --> 00:01:14,030
+Take half of week six's seven-room gap.
+
+25
+00:01:14,480 --> 00:01:16,660
+That adds three and a half rooms.
+
+26
+00:01:17,110 --> 00:01:19,760
+Take a quarter of week
+five's two-room gap.
+
+27
+00:01:20,210 --> 00:01:24,930
+Two rooms split into four equal pieces
+give half a room in each piece.
+
+28
+00:01:25,380 --> 00:01:28,270
+Together the two pieces add four rooms.
+
+29
+00:01:28,720 --> 00:01:31,570
+The Christmas forecast
+is twenty-six rooms.
+
+30
+00:01:32,020 --> 00:01:34,230
+In words, start with the usual count.
+
+31
+00:01:34,680 --> 00:01:38,080
+Add half the latest gap and a quarter
+of the gap from two weeks back.
+
+32
+00:01:38,530 --> 00:01:41,090
+A count below the guide
+makes a downward bar.
+
+33
+00:01:41,540 --> 00:01:44,730
+Taking a piece of a downward
+bar lowers the forecast.
+
+34
+00:01:45,180 --> 00:01:47,590
+Draw the amber forecast at twenty-six.
+
+35
+00:01:48,040 --> 00:01:51,400
+Now reveal the white
+Christmas dot at thirty-five.
+
+36
+00:01:51,850 --> 00:01:54,070
+The forecast is nine rooms low.
+
+37
+00:01:54,520 --> 00:01:59,540
+Use this model when a busy or quiet week
+tends to carry over into nearby weeks.
+
+38
+00:01:59,990 --> 00:02:04,204
+The trap is to rely on recent room counts
+for a jump you already expect from the
+
+39
+00:02:04,204 --> 00:02:05,100
+holiday calendar.
+
+40
+00:02:05,550 --> 00:02:10,395
+An autoregressive forecast uses pieces
+of earlier gaps from the usual count to
+
+41
+00:02:10,395 --> 00:02:11,700
+predict the next one.

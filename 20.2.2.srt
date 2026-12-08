@@ -1,0 +1,374 @@
+1
+00:00:00,800 --> 00:00:05,332
+Imagine students use your campus writing
+assistant to ask about university
+
+2
+00:00:05,332 --> 00:00:06,190
+announcements.
+
+3
+00:00:06,640 --> 00:00:10,380
+One student asks a question, while
+another asks for a short summary.
+
+4
+00:00:10,830 --> 00:00:14,680
+Can we teach the same assistant to
+understand these different requests?
+
+5
+00:00:15,130 --> 00:00:20,220
+Here is our familiar announcement: the
+library closes at six on Friday for cleaning.
+
+6
+00:00:20,670 --> 00:00:24,040
+One student asks: when does
+the library close on Friday?
+
+7
+00:00:24,490 --> 00:00:27,210
+We want the assistant to answer: at six.
+
+8
+00:00:27,660 --> 00:00:30,230
+Another student asks:
+give me a short summary.
+
+9
+00:00:30,680 --> 00:00:35,570
+We want the assistant to answer: the library
+closes at six on Friday for cleaning.
+
+10
+00:00:36,020 --> 00:00:39,930
+Another student asks: which day
+does the library close early?
+
+11
+00:00:40,380 --> 00:00:42,940
+We want the assistant to answer: Friday.
+
+12
+00:00:43,390 --> 00:00:47,130
+Notice that the students request different
+things from the same announcement.
+
+13
+00:00:47,580 --> 00:00:51,670
+Each request tells the assistant what
+to do, so we call it an instruction.
+
+14
+00:00:52,120 --> 00:00:56,330
+Now imagine teaching someone to work
+at the university information desk.
+
+15
+00:00:56,780 --> 00:00:59,376
+If you practise only one kind of question,
+
+16
+00:00:59,376 --> 00:01:02,220
+other requests may be
+difficult to understand.
+
+17
+00:01:02,670 --> 00:01:07,144
+Practising different kinds of requests
+helps the person learn how to respond to
+
+18
+00:01:07,144 --> 00:01:08,050
+unfamiliar ones.
+
+19
+00:01:08,500 --> 00:01:11,520
+We use the same idea when
+teaching our language model.
+
+20
+00:01:11,970 --> 00:01:15,986
+Teaching a model to follow different
+instructions through examples is called
+
+21
+00:01:15,986 --> 00:01:16,990
+instruction tuning.
+
+22
+00:01:17,440 --> 00:01:20,362
+Let's prepare two collections
+of demonstrations,
+
+23
+00:01:20,362 --> 00:01:22,980
+with six demonstrations
+in each collection.
+
+24
+00:01:23,430 --> 00:01:24,011
+Remember,
+
+25
+00:01:24,011 --> 00:01:28,920
+a demonstration contains a request and
+the answer we want the model to give.
+
+26
+00:01:29,370 --> 00:01:33,581
+In the first collection, all six
+requests begin with the same words:
+
+27
+00:01:33,581 --> 00:01:34,820
+answer the question.
+
+28
+00:01:35,270 --> 00:01:37,910
+All six demonstrations
+are about the library.
+
+29
+00:01:38,360 --> 00:01:42,530
+In the second collection, we use
+six differently worded instructions.
+
+30
+00:01:42,980 --> 00:01:46,060
+Some instructions ask the
+assistant to answer a question.
+
+31
+00:01:46,520 --> 00:01:50,850
+Others ask for a short summary or
+ask the assistant to find a date.
+
+32
+00:01:51,300 --> 00:01:55,678
+We also use announcements about
+three different places: the library,
+
+33
+00:01:55,678 --> 00:01:57,030
+the gym and the café.
+
+34
+00:01:57,480 --> 00:02:02,230
+For example, one request says: in a
+few words, what changes at the gym?
+
+35
+00:02:02,680 --> 00:02:06,030
+Another says: which
+day is the café closed?
+
+36
+00:02:06,480 --> 00:02:08,535
+Although the instructions differ,
+
+37
+00:02:08,535 --> 00:02:12,520
+every demonstrated answer is brief
+and gives the key fact first.
+
+38
+00:02:12,970 --> 00:02:18,331
+Now draw two copies of our already trained
+language model as columns of connected
+
+39
+00:02:18,331 --> 00:02:18,860
+neurons.
+
+40
+00:02:19,310 --> 00:02:21,811
+Remember: each connection has a weight,
+
+41
+00:02:21,811 --> 00:02:25,210
+a number that multiplies
+the number passing along it.
+
+42
+00:02:25,660 --> 00:02:30,014
+We teach the first model using the first
+collection and the second model using the
+
+43
+00:02:30,014 --> 00:02:30,970
+varied collection.
+
+44
+00:02:31,420 --> 00:02:34,870
+Watch an instruction travel through
+the network from left to right.
+
+45
+00:02:35,320 --> 00:02:38,380
+The model gives a probability
+to each possible answer.
+
+46
+00:02:38,830 --> 00:02:42,920
+We compare these probabilities with the
+demonstrated answer to measure the loss.
+
+47
+00:02:43,370 --> 00:02:48,110
+Remember, the loss measures how poorly
+the model matches the demonstrated answer.
+
+48
+00:02:48,560 --> 00:02:53,130
+Gradients travel backwards through the
+network and guide the changes to the weights.
+
+49
+00:02:53,580 --> 00:02:58,230
+Remember our library demonstration,
+where the answer we want is: at six.
+
+50
+00:02:58,680 --> 00:02:59,648
+Before training,
+
+51
+00:02:59,648 --> 00:03:04,548
+this answer has a probability of twenty
+percent and a loss of about one point six
+
+52
+00:03:04,548 --> 00:03:04,790
+one.
+
+53
+00:03:05,240 --> 00:03:10,210
+After one learning step, its probability
+rises to about forty-six percent.
+
+54
+00:03:10,660 --> 00:03:14,860
+A second step raises its probability
+to about sixty-six percent.
+
+55
+00:03:15,310 --> 00:03:19,216
+A third step raises its probability
+to about seventy-six percent,
+
+56
+00:03:19,216 --> 00:03:21,740
+with a loss of about zero point two seven.
+
+57
+00:03:22,190 --> 00:03:27,247
+Instruction tuning uses this same
+learning process across many different
+
+58
+00:03:27,247 --> 00:03:28,300
+demonstrations.
+
+59
+00:03:28,750 --> 00:03:33,555
+Now test both trained models with ten new
+requests using words they never see during
+
+60
+00:03:33,555 --> 00:03:34,070
+training.
+
+61
+00:03:34,520 --> 00:03:38,020
+One request says: quick one,
+is the pool open on Sunday?
+
+62
+00:03:38,470 --> 00:03:42,300
+For each answer, check whether the
+model follows our brief answer style.
+
+63
+00:03:42,750 --> 00:03:43,714
+In our example,
+
+64
+00:03:43,714 --> 00:03:48,340
+the first model follows the desired
+style in only three of ten requests.
+
+65
+00:03:48,790 --> 00:03:52,860
+The second model follows the desired
+style in eight of ten requests.
+
+66
+00:03:53,310 --> 00:03:54,934
+We can write our test formula:
+
+67
+00:03:54,934 --> 00:03:59,210
+success rate equals successful answers
+divided by the total number of requests.
+
+68
+00:03:59,660 --> 00:04:02,390
+The first model has a success
+rate of thirty percent.
+
+69
+00:04:02,840 --> 00:04:06,220
+The second model has a success
+rate of eighty percent.
+
+70
+00:04:06,670 --> 00:04:09,326
+Both models receive six demonstrations,
+
+71
+00:04:09,326 --> 00:04:13,820
+but the variety helps the second
+model handle unfamiliar requests.
+
+72
+00:04:14,270 --> 00:04:14,726
+However,
+
+73
+00:04:14,726 --> 00:04:19,230
+following instructions well does not
+guarantee that the information is correct.
+
+74
+00:04:19,680 --> 00:04:24,318
+Without a pool announcement, the assistant
+may invent a short answer such as:
+
+75
+00:04:24,318 --> 00:04:24,860
+at eight.
+
+76
+00:04:25,310 --> 00:04:28,281
+Instruction tuning helps
+a model follow requests,
+
+77
+00:04:28,281 --> 00:04:31,130
+but the model still needs
+reliable information.
+
+78
+00:04:31,580 --> 00:04:32,140
+Remember:
+
+79
+00:04:32,140 --> 00:04:37,120
+instruction tuning teaches a model to
+handle different requests by learning from
+
+80
+00:04:37,120 --> 00:04:38,490
+varied demonstrations.

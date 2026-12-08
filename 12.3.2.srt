@@ -1,0 +1,624 @@
+1
+00:00:00,800 --> 00:00:03,150
+Imagine you run a shop
+that sells used bikes.
+
+2
+00:00:03,600 --> 00:00:06,840
+A customer brings in a bike, and
+you need a fair price for it.
+
+3
+00:00:07,290 --> 00:00:09,420
+You have notes on six
+bikes you already sold.
+
+4
+00:00:09,870 --> 00:00:14,600
+For each bike you wrote down two facts:
+its age, and the price it sold for.
+
+5
+00:00:15,050 --> 00:00:17,500
+Here they are, as six glowing dots.
+
+6
+00:00:17,950 --> 00:00:21,850
+Further right means an older bike.
+Higher up means a higher price.
+
+7
+00:00:22,300 --> 00:00:26,580
+Prices are in hundreds of dollars.
+So ten means one thousand dollars.
+
+8
+00:00:27,030 --> 00:00:31,530
+Older bikes mostly sell for less. But
+the dots do not sit on a neat line.
+
+9
+00:00:31,980 --> 00:00:35,130
+You want a rule that turns
+a bike's age into a price.
+
+10
+00:00:35,580 --> 00:00:37,550
+A rule like that is called a model.
+
+11
+00:00:38,000 --> 00:00:41,750
+Here is the question for this lesson:
+how bendy should that rule be?
+
+12
+00:00:42,200 --> 00:00:43,520
+Let's try three rules.
+
+13
+00:00:43,970 --> 00:00:45,820
+The first is a straight yellow line.
+
+14
+00:00:46,270 --> 00:00:49,340
+The second is a green curve
+that bends once, gently.
+
+15
+00:00:49,790 --> 00:00:54,340
+The third is a pink curve that wiggles
+up and down, through every single dot.
+
+16
+00:00:54,790 --> 00:00:57,310
+Remember the training
+error from the last lesson.
+
+17
+00:00:57,760 --> 00:01:02,640
+For each bike, take the miss: the gap
+between the true price and the rule's guess.
+
+18
+00:01:03,090 --> 00:01:06,700
+Multiply that miss by itself.
+That is the squared miss.
+
+19
+00:01:07,150 --> 00:01:12,330
+Then average the six squared misses:
+add them up, and divide by six.
+
+20
+00:01:12,780 --> 00:01:14,860
+The yellow line's training error is two.
+
+21
+00:01:15,310 --> 00:01:20,357
+The green curve bends only a little, so
+its training error is only a little lower:
+
+22
+00:01:20,357 --> 00:01:21,650
+about one point nine.
+
+23
+00:01:22,100 --> 00:01:26,480
+The pink curve touches every dot,
+so its training error is zero.
+
+24
+00:01:26,930 --> 00:01:29,680
+So the pink curve wins? Not so fast.
+
+25
+00:01:30,130 --> 00:01:31,901
+These six bikes are just a sample:
+
+26
+00:01:31,901 --> 00:01:34,870
+a small handful out of all
+the bikes you could have sold.
+
+27
+00:01:35,320 --> 00:01:38,460
+With a different handful, each rule
+would come out a little different.
+
+28
+00:01:38,910 --> 00:01:41,790
+So imagine you collect a
+fresh set of six bikes,
+
+29
+00:01:41,790 --> 00:01:44,130
+and work out each rule again from them.
+
+30
+00:01:44,580 --> 00:01:48,170
+You do this four times. That
+gives four versions of each rule.
+
+31
+00:01:48,620 --> 00:01:52,730
+Each time, you ask the rule the same thing:
+what price for a four-year-old bike?
+
+32
+00:01:53,180 --> 00:01:57,530
+Suppose you also have the town's sales
+records for hundreds of four-year-old bikes.
+
+33
+00:01:57,980 --> 00:02:01,710
+On average, they sold for
+six, so six hundred dollars.
+
+34
+00:02:02,160 --> 00:02:02,890
+That is the target.
+
+35
+00:02:03,340 --> 00:02:06,320
+Think of a dart game. There are
+two ways to miss the bullseye.
+
+36
+00:02:06,770 --> 00:02:12,340
+First way: your aim is off, so your darts
+land close together, but to one side.
+
+37
+00:02:12,790 --> 00:02:17,720
+Second way: your hand is shaky, so your
+darts scatter all around the centre.
+
+38
+00:02:18,170 --> 00:02:22,460
+Here are the yellow line's four
+guesses: four, five, five, six.
+
+39
+00:02:22,910 --> 00:02:26,770
+Their average is five. That is
+one below the target of six.
+
+40
+00:02:27,220 --> 00:02:31,535
+The guesses sit close together, never
+above the target, and mostly below.
+
+41
+00:02:31,535 --> 00:02:33,190
+That is the aim that is off.
+
+42
+00:02:33,640 --> 00:02:36,880
+The green curve guesses
+five, six, six, seven.
+
+43
+00:02:37,330 --> 00:02:41,400
+Their average is six, right on
+target. And they sit close together.
+
+44
+00:02:41,850 --> 00:02:45,020
+The pink curve guesses
+three, five, seven, nine.
+
+45
+00:02:45,470 --> 00:02:49,810
+Their average is also six. But the
+guesses are scattered far apart.
+
+46
+00:02:49,810 --> 00:02:51,300
+That is the shaky hand.
+
+47
+00:02:51,750 --> 00:02:53,790
+These two ways to miss have names.
+
+48
+00:02:54,240 --> 00:02:58,780
+The aim that is off is called bias: how
+far the average guess is from the target.
+
+49
+00:02:59,230 --> 00:03:03,830
+The scatter is called variance: how much
+the guesses jump around their own average.
+
+50
+00:03:04,280 --> 00:03:06,790
+Let's put numbers on
+them, one rule at a time.
+
+51
+00:03:07,240 --> 00:03:12,560
+Yellow line. Its average, five, is one
+below the target. So its bias is one.
+
+52
+00:03:13,010 --> 00:03:18,470
+We always measure misses squared, so we
+square the bias too. One times one is one.
+
+53
+00:03:18,920 --> 00:03:22,970
+For the variance, take each guess's
+distance from its own average of five.
+
+54
+00:03:23,420 --> 00:03:29,443
+The distances are one, zero, zero and
+one. Squared, they stay one, zero,
+
+55
+00:03:29,443 --> 00:03:30,530
+zero and one.
+
+56
+00:03:30,980 --> 00:03:35,030
+They add up to two. Two divided
+by four guesses is one half.
+
+57
+00:03:35,480 --> 00:03:40,180
+Green curve. Its average hits
+the target, so its bias is zero.
+
+58
+00:03:40,630 --> 00:03:45,478
+Its guesses spread around six exactly
+the way yellow's spread around five.
+
+59
+00:03:45,478 --> 00:03:47,640
+So its variance is also one half.
+
+60
+00:03:48,090 --> 00:03:50,740
+Pink curve. Its bias is zero too.
+
+61
+00:03:51,190 --> 00:03:55,250
+But its distances from six
+are three, one, one and three.
+
+62
+00:03:55,700 --> 00:03:59,340
+Squared, that is nine, one, one
+and nine. They add up to twenty.
+
+63
+00:03:59,790 --> 00:04:04,870
+Twenty divided by four is five. That
+is ten times bigger than the others.
+
+64
+00:04:05,320 --> 00:04:09,530
+In the next part, we find out which
+rule really prices new bikes best.
+
+65
+00:04:09,980 --> 00:04:14,333
+To sum up: bias is aim that is
+off, variance is a shaky hand,
+
+66
+00:04:14,333 --> 00:04:16,830
+and the pink curve shakes the most.
+
+67
+00:04:17,280 --> 00:04:22,711
+Last time, you priced used bikes with
+three rules: a yellow line, a green curve,
+
+68
+00:04:22,711 --> 00:04:24,340
+and a wiggly pink curve.
+
+69
+00:04:24,790 --> 00:04:29,670
+You worked out each rule four times,
+from four fresh handfuls of six bikes.
+
+70
+00:04:30,120 --> 00:04:34,670
+Each time, you asked for the price of a
+four-year-old bike. The target was six.
+
+71
+00:04:35,120 --> 00:04:36,580
+Here is what we found.
+
+72
+00:04:37,030 --> 00:04:40,130
+Yellow: bias squared
+one, variance one half.
+
+73
+00:04:40,580 --> 00:04:43,990
+Green: bias squared
+zero, variance one half.
+
+74
+00:04:44,440 --> 00:04:47,410
+Pink: bias squared zero, variance five.
+
+75
+00:04:47,860 --> 00:04:51,640
+Today's question: which rule prices
+new four-year-old bikes best?
+
+76
+00:04:52,090 --> 00:04:53,860
+First, there is one more piece.
+
+77
+00:04:54,310 --> 00:04:56,480
+Even a perfect rule would
+still miss a little.
+
+78
+00:04:56,930 --> 00:05:00,910
+Picture a perfect rule that always
+says six for a four-year-old bike.
+
+79
+00:05:01,360 --> 00:05:05,824
+But two bikes of the same age can sell for
+different prices, because of condition,
+
+80
+00:05:05,824 --> 00:05:06,260
+or luck.
+
+81
+00:05:06,710 --> 00:05:10,445
+Say real four-year-old bikes
+sell for five, or for seven.
+
+82
+00:05:10,445 --> 00:05:12,870
+Each misses the perfect guess by one.
+
+83
+00:05:13,320 --> 00:05:18,930
+Squared, each miss is still one. So the
+perfect rule's average squared miss is one.
+
+84
+00:05:19,380 --> 00:05:24,790
+This leftover miss is called noise. Here
+it is one, and no rule can remove it.
+
+85
+00:05:25,240 --> 00:05:26,805
+Now here is a useful fact.
+
+86
+00:05:26,805 --> 00:05:31,200
+A rule's average squared miss on new
+four-year-old bikes has three parts.
+
+87
+00:05:31,650 --> 00:05:35,780
+They are bias squared, variance,
+and noise, added together.
+
+88
+00:05:36,230 --> 00:05:38,210
+Let's check the first two
+parts on the yellow line.
+
+89
+00:05:38,660 --> 00:05:43,330
+Its guesses were four, five,
+five and six. The target is six.
+
+90
+00:05:43,780 --> 00:05:47,400
+They miss the target by
+two, one, one and zero.
+
+91
+00:05:47,850 --> 00:05:52,510
+Squared, that is four, one, one
+and zero. They add up to six.
+
+92
+00:05:52,960 --> 00:05:55,500
+Six divided by four is one and a half.
+
+93
+00:05:55,950 --> 00:06:02,330
+And bias squared plus variance is one,
+plus one half: one and a half. It matches.
+
+94
+00:06:02,780 --> 00:06:07,180
+Real prices then scatter around the
+target too. That adds the noise on top.
+
+95
+00:06:07,630 --> 00:06:09,580
+So let's add the three
+parts for each rule.
+
+96
+00:06:10,030 --> 00:06:15,140
+Yellow line: one, plus one half,
+plus one. That makes two and a half.
+
+97
+00:06:15,590 --> 00:06:21,430
+Green curve: zero, plus one half, plus
+one. That makes one and a half, the best.
+
+98
+00:06:21,880 --> 00:06:28,020
+Pink curve: zero, plus five, plus one.
+That makes six, the worst by far.
+
+99
+00:06:28,470 --> 00:06:30,470
+Here is the short version
+of what we just did.
+
+100
+00:06:30,920 --> 00:06:36,340
+Average error on new data equals bias
+squared, plus variance, plus noise.
+
+101
+00:06:36,790 --> 00:06:37,780
+Now, two names.
+
+102
+00:06:38,230 --> 00:06:43,380
+The yellow line is too stiff to follow the
+dots, so on average it guesses too low.
+
+103
+00:06:43,830 --> 00:06:48,410
+A rule that is too stiff, with
+high bias, is called underfitting.
+
+104
+00:06:48,860 --> 00:06:53,150
+The pink curve is so bendy that it
+chases every dot, luck included.
+
+105
+00:06:53,600 --> 00:06:58,390
+A rule that is too bendy, with high
+variance, is called overfitting.
+
+106
+00:06:58,840 --> 00:07:03,840
+As a rule gets bendier, bias tends to
+go down, and variance tends to go up.
+
+107
+00:07:04,290 --> 00:07:09,080
+Not at every step: from yellow to
+green, the variance stayed at one half.
+
+108
+00:07:09,530 --> 00:07:12,914
+But overall, you gain on
+one and lose on the other.
+
+109
+00:07:12,914 --> 00:07:15,700
+That is called the bias–variance tradeoff.
+
+110
+00:07:16,150 --> 00:07:19,210
+The best rule sits in the
+middle, like the green curve.
+
+111
+00:07:19,660 --> 00:07:23,370
+So what is this good for? It helps you
+choose how bendy your model should be.
+
+112
+00:07:23,820 --> 00:07:27,634
+In a real shop, you can't collect
+four fresh handfuls of bikes.
+
+113
+00:07:27,634 --> 00:07:29,510
+But you can compare two errors.
+
+114
+00:07:29,960 --> 00:07:33,610
+One is the training error, on the
+bikes you built the rule from.
+
+115
+00:07:34,060 --> 00:07:37,160
+The other is the error on new
+bikes the rule has never seen.
+
+116
+00:07:37,610 --> 00:07:42,490
+If the rule misses a lot even on its
+own training bikes, it is underfitting.
+
+117
+00:07:42,490 --> 00:07:43,710
+Try a bendier rule.
+
+118
+00:07:44,160 --> 00:07:49,150
+If it fits its training bikes well but
+misses new bikes badly, it is overfitting.
+
+119
+00:07:49,600 --> 00:07:52,627
+Then try a stiffer rule,
+or collect more bikes,
+
+120
+00:07:52,627 --> 00:07:55,010
+so one odd sale pulls the curve less.
+
+121
+00:07:55,460 --> 00:07:58,630
+Now, the trap. Training
+error alone will fool you.
+
+122
+00:07:59,080 --> 00:08:03,210
+As the rules got bendier,
+training error kept falling: two,
+
+123
+00:08:03,210 --> 00:08:05,800
+then about one point nine, then zero.
+
+124
+00:08:06,250 --> 00:08:10,522
+But the average error on new
+four-year-old bikes went two and a half,
+
+125
+00:08:10,522 --> 00:08:12,070
+one and a half, then six.
+
+126
+00:08:12,520 --> 00:08:16,603
+These are not measured the same
+way: one covers all six ages,
+
+127
+00:08:16,603 --> 00:08:18,210
+the other only age four.
+
+128
+00:08:18,660 --> 00:08:20,329
+Still, the pattern is clear.
+
+129
+00:08:20,329 --> 00:08:24,680
+The rule that looked perfect on your
+six bikes was the worst on new ones.
+
+130
+00:08:25,130 --> 00:08:28,580
+In the next lesson, we will see what
+happens when you add more bikes.
+
+131
+00:08:29,030 --> 00:08:32,990
+To sum up: the best model is bendy
+enough to be right on average,
+
+132
+00:08:32,990 --> 00:08:34,940
+and stiff enough to stay steady.

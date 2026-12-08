@@ -1,0 +1,267 @@
+1
+00:00:00,800 --> 00:00:03,740
+Imagine a small machine
+that fills bags of rice.
+
+2
+00:00:04,190 --> 00:00:06,560
+Each bag says five hundred
+grams on the label.
+
+3
+00:00:07,010 --> 00:00:11,550
+But the machine is not perfect. Some bags
+get a little more, some a little less.
+
+4
+00:00:12,000 --> 00:00:13,010
+Your manager asks:
+
+5
+00:00:13,010 --> 00:00:17,440
+what is the chance that a bag weighs
+between four hundred ninety-eight and five
+
+6
+00:00:17,440 --> 00:00:18,450
+hundred two grams?
+
+7
+00:00:18,900 --> 00:00:20,920
+Let's weigh two hundred
+bags and look first.
+
+8
+00:00:21,370 --> 00:00:27,090
+We sort the bags into boxes two grams wide,
+and draw one glowing bar for each box.
+
+9
+00:00:27,540 --> 00:00:32,810
+From four hundred ninety-six to four hundred
+ninety-eight grams: twenty-five bags.
+
+10
+00:00:33,260 --> 00:00:37,280
+From four hundred ninety-eight to
+five hundred: seventy-five bags.
+
+11
+00:00:37,730 --> 00:00:41,130
+From five hundred to five
+hundred two: seventy-five bags.
+
+12
+00:00:41,580 --> 00:00:45,340
+From five hundred two to five
+hundred four: twenty-five bags.
+
+13
+00:00:45,790 --> 00:00:49,070
+This kind of bar chart is the
+histogram you already know.
+
+14
+00:00:49,520 --> 00:00:53,760
+Bags between four hundred ninety-eight and
+five hundred two are the two middle bars.
+
+15
+00:00:54,210 --> 00:00:59,890
+Seventy-five plus seventy-five makes one
+hundred fifty bags, out of two hundred.
+
+16
+00:01:00,340 --> 00:01:03,400
+One hundred fifty out of two
+hundred is three quarters.
+
+17
+00:01:03,850 --> 00:01:07,100
+Now something new. A weight is
+a measurement, not a count.
+
+18
+00:01:07,550 --> 00:01:11,257
+A bag can weigh four hundred
+ninety-nine point three grams,
+
+19
+00:01:11,257 --> 00:01:16,220
+or four hundred ninety-nine point three
+one. Any value on the line is possible.
+
+20
+00:01:16,670 --> 00:01:20,720
+So let's make the boxes narrower and
+narrower, and weigh more and more bags.
+
+21
+00:01:21,170 --> 00:01:25,015
+The tops of the bars become a
+smooth line. For our machine,
+
+22
+00:01:25,015 --> 00:01:28,990
+we sketch it as a simple tent,
+highest at five hundred grams.
+
+23
+00:01:29,440 --> 00:01:34,040
+But narrower boxes hold fewer bags, so
+the bars would shrink toward nothing.
+
+24
+00:01:34,490 --> 00:01:39,150
+So we change one rule: from now
+on, a bar's area, not its height,
+
+25
+00:01:39,150 --> 00:01:40,870
+shows its share of bags.
+
+26
+00:01:41,320 --> 00:01:46,180
+Area means the amount of flat space a shape
+covers, like the floor space of a room.
+
+27
+00:01:46,630 --> 00:01:51,050
+All the bags together are the whole: so
+the total area under the tent is one.
+
+28
+00:01:51,500 --> 00:01:56,120
+Now the chance of a range is the area
+under the curve over that range.
+
+29
+00:01:56,570 --> 00:02:00,120
+Let's shade the area from four hundred
+ninety-eight to five hundred two.
+
+30
+00:02:00,570 --> 00:02:05,140
+The two small corners we leave out,
+one on each side, are thin triangles.
+
+31
+00:02:05,590 --> 00:02:10,070
+Each corner holds twenty-five bags out
+of two hundred: one eighth of the area.
+
+32
+00:02:10,520 --> 00:02:16,533
+The whole area, one, minus one eighth,
+minus one eighth, leaves six eighths:
+
+33
+00:02:16,533 --> 00:02:17,720
+three quarters.
+
+34
+00:02:18,170 --> 00:02:21,260
+That is the same three quarters
+we counted from the bags.
+
+35
+00:02:21,710 --> 00:02:26,838
+A smooth curve like this, where area
+gives chance, is called a density curve,
+
+36
+00:02:26,838 --> 00:02:28,170
+or simply a density.
+
+37
+00:02:28,620 --> 00:02:30,160
+So what does the height of the curve mean?
+
+38
+00:02:30,610 --> 00:02:33,458
+The height is not a chance.
+It is chance per gram:
+
+39
+00:02:33,458 --> 00:02:35,850
+how crowded the bags are near that weight.
+
+40
+00:02:36,300 --> 00:02:40,910
+At the peak, the height is one quarter
+per gram. It is the most crowded place.
+
+41
+00:02:41,360 --> 00:02:44,875
+Think of people on a beach. The
+crowd is thickest in one spot,
+
+42
+00:02:44,875 --> 00:02:47,540
+but you count people by
+area, not by one point.
+
+43
+00:02:47,990 --> 00:02:50,040
+Now the short version, in one line.
+
+44
+00:02:50,490 --> 00:02:54,740
+Chance of a range equals the area
+under the density, over that range.
+
+45
+00:02:55,190 --> 00:03:00,300
+In everyday words: to find a chance, shade
+the range and measure the shaded area.
+
+46
+00:03:00,750 --> 00:03:06,636
+What is it for? A density describes any
+measurement: weights, times, lengths,
+
+47
+00:03:06,636 --> 00:03:07,630
+temperatures.
+
+48
+00:03:08,080 --> 00:03:12,450
+It answers questions like: how often
+does a bag land inside the safe range?
+
+49
+00:03:12,900 --> 00:03:14,732
+Here is a common trap. Ask:
+
+50
+00:03:14,732 --> 00:03:20,160
+what is the chance a bag weighs exactly
+five hundred point zero zero zero grams?
+
+51
+00:03:20,610 --> 00:03:25,870
+The answer is zero. A single point is a
+line with no width, so it has no area.
+
+52
+00:03:26,320 --> 00:03:29,696
+That does not mean no bag weighs
+about five hundred grams.
+
+53
+00:03:29,696 --> 00:03:31,850
+It means we always ask about a range.
+
+54
+00:03:32,300 --> 00:03:36,640
+In the next lesson, we meet the
+simplest density of all: a flat one.
+
+55
+00:03:37,090 --> 00:03:39,398
+In one sentence: for a measurement,
+
+56
+00:03:39,398 --> 00:03:43,090
+chance is the area under the
+density curve over a range.

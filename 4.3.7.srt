@@ -1,0 +1,247 @@
+1
+00:00:00,800 --> 00:00:02,720
+Now the full game has two rounds.
+
+2
+00:00:03,170 --> 00:00:06,400
+You spin once for round one,
+then once again for round two.
+
+3
+00:00:06,850 --> 00:00:12,860
+Round one pays X. Round two pays Y.
+Each is zero, two or four tokens.
+
+4
+00:00:13,310 --> 00:00:15,440
+The two spins do not affect each other.
+
+5
+00:00:15,440 --> 00:00:18,280
+Knowing round one tells you
+nothing about round two.
+
+6
+00:00:18,730 --> 00:00:21,460
+In the last chapter, we
+called this independence.
+
+7
+00:00:21,910 --> 00:00:25,210
+A new question: how likely
+is each pair of payouts?
+
+8
+00:00:25,660 --> 00:00:27,320
+Let's count the pairs of slices.
+
+9
+00:00:27,770 --> 00:00:31,130
+Four slices in round one,
+and four slices in round two.
+
+10
+00:00:31,580 --> 00:00:35,110
+Four times four makes sixteen
+pairs, all equally likely.
+
+11
+00:00:35,560 --> 00:00:38,390
+So each pair of slices has
+a chance of one in sixteen.
+
+12
+00:00:38,840 --> 00:00:43,820
+Let's draw a table. Rows are round
+one payouts: zero, two, four.
+
+13
+00:00:44,270 --> 00:00:47,840
+Columns are round two
+payouts: zero, two, four.
+
+14
+00:00:48,290 --> 00:00:50,180
+Each cell will hold the
+chance of that pair.
+
+15
+00:00:50,630 --> 00:00:55,150
+Zero then zero: grey with grey.
+One pair, so one sixteenth.
+
+16
+00:00:55,600 --> 00:01:00,860
+Zero then two: grey with either
+blue. Two pairs, so two sixteenths.
+
+17
+00:01:01,310 --> 00:01:06,722
+Two then two: either blue with either
+blue. Two times two is four pairs,
+
+18
+00:01:06,722 --> 00:01:08,150
+so four sixteenths.
+
+19
+00:01:08,600 --> 00:01:13,160
+Filling every cell the same way,
+in sixteenths, the rows read:
+
+20
+00:01:13,610 --> 00:01:14,580
+One, two, one.
+
+21
+00:01:15,030 --> 00:01:15,920
+Two, four, two.
+
+22
+00:01:16,370 --> 00:01:17,330
+One, two, one.
+
+23
+00:01:17,780 --> 00:01:21,070
+All the cells add up to sixteen
+sixteenths, which is one.
+
+24
+00:01:21,520 --> 00:01:25,430
+A table with the chance of every
+pair is called a joint distribution.
+
+25
+00:01:25,880 --> 00:01:27,680
+Joint means both rounds together.
+
+26
+00:01:28,130 --> 00:01:30,210
+Now suppose you only care about round one.
+
+27
+00:01:30,660 --> 00:01:34,300
+Then add along each row,
+to sweep round two away.
+
+28
+00:01:34,750 --> 00:01:40,110
+Row zero: one plus two plus one
+is four sixteenths, a quarter.
+
+29
+00:01:40,560 --> 00:01:45,180
+Row two: two plus four plus two
+is eight sixteenths, a half.
+
+30
+00:01:45,630 --> 00:01:48,430
+Row four: four sixteenths, a quarter.
+
+31
+00:01:48,880 --> 00:01:53,450
+A quarter, a half, a quarter: the
+bars of round one, back again.
+
+32
+00:01:53,900 --> 00:01:56,870
+We write these sums in the
+margin, at the edge of the table.
+
+33
+00:01:57,320 --> 00:02:00,050
+That is why they are called
+the marginal distribution.
+
+34
+00:02:00,500 --> 00:02:05,700
+Adding down each column gives the marginal
+for round two, the same three numbers.
+
+35
+00:02:06,150 --> 00:02:11,730
+Notice: the middle cell, four sixteenths,
+is a quarter. That is a half times a half.
+
+36
+00:02:12,180 --> 00:02:16,810
+Each cell is the product of its two
+margins. That is independence at work.
+
+37
+00:02:17,260 --> 00:02:23,430
+Statisticians often say law instead of
+distribution: a joint law, a marginal law.
+
+38
+00:02:23,880 --> 00:02:25,930
+Now the short version, in one line.
+
+39
+00:02:26,380 --> 00:02:31,899
+Chance of X equals two is: chance
+of two and zero, plus two and two,
+
+40
+00:02:31,899 --> 00:02:33,360
+plus two and four.
+
+41
+00:02:33,810 --> 00:02:35,733
+Read it: to get one round alone,
+
+42
+00:02:35,733 --> 00:02:39,340
+add the joint chances across
+every value of the other round.
+
+43
+00:02:39,790 --> 00:02:43,980
+What is it for? A joint table shows
+how two random variables go together.
+
+44
+00:02:44,430 --> 00:02:46,550
+The margins show each one on its own.
+
+45
+00:02:47,000 --> 00:02:50,990
+Here is a common trap. The margins
+do not tell you the joint table.
+
+46
+00:02:51,440 --> 00:02:55,950
+Imagine a repeat rule: round two
+always pays the same as round one.
+
+47
+00:02:56,400 --> 00:03:01,650
+Then only the diagonal cells are
+filled: four, eight and four sixteenths.
+
+48
+00:03:02,100 --> 00:03:03,960
+Every other cell is zero.
+
+49
+00:03:04,410 --> 00:03:09,113
+Yet the margins are again a quarter,
+a half, a quarter. The same margins,
+
+50
+00:03:09,113 --> 00:03:10,530
+a very different game.
+
+51
+00:03:10,980 --> 00:03:13,950
+In the next lesson, we add
+the two rounds together.
+
+52
+00:03:14,400 --> 00:03:18,359
+In one sentence: a joint table
+gives the chance of each pair,
+
+53
+00:03:18,359 --> 00:03:20,630
+and its sums give each round alone.

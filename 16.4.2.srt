@@ -1,0 +1,252 @@
+1
+00:00:00,800 --> 00:00:04,640
+Imagine our city wants to study temperatures
+in different parts of the city.
+
+2
+00:00:05,090 --> 00:00:08,880
+The city divides its map into
+two areas, called districts.
+
+3
+00:00:09,330 --> 00:00:11,210
+On the left is West District.
+
+4
+00:00:11,660 --> 00:00:13,690
+On the right is East District.
+
+5
+00:00:14,140 --> 00:00:16,340
+Let's place our four
+sensors on the map again.
+
+6
+00:00:16,790 --> 00:00:19,920
+Sensor A reads eighteen degrees Celsius.
+
+7
+00:00:20,370 --> 00:00:23,420
+Sensor B reads eighteen degrees Celsius.
+
+8
+00:00:23,870 --> 00:00:26,930
+Sensor C reads twenty-two degrees Celsius.
+
+9
+00:00:27,380 --> 00:00:30,710
+Sensor D reads twenty-two degrees Celsius.
+
+10
+00:00:31,160 --> 00:00:34,970
+The city wants to know which district
+each temperature reading belongs to.
+
+11
+00:00:35,420 --> 00:00:37,090
+Let's draw a table beside our map.
+
+12
+00:00:37,540 --> 00:00:39,990
+The table has one row for each sensor.
+
+13
+00:00:40,440 --> 00:00:44,000
+Each row shows the sensor's
+name, position and temperature.
+
+14
+00:00:44,450 --> 00:00:46,580
+Let's add an empty column
+for the district name.
+
+15
+00:00:47,030 --> 00:00:48,980
+How can we fill this column using the map?
+
+16
+00:00:49,430 --> 00:00:52,400
+Imagine placing a transparent
+sheet over the map.
+
+17
+00:00:52,850 --> 00:00:56,080
+On this sheet, we draw the
+borders of both districts.
+
+18
+00:00:56,530 --> 00:00:59,480
+Each district is a closed
+shape made of straight lines.
+
+19
+00:00:59,930 --> 00:01:02,360
+A closed shape like this
+is called a polygon.
+
+20
+00:01:02,810 --> 00:01:05,970
+Each sensor appears as a
+small dot, called a point.
+
+21
+00:01:06,420 --> 00:01:09,320
+We can now see which
+polygon contains each point.
+
+22
+00:01:09,770 --> 00:01:13,910
+For our example, a point must be
+inside a polygon, not on its border.
+
+23
+00:01:14,360 --> 00:01:19,290
+When a point is inside a polygon, we copy
+the district name into the sensor's row.
+
+24
+00:01:19,740 --> 00:01:22,890
+We are connecting information
+using positions on a map.
+
+25
+00:01:23,340 --> 00:01:25,700
+This operation is called a spatial join.
+
+26
+00:01:26,150 --> 00:01:29,110
+Spatial means related
+to position or space.
+
+27
+00:01:29,560 --> 00:01:32,580
+A join connects information
+from different sets of data.
+
+28
+00:01:33,030 --> 00:01:35,960
+Let's perform our spatial
+join, one sensor at a time.
+
+29
+00:01:36,410 --> 00:01:39,070
+Sensor A is inside West District.
+
+30
+00:01:39,520 --> 00:01:42,320
+We write West in the district
+column for sensor A.
+
+31
+00:01:42,770 --> 00:01:45,700
+Sensor B is also inside West District.
+
+32
+00:01:46,150 --> 00:01:47,610
+We write West in the next row.
+
+33
+00:01:48,060 --> 00:01:51,010
+Sensor C is inside East District.
+
+34
+00:01:51,460 --> 00:01:53,810
+We write East in the row for sensor C.
+
+35
+00:01:54,260 --> 00:01:57,250
+Sensor D is also inside East District.
+
+36
+00:01:57,700 --> 00:01:59,280
+We write East in the last row.
+
+37
+00:01:59,730 --> 00:02:02,200
+All four sensors now have a district name.
+
+38
+00:02:02,650 --> 00:02:06,630
+Let's move sensor B to a new position,
+two hundred and fifty meters east.
+
+39
+00:02:07,080 --> 00:02:09,730
+Its north coordinate stays
+at one hundred meters.
+
+40
+00:02:10,180 --> 00:02:13,310
+Sensor B is now inside East District.
+
+41
+00:02:13,760 --> 00:02:16,340
+Its district name changes
+from West to East.
+
+42
+00:02:16,790 --> 00:02:20,420
+Now let's move sensor B to
+exactly two hundred meters east.
+
+43
+00:02:20,870 --> 00:02:24,400
+Sensor B is directly on the
+border between the two districts.
+
+44
+00:02:24,850 --> 00:02:29,200
+Under our chosen rule, a point on the
+border belongs to neither polygon.
+
+45
+00:02:29,650 --> 00:02:33,500
+We keep the row for sensor B, but
+leave its district name blank.
+
+46
+00:02:33,950 --> 00:02:36,810
+We can now write our matching
+rule in one short line.
+
+47
+00:02:37,260 --> 00:02:41,160
+If a point is inside a polygon,
+copy the polygon's district name.
+
+48
+00:02:41,610 --> 00:02:44,700
+If no polygon matches, leave
+the district name blank.
+
+49
+00:02:45,150 --> 00:02:49,906
+Spatial joins help us group readings by
+district without checking every sensor by
+
+50
+00:02:49,906 --> 00:02:50,200
+hand.
+
+51
+00:02:50,650 --> 00:02:54,510
+But different spatial joins can use
+different rules for points on borders.
+
+52
+00:02:54,960 --> 00:02:57,860
+Always check the border rule
+before you use the results.
+
+53
+00:02:58,310 --> 00:02:58,890
+Remember:
+
+54
+00:02:58,890 --> 00:03:04,302
+a spatial join connects information from
+different sets of data using positions on a
+
+55
+00:03:04,302 --> 00:03:04,560
+map.

@@ -1,0 +1,271 @@
+1
+00:00:00,800 --> 00:00:02,650
+Back to our bag of eight tiles.
+
+2
+00:00:03,100 --> 00:00:08,380
+Tiles one to five are blue. Tiles
+six, seven and eight are orange.
+
+3
+00:00:08,830 --> 00:00:11,200
+Your friend now offers a generous deal.
+
+4
+00:00:11,650 --> 00:00:15,220
+You win a coffee if your tile is
+blue, or if its number is even.
+
+5
+00:00:15,670 --> 00:00:17,850
+Your question: what is
+my chance of winning?
+
+6
+00:00:18,300 --> 00:00:21,310
+Let's lay the eight tiles in
+a row and draw two rings.
+
+7
+00:00:21,760 --> 00:00:27,210
+A blue ring goes around the blue
+tiles: one, two, three, four and five.
+
+8
+00:00:27,660 --> 00:00:33,014
+A second ring, in white, goes around
+the tiles with even numbers: two, four,
+
+9
+00:00:33,014 --> 00:00:34,000
+six and eight.
+
+10
+00:00:34,450 --> 00:00:39,300
+Look closely. Tiles two and four
+sit inside both rings at once.
+
+11
+00:00:39,750 --> 00:00:42,459
+Let's move the tiles so
+the two rings cross,
+
+12
+00:00:42,459 --> 00:00:45,230
+with tiles two and four
+in the shared middle.
+
+13
+00:00:45,680 --> 00:00:48,700
+That shared middle holds
+tiles that are blue and even.
+
+14
+00:00:49,150 --> 00:00:54,453
+The part shared by two events is called
+their intersection. We say "and":
+
+15
+00:00:54,453 --> 00:00:55,470
+blue and even.
+
+16
+00:00:55,920 --> 00:00:59,430
+It holds two tiles out of eight.
+Its chance is two eighths.
+
+17
+00:00:59,880 --> 00:01:03,280
+Two times twelve and a half
+percent makes twenty-five percent.
+
+18
+00:01:03,730 --> 00:01:06,430
+Now the question of
+the game: blue or even.
+
+19
+00:01:06,880 --> 00:01:11,180
+That means any tile inside the blue
+ring, or the white ring, or both.
+
+20
+00:01:11,630 --> 00:01:16,560
+Careful: in probability, "or" also
+includes "both". Tile two wins,
+
+21
+00:01:16,560 --> 00:01:18,950
+even though it is blue and even.
+
+22
+00:01:19,400 --> 00:01:23,700
+Everything inside either ring is
+called the union. We say "or".
+
+23
+00:01:24,150 --> 00:01:30,810
+Let's light the union and count: one,
+two, three, four, five, six, and eight.
+
+24
+00:01:31,260 --> 00:01:36,910
+Seven tiles. Only tile seven is left
+dark. It is odd, and it is orange.
+
+25
+00:01:37,360 --> 00:01:41,730
+So the chance of winning is seven
+eighths: eighty-seven and a half percent.
+
+26
+00:01:42,180 --> 00:01:46,480
+Now, can we find this without counting
+every tile? Let's try adding.
+
+27
+00:01:46,930 --> 00:01:50,940
+The chance of blue is five eighths.
+The chance of even is four eighths.
+
+28
+00:01:51,390 --> 00:01:53,980
+Five eighths plus four
+eighths makes nine eighths.
+
+29
+00:01:54,430 --> 00:01:56,850
+But nine eighths is more
+than one whole bar.
+
+30
+00:01:57,300 --> 00:02:00,250
+One means sure. Nothing can
+be more likely than sure.
+
+31
+00:02:00,700 --> 00:02:03,010
+Something went wrong. Let's
+look at the rings again.
+
+32
+00:02:03,460 --> 00:02:06,860
+When we counted the blue ring,
+we counted tiles two and four.
+
+33
+00:02:07,310 --> 00:02:11,090
+When we counted the white ring, we
+counted tiles two and four again.
+
+34
+00:02:11,540 --> 00:02:15,270
+The overlap was counted twice.
+So we must take it away once.
+
+35
+00:02:15,720 --> 00:02:19,730
+Nine eighths minus the two eighths
+of the overlap makes seven eighths.
+
+36
+00:02:20,180 --> 00:02:22,220
+The same seven eighths
+we found by counting.
+
+37
+00:02:22,670 --> 00:02:24,610
+This fix is called the addition rule.
+
+38
+00:02:25,060 --> 00:02:30,340
+To write it short, we give the two events
+letter names. A is "blue". B is "even".
+
+39
+00:02:30,790 --> 00:02:36,268
+Probability of A or B equals
+probability of A, plus probability of B,
+
+40
+00:02:36,268 --> 00:02:38,570
+minus probability of A and B.
+
+41
+00:02:39,020 --> 00:02:43,920
+In everyday words: add both rings,
+then take away the overlap once.
+
+42
+00:02:44,370 --> 00:02:49,070
+When two rings do not touch at all,
+the overlap is empty, and you just add.
+
+43
+00:02:49,520 --> 00:02:54,780
+For example, "orange" and "tile one" share
+no tile. They can never happen together.
+
+44
+00:02:55,230 --> 00:03:00,158
+So the chance of "orange or tile one"
+is three eighths plus one eighth:
+
+45
+00:03:00,158 --> 00:03:01,060
+four eighths.
+
+46
+00:03:01,510 --> 00:03:02,811
+What is this rule for?
+
+47
+00:03:02,811 --> 00:03:07,010
+It answers "either one or the other"
+questions without double counting.
+
+48
+00:03:07,460 --> 00:03:11,760
+Here is a common trap. Adding two
+chances without checking the overlap.
+
+49
+00:03:12,210 --> 00:03:17,340
+A clear warning sign: the total goes
+above one, or above one hundred percent.
+
+50
+00:03:17,790 --> 00:03:20,440
+But even a total below one can be too big.
+
+51
+00:03:20,890 --> 00:03:25,497
+Take "tile two or even". One eighth
+plus four eighths gives five eighths.
+
+52
+00:03:25,497 --> 00:03:26,380
+It looks fine.
+
+53
+00:03:26,830 --> 00:03:30,840
+But tile two is already even.
+The true answer is four eighths.
+
+54
+00:03:31,290 --> 00:03:33,900
+So always ask: can both happen at once?
+
+55
+00:03:34,350 --> 00:03:39,604
+So far, every question was about one
+tile. Next, we will draw two tiles,
+
+56
+00:03:39,604 --> 00:03:40,990
+and count the ways.
+
+57
+00:03:41,440 --> 00:03:46,800
+In one sentence: for "or", add the two
+chances and take away the overlap once.

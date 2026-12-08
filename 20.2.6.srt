@@ -1,0 +1,379 @@
+1
+00:00:00,800 --> 00:00:03,841
+Imagine your campus writing
+assistant can answer questions,
+
+2
+00:00:03,841 --> 00:00:05,490
+but some replies are still poor.
+
+3
+00:00:05,940 --> 00:00:10,802
+Can we teach the assistant to produce better
+replies without writing every correct
+
+4
+00:00:10,802 --> 00:00:11,810
+answer ourselves?
+
+5
+00:00:12,260 --> 00:00:16,760
+Here is our announcement: the library
+closes at six on Friday for cleaning.
+
+6
+00:00:17,210 --> 00:00:20,470
+A student asks: when does
+the library close on Friday?
+
+7
+00:00:20,920 --> 00:00:22,900
+Reply A says: at six.
+
+8
+00:00:23,350 --> 00:00:27,040
+Reply B gives the correct closing
+time but uses a long answer.
+
+9
+00:00:27,490 --> 00:00:29,310
+Reply C says: at nine.
+
+10
+00:00:29,760 --> 00:00:33,160
+Reply D says: at six, at six, at six!
+
+11
+00:00:33,610 --> 00:00:38,263
+Our assistant gives these replies
+probabilities of forty, forty,
+
+12
+00:00:38,263 --> 00:00:40,080
+fifteen and five percent.
+
+13
+00:00:40,530 --> 00:00:45,100
+Remember our reward model, which learned
+to judge replies from human preferences.
+
+14
+00:00:45,550 --> 00:00:50,390
+The reward model gives A a reward of
+two and B a reward of zero point five.
+
+15
+00:00:50,840 --> 00:00:55,530
+C receives negative one point five
+because the closing time is wrong.
+
+16
+00:00:55,980 --> 00:00:59,965
+But the reward model mistakenly
+gives D a reward of three,
+
+17
+00:00:59,965 --> 00:01:02,850
+because it misses the unwanted repetition.
+
+18
+00:01:03,300 --> 00:01:06,920
+Imagine learning a game where
+better choices earn more points.
+
+19
+00:01:07,370 --> 00:01:10,710
+After each round, you learn to make
+choices that earn more points.
+
+20
+00:01:11,160 --> 00:01:13,400
+We can teach our assistant
+in a similar way.
+
+21
+00:01:13,850 --> 00:01:16,800
+Learning through rewards is
+called reinforcement learning.
+
+22
+00:01:17,250 --> 00:01:20,770
+When the rewards come from a model
+trained on human preferences,
+
+23
+00:01:20,770 --> 00:01:23,850
+we call this reinforcement
+learning from human feedback.
+
+24
+00:01:24,300 --> 00:01:26,190
+Its short name is RLHF.
+
+25
+00:01:26,640 --> 00:01:31,673
+Draw our writing assistant and reward
+model as two separate networks of connected
+
+26
+00:01:31,673 --> 00:01:32,170
+neurons.
+
+27
+00:01:32,620 --> 00:01:34,915
+The writing assistant produces replies,
+
+28
+00:01:34,915 --> 00:01:37,680
+and the reward model
+gives each reply a reward.
+
+29
+00:01:38,130 --> 00:01:42,910
+Gradients based on these rewards travel
+backwards through the writing assistant and
+
+30
+00:01:42,910 --> 00:01:44,580
+guide changes to its weights.
+
+31
+00:01:45,030 --> 00:01:48,400
+The reward model stays
+unchanged during this training.
+
+32
+00:01:48,850 --> 00:01:53,367
+Our writing assistant's probabilities of
+choosing different replies form what we
+
+33
+00:01:53,367 --> 00:01:54,270
+call its policy.
+
+34
+00:01:54,720 --> 00:01:58,880
+To improve this policy, we first find
+the average reward it currently earns.
+
+35
+00:01:59,330 --> 00:02:04,050
+Imagine one hundred replies following
+our current probabilities exactly.
+
+36
+00:02:04,500 --> 00:02:09,710
+Forty copies of A earn eighty points,
+and forty copies of B earn twenty points.
+
+37
+00:02:10,160 --> 00:02:13,650
+Fifteen copies of C lose
+twenty-two point five points.
+
+38
+00:02:14,100 --> 00:02:16,880
+Five copies of D earn fifteen points.
+
+39
+00:02:17,330 --> 00:02:22,126
+Add these amounts and divide by one hundred
+to get an average reward of about zero
+
+40
+00:02:22,126 --> 00:02:23,120
+point nine three.
+
+41
+00:02:23,570 --> 00:02:27,020
+Now compare each reply's reward
+with this average reward.
+
+42
+00:02:27,470 --> 00:02:31,270
+A earns about one point zero eight
+points more than the average.
+
+43
+00:02:31,720 --> 00:02:35,930
+B earns about zero point four
+three points less than the average.
+
+44
+00:02:36,380 --> 00:02:39,092
+C earns about two point
+four three points less,
+
+45
+00:02:39,092 --> 00:02:42,150
+while D earns about two
+point zero eight points more.
+
+46
+00:02:42,600 --> 00:02:44,768
+We call this difference the advantage.
+
+47
+00:02:44,768 --> 00:02:48,990
+It tells us how much better or worse
+a reply's reward is than the average.
+
+48
+00:02:49,440 --> 00:02:53,326
+In our small example, we change
+each reply's logit directly,
+
+49
+00:02:53,326 --> 00:02:57,600
+the raw number before softmax,
+instead of all the network weights.
+
+50
+00:02:58,050 --> 00:02:59,730
+For our first learning step,
+
+51
+00:02:59,730 --> 00:03:03,570
+multiply each advantage by the
+current probability of its reply.
+
+52
+00:03:04,020 --> 00:03:04,453
+For A,
+
+53
+00:03:04,453 --> 00:03:10,516
+zero point four times one point zero seven
+five gives a logit increase of zero point
+
+54
+00:03:10,516 --> 00:03:11,310
+four three.
+
+55
+00:03:11,760 --> 00:03:14,850
+B's logit falls by about
+zero point one seven,
+
+56
+00:03:14,850 --> 00:03:17,940
+while C's falls by about
+zero point three six.
+
+57
+00:03:18,390 --> 00:03:21,710
+D's logit rises by about
+zero point one zero.
+
+58
+00:03:22,160 --> 00:03:25,920
+Convert these new logits into
+probabilities using softmax,
+
+59
+00:03:25,920 --> 00:03:29,810
+which keeps all probabilities
+adding to one hundred percent.
+
+60
+00:03:30,260 --> 00:03:35,392
+A rises to about fifty-five percent,
+B falls to thirty, C falls to nine,
+
+61
+00:03:35,392 --> 00:03:36,960
+and D stays near five.
+
+62
+00:03:37,410 --> 00:03:40,640
+Our average reward rises to
+about one point two seven.
+
+63
+00:03:41,090 --> 00:03:46,210
+In our second step, calculate the advantages
+again using this higher average reward.
+
+64
+00:03:46,660 --> 00:03:52,220
+A's logit rises by about zero point four
+one, while B's and C's logits fall.
+
+65
+00:03:52,670 --> 00:03:58,200
+A reaches about sixty-nine percent, B
+twenty, C six, and D four point five.
+
+66
+00:03:58,650 --> 00:04:02,820
+Our average reward rises again,
+to about one point five three.
+
+67
+00:04:03,270 --> 00:04:07,666
+In our third step, A's logit rises
+by about zero point three two,
+
+68
+00:04:07,666 --> 00:04:10,100
+while B's and C's logits fall again.
+
+69
+00:04:10,550 --> 00:04:15,670
+A reaches about seventy-nine percent,
+B thirteen, C four, and D four.
+
+70
+00:04:16,120 --> 00:04:21,106
+Repeat the steps faster and watch the
+average reward curve rise past one point six
+
+71
+00:04:21,106 --> 00:04:21,410
+nine.
+
+72
+00:04:21,860 --> 00:04:24,103
+Our formula for this example is:
+
+73
+00:04:24,103 --> 00:04:28,870
+logit change equals learning rate
+times probability times advantage.
+
+74
+00:04:29,320 --> 00:04:34,476
+RLHF uses learned rewards to help a model
+produce replies that better match human
+
+75
+00:04:34,476 --> 00:04:35,240
+preferences.
+
+76
+00:04:35,690 --> 00:04:39,898
+But D earns the highest reward,
+so with enough training,
+
+77
+00:04:39,898 --> 00:04:43,130
+D can eventually become
+almost every reply.
+
+78
+00:04:43,580 --> 00:04:45,289
+This is called reward hacking:
+
+79
+00:04:45,289 --> 00:04:49,220
+the model earns higher rewards while
+its actual answers become worse.
+
+80
+00:04:49,670 --> 00:04:53,272
+Remember: RLHF teaches a
+model to earn better rewards,
+
+81
+00:04:53,272 --> 00:04:55,940
+so the quality of those rewards matters.

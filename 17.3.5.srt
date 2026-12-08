@@ -1,0 +1,262 @@
+1
+00:00:00,800 --> 00:00:03,660
+A tile workshop tests a
+camera to find a dark chip.
+
+2
+00:00:04,110 --> 00:00:07,740
+The camera reads the brightness
+of each square in the photo.
+
+3
+00:00:08,190 --> 00:00:09,840
+Four means the tile’s light coating.
+
+4
+00:00:10,290 --> 00:00:11,440
+One means the dark chip.
+
+5
+00:00:11,890 --> 00:00:15,160
+In the second row, you
+read four, four, one, one.
+
+6
+00:00:15,610 --> 00:00:18,910
+The camera uses readings to
+calculate numbers called scores.
+
+7
+00:00:19,360 --> 00:00:21,880
+Which squares in the photo
+can change a final score?
+
+8
+00:00:22,330 --> 00:00:25,840
+Imagine a strip that covers
+two squares side by side.
+
+9
+00:00:26,290 --> 00:00:29,610
+The strip keeps the left number
+and takes away the right number.
+
+10
+00:00:30,060 --> 00:00:31,480
+We call this strip a filter.
+
+11
+00:00:31,930 --> 00:00:34,740
+Place the filter over the first two fours.
+
+12
+00:00:35,190 --> 00:00:39,050
+Two numbers called weights tell
+the filter how to use the readings.
+
+13
+00:00:39,500 --> 00:00:42,130
+A weight of one keeps
+the left four as four.
+
+14
+00:00:42,580 --> 00:00:46,770
+A weight of negative one turns
+the right four into negative four.
+
+15
+00:00:47,220 --> 00:00:51,570
+Adding four and negative four is
+four minus four, which gives zero.
+
+16
+00:00:52,020 --> 00:00:54,880
+Move one square right to
+the four and the one.
+
+17
+00:00:55,330 --> 00:00:56,990
+Four minus one gives three.
+
+18
+00:00:57,440 --> 00:00:59,040
+Move right again to the two ones.
+
+19
+00:00:59,490 --> 00:01:01,300
+One minus one gives zero.
+
+20
+00:01:01,750 --> 00:01:04,500
+The first layer gives zero, three, zero.
+
+21
+00:01:04,950 --> 00:01:08,360
+Here, each layer is one step
+that makes a row of scores.
+
+22
+00:01:08,810 --> 00:01:11,970
+The second layer uses the
+same filter on those scores.
+
+23
+00:01:12,420 --> 00:01:14,010
+Start with zero and three.
+
+24
+00:01:14,460 --> 00:01:16,840
+Zero minus three gives negative three.
+
+25
+00:01:17,290 --> 00:01:18,770
+That is three below zero.
+
+26
+00:01:19,220 --> 00:01:21,960
+Move one place right to three and zero.
+
+27
+00:01:22,410 --> 00:01:24,170
+Three minus zero gives three.
+
+28
+00:01:24,620 --> 00:01:28,650
+The final scores are negative three
+on the left and three on the right.
+
+29
+00:01:29,100 --> 00:01:32,220
+Think of the links as trails you
+can follow back to the photo.
+
+30
+00:01:32,670 --> 00:01:35,060
+Each trail shows where a
+score gets its numbers.
+
+31
+00:01:35,510 --> 00:01:37,360
+Start at the left-hand final score.
+
+32
+00:01:37,810 --> 00:01:41,320
+Follow the first trail to the
+first score in the earlier layer.
+
+33
+00:01:41,770 --> 00:01:44,230
+That score uses photo columns one and two.
+
+34
+00:01:44,680 --> 00:01:47,030
+Follow the other trail
+to the middle score.
+
+35
+00:01:47,480 --> 00:01:50,100
+That score uses columns two and three.
+
+36
+00:01:50,550 --> 00:01:54,390
+Both trails reach column two,
+so count that square once.
+
+37
+00:01:54,840 --> 00:01:58,080
+Together they reach
+columns one through three.
+
+38
+00:01:58,530 --> 00:02:00,440
+Now start at the right-hand final score.
+
+39
+00:02:00,890 --> 00:02:04,980
+Its first trail goes through the
+middle score to columns two and three.
+
+40
+00:02:05,430 --> 00:02:09,120
+Its other trail goes through the last
+score to columns three and four.
+
+41
+00:02:09,570 --> 00:02:13,870
+Count the shared square once to
+get columns two through four.
+
+42
+00:02:14,320 --> 00:02:17,990
+The photo squares a score can
+reach make up its receptive field.
+
+43
+00:02:18,440 --> 00:02:22,880
+The width tells you how many squares the
+receptive field covers across the row.
+
+44
+00:02:23,330 --> 00:02:24,930
+Start with one final score.
+
+45
+00:02:25,380 --> 00:02:27,830
+One step back reaches two earlier scores.
+
+46
+00:02:28,280 --> 00:02:33,050
+Another step back reaches three photo
+squares, counting the shared square once.
+
+47
+00:02:33,500 --> 00:02:38,420
+Each layer adds one place because the
+two-square filter moves one place at a time.
+
+48
+00:02:38,870 --> 00:02:42,490
+Here, the width equals one
+plus the number of layers.
+
+49
+00:02:42,940 --> 00:02:45,250
+One plus two gives three squares.
+
+50
+00:02:45,700 --> 00:02:49,756
+The right-hand final score can use both
+dark squares and the light square beside
+
+51
+00:02:49,756 --> 00:02:50,010
+them.
+
+52
+00:02:50,460 --> 00:02:53,334
+Follow the trails all the
+way back to the photo,
+
+53
+00:02:53,334 --> 00:02:55,490
+not only to the first row of scores.
+
+54
+00:02:55,940 --> 00:02:59,900
+In Try it, tap the photo squares that
+can change the right-hand final score.
+
+55
+00:03:00,350 --> 00:03:04,800
+Predict which final score changes if the
+fourth square in our row gets brighter.
+
+56
+00:03:05,250 --> 00:03:08,590
+Change that square from one to
+four to test your prediction.
+
+57
+00:03:09,040 --> 00:03:14,010
+A receptive field tells you which squares
+in the original photo can affect a score.

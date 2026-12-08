@@ -1,0 +1,356 @@
+1
+00:00:00,800 --> 00:00:05,120
+Imagine hundreds of new items
+arrive at our recycling facility.
+
+2
+00:00:05,570 --> 00:00:07,505
+Taking photographs is easy,
+
+3
+00:00:07,505 --> 00:00:11,590
+but asking a worker to label
+every photograph takes time.
+
+4
+00:00:12,040 --> 00:00:16,390
+Could our computer learn something from
+photographs that nobody has labelled yet?
+
+5
+00:00:16,840 --> 00:00:21,010
+Let's begin with our twelve photographs
+that a worker has already checked.
+
+6
+00:00:21,460 --> 00:00:25,030
+We arrange them into three groups,
+according to how the items look.
+
+7
+00:00:25,480 --> 00:00:30,090
+Seven items are matte, which means their
+surfaces look dull rather than shiny.
+
+8
+00:00:30,540 --> 00:00:32,250
+All seven are labelled plastic.
+
+9
+00:00:32,700 --> 00:00:36,070
+Three items are shiny, and two
+of them are labelled metal.
+
+10
+00:00:36,520 --> 00:00:39,800
+The last two have a mixture
+of dull and shiny surfaces.
+
+11
+00:00:40,250 --> 00:00:43,520
+One is labelled plastic, and
+the other is labelled metal.
+
+12
+00:00:43,970 --> 00:00:47,230
+Now bring in five new photographs
+that nobody has labelled.
+
+13
+00:00:47,680 --> 00:00:50,930
+One looks matte, two look
+mixed, and two look shiny.
+
+14
+00:00:51,380 --> 00:00:56,349
+Imagine a student trying to name these
+new items using the examples they already
+
+15
+00:00:56,349 --> 00:00:56,660
+know.
+
+16
+00:00:57,110 --> 00:01:00,180
+Every matte example the
+student has seen is plastic.
+
+17
+00:01:00,630 --> 00:01:04,360
+So the student feels confident about
+calling the new matte item plastic.
+
+18
+00:01:04,810 --> 00:01:08,733
+What if we let the computer write down
+that answer and use it as another learning
+
+19
+00:01:08,733 --> 00:01:09,120
+example?
+
+20
+00:01:09,570 --> 00:01:13,620
+We give the answer a dashed label to
+show that nobody has checked it yet.
+
+21
+00:01:14,070 --> 00:01:18,100
+This temporary answer is called a
+provisional label, or a pseudo-label.
+
+22
+00:01:18,550 --> 00:01:23,638
+Learning from both human-labelled and
+unlabelled examples is called semi-supervised
+
+23
+00:01:23,638 --> 00:01:24,190
+learning.
+
+24
+00:01:24,640 --> 00:01:28,440
+Let's teach our computer using this
+idea, one photograph at a time.
+
+25
+00:01:28,890 --> 00:01:32,975
+Our computer estimates the chance of an
+item being metal by looking at similar
+
+26
+00:01:32,975 --> 00:01:33,760
+labelled items.
+
+27
+00:01:34,210 --> 00:01:37,793
+For matte items, none of the
+seven examples are metal,
+
+28
+00:01:37,793 --> 00:01:40,580
+giving a predicted chance of zero percent.
+
+29
+00:01:41,030 --> 00:01:46,470
+For shiny items, two out of three are
+metal, giving about sixty-seven percent.
+
+30
+00:01:46,920 --> 00:01:51,260
+For mixed items, one out of two
+is metal, giving fifty percent.
+
+31
+00:01:51,710 --> 00:01:56,141
+We call the computer's estimated chance
+that its chosen answer is correct its
+
+32
+00:01:56,141 --> 00:01:57,350
+predicted confidence.
+
+33
+00:01:57,800 --> 00:02:02,273
+We will accept a temporary answer only
+when that confidence reaches at least
+
+34
+00:02:02,273 --> 00:02:02,920
+two-thirds.
+
+35
+00:02:03,370 --> 00:02:07,160
+In each round, we choose the photograph
+with the highest confidence.
+
+36
+00:02:07,610 --> 00:02:12,000
+When two photographs are tied, we choose
+the one that comes first in our list.
+
+37
+00:02:12,450 --> 00:02:16,310
+In the first round, the computer
+chooses the new matte photograph.
+
+38
+00:02:16,760 --> 00:02:19,723
+It predicts plastic with one
+hundred percent confidence,
+
+39
+00:02:19,723 --> 00:02:21,840
+so we give it a temporary Plastic label.
+
+40
+00:02:22,290 --> 00:02:26,430
+The matte group now contains eight
+photographs, all labelled plastic.
+
+41
+00:02:26,880 --> 00:02:30,250
+Its predicted chance of
+metal stays at zero percent.
+
+42
+00:02:30,700 --> 00:02:35,570
+In the second round, the computer
+chooses the first new shiny photograph.
+
+43
+00:02:36,020 --> 00:02:40,360
+Its confidence in Metal is two-thirds,
+which reaches our required level.
+
+44
+00:02:40,810 --> 00:02:44,020
+We give it a temporary Metal label
+and add it to the shiny group.
+
+45
+00:02:44,470 --> 00:02:49,010
+That group now contains four
+photographs, with three labelled metal.
+
+46
+00:02:49,460 --> 00:02:53,960
+Three out of four gives a new predicted
+chance of seventy-five percent.
+
+47
+00:02:54,410 --> 00:02:58,920
+In the third round, the computer
+chooses the remaining shiny photograph.
+
+48
+00:02:59,370 --> 00:03:02,610
+Its confidence in Metal is
+now seventy-five percent,
+
+49
+00:03:02,610 --> 00:03:05,040
+so it receives a temporary Metal label.
+
+50
+00:03:05,490 --> 00:03:10,150
+The shiny group now contains five
+photographs, with four labelled metal.
+
+51
+00:03:10,600 --> 00:03:14,670
+Four out of five gives a new
+predicted chance of eighty percent.
+
+52
+00:03:15,120 --> 00:03:19,877
+The remaining two mixed photographs still
+have only fifty percent confidence in
+
+53
+00:03:19,877 --> 00:03:20,720
+either answer.
+
+54
+00:03:21,170 --> 00:03:24,910
+Neither reaches our required level,
+so we stop without labelling them.
+
+55
+00:03:25,360 --> 00:03:30,160
+Our computer has grown its learning collection
+from twelve photographs to fifteen.
+
+56
+00:03:30,610 --> 00:03:33,210
+We can write its prediction
+rule as a short formula.
+
+57
+00:03:33,660 --> 00:03:36,971
+Predicted chance of metal equals
+the number labelled metal,
+
+58
+00:03:36,971 --> 00:03:40,730
+divided by the total number of
+labelled items with that appearance.
+
+59
+00:03:41,180 --> 00:03:46,283
+Notice that this calculation includes
+temporary labels as well as answers checked by
+
+60
+00:03:46,283 --> 00:03:46,830
+a worker.
+
+61
+00:03:47,280 --> 00:03:52,032
+Our separate checking photographs show
+that the average squared prediction error
+
+62
+00:03:52,032 --> 00:03:55,120
+fell from about nine hundredths
+to seven hundredths.
+
+63
+00:03:55,570 --> 00:04:01,233
+This approach is useful when collecting
+photographs is easy but obtaining human
+
+64
+00:04:01,233 --> 00:04:03,240
+labels is expensive or slow.
+
+65
+00:04:03,690 --> 00:04:08,050
+However, let's ask a worker to check
+the three temporary labels we created.
+
+66
+00:04:08,500 --> 00:04:13,347
+The worker confirms that the matte item
+is plastic and the first shiny item is
+
+67
+00:04:13,347 --> 00:04:13,720
+metal.
+
+68
+00:04:14,170 --> 00:04:17,040
+But the second shiny item
+is actually plastic.
+
+69
+00:04:17,490 --> 00:04:22,950
+Our computer used its own incorrect answer
+to strengthen its belief that shiny items
+
+70
+00:04:22,950 --> 00:04:23,600
+are metal.
+
+71
+00:04:24,050 --> 00:04:28,877
+That is why temporary labels must stay
+distinguishable from answers confirmed by a
+
+72
+00:04:28,877 --> 00:04:29,230
+human.
+
+73
+00:04:29,680 --> 00:04:30,259
+Remember:
+
+74
+00:04:30,259 --> 00:04:35,152
+semi-supervised learning can use unlabelled
+examples to improve predictions,
+
+75
+00:04:35,152 --> 00:04:37,920
+but it can also reinforce
+its own mistakes.

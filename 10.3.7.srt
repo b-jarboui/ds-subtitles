@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:04,620
+Can our clinic predict who will come
+from their age and how early they book?
+
+2
+00:00:05,070 --> 00:00:09,600
+Picture two strips on the screen,
+one marked in years and one in weeks.
+
+3
+00:00:10,050 --> 00:00:14,880
+The first strip marks patients' ages
+at twenty, forty, sixty and eighty.
+
+4
+00:00:15,330 --> 00:00:17,880
+The second marks how many
+weeks ahead they book.
+
+5
+00:00:18,330 --> 00:00:20,890
+Now draw a flexible line above each strip.
+
+6
+00:00:21,340 --> 00:00:24,443
+Each line shows how that fact
+moves a patient's score,
+
+7
+00:00:24,443 --> 00:00:26,340
+the number we turn into a chance.
+
+8
+00:00:26,790 --> 00:00:29,770
+The flat zero line marks
+no change to the score.
+
+9
+00:00:30,220 --> 00:00:32,360
+A point above zero raises the score.
+
+10
+00:00:32,810 --> 00:00:34,890
+A point below zero lowers the score.
+
+11
+00:00:35,340 --> 00:00:37,380
+Look at the line above the age strip.
+
+12
+00:00:37,830 --> 00:00:40,630
+From age twenty to sixty, the line rises.
+
+13
+00:00:41,080 --> 00:00:43,910
+By age eighty, the line
+has bent back down.
+
+14
+00:00:44,360 --> 00:00:48,690
+On the weeks strip, the line falls
+quickly at first, then gets flatter.
+
+15
+00:00:49,140 --> 00:00:53,140
+A ruler can only draw a straight
+line, so it cannot follow those bends.
+
+16
+00:00:53,590 --> 00:00:56,510
+A smooth curve has no
+sudden jumps or corners.
+
+17
+00:00:56,960 --> 00:00:59,640
+The computer can learn such
+a curve from past visits.
+
+18
+00:01:00,090 --> 00:01:04,830
+Age and weeks ahead are features, facts
+the clinic uses to make its prediction.
+
+19
+00:01:05,280 --> 00:01:09,410
+Let's see one small part of a fit
+using the four age changes as targets.
+
+20
+00:01:09,860 --> 00:01:14,590
+Start with a flat age curve at zero,
+so every target gets a guess of zero.
+
+21
+00:01:15,040 --> 00:01:20,560
+Square each gap by multiplying it by itself
+and add those squares to get the loss.
+
+22
+00:01:21,010 --> 00:01:23,320
+The loss is zero point seven six.
+
+23
+00:01:23,770 --> 00:01:25,950
+Move the curve halfway toward the targets.
+
+24
+00:01:26,400 --> 00:01:31,660
+At age sixty the guess rises to zero
+point three, still below zero point six.
+
+25
+00:01:32,110 --> 00:01:34,330
+The loss falls to zero point one nine.
+
+26
+00:01:34,780 --> 00:01:39,370
+Move the rest of the way, so the guess
+at age sixty reaches zero point six.
+
+27
+00:01:39,820 --> 00:01:43,630
+Now all four targets match, and
+the loss line settles at zero.
+
+28
+00:01:44,080 --> 00:01:47,810
+A full fit learns both curves
+from who came and who missed.
+
+29
+00:01:48,260 --> 00:01:51,810
+Start each patient's prediction
+at a score of one point one.
+
+30
+00:01:52,260 --> 00:01:54,790
+Meet a sixty-year-old
+who books one week ahead.
+
+31
+00:01:55,240 --> 00:01:58,670
+Find sixty on the age strip and
+look straight up to the curve.
+
+32
+00:01:59,120 --> 00:02:03,080
+At sixty, the age curve
+adds zero point six.
+
+33
+00:02:03,530 --> 00:02:06,480
+The score rises from one
+point one to one point seven.
+
+34
+00:02:06,930 --> 00:02:10,880
+At one week, the booking
+curve adds zero point five.
+
+35
+00:02:11,330 --> 00:02:13,250
+The score rises to two point two.
+
+36
+00:02:13,700 --> 00:02:18,389
+The S-shaped curve from logistic regression
+turns that score into about ninety
+
+37
+00:02:18,389 --> 00:02:18,870
+percent.
+
+38
+00:02:19,320 --> 00:02:22,200
+Now meet a twenty-year-old
+who books eight weeks ahead.
+
+39
+00:02:22,650 --> 00:02:24,380
+Start again at one point one.
+
+40
+00:02:24,830 --> 00:02:28,720
+At age twenty, the age curve
+takes away zero point six.
+
+41
+00:02:29,170 --> 00:02:31,310
+The score drops to zero point five.
+
+42
+00:02:31,760 --> 00:02:35,480
+At eight weeks, the booking
+curve takes away zero point five.
+
+43
+00:02:35,930 --> 00:02:40,270
+The score is now zero, which
+the S turns into fifty percent.
+
+44
+00:02:40,720 --> 00:02:43,350
+This rule is called a
+generalized additive model.
+
+45
+00:02:43,800 --> 00:02:46,850
+Additive means you add the
+changes from separate curves.
+
+46
+00:02:47,300 --> 00:02:50,989
+Generalized means the final
+translation can suit the outcome,
+
+47
+00:02:50,989 --> 00:02:52,440
+here a chance of coming.
+
+48
+00:02:52,890 --> 00:02:54,430
+Here is the rule in words.
+
+49
+00:02:54,880 --> 00:02:59,170
+Score equals starting score plus
+age change plus booking change.
+
+50
+00:02:59,620 --> 00:03:03,170
+Chance of coming equals the
+S-shaped translation of that score.
+
+51
+00:03:03,620 --> 00:03:08,090
+Use this model when the patterns can bend
+and you want to see what each fact adds.
+
+52
+00:03:08,540 --> 00:03:13,200
+For example, the age curve always gives
+the same score change at age twenty.
+
+53
+00:03:13,650 --> 00:03:19,260
+One trap is letting a curve follow every
+little rise and fall in the past records.
+
+54
+00:03:19,710 --> 00:03:23,840
+Some of those changes happen by chance
+and may disappear with new patients.
+
+55
+00:03:24,290 --> 00:03:27,840
+The model can add a cost for sharp
+bends, called a smoothness penalty.
+
+56
+00:03:28,290 --> 00:03:29,457
+During a full fit,
+
+57
+00:03:29,457 --> 00:03:33,930
+it balances that cost against how
+poorly it matches the past records.
+
+58
+00:03:34,380 --> 00:03:39,388
+A generalized additive model adds changes
+from smooth curves and translates the
+
+59
+00:03:39,388 --> 00:03:40,910
+score into a prediction.

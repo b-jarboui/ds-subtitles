@@ -1,0 +1,225 @@
+1
+00:00:00,800 --> 00:00:05,590
+How can our clinic estimate the share of
+patients still waiting as the weeks pass?
+
+2
+00:00:06,040 --> 00:00:09,010
+Put the eight wait bars from the
+last lesson back on the screen.
+
+3
+00:00:09,460 --> 00:00:12,140
+A closed end shows a follow-up visit.
+
+4
+00:00:12,590 --> 00:00:15,830
+An open end means we stop watching
+before seeing a follow-up.
+
+5
+00:00:16,280 --> 00:00:20,300
+All eight are waiting at the start, so
+draw the graph at one hundred percent.
+
+6
+00:00:20,750 --> 00:00:23,040
+Look just before Amal's visit in week two.
+
+7
+00:00:23,490 --> 00:00:26,800
+Eight patients are still waiting
+and the clinic can still see them.
+
+8
+00:00:27,250 --> 00:00:29,040
+This group is called the risk set,
+
+9
+00:00:29,040 --> 00:00:32,040
+the people still waiting and
+watched just before a visit.
+
+10
+00:00:32,490 --> 00:00:36,380
+Amal's follow-up is the event,
+the thing everyone is waiting for.
+
+11
+00:00:36,830 --> 00:00:39,640
+After that visit, seven of
+the eight stay waiting.
+
+12
+00:00:40,090 --> 00:00:42,980
+Keep seven of the eight equal
+parts of the starting height.
+
+13
+00:00:43,430 --> 00:00:46,610
+The line steps down to
+eighty-seven point five percent.
+
+14
+00:00:47,060 --> 00:00:51,930
+Before Badr's visit in week three, seven
+people are still waiting and watched.
+
+15
+00:00:52,380 --> 00:00:55,700
+Badr gets a visit, so six of
+those seven stay waiting.
+
+16
+00:00:56,150 --> 00:00:59,300
+Split the current height
+into seven equal parts.
+
+17
+00:00:59,750 --> 00:01:01,410
+Keep six of those seven parts.
+
+18
+00:01:01,860 --> 00:01:04,350
+The line steps down to
+seventy-five percent.
+
+19
+00:01:04,800 --> 00:01:07,310
+At week four, Chen's
+bar ends with an arrow.
+
+20
+00:01:07,760 --> 00:01:11,850
+We see no visit for Chen, so the
+line stays at seventy-five percent.
+
+21
+00:01:12,300 --> 00:01:14,800
+The risk set drops from
+six people to five.
+
+22
+00:01:15,250 --> 00:01:17,380
+In week six, Dina gets a follow-up.
+
+23
+00:01:17,830 --> 00:01:19,240
+Four of the five stay waiting.
+
+24
+00:01:19,690 --> 00:01:24,290
+Keep four fifths of seventy-five
+percent, which leaves sixty percent.
+
+25
+00:01:24,740 --> 00:01:28,720
+At week seven, the clinic stops
+watching Eli before seeing a visit.
+
+26
+00:01:29,170 --> 00:01:32,480
+Eli's open end leaves
+three patients under watch.
+
+27
+00:01:32,930 --> 00:01:36,780
+Again we see no follow-up at that
+open end, so the line stays level.
+
+28
+00:01:37,230 --> 00:01:39,450
+At week nine, Farah gets a follow-up.
+
+29
+00:01:39,900 --> 00:01:41,970
+Two of the three stay waiting.
+
+30
+00:01:42,420 --> 00:01:45,970
+Keep two thirds of sixty percent,
+which leaves forty percent.
+
+31
+00:01:46,420 --> 00:01:50,000
+At week twelve, both Gus
+and Hana reach open ends.
+
+32
+00:01:50,450 --> 00:01:52,690
+No patients stay under
+watch after that week.
+
+33
+00:01:53,140 --> 00:01:55,210
+The line ends at forty percent.
+
+34
+00:01:55,660 --> 00:01:58,590
+This staircase is called
+a Kaplan–Meier curve.
+
+35
+00:01:59,040 --> 00:02:03,160
+You may hear it called a survival curve,
+where survival here means still waiting.
+
+36
+00:02:03,610 --> 00:02:05,910
+Here is the rule for each step.
+
+37
+00:02:06,360 --> 00:02:11,547
+New waiting share equals old waiting share
+times the fraction of the risk set who
+
+38
+00:02:11,547 --> 00:02:12,380
+stay waiting.
+
+39
+00:02:12,830 --> 00:02:17,521
+Use the curve to estimate how many out of
+a hundred would still be waiting after a
+
+40
+00:02:17,521 --> 00:02:18,150
+given week.
+
+41
+00:02:18,600 --> 00:02:22,770
+The median wait is the first time
+the curve reaches half or less.
+
+42
+00:02:23,220 --> 00:02:26,210
+Here the curve first
+passes half in week nine.
+
+43
+00:02:26,660 --> 00:02:30,900
+One trap is counting four visits out of
+eight and saying half must still be waiting.
+
+44
+00:02:31,350 --> 00:02:35,602
+A patient with an open end still counts
+until the clinic stops watching that
+
+45
+00:02:35,602 --> 00:02:36,050
+patient.
+
+46
+00:02:36,500 --> 00:02:41,560
+We rely on those we still see to represent
+the waits of those who leave our view.
+
+47
+00:02:42,010 --> 00:02:47,796
+A Kaplan–Meier curve updates the waiting
+share at each visit using the people still
+
+48
+00:02:47,796 --> 00:02:49,190
+waiting and watched.

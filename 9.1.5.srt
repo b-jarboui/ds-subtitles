@@ -1,0 +1,210 @@
+1
+00:00:00,800 --> 00:00:05,790
+Suppose your roommate asks how much floor
+area the three listings have altogether.
+
+2
+00:00:06,240 --> 00:00:09,770
+Can the same table also give
+you their total building age?
+
+3
+00:00:10,220 --> 00:00:13,260
+Bring back the rows for A, B, and C.
+
+4
+00:00:13,710 --> 00:00:17,120
+Their area column reads
+three, six, and nine.
+
+5
+00:00:17,570 --> 00:00:20,950
+Their age column reads
+fourteen, two, and fourteen.
+
+6
+00:00:21,400 --> 00:00:25,560
+Picture lifting the area column
+off the page like a strip of paper.
+
+7
+00:00:26,010 --> 00:00:29,490
+Lay that strip across a
+fresh table so A comes first.
+
+8
+00:00:29,940 --> 00:00:32,200
+B goes next and C goes last.
+
+9
+00:00:32,650 --> 00:00:35,800
+Now lay the age strip underneath
+it in the same order.
+
+10
+00:00:36,250 --> 00:00:40,960
+In the fresh table, A has three in the
+top row and fourteen directly below.
+
+11
+00:00:41,410 --> 00:00:43,880
+Those two numbers now make a column for A.
+
+12
+00:00:44,330 --> 00:00:46,550
+B and C each have their own columns too.
+
+13
+00:00:47,000 --> 00:00:49,670
+The matrix is our
+rectangular table of numbers.
+
+14
+00:00:50,120 --> 00:00:54,895
+Turning every column into a row in its
+original order is called taking the
+
+15
+00:00:54,895 --> 00:00:55,540
+transpose.
+
+16
+00:00:55,990 --> 00:00:59,880
+The old table had three apartment
+rows and two feature columns.
+
+17
+00:01:00,330 --> 00:01:04,460
+The transpose has two feature
+rows and three apartment columns.
+
+18
+00:01:04,910 --> 00:01:08,790
+Now imagine you want each apartment
+counted once in each total.
+
+19
+00:01:09,240 --> 00:01:13,580
+Put a one for A, a one for B,
+and a one for C in a column.
+
+20
+00:01:14,030 --> 00:01:16,090
+Take the first row of the transpose.
+
+21
+00:01:16,540 --> 00:01:19,380
+Match the area for A to the one marked A.
+
+22
+00:01:19,830 --> 00:01:22,140
+Make the same match for B and for C.
+
+23
+00:01:22,590 --> 00:01:24,140
+Three times one gives three.
+
+24
+00:01:24,590 --> 00:01:26,200
+Six times one gives six.
+
+25
+00:01:26,650 --> 00:01:27,850
+Nine times one gives nine.
+
+26
+00:01:28,300 --> 00:01:31,030
+Together these give eighteen area chunks.
+
+27
+00:01:31,480 --> 00:01:32,870
+Move down to the age row.
+
+28
+00:01:33,320 --> 00:01:35,340
+Fourteen times one gives fourteen.
+
+29
+00:01:35,790 --> 00:01:37,110
+Two times one gives two.
+
+30
+00:01:37,560 --> 00:01:39,880
+The last fourteen times
+one gives fourteen.
+
+31
+00:01:40,330 --> 00:01:43,380
+Together these give thirty
+years of building age.
+
+32
+00:01:43,830 --> 00:01:46,163
+In each row we used a dot product,
+
+33
+00:01:46,163 --> 00:01:49,730
+multiplying matching entries
+and adding the results.
+
+34
+00:01:50,180 --> 00:01:53,990
+Each one keeps its apartment’s
+contribution at its original size.
+
+35
+00:01:54,440 --> 00:01:55,237
+In one line,
+
+36
+00:01:55,237 --> 00:02:00,220
+the transpose times the column of ones
+equals the column of feature totals.
+
+37
+00:02:00,670 --> 00:02:03,290
+The result has two rows and one column.
+
+38
+00:02:03,740 --> 00:02:07,210
+Read the area total on top
+and the age total underneath.
+
+39
+00:02:07,660 --> 00:02:11,770
+Use the transpose when the entries
+you need to combine sit down a column.
+
+40
+00:02:12,220 --> 00:02:14,990
+Watch out for reversing the
+order when you lay down a column.
+
+41
+00:02:15,440 --> 00:02:19,130
+Keep apartment A’s label with
+the first entry in each strip.
+
+42
+00:02:19,580 --> 00:02:22,960
+In Try it, move the area
+strip into its new row.
+
+43
+00:02:23,410 --> 00:02:26,850
+Then put the column of ones in
+place and check both totals.
+
+44
+00:02:27,300 --> 00:02:30,910
+Tap New data to try the swap
+with different listing values.
+
+45
+00:02:31,360 --> 00:02:36,076
+The transpose swaps rows and columns
+so our row calculation can add across
+
+46
+00:02:36,076 --> 00:02:37,860
+apartments for each feature.

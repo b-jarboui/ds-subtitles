@@ -1,0 +1,280 @@
+1
+00:00:00,800 --> 00:00:02,650
+Back to our bag of eight tiles.
+
+2
+00:00:03,100 --> 00:00:08,380
+Tiles one to five are blue. Tiles
+six, seven and eight are orange.
+
+3
+00:00:08,830 --> 00:00:13,160
+Until now, you pulled out just one
+tile. Now the game gets bigger.
+
+4
+00:00:13,610 --> 00:00:16,080
+You pull out a first tile,
+and keep it on the table.
+
+5
+00:00:16,530 --> 00:00:17,880
+Then you pull out a second tile.
+
+6
+00:00:18,330 --> 00:00:20,421
+The first tile does
+not go back in the bag.
+
+7
+00:00:20,421 --> 00:00:22,560
+This is called drawing
+without putting back.
+
+8
+00:00:23,010 --> 00:00:27,080
+Your friend asks: how many different
+ways can these two draws turn out?
+
+9
+00:00:27,530 --> 00:00:30,683
+To answer about chances, we
+first need to list the outcomes,
+
+10
+00:00:30,683 --> 00:00:32,470
+like at the start of this chapter.
+
+11
+00:00:32,920 --> 00:00:38,107
+Eight tiles is a lot to start with.
+Let's warm up with only three tiles: one,
+
+12
+00:00:38,107 --> 00:00:39,050
+two and three.
+
+13
+00:00:39,500 --> 00:00:42,480
+Let's draw every
+possibility as a small tree.
+
+14
+00:00:42,930 --> 00:00:47,510
+A tree here is a picture of choices.
+Each choice is a line, called a branch.
+
+15
+00:00:47,960 --> 00:00:52,630
+After each choice, a branch can split
+into new branches for the next choice.
+
+16
+00:00:53,080 --> 00:00:57,620
+The first tile could be one, two
+or three. That is three branches.
+
+17
+00:00:58,070 --> 00:01:02,043
+Say the first tile is one.
+Tiles two and three are left,
+
+18
+00:01:02,043 --> 00:01:04,100
+so two branches grow from it.
+
+19
+00:01:04,550 --> 00:01:07,140
+That gives one then two,
+and one then three.
+
+20
+00:01:07,590 --> 00:01:11,770
+If the first tile is two, we get
+two then one, and two then three.
+
+21
+00:01:12,220 --> 00:01:16,530
+If the first tile is three, we get
+three then one, and three then two.
+
+22
+00:01:16,980 --> 00:01:19,400
+Let's count the ends of the branches: six.
+
+23
+00:01:19,850 --> 00:01:24,330
+Look: one then two, and two then
+one, are counted as different.
+
+24
+00:01:24,780 --> 00:01:26,823
+That is because the order matters here.
+
+25
+00:01:26,823 --> 00:01:29,180
+Which tile came first
+is part of the outcome.
+
+26
+00:01:29,630 --> 00:01:32,930
+An ordered list of draws like
+this is called an arrangement.
+
+27
+00:01:33,380 --> 00:01:37,550
+Do you see a pattern? Three branches,
+and each one splits into two.
+
+28
+00:01:38,000 --> 00:01:43,110
+Three times two makes six. Multiplying
+saves us from drawing the whole tree.
+
+29
+00:01:43,560 --> 00:01:45,050
+Now back to all eight tiles.
+
+30
+00:01:45,500 --> 00:01:47,640
+For the first tile,
+there are eight choices.
+
+31
+00:01:48,090 --> 00:01:50,870
+Whatever comes out, seven
+tiles are left in the bag.
+
+32
+00:01:51,320 --> 00:01:53,520
+So there are seven choices
+for the second tile.
+
+33
+00:01:53,970 --> 00:01:57,540
+Picture eight branches, and
+each one splits into seven.
+
+34
+00:01:57,990 --> 00:02:00,360
+Eight times seven makes fifty-six.
+
+35
+00:02:00,810 --> 00:02:03,980
+So there are fifty-six different
+arrangements of two tiles.
+
+36
+00:02:04,430 --> 00:02:06,480
+Now the short version, in one line.
+
+37
+00:02:06,930 --> 00:02:10,263
+Number of arrangements equals
+the choices for the first draw,
+
+38
+00:02:10,263 --> 00:02:12,340
+times the choices for the second draw.
+
+39
+00:02:12,790 --> 00:02:16,660
+With no putting back, each draw has
+one choice fewer than the draw before.
+
+40
+00:02:17,110 --> 00:02:18,670
+Now we can answer chance questions.
+
+41
+00:02:19,120 --> 00:02:23,370
+At each draw, every tile still
+in the bag is equally likely.
+
+42
+00:02:23,820 --> 00:02:27,080
+So each of the fifty-six
+arrangements is equally likely.
+
+43
+00:02:27,530 --> 00:02:31,221
+What is the chance of pulling
+tile one first, then tile two?
+
+44
+00:02:31,221 --> 00:02:33,620
+It is one arrangement out of fifty-six.
+
+45
+00:02:34,070 --> 00:02:36,110
+And the chance that both tiles are orange?
+
+46
+00:02:36,560 --> 00:02:41,850
+For the first tile, there are three orange
+choices. Then two orange tiles are left.
+
+47
+00:02:42,300 --> 00:02:44,530
+Three times two makes six arrangements.
+
+48
+00:02:44,980 --> 00:02:49,170
+So the chance is six out of fifty-six.
+That is a little more than one in ten.
+
+49
+00:02:49,620 --> 00:02:52,894
+What is counting arrangements
+for? Whenever order matters,
+
+50
+00:02:52,894 --> 00:02:54,700
+and nothing can be picked twice.
+
+51
+00:02:55,150 --> 00:02:57,374
+For example: from eight runners,
+
+52
+00:02:57,374 --> 00:03:01,890
+how many ways can first and second
+place be given out? Fifty-six.
+
+53
+00:03:02,340 --> 00:03:05,930
+Here is a common trap: forgetting
+that the first tile is gone.
+
+54
+00:03:06,380 --> 00:03:09,955
+If you say eight times eight,
+you count draws like "tile three,
+
+55
+00:03:09,955 --> 00:03:11,260
+then tile three again".
+
+56
+00:03:11,710 --> 00:03:15,660
+But that cannot happen, because
+tile three is already on the table.
+
+57
+00:03:16,110 --> 00:03:18,720
+Eight times eight would be
+sixty-four, which is too many.
+
+58
+00:03:19,170 --> 00:03:24,290
+In the next lesson, we will grab two tiles
+together, so the order no longer matters.
+
+59
+00:03:24,740 --> 00:03:29,724
+In one sentence: to count ordered draws,
+multiply the choices at each step,
+
+60
+00:03:29,724 --> 00:03:31,850
+with one choice fewer each time.

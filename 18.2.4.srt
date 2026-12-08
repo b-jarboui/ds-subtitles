@@ -1,0 +1,314 @@
+1
+00:00:00,800 --> 00:00:05,897
+Imagine our pottery studio is training
+its variational autoencoder to rebuild a
+
+2
+00:00:05,897 --> 00:00:06,220
+bowl.
+
+3
+00:00:06,670 --> 00:00:10,210
+Look at the bowl with measurements
+of two, three and five.
+
+4
+00:00:10,660 --> 00:00:14,570
+The encoder receives these measurements
+through its network of neurons.
+
+5
+00:00:15,020 --> 00:00:18,740
+The encoder describes a distribution
+of possible latent values.
+
+6
+00:00:19,190 --> 00:00:21,820
+This time, the distribution
+has a mean of one.
+
+7
+00:00:22,270 --> 00:00:25,220
+Its standard deviation is zero point five.
+
+8
+00:00:25,670 --> 00:00:28,169
+Remember, the mean controls the centre,
+
+9
+00:00:28,169 --> 00:00:31,180
+and the standard deviation
+controls the spread.
+
+10
+00:00:31,630 --> 00:00:35,760
+We sample a latent value from this
+distribution and send it into the decoder.
+
+11
+00:00:36,210 --> 00:00:40,450
+The decoder adds three to the latent
+value to find the rim measurement.
+
+12
+00:00:40,900 --> 00:00:45,990
+The difference between the original rim and
+the rebuilt rim contributes to our loss.
+
+13
+00:00:46,440 --> 00:00:47,414
+During training,
+
+14
+00:00:47,414 --> 00:00:52,160
+we want this loss to help the encoder
+improve its mean and standard deviation.
+
+15
+00:00:52,610 --> 00:00:57,024
+But how do we separate the effect of
+random choices from the effect of changing
+
+16
+00:00:57,024 --> 00:00:58,030
+these two numbers?
+
+17
+00:00:58,480 --> 00:01:03,157
+Imagine moving a group of dots together
+without changing their positions relative to
+
+18
+00:01:03,157 --> 00:01:03,770
+each other.
+
+19
+00:01:04,220 --> 00:01:08,180
+We can also spread the dots further
+apart without moving their centre.
+
+20
+00:01:08,630 --> 00:01:12,160
+We can use these same two movements
+to create our latent values.
+
+21
+00:01:12,610 --> 00:01:16,580
+First, draw a separate bell-shaped
+distribution with a mean of zero.
+
+22
+00:01:17,030 --> 00:01:20,120
+Give this distribution a
+standard deviation of one.
+
+23
+00:01:20,570 --> 00:01:22,900
+We call this a standard
+normal distribution.
+
+24
+00:01:23,350 --> 00:01:27,030
+Here, a random number drawn from
+this distribution is our noise.
+
+25
+00:01:27,480 --> 00:01:30,620
+The noise does not depend on the
+numbers produced by the encoder.
+
+26
+00:01:31,070 --> 00:01:34,220
+Now watch how we turn this
+noise into a latent value.
+
+27
+00:01:34,670 --> 00:01:37,200
+First, consider a noise
+number of negative one.
+
+28
+00:01:37,650 --> 00:01:42,340
+Multiply negative one by our standard
+deviation of zero point five.
+
+29
+00:01:42,790 --> 00:01:47,750
+This gives negative zero point five, reducing
+the distance from the centre by half.
+
+30
+00:01:48,200 --> 00:01:51,110
+Now add our mean of one,
+moving the dot to the right.
+
+31
+00:01:51,560 --> 00:01:53,930
+Our latent value is zero point five.
+
+32
+00:01:54,380 --> 00:01:58,840
+The decoder adds three, giving a
+rim measurement of three point five.
+
+33
+00:01:59,290 --> 00:02:03,670
+With a noise number of zero, the same
+calculation gives a latent value of one.
+
+34
+00:02:04,120 --> 00:02:07,040
+The decoder produces a
+rim measurement of four.
+
+35
+00:02:07,490 --> 00:02:12,360
+With a noise number of one, the calculation
+gives a latent value of one point five.
+
+36
+00:02:12,810 --> 00:02:16,170
+The decoder produces a rim
+measurement of four point five.
+
+37
+00:02:16,620 --> 00:02:22,020
+Look at our three latent values: zero
+point five, one, and one point five.
+
+38
+00:02:22,470 --> 00:02:27,490
+This way of creating latent values from
+separate noise is called reparameterization.
+
+39
+00:02:27,940 --> 00:02:32,160
+Now keep the same three noise numbers
+while changing the encoder's mean.
+
+40
+00:02:32,610 --> 00:02:35,550
+Increase the mean from
+one to one point two five.
+
+41
+00:02:36,000 --> 00:02:40,500
+Watch all three latent values move
+to the right by zero point two five.
+
+42
+00:02:40,950 --> 00:02:46,080
+They become zero point seven five, one
+point two five, and one point seven five.
+
+43
+00:02:46,530 --> 00:02:47,931
+Return the mean to one,
+
+44
+00:02:47,931 --> 00:02:51,890
+then increase the standard deviation
+from zero point five to one.
+
+45
+00:02:52,340 --> 00:02:55,570
+Our three latent values
+become zero, one and two.
+
+46
+00:02:56,020 --> 00:02:59,350
+The dots move further apart,
+but their centre stays at one.
+
+47
+00:02:59,800 --> 00:03:03,010
+We can now describe these
+movements using one formula.
+
+48
+00:03:03,460 --> 00:03:08,773
+Let z represent the latent value, m
+the mean, s the standard deviation,
+
+49
+00:03:08,773 --> 00:03:09,970
+and e the noise.
+
+50
+00:03:10,420 --> 00:03:13,080
+Z equals m plus s times e.
+
+51
+00:03:13,530 --> 00:03:18,215
+A local gradient tells us how much the
+latent value moves when we nudge one other
+
+52
+00:03:18,215 --> 00:03:18,620
+number.
+
+53
+00:03:19,070 --> 00:03:23,350
+With the noise fixed, the local
+gradient for the mean is always one.
+
+54
+00:03:23,800 --> 00:03:27,930
+The local gradient for the standard
+deviation is equal to the noise number.
+
+55
+00:03:28,380 --> 00:03:33,593
+These local gradients tell the network how
+changes in the encoder affect the latent
+
+56
+00:03:33,593 --> 00:03:33,970
+value.
+
+57
+00:03:34,420 --> 00:03:37,502
+Watch the gradient travel
+backwards from the loss,
+
+58
+00:03:37,502 --> 00:03:40,030
+through the decoder and into the encoder.
+
+59
+00:03:40,480 --> 00:03:44,590
+The gradient can now pass through the
+calculation that creates the latent value.
+
+60
+00:03:45,040 --> 00:03:49,496
+Reparameterization helps the encoder learn
+both the centre and the spread of its
+
+61
+00:03:49,496 --> 00:03:50,610
+latent distribution.
+
+62
+00:03:51,060 --> 00:03:54,570
+But separating the noise does
+not remove the randomness.
+
+63
+00:03:55,020 --> 00:03:55,975
+During training,
+
+64
+00:03:55,975 --> 00:04:00,630
+we draw fresh noise numbers so the encoder
+learns from many different choices.
+
+65
+00:04:01,080 --> 00:04:05,489
+Remember: reparameterization separates
+random noise from learned numbers,
+
+66
+00:04:05,489 --> 00:04:08,690
+allowing the network to
+learn through random choices.

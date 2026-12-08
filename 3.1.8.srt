@@ -1,0 +1,208 @@
+1
+00:00:00,800 --> 00:00:04,310
+The owner asks: how much did
+each shop sell in January?
+
+2
+00:00:04,760 --> 00:00:10,240
+Our table has six rows, one for each order
+line. The owner wants just two numbers.
+
+3
+00:00:10,690 --> 00:00:13,210
+First, each row needs its money value.
+
+4
+00:00:13,660 --> 00:00:17,860
+The money from one row is the copies
+times the price. We call it the amount.
+
+5
+00:00:18,310 --> 00:00:24,240
+Order one oh one, line one: two copies
+at ten dollars. Two times ten is twenty.
+
+6
+00:00:24,690 --> 00:00:27,490
+Line two: one copy at twenty. Twenty.
+
+7
+00:00:27,940 --> 00:00:31,740
+Order one oh two: one
+copy at fifteen. Fifteen.
+
+8
+00:00:32,190 --> 00:00:36,900
+Order one oh three, line one:
+one copy at twenty. Twenty.
+
+9
+00:00:37,350 --> 00:00:40,600
+Line two: two copies at fifteen. Thirty.
+
+10
+00:00:41,050 --> 00:00:45,200
+Order one oh four: one copy
+at twenty-five. Twenty-five.
+
+11
+00:00:45,650 --> 00:00:48,090
+Now let's sort the rows
+into two piles, by shop.
+
+12
+00:00:48,540 --> 00:00:53,530
+The North pile gets four rows:
+twenty, twenty, twenty, and thirty.
+
+13
+00:00:53,980 --> 00:00:57,720
+The South pile gets two rows:
+fifteen and twenty-five.
+
+14
+00:00:58,170 --> 00:01:00,760
+Each pile is called a
+group. We grouped by store.
+
+15
+00:01:01,210 --> 00:01:02,410
+Now we add up each pile.
+
+16
+00:01:02,860 --> 00:01:09,350
+North: twenty plus twenty is forty. Plus
+twenty is sixty. Plus thirty is ninety.
+
+17
+00:01:09,800 --> 00:01:12,810
+South: fifteen plus twenty-five is forty.
+
+18
+00:01:13,260 --> 00:01:17,760
+Six rows have become two rows:
+North ninety, South forty.
+
+19
+00:01:18,210 --> 00:01:22,740
+Turning many values into one summary
+number is called aggregation.
+
+20
+00:01:23,190 --> 00:01:28,540
+Here the summary is a sum. It could also
+be a count, a mean, or the largest value.
+
+21
+00:01:28,990 --> 00:01:32,310
+Doing it once for each group
+is called grouped aggregation.
+
+22
+00:01:32,760 --> 00:01:35,540
+It is like counting the cash in
+each till at the end of the day.
+
+23
+00:01:35,990 --> 00:01:39,648
+Let's check: ninety plus forty
+makes one hundred and thirty.
+
+24
+00:01:39,648 --> 00:01:42,270
+The same total as
+before. Nothing was lost.
+
+25
+00:01:42,720 --> 00:01:47,875
+In SQL, we write: SELECT store, SUM
+of copies times price, FROM sales,
+
+26
+00:01:47,875 --> 00:01:48,980
+GROUP BY store.
+
+27
+00:01:49,430 --> 00:01:54,300
+SUM means add up. GROUP BY store means
+make one group, one pile, for each store.
+
+28
+00:01:54,750 --> 00:01:59,860
+In everyday words: split the rows by store,
+then add up the amounts in each pile.
+
+29
+00:02:00,310 --> 00:02:05,550
+The result has a new grain. One row now
+stands for one store, not one order line.
+
+30
+00:02:06,000 --> 00:02:11,095
+Grouped aggregation is how most reports
+are built: sales per shop, visits per day,
+
+31
+00:02:11,095 --> 00:02:12,400
+complaints per route.
+
+32
+00:02:12,850 --> 00:02:15,380
+It answers questions that
+start with "for each".
+
+33
+00:02:15,830 --> 00:02:18,530
+Here is a common trap:
+adding up the wrong column.
+
+34
+00:02:18,980 --> 00:02:21,590
+Suppose we add the price
+instead of the amount.
+
+35
+00:02:22,040 --> 00:02:26,490
+North would get ten plus twenty plus
+twenty plus fifteen: sixty-five.
+
+36
+00:02:26,940 --> 00:02:31,140
+But North really made ninety. The price
+forgets how many copies were sold.
+
+37
+00:02:31,590 --> 00:02:35,045
+So always ask: what does one
+value in this column mean,
+
+38
+00:02:35,045 --> 00:02:36,930
+and does adding it make sense?
+
+39
+00:02:37,380 --> 00:02:40,823
+One more thing: the detail is
+gone. From the two totals,
+
+40
+00:02:40,823 --> 00:02:42,790
+you can no longer see each sale.
+
+41
+00:02:43,240 --> 00:02:47,100
+Next, we will meet a way to add
+things up while keeping every row.
+
+42
+00:02:47,550 --> 00:02:48,652
+In one sentence:
+
+43
+00:02:48,652 --> 00:02:53,958
+grouped aggregation sorts rows into
+groups and summarises each group with one
+
+44
+00:02:53,958 --> 00:02:54,440
+number.

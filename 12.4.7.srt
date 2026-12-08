@@ -1,0 +1,312 @@
+1
+00:00:00,800 --> 00:00:05,050
+Imagine your repair team wants to
+catch every pump that is about to fail.
+
+2
+00:00:05,500 --> 00:00:08,740
+But your workers have limited
+time to investigate alerts.
+
+3
+00:00:09,190 --> 00:00:12,410
+Can you catch more failures without
+wasting too much of their time?
+
+4
+00:00:12,860 --> 00:00:14,880
+Let's bring back our
+twelve water pump cards.
+
+5
+00:00:15,330 --> 00:00:18,960
+Pump one has a predicted failure
+chance of ninety percent.
+
+6
+00:00:19,410 --> 00:00:22,960
+Pumps two and three each
+have a sixty percent chance.
+
+7
+00:00:23,410 --> 00:00:27,340
+Pumps four, five, and six each
+have a thirty percent chance.
+
+8
+00:00:27,790 --> 00:00:30,950
+The remaining six pumps each
+have a ten percent chance.
+
+9
+00:00:31,400 --> 00:00:35,660
+During the next ten hours, only
+pumps two and four actually fail.
+
+10
+00:00:36,110 --> 00:00:40,730
+We mark those two pumps with red diamonds
+and the other ten with green circles.
+
+11
+00:00:41,180 --> 00:00:45,100
+Notice how few pumps actually fail
+compared with the whole group.
+
+12
+00:00:45,550 --> 00:00:49,070
+Let's arrange the cards from the
+highest predicted chance to the lowest.
+
+13
+00:00:49,520 --> 00:00:53,990
+Imagine a sliding gate that lets more
+alerts through as we lower our threshold.
+
+14
+00:00:54,440 --> 00:00:57,870
+For every position of the gate,
+we will ask two questions.
+
+15
+00:00:58,320 --> 00:01:00,620
+First, what share of
+our alerts are correct?
+
+16
+00:01:01,070 --> 00:01:03,300
+Remember, we call this share precision.
+
+17
+00:01:03,750 --> 00:01:06,860
+Second, what share of the
+real failures do we catch?
+
+18
+00:01:07,310 --> 00:01:08,420
+We call this share recall.
+
+19
+00:01:08,870 --> 00:01:13,465
+Let's draw a picture with recall along the
+horizontal line and precision along the
+
+20
+00:01:13,465 --> 00:01:14,250
+vertical line.
+
+21
+00:01:14,700 --> 00:01:17,510
+Both lines run from zero
+to one hundred percent.
+
+22
+00:01:17,960 --> 00:01:20,820
+We begin with an alert
+threshold of ninety percent.
+
+23
+00:01:21,270 --> 00:01:24,800
+Only pump one receives a bell,
+but it did not actually fail.
+
+24
+00:01:25,250 --> 00:01:29,160
+None of our alerts are correct,
+so precision is zero percent.
+
+25
+00:01:29,610 --> 00:01:33,720
+We catch neither failure, so
+recall is also zero percent.
+
+26
+00:01:34,170 --> 00:01:36,780
+We place our first dot in
+the bottom-left corner.
+
+27
+00:01:37,230 --> 00:01:39,860
+Now let's lower the
+threshold to sixty percent.
+
+28
+00:01:40,310 --> 00:01:42,680
+Pumps two and three receive bells too.
+
+29
+00:01:43,130 --> 00:01:45,209
+One of our three alerts is correct,
+
+30
+00:01:45,209 --> 00:01:48,120
+giving a precision of
+about thirty-three percent.
+
+31
+00:01:48,570 --> 00:01:52,500
+We catch one of the two failures,
+giving a recall of fifty percent.
+
+32
+00:01:52,950 --> 00:01:56,930
+Our next dot sits at fifty percent across
+and about thirty-three percent up.
+
+33
+00:01:57,380 --> 00:01:59,950
+Now let's lower the
+threshold to thirty percent.
+
+34
+00:02:00,400 --> 00:02:03,360
+Pumps four, five, and
+six receive bells too.
+
+35
+00:02:03,810 --> 00:02:08,870
+Two of our six alerts are correct, so
+precision stays at about thirty-three percent.
+
+36
+00:02:09,320 --> 00:02:13,510
+We now catch both failures, so
+recall rises to one hundred percent.
+
+37
+00:02:13,960 --> 00:02:17,600
+Our next dot moves all the way to the
+right, staying at the same height.
+
+38
+00:02:18,050 --> 00:02:22,550
+Finally, we lower the threshold to
+ten percent, giving every pump a bell.
+
+39
+00:02:23,000 --> 00:02:25,415
+Only two of our twelve alerts are correct,
+
+40
+00:02:25,415 --> 00:02:28,060
+so precision falls to
+about seventeen percent.
+
+41
+00:02:28,510 --> 00:02:32,480
+We still catch both failures, so
+recall remains at one hundred percent.
+
+42
+00:02:32,930 --> 00:02:35,950
+Our last dot moves down,
+staying at the right edge.
+
+43
+00:02:36,400 --> 00:02:38,870
+Let's connect these dots in
+the order we placed them.
+
+44
+00:02:39,320 --> 00:02:42,420
+This picture is called a
+precision–recall curve.
+
+45
+00:02:42,870 --> 00:02:45,760
+Each dot comes from the same
+two formulas we learned earlier.
+
+46
+00:02:46,210 --> 00:02:48,781
+Precision equals the
+number of caught failures,
+
+47
+00:02:48,781 --> 00:02:50,860
+divided by the total number of alerts.
+
+48
+00:02:51,310 --> 00:02:53,821
+Recall equals the number
+of caught failures,
+
+49
+00:02:53,821 --> 00:02:56,390
+divided by the total
+number of real failures.
+
+50
+00:02:56,840 --> 00:03:00,750
+Notice the height of our last
+dot, at about seventeen percent.
+
+51
+00:03:01,200 --> 00:03:04,610
+That is also the share of all
+twelve pumps that actually failed.
+
+52
+00:03:05,060 --> 00:03:08,909
+Alerts chosen without useful
+information would, on average,
+
+53
+00:03:08,909 --> 00:03:10,540
+have this same precision.
+
+54
+00:03:10,990 --> 00:03:14,740
+We draw a horizontal line at that
+height as a reference for comparison.
+
+55
+00:03:15,190 --> 00:03:17,992
+Ideally, we want our curve
+near the upper-right corner,
+
+56
+00:03:17,992 --> 00:03:19,470
+where both measures are high.
+
+57
+00:03:19,920 --> 00:03:24,683
+Use a precision–recall curve to compare
+alert settings or prediction tools,
+
+58
+00:03:24,683 --> 00:03:27,160
+especially when real failures are rare.
+
+59
+00:03:27,610 --> 00:03:32,570
+But be careful: at our thirty percent
+threshold, we catch every failure.
+
+60
+00:03:33,020 --> 00:03:36,150
+Even so, four of our six
+alerts are false alarms.
+
+61
+00:03:36,600 --> 00:03:41,400
+And if we raise the threshold to one hundred
+percent, we receive no alerts at all.
+
+62
+00:03:41,850 --> 00:03:47,530
+With no alerts to check, precision cannot
+be calculated, even though recall is zero.
+
+63
+00:03:47,980 --> 00:03:48,568
+Remember:
+
+64
+00:03:48,568 --> 00:03:53,986
+a precision–recall curve shows how trustworthy
+our alerts remain as we try to catch
+
+65
+00:03:53,986 --> 00:03:54,900
+more failures.

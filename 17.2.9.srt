@@ -1,0 +1,302 @@
+1
+00:00:00,800 --> 00:00:04,980
+Imagine our neural network is learning
+to read the digits on parcel labels.
+
+2
+00:00:05,430 --> 00:00:09,410
+Here are two training cards,
+showing the digits zero and one.
+
+3
+00:00:09,860 --> 00:00:14,620
+We send both pictures through our network,
+with its layers of connected neurons.
+
+4
+00:00:15,070 --> 00:00:18,510
+Let us watch one neuron in a layer
+between the input and the output.
+
+5
+00:00:18,960 --> 00:00:19,471
+Remember:
+
+6
+00:00:19,471 --> 00:00:23,900
+a layer between the input layer and the
+output layer is called a hidden layer.
+
+7
+00:00:24,350 --> 00:00:28,710
+For the picture of zero, our chosen
+neuron gives an activation of two.
+
+8
+00:00:29,160 --> 00:00:33,490
+For the picture of one, the same
+neuron gives an activation of six.
+
+9
+00:00:33,940 --> 00:00:36,910
+Let us place these two
+activations on a number line.
+
+10
+00:00:37,360 --> 00:00:42,270
+As the weights change during training,
+these activations can also change in size.
+
+11
+00:00:42,720 --> 00:00:46,950
+Can we keep the activations at a more
+useful size while the network learns?
+
+12
+00:00:47,400 --> 00:00:52,313
+Imagine moving the number line so that
+the center of our two activations becomes
+
+13
+00:00:52,313 --> 00:00:52,620
+zero.
+
+14
+00:00:53,070 --> 00:00:56,740
+Then imagine changing the distance
+between the marks on the number line.
+
+15
+00:00:57,190 --> 00:01:01,770
+Our two activations keep their order,
+but their center and spread change.
+
+16
+00:01:02,220 --> 00:01:04,650
+We can do something
+similar inside our network.
+
+17
+00:01:05,100 --> 00:01:09,090
+We use the activations from a small
+group of training cards, called a batch.
+
+18
+00:01:09,540 --> 00:01:13,790
+We move their center to zero and
+adjust how far the activations spread.
+
+19
+00:01:14,240 --> 00:01:16,810
+This method is called batch normalization.
+
+20
+00:01:17,260 --> 00:01:21,980
+Let us see exactly how batch normalization
+works with our two activations.
+
+21
+00:01:22,430 --> 00:01:25,640
+First, we find their mean,
+which is their fair share.
+
+22
+00:01:26,090 --> 00:01:27,570
+Two plus six gives eight.
+
+23
+00:01:28,020 --> 00:01:30,140
+Eight divided by two gives four.
+
+24
+00:01:30,590 --> 00:01:31,600
+Our mean is four.
+
+25
+00:01:32,050 --> 00:01:35,010
+Now we subtract this mean
+from each activation.
+
+26
+00:01:35,460 --> 00:01:37,700
+Two minus four gives negative two.
+
+27
+00:01:38,150 --> 00:01:40,630
+Six minus four gives positive two.
+
+28
+00:01:41,080 --> 00:01:45,660
+Look at our number line: both activations
+are now equally far from zero.
+
+29
+00:01:46,110 --> 00:01:50,210
+We call these the centered activations
+because their mean is now zero.
+
+30
+00:01:50,660 --> 00:01:55,340
+Next, we want to measure how far
+these activations spread around zero.
+
+31
+00:01:55,790 --> 00:01:58,960
+We multiply each centered
+activation by itself.
+
+32
+00:01:59,410 --> 00:02:02,570
+Negative two times
+negative two gives four.
+
+33
+00:02:03,020 --> 00:02:06,350
+Positive two times positive
+two also gives four.
+
+34
+00:02:06,800 --> 00:02:08,510
+We find the mean of these squares.
+
+35
+00:02:08,960 --> 00:02:12,870
+Four plus four gives eight, and
+eight divided by two gives four.
+
+36
+00:02:13,320 --> 00:02:15,290
+This mean square is called the variance.
+
+37
+00:02:15,740 --> 00:02:18,530
+Now we find the square root
+of four, which is two.
+
+38
+00:02:18,980 --> 00:02:22,050
+We call this measure of spread
+the standard deviation.
+
+39
+00:02:22,500 --> 00:02:26,810
+Finally, we divide each centered
+activation by this measure of spread.
+
+40
+00:02:27,260 --> 00:02:30,360
+Negative two divided by
+two gives negative one.
+
+41
+00:02:30,810 --> 00:02:34,190
+Positive two divided by
+two gives positive one.
+
+42
+00:02:34,640 --> 00:02:39,878
+Our activations have changed from two and
+six to about negative one and positive
+
+43
+00:02:39,878 --> 00:02:40,140
+one.
+
+44
+00:02:40,590 --> 00:02:44,850
+The network can also learn a multiplier
+and a number to add after this step.
+
+45
+00:02:45,300 --> 00:02:49,730
+For our example, the multiplier is
+one and the number to add is zero.
+
+46
+00:02:50,180 --> 00:02:54,710
+So our normalized activations stay
+about negative one and positive one.
+
+47
+00:02:55,160 --> 00:02:59,740
+Watch these new activations travel forward
+through the next connections in our
+
+48
+00:02:59,740 --> 00:03:00,210
+network.
+
+49
+00:03:00,660 --> 00:03:04,510
+We can now write the normalization
+step in one short formula.
+
+50
+00:03:04,960 --> 00:03:09,245
+Normalized activation equals the
+activation minus the batch mean,
+
+51
+00:03:09,245 --> 00:03:12,080
+divided by the adjusted
+standard deviation.
+
+52
+00:03:12,530 --> 00:03:17,018
+We adjust the standard deviation by adding
+a tiny positive number to the variance
+
+53
+00:03:17,018 --> 00:03:18,680
+before taking its square root.
+
+54
+00:03:19,130 --> 00:03:23,460
+Without this adjustment, two equal
+activations would make us divide by zero.
+
+55
+00:03:23,910 --> 00:03:29,100
+With this adjustment, two equal activations
+both become zero after normalization.
+
+56
+00:03:29,550 --> 00:03:34,350
+Batch normalization helps keep the
+activations inside a network at a more stable
+
+57
+00:03:34,350 --> 00:03:35,610
+size during training.
+
+58
+00:03:36,060 --> 00:03:38,400
+This can help the network
+learn more smoothly.
+
+59
+00:03:38,850 --> 00:03:43,490
+But a very small batch can give us an
+unreliable picture of the mean and spread.
+
+60
+00:03:43,940 --> 00:03:45,378
+When making predictions,
+
+61
+00:03:45,378 --> 00:03:50,410
+batch normalization normally uses mean and
+variance estimates saved during training.
+
+62
+00:03:50,860 --> 00:03:51,416
+Remember:
+
+63
+00:03:51,416 --> 00:03:56,609
+batch normalization centers activations and
+adjusts their spread to help the network
+
+64
+00:03:56,609 --> 00:03:56,980
+learn.

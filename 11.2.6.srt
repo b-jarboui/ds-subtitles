@@ -1,0 +1,234 @@
+1
+00:00:00,800 --> 00:00:03,780
+How many people should you put on
+the Christmas and New Year shifts?
+
+2
+00:00:04,230 --> 00:00:07,350
+Look at the six cyan Saturday
+counts that you have so far.
+
+3
+00:00:07,800 --> 00:00:10,730
+Leave both holiday dots hidden
+until the guesses are ready.
+
+4
+00:00:11,180 --> 00:00:13,910
+Replay the latest two
+steps from Holt’s method.
+
+5
+00:00:14,360 --> 00:00:18,130
+Week five was expected to have
+twenty-four rooms and had twenty-four.
+
+6
+00:00:18,580 --> 00:00:21,210
+With a gap of zero, the
+new level was twenty-four.
+
+7
+00:00:21,660 --> 00:00:23,670
+The trend stayed at one room per week.
+
+8
+00:00:24,120 --> 00:00:27,800
+Week six was expected to have
+twenty-five rooms but had twenty-nine.
+
+9
+00:00:28,250 --> 00:00:31,260
+The real count was four
+rooms above the guess.
+
+10
+00:00:31,710 --> 00:00:35,450
+Moving halfway toward the
+dot left a gap of two rooms.
+
+11
+00:00:35,900 --> 00:00:40,900
+After week six the level is twenty-seven
+and the trend is two rooms per week.
+
+12
+00:00:41,350 --> 00:00:46,110
+Draw stairs that start at twenty-seven
+and rise by two rooms at each step.
+
+13
+00:00:46,560 --> 00:00:49,080
+The first step reaches
+twenty-nine for Christmas.
+
+14
+00:00:49,530 --> 00:00:52,020
+The next step reaches
+thirty-one for New Year.
+
+15
+00:00:52,470 --> 00:00:56,900
+Now picture a small stack of room
+blocks on top of each holiday step.
+
+16
+00:00:57,350 --> 00:01:02,270
+Those blocks stand for the extra rooms the
+hotel usually fills during each holiday.
+
+17
+00:01:02,720 --> 00:01:05,990
+A recurring bump like this
+is called a seasonal extra.
+
+18
+00:01:06,440 --> 00:01:10,100
+Earlier records give Christmas
+an extra of four rooms.
+
+19
+00:01:10,550 --> 00:01:12,850
+They give New Year an extra of two rooms.
+
+20
+00:01:13,300 --> 00:01:17,970
+The ordinary autumn weeks have no
+holiday blocks, so their extra is zero.
+
+21
+00:01:18,420 --> 00:01:23,050
+Keeping a level, a trend and a
+seasonal extra is called Holt–Winters.
+
+22
+00:01:23,500 --> 00:01:26,220
+Put the four Christmas blocks
+on top of twenty-nine.
+
+23
+00:01:26,670 --> 00:01:29,690
+The amber Christmas forecast
+reaches thirty-three.
+
+24
+00:01:30,140 --> 00:01:32,550
+Put the two New Year blocks
+on top of thirty-one.
+
+25
+00:01:33,000 --> 00:01:37,990
+The amber New Year forecast also reaches
+thirty-three, one week farther right.
+
+26
+00:01:38,440 --> 00:01:39,086
+In words,
+
+27
+00:01:39,086 --> 00:01:45,120
+forecast equals level plus trend times weeks
+ahead plus the matching seasonal extra.
+
+28
+00:01:45,570 --> 00:01:48,670
+Now reveal the Christmas
+dot at thirty-five rooms.
+
+29
+00:01:49,120 --> 00:01:51,900
+The forecast for Christmas
+was two rooms low.
+
+30
+00:01:52,350 --> 00:01:55,580
+Set the New Year forecast
+aside until that week ends.
+
+31
+00:01:56,030 --> 00:01:59,270
+Use the new Christmas count to
+update the Christmas extra.
+
+32
+00:01:59,720 --> 00:02:04,110
+Our Christmas staircase reached
+twenty-nine before any holiday blocks.
+
+33
+00:02:04,560 --> 00:02:07,140
+The real dot stands six
+rooms above that step.
+
+34
+00:02:07,590 --> 00:02:10,890
+Those six rooms give us a new
+reading of the Christmas extra.
+
+35
+00:02:11,340 --> 00:02:14,700
+Compare that new reading of
+six with the old extra of four.
+
+36
+00:02:15,150 --> 00:02:18,760
+Move one room from four toward
+six, which takes you halfway.
+
+37
+00:02:19,210 --> 00:02:22,370
+The Christmas extra becomes
+five for the next Christmas.
+
+38
+00:02:22,820 --> 00:02:26,320
+The update cuts the gap to the
+new reading from two rooms to one.
+
+39
+00:02:26,770 --> 00:02:27,283
+In words,
+
+40
+00:02:27,283 --> 00:02:31,790
+the new extra is halfway between the old
+extra and the gap above the staircase.
+
+41
+00:02:32,240 --> 00:02:36,270
+The level and trend also keep
+updating as new counts arrive.
+
+42
+00:02:36,720 --> 00:02:41,290
+To update the level, first remove the
+old Christmas extra from the real count.
+
+43
+00:02:41,740 --> 00:02:45,570
+After New Year ends, reveal
+its real count of thirty-three.
+
+44
+00:02:46,020 --> 00:02:49,660
+It matches the New Year forecast
+we made at the end of week six.
+
+45
+00:02:50,110 --> 00:02:54,700
+Use this method when you have a steady
+direction and a bump that tends to return.
+
+46
+00:02:55,150 --> 00:03:00,010
+The trap is to treat a one-time event during
+Christmas as a lasting holiday pattern.
+
+47
+00:03:00,460 --> 00:03:05,370
+Holt–Winters steps forward from the current
+level and adds an extra that can change
+
+48
+00:03:05,370 --> 00:03:06,080
+each season.

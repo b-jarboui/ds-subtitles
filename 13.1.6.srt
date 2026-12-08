@@ -1,0 +1,369 @@
+1
+00:00:00,800 --> 00:00:05,379
+Imagine we want our fruit sorter to find
+its own dividing line between plums and
+
+2
+00:00:05,379 --> 00:00:05,780
+apples.
+
+3
+00:00:06,230 --> 00:00:08,137
+Instead of choosing a line ourselves,
+
+4
+00:00:08,137 --> 00:00:11,280
+could we learn one from the
+measurements of our known fruits?
+
+5
+00:00:11,730 --> 00:00:15,420
+Here are our four plums and four
+apples on the familiar drawing.
+
+6
+00:00:15,870 --> 00:00:20,230
+Weight increases from left to right,
+and hue increases from bottom to top.
+
+7
+00:00:20,680 --> 00:00:24,338
+Each horizontal grid space
+represents fifty grams,
+
+8
+00:00:24,338 --> 00:00:27,850
+and each vertical space
+represents one hue step.
+
+9
+00:00:28,300 --> 00:00:31,670
+Look at the four plums,
+shown as purple circles.
+
+10
+00:00:32,120 --> 00:00:36,050
+They gather around a spot at one
+hundred grams, with a hue of three.
+
+11
+00:00:36,500 --> 00:00:40,659
+The four apples gather around
+another spot, at three hundred grams,
+
+12
+00:00:40,659 --> 00:00:41,900
+with a hue of three.
+
+13
+00:00:42,350 --> 00:00:44,700
+Let's mark each spot with a glowing cross.
+
+14
+00:00:45,150 --> 00:00:49,750
+We find these spots by calculating the
+mean weight and mean hue of each group.
+
+15
+00:00:50,200 --> 00:00:53,090
+Each cross represents
+the centre of its group.
+
+16
+00:00:53,540 --> 00:00:56,840
+Now imagine a circle growing
+outwards from each centre.
+
+17
+00:00:57,290 --> 00:01:02,170
+The plum circle reaches all four
+plums after growing by one grid space.
+
+18
+00:01:02,620 --> 00:01:07,460
+The apple circle needs to grow by two
+grid spaces to reach all four apples.
+
+19
+00:01:07,910 --> 00:01:10,300
+The apples are more spread
+out than the plums.
+
+20
+00:01:10,750 --> 00:01:14,620
+The amount by which measurements differ
+from their centre is called their spread.
+
+21
+00:01:15,070 --> 00:01:20,105
+Imagine our machine treats both fruit
+types as having the same overall pattern of
+
+22
+00:01:20,105 --> 00:01:20,540
+spread.
+
+23
+00:01:20,990 --> 00:01:24,716
+With equally common fruit types
+and the same circular spread,
+
+24
+00:01:24,716 --> 00:01:27,770
+neither group has an
+advantage at equal distances.
+
+25
+00:01:28,220 --> 00:01:32,610
+So let's draw a line halfway between
+their centres, at two hundred grams.
+
+26
+00:01:33,060 --> 00:01:36,393
+Everything to the left is
+closer to the plum centre,
+
+27
+00:01:36,393 --> 00:01:40,110
+and everything to the right is
+closer to the apple centre.
+
+28
+00:01:40,560 --> 00:01:44,580
+This approach is called linear
+discriminant analysis, or LDA.
+
+29
+00:01:45,030 --> 00:01:46,224
+Linear means straight,
+
+30
+00:01:46,224 --> 00:01:49,750
+and discriminant refers to
+distinguishing one group from another.
+
+31
+00:01:50,200 --> 00:01:52,610
+But how does the machine
+calculate that shared spread?
+
+32
+00:01:53,060 --> 00:01:57,130
+Let's look at how far each plum
+lies horizontally from its centre.
+
+33
+00:01:57,580 --> 00:02:03,250
+Their horizontal distances are one,
+one, zero, and zero grid spaces.
+
+34
+00:02:03,700 --> 00:02:09,430
+Multiplying each distance by itself
+gives one, one, zero, and zero.
+
+35
+00:02:09,880 --> 00:02:12,320
+Adding these squared distances gives two.
+
+36
+00:02:12,770 --> 00:02:16,010
+Dividing by the four plums
+gives zero point five.
+
+37
+00:02:16,460 --> 00:02:19,400
+This fitted measure of spread
+is called the variance.
+
+38
+00:02:19,850 --> 00:02:25,010
+Repeating the calculation vertically gives
+the same variance of zero point five.
+
+39
+00:02:25,460 --> 00:02:31,270
+For the apples, the horizontal distances
+from their centre are two, two, zero,
+
+40
+00:02:31,270 --> 00:02:31,940
+and zero.
+
+41
+00:02:32,390 --> 00:02:37,420
+Squaring and adding gives eight, and
+dividing by four gives a variance of two.
+
+42
+00:02:37,870 --> 00:02:40,780
+The vertical variance
+for apples is also two.
+
+43
+00:02:41,230 --> 00:02:43,474
+To find the shared horizontal variance,
+
+44
+00:02:43,474 --> 00:02:46,350
+we combine the squared
+distances from both groups.
+
+45
+00:02:46,800 --> 00:02:52,590
+Two plus eight gives ten, and dividing by
+all eight fruits gives one point two five.
+
+46
+00:02:53,040 --> 00:02:57,540
+Repeating this vertically gives the same
+shared variance of one point two five.
+
+47
+00:02:57,990 --> 00:03:02,430
+We also check whether weight and hue
+tend to move together within each group.
+
+48
+00:03:02,880 --> 00:03:05,124
+This measurement is called covariance,
+
+49
+00:03:05,124 --> 00:03:09,670
+and here it is zero because each fruit
+differs from its centre along only one
+
+50
+00:03:09,670 --> 00:03:10,260
+direction.
+
+51
+00:03:10,710 --> 00:03:14,648
+Our fitted groups therefore have
+equal spread in both directions,
+
+52
+00:03:14,648 --> 00:03:16,890
+with no preferred diagonal direction.
+
+53
+00:03:17,340 --> 00:03:21,662
+Now our unknown fruit arrives,
+weighing one hundred and fifty grams,
+
+54
+00:03:21,662 --> 00:03:22,870
+with a hue of four.
+
+55
+00:03:23,320 --> 00:03:27,600
+It sits one grid space right and one
+grid space above the plum centre.
+
+56
+00:03:28,050 --> 00:03:32,240
+Its squared distance from that
+centre is one plus one, giving two.
+
+57
+00:03:32,690 --> 00:03:37,760
+It sits three grid spaces left and
+one grid space above the apple centre.
+
+58
+00:03:38,210 --> 00:03:42,210
+Its squared distance from that
+centre is nine plus one, giving ten.
+
+59
+00:03:42,660 --> 00:03:47,592
+Dividing both squared distances by the
+shared variance gives one point six for plum
+
+60
+00:03:47,592 --> 00:03:48,780
+and eight for apple.
+
+61
+00:03:49,230 --> 00:03:53,460
+The plum has the smaller adjusted
+distance, so our machine predicts plum.
+
+62
+00:03:53,910 --> 00:03:57,434
+For our equal, circular
+spreads, the formula is:
+
+63
+00:03:57,434 --> 00:04:02,500
+adjusted distance equals squared
+distance divided by shared variance.
+
+64
+00:04:02,950 --> 00:04:04,826
+When spreads have other shapes,
+
+65
+00:04:04,826 --> 00:04:08,940
+LDA also uses their covariance to
+adjust how distances are measured.
+
+66
+00:04:09,390 --> 00:04:13,498
+This tool is useful for learning a straight
+dividing line from known groups and
+
+67
+00:04:13,498 --> 00:04:15,110
+their shared pattern of spread.
+
+68
+00:04:15,560 --> 00:04:19,455
+But forcing groups to share one
+pattern can hide important differences,
+
+69
+00:04:19,455 --> 00:04:21,540
+like our apples being more spread out.
+
+70
+00:04:21,990 --> 00:04:26,860
+In Try it, drag the known fruits and
+watch their centres, shared spread,
+
+71
+00:04:26,860 --> 00:04:29,160
+and dividing line update together.
+
+72
+00:04:29,610 --> 00:04:34,817
+First, place the unknown fruit at one
+hundred and fifty grams and hue four,
+
+73
+00:04:34,817 --> 00:04:36,900
+and check its predicted label.
+
+74
+00:04:37,350 --> 00:04:41,900
+Next, move it until its adjusted
+distances from both centres are equal.
+
+75
+00:04:42,350 --> 00:04:47,398
+Press New data to explore fresh fruit
+groups and see how their measurements shape
+
+76
+00:04:47,398 --> 00:04:48,520
+the dividing line.
+
+77
+00:04:48,970 --> 00:04:53,338
+Remember: LDA learns a straight
+decision boundary using group centres,
+
+78
+00:04:53,338 --> 00:04:57,020
+starting probabilities, and a
+shared description of spread.

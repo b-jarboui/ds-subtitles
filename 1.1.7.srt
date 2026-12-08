@@ -1,0 +1,263 @@
+1
+00:00:00,800 --> 00:00:04,710
+Here is our café table again,
+with its six morning orders.
+
+2
+00:00:05,160 --> 00:00:09,005
+Some customers leave with their
+drink. This is called takeaway.
+
+3
+00:00:09,005 --> 00:00:11,080
+Others stay and drink in the café.
+
+4
+00:00:11,530 --> 00:00:14,810
+The owner wonders: how much
+of our business is takeaway?
+
+5
+00:00:15,260 --> 00:00:18,770
+The last column answers
+yes or no for each order.
+
+6
+00:00:19,220 --> 00:00:22,800
+Let's draw each order as a cup.
+A filled cup is a takeaway order.
+
+7
+00:00:23,250 --> 00:00:27,530
+Order one: yes. Order two:
+no. Order three: yes.
+
+8
+00:00:27,980 --> 00:00:32,300
+Order four: no. Order
+five: yes. Order six: no.
+
+9
+00:00:32,750 --> 00:00:37,220
+Let's count the filled cups: one,
+two, three. Three takeaway orders.
+
+10
+00:00:37,670 --> 00:00:42,450
+But is three a lot? Three out of six is
+very different from three out of a hundred.
+
+11
+00:00:42,900 --> 00:00:45,780
+So one number is not enough.
+Three, compared with what?
+
+12
+00:00:46,230 --> 00:00:52,020
+One way: compare takeaway with staying.
+Three filled cups, and three empty cups.
+
+13
+00:00:52,470 --> 00:00:54,971
+Pair each filled cup with an empty one.
+
+14
+00:00:54,971 --> 00:00:57,920
+There is one takeaway
+for each one that stays.
+
+15
+00:00:58,370 --> 00:01:01,840
+Comparing one part with
+another part is called a ratio.
+
+16
+00:01:01,840 --> 00:01:03,670
+Here the ratio is one to one.
+
+17
+00:01:04,120 --> 00:01:07,460
+The other way: compare the takeaway
+orders with all the orders.
+
+18
+00:01:07,910 --> 00:01:11,730
+The takeaway orders are the part. All
+six orders together are the whole.
+
+19
+00:01:12,180 --> 00:01:15,618
+We write the part on top, the
+whole below, and a line between.
+
+20
+00:01:15,618 --> 00:01:17,060
+This is called a fraction.
+
+21
+00:01:17,510 --> 00:01:21,380
+Three on top, six below. We
+read it as three out of six.
+
+22
+00:01:21,830 --> 00:01:26,300
+Can we say it in an easier way? Let's
+slide the three filled cups together.
+
+23
+00:01:26,750 --> 00:01:31,050
+Now the six cups make two equal
+piles, with three cups in each pile.
+
+24
+00:01:31,500 --> 00:01:35,330
+The takeaway cups fill one pile
+out of two. That is one half.
+
+25
+00:01:35,780 --> 00:01:39,760
+Three out of six and one out
+of two are the same amount.
+
+26
+00:01:40,210 --> 00:01:43,560
+So we can answer the owner: half of
+the morning orders were takeaway.
+
+27
+00:01:44,010 --> 00:01:49,110
+Next, picture the same half with a bigger
+whole: a square of a hundred small boxes.
+
+28
+00:01:49,560 --> 00:01:52,730
+We fill half of them: fifty
+boxes out of one hundred.
+
+29
+00:01:53,180 --> 00:01:57,830
+Saying how many out of a hundred is called
+a percentage. Per cent means per hundred.
+
+30
+00:01:58,280 --> 00:02:02,870
+So one half is fifty percent. We
+write fifty, then the percent sign.
+
+31
+00:02:03,320 --> 00:02:07,661
+Imagine a bigger café down the
+street. It had twenty-five orders,
+
+32
+00:02:07,661 --> 00:02:09,130
+and ten were takeaway.
+
+33
+00:02:09,580 --> 00:02:13,150
+Ten sounds like more than our three.
+But their whole is bigger too.
+
+34
+00:02:13,600 --> 00:02:18,035
+Let's turn their whole into a hundred.
+Picture four cafés just like theirs:
+
+35
+00:02:18,035 --> 00:02:19,040
+a hundred orders.
+
+36
+00:02:19,490 --> 00:02:24,750
+Each one has ten takeaways. So the
+four have ten, twenty, thirty, forty.
+
+37
+00:02:25,200 --> 00:02:28,910
+They have forty out of a hundred:
+forty percent. We have fifty.
+
+38
+00:02:29,360 --> 00:02:32,730
+So a larger part of our orders
+are takeaway. But remember,
+
+39
+00:02:32,730 --> 00:02:34,590
+ours comes from only six orders.
+
+40
+00:02:35,040 --> 00:02:38,615
+This is what a percentage is for.
+With the same whole, a hundred,
+
+41
+00:02:38,615 --> 00:02:40,430
+different groups can be compared.
+
+42
+00:02:40,880 --> 00:02:43,190
+Last, the short rule in numbers.
+
+43
+00:02:43,640 --> 00:02:48,788
+The line in a fraction means divided
+by. Three divided by six is one half,
+
+44
+00:02:48,788 --> 00:02:50,110
+as the cups showed.
+
+45
+00:02:50,560 --> 00:02:53,907
+Then multiply by one hundred,
+to count out of a hundred.
+
+46
+00:02:53,907 --> 00:02:55,760
+One half of a hundred is fifty.
+
+47
+00:02:56,210 --> 00:03:00,870
+In one line: percent equals part,
+divided by whole, times one hundred.
+
+48
+00:03:01,320 --> 00:03:05,930
+Here is the trap. A percentage does not
+tell you how many orders were counted.
+
+49
+00:03:06,380 --> 00:03:09,030
+Our fifty percent comes
+from only six orders.
+
+50
+00:03:09,480 --> 00:03:13,080
+Suppose one customer who stayed
+had chosen takeaway instead.
+
+51
+00:03:13,530 --> 00:03:18,500
+Then it is four out of six. A calculator
+says that is about sixty-seven percent.
+
+52
+00:03:18,950 --> 00:03:25,060
+One single customer moved us from fifty
+to sixty-seven. Small groups jump easily.
+
+53
+00:03:25,510 --> 00:03:28,860
+So when you hear a percentage,
+ask: out of how many?
+
+54
+00:03:29,310 --> 00:03:32,390
+In short: a fraction
+compares part with whole,
+
+55
+00:03:32,390 --> 00:03:35,270
+and a percentage uses
+a whole of a hundred.

@@ -1,0 +1,286 @@
+1
+00:00:00,800 --> 00:00:02,470
+Back to our six plant beds at noon.
+
+2
+00:00:02,920 --> 00:00:09,180
+Beds one, three, four and six gave nineteen,
+thirty-one, nineteen and thirty-one.
+
+3
+00:00:09,630 --> 00:00:13,260
+Beds two and five are missing,
+because of random radio glitches.
+
+4
+00:00:13,710 --> 00:00:17,290
+Last time, we filled both gaps
+with the mean, twenty-five.
+
+5
+00:00:17,740 --> 00:00:20,290
+The mean stayed right,
+but the spread shrank,
+
+6
+00:00:20,290 --> 00:00:22,500
+and the data looked too sure of itself.
+
+7
+00:00:22,950 --> 00:00:27,940
+The real problem: we pretended to know
+the missing values exactly. We don't.
+
+8
+00:00:28,390 --> 00:00:32,758
+Here is a better idea. Instead of one
+guess, let's make several different,
+
+9
+00:00:32,758 --> 00:00:33,880
+believable guesses.
+
+10
+00:00:34,330 --> 00:00:39,120
+Believable means: they look like the
+readings we did see. Some cool, some warm.
+
+11
+00:00:39,580 --> 00:00:42,340
+A believable guess is
+called a plausible value.
+
+12
+00:00:42,790 --> 00:00:47,240
+Let's make three copies of the table,
+each with different plausible fills.
+
+13
+00:00:47,690 --> 00:00:50,590
+Copy one fills seventeen and twenty-seven.
+
+14
+00:00:51,040 --> 00:00:53,530
+Copy two fills twenty-one and twenty-nine.
+
+15
+00:00:53,980 --> 00:00:57,180
+Copy three fills twenty-three
+and thirty-three.
+
+16
+00:00:57,630 --> 00:01:01,800
+Now we find the mean in each
+copy, the same way every time.
+
+17
+00:01:02,250 --> 00:01:04,740
+The real readings always
+add up to one hundred.
+
+18
+00:01:05,190 --> 00:01:05,750
+Copy one:
+
+19
+00:01:05,750 --> 00:01:10,420
+one hundred plus seventeen plus
+twenty-seven is one hundred and forty-four.
+
+20
+00:01:10,870 --> 00:01:13,230
+Divided by six, that is twenty-four.
+
+21
+00:01:13,680 --> 00:01:18,550
+Copy two: one hundred plus twenty-one plus
+twenty-nine is one hundred and fifty.
+
+22
+00:01:19,000 --> 00:01:21,100
+Divided by six, twenty-five.
+
+23
+00:01:21,550 --> 00:01:22,240
+Copy three:
+
+24
+00:01:22,240 --> 00:01:27,070
+one hundred plus twenty-three plus
+thirty-three is one hundred and fifty-six.
+
+25
+00:01:27,520 --> 00:01:29,370
+Divided by six, twenty-six.
+
+26
+00:01:29,820 --> 00:01:34,680
+Three copies, three answers:
+twenty-four, twenty-five and twenty-six.
+
+27
+00:01:35,130 --> 00:01:38,990
+Step one: our best estimate is
+the average of the three answers.
+
+28
+00:01:39,440 --> 00:01:43,629
+Twenty-four plus twenty-five
+plus twenty-six is seventy-five.
+
+29
+00:01:43,629 --> 00:01:46,720
+Seventy-five divided by
+three is twenty-five.
+
+30
+00:01:47,170 --> 00:01:50,724
+Step two: look at how much
+the answers disagree. Here,
+
+31
+00:01:50,724 --> 00:01:55,660
+from twenty-four to twenty-six: one
+degree below and one above twenty-five.
+
+32
+00:01:56,110 --> 00:01:58,629
+That disagreement comes
+only from the gaps.
+
+33
+00:01:58,629 --> 00:02:01,910
+It is how much we don't know
+because values are missing.
+
+34
+00:02:02,360 --> 00:02:06,810
+Remember uncertainty: how far our
+estimate might be from the truth.
+
+35
+00:02:07,260 --> 00:02:12,593
+Every estimate already has some uncertainty,
+because readings vary from bed to bed.
+
+36
+00:02:12,593 --> 00:02:14,520
+Call it the usual uncertainty.
+
+37
+00:02:14,970 --> 00:02:20,186
+Multiple imputation adds the disagreement
+between copies on top of the usual
+
+38
+00:02:20,186 --> 00:02:21,010
+uncertainty.
+
+39
+00:02:21,460 --> 00:02:24,095
+So the final answer is
+twenty-five degrees,
+
+40
+00:02:24,095 --> 00:02:26,730
+with a slightly wider
+uncertainty interval.
+
+41
+00:02:27,180 --> 00:02:32,740
+This method is called multiple imputation.
+Multiple means many fills instead of one.
+
+42
+00:02:33,190 --> 00:02:37,495
+In real work, computers make five
+to twenty copies, not three,
+
+43
+00:02:37,495 --> 00:02:39,370
+with fills drawn at random.
+
+44
+00:02:39,820 --> 00:02:45,650
+In short: fill the gaps several plausible
+ways, analyse each copy, then combine.
+
+45
+00:02:46,100 --> 00:02:51,290
+Analyse each copy means: do the same
+calculation on each copy, here the mean.
+
+46
+00:02:51,740 --> 00:02:54,570
+The estimate is the average
+of the copies' answers.
+
+47
+00:02:55,020 --> 00:02:58,411
+The total uncertainty is
+the usual uncertainty,
+
+48
+00:02:58,411 --> 00:03:01,080
+plus the disagreement between copies.
+
+49
+00:03:01,530 --> 00:03:04,875
+Compare with mean imputation.
+It also says twenty-five,
+
+50
+00:03:04,875 --> 00:03:07,490
+but with no sign that
+anything was missing.
+
+51
+00:03:07,940 --> 00:03:13,530
+Multiple imputation says twenty-five
+too, but honestly shows the extra doubt.
+
+52
+00:03:13,980 --> 00:03:17,122
+What is it for? Reporting an
+estimate from data with gaps,
+
+53
+00:03:17,122 --> 00:03:19,560
+without pretending the
+gaps were never there.
+
+54
+00:03:20,010 --> 00:03:24,661
+Here is a common trap: averaging
+the filled tables into one table,
+
+55
+00:03:24,661 --> 00:03:26,070
+then analysing that.
+
+56
+00:03:26,520 --> 00:03:30,510
+That throws away the disagreement,
+and you are back to false certainty.
+
+57
+00:03:30,960 --> 00:03:34,481
+And the fills must be plausible.
+If the gaps are not random,
+
+58
+00:03:34,481 --> 00:03:36,300
+the fills must account for why.
+
+59
+00:03:36,750 --> 00:03:38,020
+In one sentence:
+
+60
+00:03:38,020 --> 00:03:44,051
+several believable fills turn our doubt
+about missing values into an honest,
+
+61
+00:03:44,051 --> 00:03:45,480
+wider uncertainty.

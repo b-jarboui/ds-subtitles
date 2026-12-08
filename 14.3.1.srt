@@ -1,0 +1,322 @@
+1
+00:00:00,800 --> 00:00:05,270
+Imagine you join a group of people
+who taste and compare different teas.
+
+2
+00:00:05,720 --> 00:00:10,220
+The group gives each tea twelve
+scores, one for each taste or smell.
+
+3
+00:00:10,670 --> 00:00:14,030
+Each taste or smell we score
+is called an attribute.
+
+4
+00:00:14,480 --> 00:00:17,470
+A score of zero means you
+cannot notice that attribute.
+
+5
+00:00:17,920 --> 00:00:21,280
+A score of ten means the
+attribute is very strong.
+
+6
+00:00:21,730 --> 00:00:23,950
+Here are the scores for
+eight different teas.
+
+7
+00:00:24,400 --> 00:00:28,440
+Look at tea A, starting with
+its floral and jasmine smells.
+
+8
+00:00:28,890 --> 00:00:30,640
+The scores are one and three.
+
+9
+00:00:31,090 --> 00:00:32,660
+The next four scores are all two.
+
+10
+00:00:33,110 --> 00:00:34,970
+The last six scores are all three.
+
+11
+00:00:35,420 --> 00:00:37,800
+Now look at all eight teas, side by side.
+
+12
+00:00:38,250 --> 00:00:41,910
+Notice how the first six scores
+tend to rise and fall together.
+
+13
+00:00:42,360 --> 00:00:45,560
+The last six scores also
+rise and fall together.
+
+14
+00:00:46,010 --> 00:00:50,610
+Can we use these shared patterns to
+describe each tea with fewer numbers?
+
+15
+00:00:51,060 --> 00:00:56,790
+First, find the mean, or fair share, of
+each attribute across the eight teas.
+
+16
+00:00:57,240 --> 00:00:59,820
+For every attribute, the mean is five.
+
+17
+00:01:00,270 --> 00:01:02,410
+Now subtract five from every score.
+
+18
+00:01:02,860 --> 00:01:07,010
+For tea A, the first two scores
+become minus four and minus two.
+
+19
+00:01:07,460 --> 00:01:11,310
+The next four become minus three,
+and the last six become minus two.
+
+20
+00:01:11,760 --> 00:01:16,090
+Zero now marks the mean, rather than
+the absence of a taste or smell.
+
+21
+00:01:16,540 --> 00:01:19,010
+This process is called centering the data.
+
+22
+00:01:19,460 --> 00:01:22,520
+Let's draw a map to see the
+two large shared patterns.
+
+23
+00:01:22,970 --> 00:01:26,800
+The horizontal position is the mean
+of the first six centered scores.
+
+24
+00:01:27,250 --> 00:01:31,360
+The vertical position is the mean
+of the last six centered scores.
+
+25
+00:01:31,810 --> 00:01:35,210
+Tea A sits three steps to
+the left and two steps down.
+
+26
+00:01:35,660 --> 00:01:38,870
+Place the other seven teas
+on the map in the same way.
+
+27
+00:01:39,320 --> 00:01:42,710
+We now have four corners,
+with two teas at each corner.
+
+28
+00:01:43,160 --> 00:01:47,590
+The small differences between floral
+and jasmine are not visible on this map.
+
+29
+00:01:48,040 --> 00:01:53,816
+Draw a line through the center and imagine
+each dot casting a shadow directly onto
+
+30
+00:01:53,816 --> 00:01:54,450
+the line.
+
+31
+00:01:54,900 --> 00:01:58,050
+Turn the line slowly and
+watch how the shadows move.
+
+32
+00:01:58,500 --> 00:02:02,110
+We want to find the direction where
+these shadows have the greatest spread.
+
+33
+00:02:02,560 --> 00:02:06,520
+To measure spread, we square each
+shadow's distance from the center.
+
+34
+00:02:06,970 --> 00:02:10,460
+Squaring a number means
+multiplying that number by itself.
+
+35
+00:02:10,910 --> 00:02:15,380
+The mean of these squared distances is
+called the variance along that direction.
+
+36
+00:02:15,830 --> 00:02:19,560
+On our map, the horizontal
+direction has the greatest variance.
+
+37
+00:02:20,010 --> 00:02:23,283
+But the original scores
+contain twelve attributes,
+
+38
+00:02:23,283 --> 00:02:25,640
+so we must also consider all twelve.
+
+39
+00:02:26,090 --> 00:02:28,138
+Along the first shared direction,
+
+40
+00:02:28,138 --> 00:02:32,980
+each of the first six attributes contributes
+a change of three or minus three.
+
+41
+00:02:33,430 --> 00:02:34,960
+Three times three makes nine.
+
+42
+00:02:35,410 --> 00:02:38,360
+Adding six copies of
+nine gives fifty-four.
+
+43
+00:02:38,810 --> 00:02:43,390
+Every tea has this same squared distance
+along the first shared direction,
+
+44
+00:02:43,390 --> 00:02:45,370
+giving a variance of fifty-four.
+
+45
+00:02:45,820 --> 00:02:48,093
+Along the second shared direction,
+
+46
+00:02:48,093 --> 00:02:52,170
+each of the last six attributes
+contributes two or minus two.
+
+47
+00:02:52,620 --> 00:02:56,580
+Two times two makes four, and six
+copies of four make twenty-four.
+
+48
+00:02:57,030 --> 00:03:01,885
+The remaining pattern contains opposite
+changes of one in the floral and jasmine
+
+49
+00:03:01,885 --> 00:03:02,310
+scores.
+
+50
+00:03:02,760 --> 00:03:05,250
+One times one plus one
+times one makes two.
+
+51
+00:03:05,700 --> 00:03:10,480
+These three separate directions have
+variances of fifty-four, twenty-four and two.
+
+52
+00:03:10,930 --> 00:03:15,810
+The eight teas contain all combinations
+of these three changes equally often.
+
+53
+00:03:16,260 --> 00:03:21,090
+Mixing these directions therefore gives
+a variance no greater than fifty-four.
+
+54
+00:03:21,540 --> 00:03:25,530
+The direction with the greatest variance
+is called the first principal component.
+
+55
+00:03:25,980 --> 00:03:30,551
+The second principal component finds the
+greatest remaining variance at a right
+
+56
+00:03:30,551 --> 00:03:31,650
+angle to the first.
+
+57
+00:03:32,100 --> 00:03:32,422
+Here,
+
+58
+00:03:32,422 --> 00:03:37,760
+the second principal component describes
+the last six attributes changing together.
+
+59
+00:03:38,210 --> 00:03:43,260
+Our formula for variance along a direction
+is: sum of squared centered positions,
+
+60
+00:03:43,260 --> 00:03:45,130
+divided by the number of teas.
+
+61
+00:03:45,580 --> 00:03:50,260
+Finding these directions is called
+principal component analysis, or PCA.
+
+62
+00:03:50,710 --> 00:03:55,547
+Use PCA when many attributes change together
+and you want fewer numbers to describe
+
+63
+00:03:55,547 --> 00:03:56,130
+your data.
+
+64
+00:03:56,580 --> 00:03:57,210
+Be careful:
+
+65
+00:03:57,210 --> 00:04:01,905
+the direction with the greatest variance
+is not always the most important for your
+
+66
+00:04:01,905 --> 00:04:02,420
+question.
+
+67
+00:04:02,870 --> 00:04:03,453
+Remember:
+
+68
+00:04:03,453 --> 00:04:08,566
+principal components describe the largest
+patterns of change in many attributes
+
+69
+00:04:08,566 --> 00:04:09,860
+using fewer numbers.

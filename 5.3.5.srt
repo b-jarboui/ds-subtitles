@@ -1,0 +1,246 @@
+1
+00:00:00,800 --> 00:00:05,510
+In real life, the depot cannot watch
+ten thousand parcels before deciding.
+
+2
+00:00:05,960 --> 00:00:09,343
+Each morning it checks a small
+batch: just four parcels.
+
+3
+00:00:09,343 --> 00:00:11,760
+A batch is a small group taken together.
+
+4
+00:00:12,210 --> 00:00:15,840
+It works out the mean delay of those
+four. This is called the batch mean.
+
+5
+00:00:16,290 --> 00:00:19,100
+Our question: how much can
+one batch mean be trusted?
+
+6
+00:00:19,550 --> 00:00:24,650
+Let's simulate the first batch.
+Thirty, zero, twenty and zero minutes.
+
+7
+00:00:25,100 --> 00:00:29,166
+The total is fifty. Fifty divided
+by four is twelve point five.
+
+8
+00:00:29,166 --> 00:00:31,490
+The batch mean is twelve point five.
+
+9
+00:00:31,940 --> 00:00:38,770
+Second batch: ten, zero, ten and twenty.
+Total forty, so the batch mean is ten.
+
+10
+00:00:39,220 --> 00:00:44,000
+Third batch: ten, thirty,
+twenty and zero. Total sixty,
+
+11
+00:00:44,000 --> 00:00:46,520
+so the batch mean is fifteen.
+
+12
+00:00:46,970 --> 00:00:51,760
+Three batches, three different means:
+twelve point five, ten and fifteen.
+
+13
+00:00:52,210 --> 00:00:55,930
+Each batch mean is a single dot
+on a line from zero to thirty.
+
+14
+00:00:56,380 --> 00:00:59,960
+The batch mean changes from batch
+to batch, just because of chance.
+
+15
+00:01:00,410 --> 00:01:03,160
+So let's do what simulation
+does best: repeat.
+
+16
+00:01:03,610 --> 00:01:07,180
+We simulate one thousand
+batches, of four parcels each.
+
+17
+00:01:07,630 --> 00:01:12,270
+Each batch mean drops onto the line as a
+dot, and dots with the same value stack up.
+
+18
+00:01:12,720 --> 00:01:16,990
+Slowly, a shape grows, like a pile
+of sand poured grain by grain.
+
+19
+00:01:17,440 --> 00:01:19,045
+The pile is highest at ten.
+
+20
+00:01:19,045 --> 00:01:22,790
+One hundred and ninety-seven
+batches had a mean of exactly ten.
+
+21
+00:01:23,240 --> 00:01:26,742
+Few batches land far out.
+The smallest mean was zero,
+
+22
+00:01:26,742 --> 00:01:30,970
+when all four parcels were on
+time. The largest was twenty-five.
+
+23
+00:01:31,420 --> 00:01:32,849
+The middle of the pile:
+
+24
+00:01:32,849 --> 00:01:37,880
+the mean of all thousand batch means is
+nine point nine nine. Almost exactly ten,
+
+25
+00:01:37,880 --> 00:01:38,750
+the true mean.
+
+26
+00:01:39,200 --> 00:01:43,200
+The width of the pile: its standard
+deviation is about five minutes.
+
+27
+00:01:43,650 --> 00:01:47,820
+Remember, the standard deviation is
+the typical distance from the middle.
+
+28
+00:01:48,270 --> 00:01:52,010
+This pile has a name. It is the sampling
+distribution of the batch mean.
+
+29
+00:01:52,460 --> 00:01:56,440
+A distribution is a picture of
+which values come up and how often.
+
+30
+00:01:56,890 --> 00:01:58,493
+Sampling means taking a batch.
+
+31
+00:01:58,493 --> 00:02:01,540
+So this is the picture of
+every batch mean you might get.
+
+32
+00:02:01,990 --> 00:02:06,702
+Compare it with the bars for single
+parcels. Those went from zero to thirty,
+
+33
+00:02:06,702 --> 00:02:08,500
+with the tallest bar at zero.
+
+34
+00:02:08,950 --> 00:02:14,360
+The pile of batch means is narrower, and
+its peak has moved to the middle, near ten.
+
+35
+00:02:14,810 --> 00:02:16,611
+Why narrower? Inside a batch,
+
+36
+00:02:16,611 --> 00:02:20,460
+a late parcel and an on-time
+parcel partly balance each other.
+
+37
+00:02:20,910 --> 00:02:25,330
+In words, the recipe for a sampling
+distribution has three steps.
+
+38
+00:02:25,780 --> 00:02:28,550
+Step one: take a batch
+and compute its mean.
+
+39
+00:02:29,000 --> 00:02:31,890
+Step two: repeat many, many times.
+
+40
+00:02:32,340 --> 00:02:35,410
+Step three: pile up all the
+means, and look at the shape.
+
+41
+00:02:35,860 --> 00:02:40,450
+What is it for? It shows how far one
+batch mean can land from the true mean.
+
+42
+00:02:40,900 --> 00:02:45,230
+Here, about eight batch means in
+ten land within five minutes of ten.
+
+43
+00:02:45,680 --> 00:02:50,165
+So if one morning's batch mean is twelve
+point five, that is quite ordinary.
+
+44
+00:02:50,165 --> 00:02:51,640
+It is no reason to panic.
+
+45
+00:02:52,090 --> 00:02:53,424
+Here is a common trap.
+
+46
+00:02:53,424 --> 00:02:57,790
+Do not confuse the pile of batch means
+with the delays inside one batch.
+
+47
+00:02:58,240 --> 00:03:03,485
+One batch is just four delays. The sampling
+distribution is made of many batches,
+
+48
+00:03:03,485 --> 00:03:04,650
+one dot per batch.
+
+49
+00:03:05,100 --> 00:03:07,822
+In real life, you usually
+see only one batch.
+
+50
+00:03:07,822 --> 00:03:12,660
+The sampling distribution is the picture
+of all the batches you could have seen.
+
+51
+00:03:13,110 --> 00:03:17,532
+In one sentence: repeat the batch
+many times, pile up the batch means,
+
+52
+00:03:17,532 --> 00:03:20,690
+and you see how much a
+single batch mean can vary.

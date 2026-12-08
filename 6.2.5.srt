@@ -1,0 +1,281 @@
+1
+00:00:00,800 --> 00:00:05,160
+Sami's company promises: every
+delivery within thirty-five minutes.
+
+2
+00:00:05,610 --> 00:00:09,400
+Let's mark thirty-five on Sami's
+line of sixteen deliveries.
+
+3
+00:00:09,850 --> 00:00:13,630
+Fifteen dots are at thirty-five
+or less. They are on time.
+
+4
+00:00:14,080 --> 00:00:16,650
+One dot, at thirty-seven minutes, is late.
+
+5
+00:00:17,100 --> 00:00:19,130
+So fifteen out of sixteen were on time.
+
+6
+00:00:19,580 --> 00:00:24,980
+Fifteen divided by sixteen is about zero
+point nine four: ninety-four percent.
+
+7
+00:00:25,430 --> 00:00:28,780
+A share of a group, like
+this, is called a proportion.
+
+8
+00:00:29,230 --> 00:00:32,445
+But the true on-time proportion
+of the route is unknown.
+
+9
+00:00:32,445 --> 00:00:34,570
+Sixteen deliveries are only a sample.
+
+10
+00:00:35,020 --> 00:00:36,130
+So let's build a net for it.
+
+11
+00:00:36,580 --> 00:00:40,010
+First, the simple recipe
+from before: estimate,
+
+12
+00:00:40,010 --> 00:00:42,930
+plus or minus about two standard errors.
+
+13
+00:00:43,380 --> 00:00:47,150
+For a proportion, the standard error
+comes from the proportion itself.
+
+14
+00:00:47,600 --> 00:00:51,764
+Multiply the on-time share by the late
+share, divide by the sample size,
+
+15
+00:00:51,764 --> 00:00:53,210
+and take the square root.
+
+16
+00:00:53,660 --> 00:00:58,000
+Here that gives about zero point zero
+six: six points on the percent scale.
+
+17
+00:00:58,450 --> 00:01:01,680
+One point nine six times six
+points is about twelve points.
+
+18
+00:01:02,130 --> 00:01:06,244
+So the simple net runs from about eighty-two
+percent to about one hundred and six
+
+19
+00:01:06,244 --> 00:01:06,650
+percent.
+
+20
+00:01:07,100 --> 00:01:10,329
+One hundred and six percent
+on time? That is impossible.
+
+21
+00:01:10,329 --> 00:01:12,750
+No share can be above one hundred percent.
+
+22
+00:01:13,200 --> 00:01:15,825
+This simple net is called
+the Wald interval,
+
+23
+00:01:15,825 --> 00:01:18,630
+and near zero or one
+hundred percent it breaks.
+
+24
+00:01:19,080 --> 00:01:20,307
+Why? Near the edge,
+
+25
+00:01:20,307 --> 00:01:25,475
+the pile of possible shares is squashed
+against the wall at one hundred percent.
+
+26
+00:01:25,475 --> 00:01:27,800
+It is not a symmetric bell any more.
+
+27
+00:01:28,250 --> 00:01:30,450
+A better idea flips the question.
+
+28
+00:01:30,900 --> 00:01:35,038
+Instead of asking how far the
+truth is from ninety-four, ask:
+
+29
+00:01:35,038 --> 00:01:39,380
+which true rates would make fifteen
+out of sixteen unsurprising?
+
+30
+00:01:39,830 --> 00:01:42,323
+Try a true rate of ninety-eight percent.
+
+31
+00:01:42,323 --> 00:01:45,750
+Fifteen out of sixteen is
+quite normal for it. Keep it.
+
+32
+00:01:46,200 --> 00:01:50,808
+Try ninety-nine percent. Then a
+late delivery should be very rare,
+
+33
+00:01:50,808 --> 00:01:54,160
+and one in sixteen is too
+surprising. Reject it.
+
+34
+00:01:54,610 --> 00:01:59,767
+Try seventy-two percent. Fifteen out of
+sixteen is high, but still possible.
+
+35
+00:01:59,767 --> 00:02:00,310
+Keep it.
+
+36
+00:02:00,760 --> 00:02:05,730
+Try seventy percent. Now fifteen out of
+sixteen is too surprising. Reject it.
+
+37
+00:02:06,180 --> 00:02:09,653
+Each candidate rate is judged
+with its own standard error,
+
+38
+00:02:09,653 --> 00:02:11,330
+not the one from our sample.
+
+39
+00:02:11,780 --> 00:02:13,841
+All the kept rates form the net:
+
+40
+00:02:13,841 --> 00:02:17,190
+from about seventy-two to
+about ninety-nine percent.
+
+41
+00:02:17,640 --> 00:02:19,360
+This is called the Wilson interval.
+
+42
+00:02:19,810 --> 00:02:24,686
+Notice its centre: about eighty-five
+percent, pulled a little towards the middle,
+
+43
+00:02:24,686 --> 00:02:25,830
+away from the wall.
+
+44
+00:02:26,280 --> 00:02:27,272
+A handy picture:
+
+45
+00:02:27,272 --> 00:02:31,860
+it is close to adding two pretend
+on-time and two pretend late deliveries.
+
+46
+00:02:32,310 --> 00:02:36,340
+Then you would have seventeen out of
+twenty, which is eighty-five percent.
+
+47
+00:02:36,790 --> 00:02:41,430
+The Wilson formula looks long on screen,
+so we will not read every symbol.
+
+48
+00:02:41,880 --> 00:02:45,830
+In words: for each candidate
+rate, find its own standard error.
+
+49
+00:02:46,280 --> 00:02:50,551
+Keep the rate if what you saw is less
+than one point nine six of those standard
+
+50
+00:02:50,551 --> 00:02:51,200
+errors away.
+
+51
+00:02:51,650 --> 00:02:57,384
+What is it for? It gives a sensible range
+for any yes-or-no share: on time, clicked,
+
+52
+00:02:57,384 --> 00:02:58,340
+passed, voted.
+
+53
+00:02:58,790 --> 00:03:02,110
+It never spills below zero or
+above one hundred percent.
+
+54
+00:03:02,560 --> 00:03:04,060
+Here is the common trap.
+
+55
+00:03:04,510 --> 00:03:08,922
+Do not use the simple net when the share
+is near zero or one hundred percent,
+
+56
+00:03:08,922 --> 00:03:10,240
+or the sample is small.
+
+57
+00:03:10,690 --> 00:03:14,856
+And do not report ninety-four percent
+alone. With sixteen deliveries,
+
+58
+00:03:14,856 --> 00:03:18,660
+the honest answer is somewhere
+from seventy-two to ninety-nine.
+
+59
+00:03:19,110 --> 00:03:23,230
+In the next lesson, we find a way to
+build nets without any formula at all.
+
+60
+00:03:23,680 --> 00:03:24,675
+In one sentence:
+
+61
+00:03:24,675 --> 00:03:29,900
+a Wilson interval keeps every on-time rate
+that would make your result unsurprising.

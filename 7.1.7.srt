@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:05,470
+Our inspection of sixteen bottles catches
+a two-gram drift only about half the time.
+
+2
+00:00:05,920 --> 00:00:08,774
+The manager says: a two-gram
+drift matters to us.
+
+3
+00:00:08,774 --> 00:00:10,870
+I want to catch it most of the time.
+
+4
+00:00:11,320 --> 00:00:14,885
+Most of the time, here, means
+eighty times in a hundred.
+
+5
+00:00:14,885 --> 00:00:17,050
+That is a power of eighty percent.
+
+6
+00:00:17,500 --> 00:00:20,920
+The question: how many bottles
+should each inspection weigh?
+
+7
+00:00:21,370 --> 00:00:22,710
+Let's try it on the hill picture.
+
+8
+00:00:23,160 --> 00:00:26,830
+More bottles make the ruler finer.
+The standard error shrinks.
+
+9
+00:00:27,280 --> 00:00:31,630
+A finer ruler makes the same
+two-gram drift look like more steps.
+
+10
+00:00:32,080 --> 00:00:37,295
+And more steps pushes the moved hill
+further past the cut-off. More alarms,
+
+11
+00:00:37,295 --> 00:00:38,060
+more power.
+
+12
+00:00:38,510 --> 00:00:40,600
+Let's slide the number
+of bottles and watch.
+
+13
+00:00:41,050 --> 00:00:46,390
+Sixteen bottles: the drift is two
+steps. Power about fifty-two percent.
+
+14
+00:00:46,840 --> 00:00:51,870
+Thirty-two bottles: the square root of
+thirty-two is about five point six six.
+
+15
+00:00:52,320 --> 00:00:56,552
+So the standard error is four
+divided by five point six six:
+
+16
+00:00:56,552 --> 00:00:58,880
+about zero point seven one grams.
+
+17
+00:00:59,330 --> 00:01:02,800
+Two grams is now about two
+point eight three steps.
+
+18
+00:01:03,250 --> 00:01:06,560
+Power climbs to about eighty-one
+percent. We passed our goal.
+
+19
+00:01:07,010 --> 00:01:10,090
+Is there a rule that gives
+the answer directly? Yes.
+
+20
+00:01:10,540 --> 00:01:14,188
+For eighty percent power,
+the drift, counted in steps,
+
+21
+00:01:14,188 --> 00:01:16,890
+must cover two distances added together.
+
+22
+00:01:17,340 --> 00:01:22,190
+First, one point nine six: the distance
+from the centre to the alarm cut-off.
+
+23
+00:01:22,640 --> 00:01:28,150
+Second, zero point eight four. Picture
+the moved hill sliding past the cut-off.
+
+24
+00:01:28,600 --> 00:01:32,488
+When its centre is zero point
+eight four steps past the cut-off,
+
+25
+00:01:32,488 --> 00:01:35,040
+eighty percent of the hill lies beyond it.
+
+26
+00:01:35,490 --> 00:01:39,180
+Like one point nine six, this number
+is read from the normal curve.
+
+27
+00:01:39,630 --> 00:01:43,230
+One point nine six plus zero point
+eight four is two point eight.
+
+28
+00:01:43,680 --> 00:01:47,030
+So the drift must be two
+point eight standard errors.
+
+29
+00:01:47,480 --> 00:01:49,850
+Now the arithmetic, one step at a time.
+
+30
+00:01:50,300 --> 00:01:56,030
+Multiply two point eight by the bottle
+spread, four grams: that is eleven point two.
+
+31
+00:01:56,480 --> 00:02:00,670
+Divide by the drift we care about,
+two grams: that is five point six.
+
+32
+00:02:01,120 --> 00:02:03,969
+Square it, which means
+multiply it by itself:
+
+33
+00:02:03,969 --> 00:02:08,210
+five point six times five point
+six is about thirty-one point four.
+
+34
+00:02:08,660 --> 00:02:12,700
+We cannot weigh part of a bottle,
+so we round up: thirty-two bottles.
+
+35
+00:02:13,150 --> 00:02:18,253
+In short: n equals two point eight
+times the spread, divided by the drift,
+
+36
+00:02:18,253 --> 00:02:19,080
+all squared.
+
+37
+00:02:19,530 --> 00:02:22,650
+n stands for the number of
+bottles, the sample size.
+
+38
+00:02:23,100 --> 00:02:28,340
+Two point eight comes from alpha five
+percent, two-sided, and power eighty percent.
+
+39
+00:02:28,790 --> 00:02:32,563
+What is it for? You plan the
+inspection before collecting any data,
+
+40
+00:02:32,563 --> 00:02:34,590
+so it can actually see what matters.
+
+41
+00:02:35,040 --> 00:02:39,136
+Without planning, you may weigh too
+few bottles and miss real problems,
+
+42
+00:02:39,136 --> 00:02:41,270
+or weigh far too many and waste time.
+
+43
+00:02:41,720 --> 00:02:46,060
+Here is the trap: small drifts
+are very expensive to detect.
+
+44
+00:02:46,510 --> 00:02:49,930
+Suppose the manager wants to
+catch a one-gram drift instead.
+
+45
+00:02:50,380 --> 00:02:54,890
+Two point eight times four, divided
+by one, is eleven point two. Squared,
+
+46
+00:02:54,890 --> 00:02:57,670
+about one hundred and
+twenty-five point four.
+
+47
+00:02:58,120 --> 00:03:00,390
+Rounded up, one hundred
+and twenty-six bottles.
+
+48
+00:03:00,840 --> 00:03:05,621
+Halving the drift multiplied the bottles
+by about four. We divide by the drift,
+
+49
+00:03:05,621 --> 00:03:07,860
+then square, and two squared is four.
+
+50
+00:03:08,310 --> 00:03:13,490
+So decide first which drift truly matters.
+Do not ask a test to see everything.
+
+51
+00:03:13,940 --> 00:03:19,330
+In the next lesson, we ask how big a drift
+really is, in units people care about.
+
+52
+00:03:19,780 --> 00:03:20,751
+In one sentence:
+
+53
+00:03:20,751 --> 00:03:25,547
+choose the sample size in advance so the
+test has enough power for the smallest
+
+54
+00:03:25,547 --> 00:03:26,700
+drift that matters.

@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:04,740
+In chapter nine, you found the closest
+point on a line to a given arrow.
+
+2
+00:00:05,190 --> 00:00:08,070
+The leftover arrow met
+the line at a right angle.
+
+3
+00:00:08,520 --> 00:00:11,280
+Now we will see least
+squares in the same way.
+
+4
+00:00:11,730 --> 00:00:14,250
+Write all twelve rents as one long list.
+
+5
+00:00:14,700 --> 00:00:17,657
+A list of numbers in a fixed
+order is called a vector.
+
+6
+00:00:17,657 --> 00:00:19,410
+You can picture it as one arrow.
+
+7
+00:00:19,860 --> 00:00:24,640
+Twelve numbers means twelve directions.
+Nobody can draw twelve directions.
+
+8
+00:00:25,090 --> 00:00:30,110
+So we draw a space with three directions,
+and trust that the idea stays the same.
+
+9
+00:00:30,560 --> 00:00:33,420
+Now ask: which rent lists
+can a straight line make?
+
+10
+00:00:33,870 --> 00:00:38,650
+A line makes each fitted rent from the
+intercept plus the slope times the area.
+
+11
+00:00:39,100 --> 00:00:43,850
+So every fitted list is the intercept
+times a list of twelve ones,
+
+12
+00:00:44,300 --> 00:00:47,120
+plus the slope times the
+list of twelve areas.
+
+13
+00:00:47,570 --> 00:00:52,660
+The list of ones gives every apartment
+the same starting amount: the intercept.
+
+14
+00:00:53,110 --> 00:00:58,085
+Picture a table with one row per
+apartment, and two columns: the ones,
+
+15
+00:00:58,085 --> 00:00:59,080
+and the areas.
+
+16
+00:00:59,530 --> 00:01:01,960
+These two columns are
+called the design columns.
+
+17
+00:01:02,410 --> 00:01:08,040
+Mixing them with any intercept and any
+slope gives a flat sheet of possible lists.
+
+18
+00:01:08,490 --> 00:01:10,460
+This sheet is called the column space.
+
+19
+00:01:10,910 --> 00:01:13,856
+Our actual rent arrow does
+not lie on the sheet.
+
+20
+00:01:13,856 --> 00:01:16,250
+The apartments are not all on one line.
+
+21
+00:01:16,700 --> 00:01:19,144
+So no line can hit our arrow exactly.
+
+22
+00:01:19,144 --> 00:01:22,910
+Least squares picks the point
+on the sheet closest to it.
+
+23
+00:01:23,360 --> 00:01:24,850
+How do we find the closest point?
+
+24
+00:01:25,300 --> 00:01:30,150
+Drop straight down onto the sheet, like a
+weight on a string hanging onto a floor.
+
+25
+00:01:30,600 --> 00:01:34,720
+The landing point is the fitted
+list: four hundred times the ones,
+
+26
+00:01:34,720 --> 00:01:36,280
+plus ten times the areas.
+
+27
+00:01:36,730 --> 00:01:40,880
+The gap from the landing point to our
+actual arrow is the residual list.
+
+28
+00:01:41,330 --> 00:01:45,590
+To get an arrow's squared length,
+square each entry and add them up.
+
+29
+00:01:46,040 --> 00:01:50,887
+So the residual arrow's squared length
+is the sum of squared residuals:
+
+30
+00:01:50,887 --> 00:01:52,320
+twenty-five thousand.
+
+31
+00:01:52,770 --> 00:01:58,122
+Closest point means smallest squared
+length. That is the least squares line,
+
+32
+00:01:58,122 --> 00:01:59,390
+seen in a new way.
+
+33
+00:01:59,840 --> 00:02:03,310
+Dropping straight down onto a
+sheet is called a projection.
+
+34
+00:02:03,760 --> 00:02:06,800
+The residual arrow meets
+the sheet at a right angle.
+
+35
+00:02:07,250 --> 00:02:12,071
+We can check it with dot products from
+chapter nine: multiply matching entries,
+
+36
+00:02:12,071 --> 00:02:12,620
+then add.
+
+37
+00:02:13,070 --> 00:02:18,140
+With the ones column, the dot product is
+the sum of the residuals. It is zero.
+
+38
+00:02:18,590 --> 00:02:24,630
+With the area column, we multiply each
+residual by its area and add. It is zero too.
+
+39
+00:02:25,080 --> 00:02:30,850
+Look at why: inside each size group, the
+three residuals already add up to zero.
+
+40
+00:02:31,300 --> 00:02:34,120
+A dot product of zero means a right angle.
+
+41
+00:02:34,570 --> 00:02:39,720
+So: least squares is the projection of
+the rent vector onto the column space.
+
+42
+00:02:40,170 --> 00:02:42,840
+There is a bonus: a right-angle triangle.
+
+43
+00:02:43,290 --> 00:02:47,560
+First, take away the mean rent, one
+thousand one hundred, from every rent.
+
+44
+00:02:48,010 --> 00:02:51,940
+Then the actual list has squared length
+six hundred and twenty-five thousand.
+
+45
+00:02:52,390 --> 00:02:56,660
+Do the same for the fitted list. Its
+squared length is six hundred thousand.
+
+46
+00:02:57,110 --> 00:02:59,980
+The residual list keeps
+its twenty-five thousand.
+
+47
+00:03:00,430 --> 00:03:04,655
+Six hundred thousand plus twenty-five
+thousand makes six hundred and twenty-five
+
+48
+00:03:04,655 --> 00:03:05,130
+thousand.
+
+49
+00:03:05,580 --> 00:03:08,680
+That is Pythagoras' rule
+for a right-angle triangle.
+
+50
+00:03:09,130 --> 00:03:13,380
+The two short sides, squared and
+added, equal the long side, squared.
+
+51
+00:03:13,830 --> 00:03:15,920
+We will use this split in the next lesson.
+
+52
+00:03:16,370 --> 00:03:20,380
+What is it for? It explains why
+the residuals add up to zero.
+
+53
+00:03:20,830 --> 00:03:24,121
+It also shows that the same
+idea works with many columns,
+
+54
+00:03:24,121 --> 00:03:26,200
+as you will see in the next chapter.
+
+55
+00:03:26,650 --> 00:03:31,190
+Here is the trap. The right angle
+is between lists, in list space.
+
+56
+00:03:31,640 --> 00:03:35,305
+On the scatter plot, the residual
+sticks are still vertical,
+
+57
+00:03:35,305 --> 00:03:37,320
+not at a right angle to the line.
+
+58
+00:03:37,770 --> 00:03:38,782
+In one sentence:
+
+59
+00:03:38,782 --> 00:03:44,030
+least squares drops the rent list straight
+onto the sheet of lists a line can make.

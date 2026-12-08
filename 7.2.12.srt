@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:04,740
+The lab has one last question. It
+wants to compare three settings.
+
+2
+00:00:05,190 --> 00:00:10,190
+Old firmware. New firmware. And new
+firmware with power saver switched on.
+
+3
+00:00:10,640 --> 00:00:15,960
+This time, each battery is tested under
+all three settings, one after the other.
+
+4
+00:00:16,410 --> 00:00:20,390
+Four batteries, three tests
+each: twelve readings.
+
+5
+00:00:20,840 --> 00:00:25,170
+Battery one: fifteen,
+fifteen, and eighteen hours.
+
+6
+00:00:25,620 --> 00:00:29,330
+Battery two: sixteen,
+twenty, and twenty-one.
+
+7
+00:00:29,780 --> 00:00:33,610
+Battery three: nineteen,
+twenty-one, and twenty-three.
+
+8
+00:00:34,060 --> 00:00:38,030
+Battery four: twenty-two,
+twenty-four, and twenty-six.
+
+9
+00:00:38,480 --> 00:00:42,070
+Let's draw each battery as a
+line across the three settings.
+
+10
+00:00:42,520 --> 00:00:48,100
+Most lines climb from left to right. Battery
+one stays level at first, then climbs.
+
+11
+00:00:48,550 --> 00:00:52,845
+But the lines start at very different
+heights. Battery one is weak.
+
+12
+00:00:52,845 --> 00:00:54,320
+Battery four is strong.
+
+13
+00:00:54,770 --> 00:00:57,960
+The setting means are eighteen,
+twenty and twenty-two hours.
+
+14
+00:00:58,410 --> 00:01:02,990
+If we ignore that these are the same
+batteries, we get an ordinary one-way ANOVA.
+
+15
+00:01:03,440 --> 00:01:08,100
+Then the big gaps between batteries
+count as noise, inside each setting.
+
+16
+00:01:08,550 --> 00:01:14,479
+The F ratio is only about one point four,
+and the p-value about thirty percent:
+
+17
+00:01:14,479 --> 00:01:15,530
+nothing shows.
+
+18
+00:01:15,980 --> 00:01:20,230
+That is the same mistake as in the
+paired lesson: ignoring the partners.
+
+19
+00:01:20,680 --> 00:01:25,920
+Here is the better idea. Split the
+variation into three pieces, not two.
+
+20
+00:01:26,370 --> 00:01:29,612
+The total of squared distances
+from the grand mean, twenty,
+
+21
+00:01:29,612 --> 00:01:31,370
+is one hundred and thirty-eight.
+
+22
+00:01:31,820 --> 00:01:35,591
+Piece one, the settings.
+Each setting mean is two,
+
+23
+00:01:35,591 --> 00:01:38,230
+zero or two hours away from twenty.
+
+24
+00:01:38,680 --> 00:01:44,700
+Squared: four, zero and four. Counted
+for four batteries each: thirty-two.
+
+25
+00:01:45,150 --> 00:01:48,931
+Piece two, the batteries.
+Their means, sixteen, nineteen,
+
+26
+00:01:48,931 --> 00:01:53,840
+twenty-one and twenty-four, sit four,
+one, one and four hours from twenty.
+
+27
+00:01:54,290 --> 00:01:58,640
+Squared and added: thirty-four.
+Counted for three readings each:
+
+28
+00:01:58,640 --> 00:02:00,000
+one hundred and two.
+
+29
+00:02:00,450 --> 00:02:05,813
+Piece three, the leftover: what neither
+the setting nor the battery explains.
+
+30
+00:02:05,813 --> 00:02:06,510
+Only four.
+
+31
+00:02:06,960 --> 00:02:11,753
+Thirty-two plus one hundred and two plus
+four makes one hundred and thirty-eight.
+
+32
+00:02:11,753 --> 00:02:12,700
+Nothing is lost.
+
+33
+00:02:13,150 --> 00:02:17,560
+Now we set the battery piece aside. It
+is real, but it is not our question.
+
+34
+00:02:18,010 --> 00:02:22,160
+Settings: thirty-two over two
+degrees of freedom gives sixteen.
+
+35
+00:02:22,610 --> 00:02:26,493
+Leftover: two times three
+gives six degrees of freedom.
+
+36
+00:02:26,493 --> 00:02:29,600
+Four over six is about
+zero point six seven.
+
+37
+00:02:30,050 --> 00:02:34,360
+F equals sixteen divided by zero
+point six seven: twenty-four.
+
+38
+00:02:34,810 --> 00:02:39,700
+With two and six degrees of freedom,
+the p-value is about one in a thousand.
+
+39
+00:02:40,150 --> 00:02:43,020
+Same data, but now the
+settings clearly matter.
+
+40
+00:02:43,470 --> 00:02:48,350
+This is called repeated-measures ANOVA,
+because each battery is measured repeatedly.
+
+41
+00:02:48,800 --> 00:02:54,193
+The formula: F equals the settings mean
+square, divided by the leftover mean square,
+
+42
+00:02:54,193 --> 00:02:56,440
+after the battery piece is removed.
+
+43
+00:02:56,890 --> 00:03:01,980
+In words: compare the settings within each
+battery, not across different batteries.
+
+44
+00:03:02,430 --> 00:03:05,443
+What is it for? Any study
+where the same people,
+
+45
+00:03:05,443 --> 00:03:09,020
+machines or places are measured
+under several conditions.
+
+46
+00:03:09,470 --> 00:03:13,434
+It is the paired t-test, grown
+up to three or more conditions.
+
+47
+00:03:13,434 --> 00:03:16,950
+With only two conditions,
+the two give the same answer.
+
+48
+00:03:17,400 --> 00:03:20,530
+Here is the trap. The order
+of the tests can matter.
+
+49
+00:03:20,980 --> 00:03:23,747
+A battery tested last
+might be older and weaker.
+
+50
+00:03:23,747 --> 00:03:26,284
+So change the order from
+battery to battery,
+
+51
+00:03:26,284 --> 00:03:28,820
+so wear does not look
+like a setting effect.
+
+52
+00:03:29,270 --> 00:03:30,283
+In one sentence:
+
+53
+00:03:30,283 --> 00:03:35,097
+repeated-measures ANOVA removes the
+differences between the things measured,
+
+54
+00:03:35,097 --> 00:03:40,290
+here batteries, then tests the conditions
+against the much smaller leftover noise.

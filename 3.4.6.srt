@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:03,760
+Imagine you send your greenhouse
+notebook to a colleague.
+
+2
+00:00:04,210 --> 00:00:05,716
+On your screen, it works.
+
+3
+00:00:05,716 --> 00:00:09,630
+It says the calibrated mean for
+the week is twenty-three degrees.
+
+4
+00:00:10,080 --> 00:00:12,510
+On your colleague's screen,
+it stops with an error.
+
+5
+00:00:12,960 --> 00:00:16,090
+Same notebook, same
+cells. How can that be?
+
+6
+00:00:16,540 --> 00:00:19,096
+Let's look at the notebook
+as it was when you built it,
+
+7
+00:00:19,096 --> 00:00:20,490
+four cells from top to bottom.
+
+8
+00:00:20,940 --> 00:00:24,457
+Cell one: readings equals
+our seven noon values,
+
+9
+00:00:24,457 --> 00:00:27,680
+from Monday's twenty to
+Sunday's twenty-six.
+
+10
+00:00:28,130 --> 00:00:33,940
+Cell two: offset equals one. That is the
+one degree the sensor reads too high.
+
+11
+00:00:34,390 --> 00:00:38,500
+Cell three: calibrated equals
+readings minus offset.
+
+12
+00:00:38,950 --> 00:00:41,170
+Cell four: the mean of calibrated.
+
+13
+00:00:41,620 --> 00:00:42,835
+You ran them in order.
+
+14
+00:00:42,835 --> 00:00:46,260
+The total of the calibrated week
+is one hundred and sixty-one.
+
+15
+00:00:46,710 --> 00:00:49,970
+Divided by seven days,
+the mean is twenty-three.
+
+16
+00:00:50,420 --> 00:00:54,650
+That is one degree below the uncorrected
+mean of twenty-four, as expected.
+
+17
+00:00:55,100 --> 00:00:57,450
+Now here is the part
+most people do not see.
+
+18
+00:00:57,900 --> 00:01:01,790
+Each time a cell runs, the computer
+puts its variables on a shelf.
+
+19
+00:01:02,240 --> 00:01:06,860
+This shelf is the computer's memory: the
+place where it keeps values while it works.
+
+20
+00:01:07,310 --> 00:01:12,548
+Picture the shelf beside the page: a box
+called readings, a box called offset,
+
+21
+00:01:12,548 --> 00:01:14,160
+a box called calibrated.
+
+22
+00:01:14,610 --> 00:01:19,680
+The page shows your code. The shelf holds
+the values. They are two different things.
+
+23
+00:01:20,130 --> 00:01:24,620
+Later, you tidy up. Cell two looks
+too small to keep, so you delete it.
+
+24
+00:01:25,070 --> 00:01:26,660
+The cell is gone from the page.
+
+25
+00:01:27,110 --> 00:01:30,114
+But the box called offset
+is still on the shelf.
+
+26
+00:01:30,114 --> 00:01:32,680
+Deleting a cell does not empty the shelf.
+
+27
+00:01:33,130 --> 00:01:37,029
+So when you run cell three again,
+it finds offset on the shelf,
+
+28
+00:01:37,029 --> 00:01:38,700
+and everything still works.
+
+29
+00:01:39,150 --> 00:01:41,900
+You still see twenty-three,
+and you feel safe.
+
+30
+00:01:42,350 --> 00:01:45,230
+Your colleague's computer
+starts with an empty shelf.
+
+31
+00:01:45,680 --> 00:01:48,170
+Cell one runs and puts
+readings on the shelf.
+
+32
+00:01:48,620 --> 00:01:52,380
+Cell three asks for offset.
+The shelf has no such box.
+
+33
+00:01:52,830 --> 00:01:56,890
+The computer stops and
+says: offset is not defined.
+
+34
+00:01:57,340 --> 00:02:01,130
+Cell three needed something that
+is no longer written on the page.
+
+35
+00:02:01,580 --> 00:02:06,690
+This is called a hidden dependency: a result
+that leans on something you cannot see.
+
+36
+00:02:07,140 --> 00:02:10,220
+How do you catch it before anyone
+else does? With a clean run.
+
+37
+00:02:10,670 --> 00:02:15,290
+Step one: restart the notebook.
+Restart means: empty the whole shelf.
+
+38
+00:02:15,740 --> 00:02:20,720
+Step two: run every cell, in
+order, from the top to the bottom.
+
+39
+00:02:21,170 --> 00:02:23,830
+Now you get the same
+error your colleague got.
+
+40
+00:02:23,830 --> 00:02:26,200
+The hidden dependency is out in the open.
+
+41
+00:02:26,650 --> 00:02:32,400
+The fix is easy. Put offset equals
+one back, in a cell above cell three.
+
+42
+00:02:32,850 --> 00:02:38,940
+Restart and run all again. Readings, offset,
+calibrated, and the mean: twenty-three.
+
+43
+00:02:39,390 --> 00:02:42,290
+Now the page alone is enough
+to produce the result.
+
+44
+00:02:42,740 --> 00:02:47,618
+A notebook that gives the same results
+whenever anyone runs it from top to bottom is
+
+45
+00:02:47,618 --> 00:02:48,780
+called reproducible.
+
+46
+00:02:49,230 --> 00:02:53,950
+What is this for? Trust. Anyone can
+rerun your work and get your numbers.
+
+47
+00:02:54,400 --> 00:02:58,360
+That includes you, next month, when you
+have forgotten what was on the shelf.
+
+48
+00:02:58,810 --> 00:03:01,680
+Here is a common trap:
+running cells out of order.
+
+49
+00:03:02,130 --> 00:03:06,730
+A notebook lets you run any
+cell, at any time, in any order.
+
+50
+00:03:07,180 --> 00:03:11,525
+So the shelf can end up holding values
+the page would never produce from top to
+
+51
+00:03:11,525 --> 00:03:11,910
+bottom.
+
+52
+00:03:12,360 --> 00:03:15,290
+The numbers on your screen can
+then be right only by luck.
+
+53
+00:03:15,740 --> 00:03:18,929
+So, before you share a
+notebook or trust a result,
+
+54
+00:03:18,929 --> 00:03:21,480
+restart and run everything from the top.
+
+55
+00:03:21,930 --> 00:03:27,897
+This also ends our chapter: variables,
+arrays, masks, whole-array steps, functions,
+
+56
+00:03:27,897 --> 00:03:30,270
+and now a notebook you can trust.
+
+57
+00:03:30,720 --> 00:03:35,252
+In one sentence: restart and run
+every cell from top to bottom,
+
+58
+00:03:35,252 --> 00:03:38,490
+so that the page alone
+explains every result.

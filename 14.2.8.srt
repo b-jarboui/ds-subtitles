@@ -1,0 +1,331 @@
+1
+00:00:00,800 --> 00:00:04,910
+Imagine you are the technician responsible
+for checking the machine in our workshop.
+
+2
+00:00:05,360 --> 00:00:09,900
+Three new readings have arrived, and you
+need to decide which ones to investigate.
+
+3
+00:00:10,350 --> 00:00:14,320
+But you only have enough time to
+investigate two readings during your shift.
+
+4
+00:00:14,770 --> 00:00:17,800
+Let's bring back our three new
+readings from the previous lesson.
+
+5
+00:00:18,250 --> 00:00:21,950
+The first has a vibration of five
+and a temperature of twenty-two.
+
+6
+00:00:22,400 --> 00:00:26,190
+The second has a vibration of ten
+and a temperature of twenty-five.
+
+7
+00:00:26,640 --> 00:00:30,170
+The third has a vibration of twelve
+and a temperature of thirty.
+
+8
+00:00:30,620 --> 00:00:36,448
+Our isolation forest has already given each
+reading a number describing how unusual
+
+9
+00:00:36,448 --> 00:00:37,220
+it appears.
+
+10
+00:00:37,670 --> 00:00:39,550
+We called this number an anomaly score.
+
+11
+00:00:40,000 --> 00:00:44,260
+The first reading has a score of
+approximately zero point four one three.
+
+12
+00:00:44,710 --> 00:00:48,190
+The second has a score of approximately
+zero point six four three.
+
+13
+00:00:48,640 --> 00:00:52,230
+The third has a score of approximately
+zero point seven two nine.
+
+14
+00:00:52,680 --> 00:00:55,620
+Let's draw these scores on a
+line running from zero to one.
+
+15
+00:00:56,070 --> 00:00:57,305
+The larger the score,
+
+16
+00:00:57,305 --> 00:01:01,480
+the more unusual the reading appears
+according to our isolation forest.
+
+17
+00:01:01,930 --> 00:01:05,720
+But these numbers alone do not tell
+us which readings to investigate.
+
+18
+00:01:06,170 --> 00:01:10,130
+Imagine placing a movable gate
+somewhere along our line of scores.
+
+19
+00:01:10,580 --> 00:01:15,120
+Every reading at or above the gate receives
+a marker saying it needs attention.
+
+20
+00:01:15,570 --> 00:01:18,220
+Every reading below the
+gate remains unmarked.
+
+21
+00:01:18,670 --> 00:01:22,880
+By moving this gate, we can control
+which readings receive our attention.
+
+22
+00:01:23,330 --> 00:01:27,100
+The number where we place this gate
+is called the anomaly threshold.
+
+23
+00:01:27,550 --> 00:01:30,640
+Let's begin by placing our
+threshold at zero point eight.
+
+24
+00:01:31,090 --> 00:01:33,610
+Look: all three scores
+are below the threshold.
+
+25
+00:01:34,060 --> 00:01:36,500
+No reading is selected for investigation.
+
+26
+00:01:36,950 --> 00:01:39,630
+Now let's lower the threshold
+to zero point seven.
+
+27
+00:01:40,080 --> 00:01:44,150
+The reading with a score of zero point
+seven two nine is above our threshold.
+
+28
+00:01:44,600 --> 00:01:49,540
+We mark that reading for investigation,
+while the other two remain unmarked.
+
+29
+00:01:49,990 --> 00:01:52,330
+We now have one reading to investigate.
+
+30
+00:01:52,780 --> 00:01:56,700
+Let's lower the threshold again,
+this time to zero point six.
+
+31
+00:01:57,150 --> 00:02:01,376
+The reading with a score of zero point
+six four three is now also above the
+
+32
+00:02:01,376 --> 00:02:01,940
+threshold.
+
+33
+00:02:02,390 --> 00:02:04,630
+Two readings are marked for investigation.
+
+34
+00:02:05,080 --> 00:02:07,720
+That matches the number of
+readings we have time to check.
+
+35
+00:02:08,170 --> 00:02:11,750
+What happens if we lower the
+threshold further, to zero point four?
+
+36
+00:02:12,200 --> 00:02:14,500
+All three scores are
+now above our threshold.
+
+37
+00:02:14,950 --> 00:02:18,780
+We have three readings to investigate,
+but only enough time to check two.
+
+38
+00:02:19,230 --> 00:02:21,930
+Let's move the threshold
+back to zero point six.
+
+39
+00:02:22,380 --> 00:02:27,110
+We can now investigate the two highest-scoring
+readings within our available time.
+
+40
+00:02:27,560 --> 00:02:31,190
+Marking a reading for investigation
+is also called flagging it.
+
+41
+00:02:31,640 --> 00:02:35,320
+A reading exactly at our threshold
+will also receive a flag.
+
+42
+00:02:35,770 --> 00:02:38,610
+Now we can write our decision
+rule in one short line.
+
+43
+00:02:39,060 --> 00:02:44,050
+Flag a reading if its anomaly score is
+greater than or equal to the threshold.
+
+44
+00:02:44,500 --> 00:02:47,960
+Lowering the threshold can increase
+the number of flagged readings.
+
+45
+00:02:48,410 --> 00:02:50,990
+Raising the threshold
+can reduce that number.
+
+46
+00:02:51,440 --> 00:02:53,861
+This is what an anomaly threshold is for:
+
+47
+00:02:53,861 --> 00:02:58,350
+turning scores into practical decisions
+about which readings need attention.
+
+48
+00:02:58,800 --> 00:02:59,546
+But remember,
+
+49
+00:02:59,546 --> 00:03:03,680
+a flagged reading is not proof that
+something is wrong with the machine.
+
+50
+00:03:04,130 --> 00:03:07,300
+A reading below the threshold
+could also hide a real problem.
+
+51
+00:03:07,750 --> 00:03:10,604
+Until we know which readings
+came from actual faults,
+
+52
+00:03:10,604 --> 00:03:12,920
+we cannot count the
+faults our rule missed.
+
+53
+00:03:13,370 --> 00:03:17,000
+We also cannot count how many
+of our flags were unnecessary.
+
+54
+00:03:17,450 --> 00:03:22,558
+Our chosen threshold of zero point six
+suits this collection of readings and our
+
+55
+00:03:22,558 --> 00:03:24,090
+current review capacity.
+
+56
+00:03:24,540 --> 00:03:29,390
+Other readings or different working
+conditions may require a different threshold.
+
+57
+00:03:29,840 --> 00:03:30,430
+In Try it,
+
+58
+00:03:30,430 --> 00:03:35,147
+move the threshold slider and watch the
+flagged readings and investigation count
+
+59
+00:03:35,147 --> 00:03:35,560
+update.
+
+60
+00:03:36,010 --> 00:03:39,790
+First, choose a threshold that
+flags exactly one reading.
+
+61
+00:03:40,240 --> 00:03:40,527
+Next,
+
+62
+00:03:40,527 --> 00:03:45,115
+choose a threshold that flags the two
+highest-scoring readings without exceeding
+
+63
+00:03:45,115 --> 00:03:46,320
+your review capacity.
+
+64
+00:03:46,770 --> 00:03:51,350
+Predict what will happen if you lower
+the threshold from zero point six to zero
+
+65
+00:03:51,350 --> 00:03:52,800
+point four, then test it.
+
+66
+00:03:53,250 --> 00:03:55,862
+Press New data to generate fresh scores,
+
+67
+00:03:55,862 --> 00:04:00,040
+change your review capacity and
+find a suitable threshold again.
+
+68
+00:04:00,490 --> 00:04:01,050
+Remember:
+
+69
+00:04:01,050 --> 00:04:05,961
+an anomaly threshold helps you decide
+which unusual readings deserve attention,
+
+70
+00:04:05,961 --> 00:04:08,510
+not which readings are definitely faults.

@@ -1,0 +1,230 @@
+1
+00:00:00,800 --> 00:00:04,530
+A player plays both rounds and
+asks: what total should I expect?
+
+2
+00:00:04,980 --> 00:00:08,240
+Call the total T. It is
+round one plus round two.
+
+3
+00:00:08,690 --> 00:00:12,290
+Each round on its own has an
+expected value of two tokens.
+
+4
+00:00:12,740 --> 00:00:17,360
+A guess: two plus two, so four
+tokens. Let's check it the long way.
+
+5
+00:00:17,810 --> 00:00:21,650
+Let's use the joint table from the last
+lesson. Each cell gives one total.
+
+6
+00:00:22,100 --> 00:00:27,230
+For example, zero then two, and two
+then zero, both give a total of two.
+
+7
+00:00:27,680 --> 00:00:34,110
+Grouping cells with the same total, the
+total can be zero, two, four, six or eight.
+
+8
+00:00:34,560 --> 00:00:37,490
+A total of zero happens
+one time in sixteen.
+
+9
+00:00:37,940 --> 00:00:40,900
+A total of two happens
+four times in sixteen.
+
+10
+00:00:41,350 --> 00:00:43,990
+A total of four happens
+six times in sixteen.
+
+11
+00:00:44,440 --> 00:00:47,440
+A total of six happens
+four times in sixteen.
+
+12
+00:00:47,890 --> 00:00:50,430
+A total of eight happens
+one time in sixteen.
+
+13
+00:00:50,880 --> 00:00:55,380
+Now multiply each total by its number
+of sixteenths, as in the last lessons.
+
+14
+00:00:55,830 --> 00:01:01,680
+Zero times one is zero. Two times four
+is eight. Four times six is twenty-four.
+
+15
+00:01:02,130 --> 00:01:05,580
+Six times four is twenty-four.
+Eight times one is eight.
+
+16
+00:01:06,030 --> 00:01:11,997
+Add them: zero, plus eight, plus
+twenty-four, plus twenty-four, plus eight,
+
+17
+00:01:11,997 --> 00:01:13,350
+makes sixty-four.
+
+18
+00:01:13,800 --> 00:01:15,880
+Sixty-four sixteenths is four.
+
+19
+00:01:16,330 --> 00:01:20,240
+So the expected total is four
+tokens. The guess was right.
+
+20
+00:01:20,690 --> 00:01:23,610
+But that guess needed the rounds
+to be independent, didn't it?
+
+21
+00:01:24,060 --> 00:01:28,880
+Let's test the repeat rule, where round
+two always pays the same as round one.
+
+22
+00:01:29,330 --> 00:01:33,700
+Now the rounds are tied together. They
+share one condition: the first spin.
+
+23
+00:01:34,150 --> 00:01:38,020
+Round two still pays two on average,
+because it copies a fair spin.
+
+24
+00:01:38,470 --> 00:01:41,160
+The total is zero, four or eight.
+
+25
+00:01:41,610 --> 00:01:44,690
+Zero with a chance of a quarter.
+Four with a chance of a half.
+
+26
+00:01:44,690 --> 00:01:46,330
+Eight with a chance of a quarter.
+
+27
+00:01:46,780 --> 00:01:50,453
+Zero times a quarter is zero.
+Four times a half is two.
+
+28
+00:01:50,453 --> 00:01:52,390
+Eight times a quarter is two.
+
+29
+00:01:52,840 --> 00:01:56,420
+Zero plus two plus two
+makes four. Four again.
+
+30
+00:01:56,870 --> 00:02:01,150
+Here is why. Picture many games, and
+a stack of tokens for each round.
+
+31
+00:02:01,600 --> 00:02:04,830
+The round one stack averages
+two tokens per game.
+
+32
+00:02:05,280 --> 00:02:08,610
+The round two stack averages
+two tokens per game too.
+
+33
+00:02:09,060 --> 00:02:14,430
+The total pile is the two stacks put
+together. No token is added or lost.
+
+34
+00:02:14,880 --> 00:02:18,340
+So its average is two plus two,
+whatever links the rounds.
+
+35
+00:02:18,790 --> 00:02:21,660
+This is called linearity of expectation.
+
+36
+00:02:22,110 --> 00:02:27,500
+Linear here means: the expected value of
+a sum is the sum of the expected values.
+
+37
+00:02:27,950 --> 00:02:30,000
+Now the short version, in one line.
+
+38
+00:02:30,450 --> 00:02:33,850
+E of X plus Y equals E of X plus E of Y.
+
+39
+00:02:34,300 --> 00:02:39,570
+Read it: the expected total is the expected
+round one plus the expected round two.
+
+40
+00:02:40,020 --> 00:02:43,030
+It needs no joint table
+and no independence.
+
+41
+00:02:43,480 --> 00:02:46,850
+What is it for? It turns big
+problems into small ones.
+
+42
+00:02:47,300 --> 00:02:51,898
+To find the expected total of ten
+rounds, or a whole shopping basket,
+
+43
+00:02:51,898 --> 00:02:53,430
+add the expected parts.
+
+44
+00:02:53,880 --> 00:02:57,080
+Here is a common trap. Do not
+stretch this rule too far.
+
+45
+00:02:57,530 --> 00:03:02,160
+It works for sums. It does not work for
+squares, as we saw with the square prize.
+
+46
+00:03:02,610 --> 00:03:05,440
+And it says nothing about
+how much the total swings.
+
+47
+00:03:05,890 --> 00:03:10,010
+In the next lesson, we see that the swing
+of the total does depend on the link.
+
+48
+00:03:10,460 --> 00:03:15,970
+In one sentence: the expected total is the
+sum of the expected parts, linked or not.

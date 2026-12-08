@@ -1,0 +1,228 @@
+1
+00:00:00,800 --> 00:00:04,060
+Our survey also asked each
+student how they travel.
+
+2
+00:00:04,510 --> 00:00:09,050
+Let's sort the dots into two groups:
+students who cycle, and students who drive.
+
+3
+00:00:09,500 --> 00:00:11,930
+Cyclists take fifteen minutes, on average.
+
+4
+00:00:12,380 --> 00:00:14,960
+Drivers take twenty-four
+minutes, on average.
+
+5
+00:00:15,410 --> 00:00:16,750
+A gap of nine minutes.
+
+6
+00:00:17,200 --> 00:00:23,270
+Someone at the university says: cycling
+is faster. Let's tell everyone to cycle!
+
+7
+00:00:23,720 --> 00:00:26,370
+Is that right? Let's ask
+how these groups came to be.
+
+8
+00:00:26,820 --> 00:00:32,530
+Nobody told any student to cycle or to
+drive. Each student chose for themselves.
+
+9
+00:00:32,980 --> 00:00:36,840
+So the cyclists and the drivers
+may differ in other ways too.
+
+10
+00:00:37,290 --> 00:00:40,770
+Let's add one more fact: how far
+each student lives from campus.
+
+11
+00:00:41,220 --> 00:00:44,660
+Cyclists live three
+kilometres away, on average.
+
+12
+00:00:45,110 --> 00:00:48,450
+Drivers live twelve
+kilometres away, on average.
+
+13
+00:00:48,900 --> 00:00:53,282
+Let's place the dots on a distance
+line. Cyclists sit near campus.
+
+14
+00:00:53,282 --> 00:00:54,610
+Drivers sit far out.
+
+15
+00:00:55,060 --> 00:00:58,900
+Now the nine-minute gap has a
+second possible cause: distance.
+
+16
+00:00:59,350 --> 00:01:04,100
+Cyclists may have short trips because
+they live close, not because of the bike.
+
+17
+00:01:04,550 --> 00:01:07,846
+If a driver from twelve
+kilometres away started cycling,
+
+18
+00:01:07,846 --> 00:01:09,670
+the trip might get much longer.
+
+19
+00:01:10,120 --> 00:01:14,143
+When we only watch what people already
+do, and choose nothing for them,
+
+20
+00:01:14,143 --> 00:01:15,900
+that is an observational study.
+
+21
+00:01:16,350 --> 00:01:19,400
+Our whole commuting survey
+is an observational study.
+
+22
+00:01:19,850 --> 00:01:23,850
+Observe means to watch. We watch
+the choices, we do not make them.
+
+23
+00:01:24,300 --> 00:01:28,280
+Observational studies are very useful.
+They tell us what is happening.
+
+24
+00:01:28,730 --> 00:01:31,830
+But a gap between groups does
+not show what causes what.
+
+25
+00:01:32,280 --> 00:01:36,131
+Think of umbrellas. People
+carrying umbrellas are often wet.
+
+26
+00:01:36,131 --> 00:01:39,340
+The umbrellas do not make
+them wet. The rain does.
+
+27
+00:01:39,790 --> 00:01:42,840
+So how could we really test a
+cause? We would have to assign.
+
+28
+00:01:43,290 --> 00:01:47,860
+Imagine one hundred students who drive
+to campus and volunteer to take part.
+
+29
+00:01:48,310 --> 00:01:52,260
+A coin flip for each one decides who
+gets a free bus pass for a month.
+
+30
+00:01:52,710 --> 00:01:55,010
+Fifty get the pass. Fifty do not.
+
+31
+00:01:55,460 --> 00:01:57,530
+Then we compare the two groups' trips.
+
+32
+00:01:57,980 --> 00:02:02,640
+This is called an experiment: we assign
+the change, by chance, and then measure.
+
+33
+00:02:03,090 --> 00:02:06,836
+Because a coin decided, the two
+groups start alike on average,
+
+34
+00:02:06,836 --> 00:02:08,950
+in distance and in everything else.
+
+35
+00:02:09,400 --> 00:02:12,300
+So a gap at the end can be
+put down to the bus pass.
+
+36
+00:02:12,750 --> 00:02:14,850
+Here is the idea in one line.
+
+37
+00:02:15,300 --> 00:02:20,620
+Observational study: we watch choices.
+Experiment: we assign them by chance.
+
+38
+00:02:21,070 --> 00:02:23,915
+In everyday words: if people
+picked their own group,
+
+39
+00:02:23,915 --> 00:02:26,870
+look for other differences
+before you blame the group.
+
+40
+00:02:27,320 --> 00:02:31,893
+This is what the difference is for: it tells
+you whether your data can show a cause,
+
+41
+00:02:31,893 --> 00:02:32,710
+or only a link.
+
+42
+00:02:33,160 --> 00:02:38,910
+Here is a common trap. Saying "cycling
+makes trips shorter" from survey data alone.
+
+43
+00:02:39,360 --> 00:02:43,490
+The survey shows that cyclists have
+shorter trips. It does not show why.
+
+44
+00:02:43,940 --> 00:02:47,700
+Always ask: who chose the
+groups, the people or a coin?
+
+45
+00:02:48,150 --> 00:02:52,168
+In the next lesson, we will follow
+one number back to where it came from,
+
+46
+00:02:52,168 --> 00:02:54,260
+and what we are allowed to do with it.
+
+47
+00:02:54,710 --> 00:02:58,130
+In one sentence: when people
+choose their own groups,
+
+48
+00:02:58,130 --> 00:03:02,970
+a gap between groups may come from
+hidden differences, not from the groups.

@@ -1,0 +1,267 @@
+1
+00:00:00,800 --> 00:00:04,930
+Imagine you run a small music app.
+People pay for it every month.
+
+2
+00:00:05,380 --> 00:00:10,070
+On the first day of each month, their plan
+starts again. This is called renewal day.
+
+3
+00:00:10,520 --> 00:00:13,870
+On that day, you can send a discount
+to someone who might leave.
+
+4
+00:00:14,320 --> 00:00:17,810
+So you want to know: will this customer
+cancel in the next thirty days?
+
+5
+00:00:18,260 --> 00:00:21,580
+You can't ask them. So you will
+learn from what happened before.
+
+6
+00:00:22,030 --> 00:00:26,919
+Let's look at the notes the app kept. These
+notes are our data: facts written down,
+
+7
+00:00:26,919 --> 00:00:27,920
+to look at later.
+
+8
+00:00:28,370 --> 00:00:31,170
+Here is a timeline, from January to June.
+
+9
+00:00:31,620 --> 00:00:35,790
+Each card is one renewal: one
+customer, on one renewal day.
+
+10
+00:00:36,240 --> 00:00:40,260
+A cyan card means the customer stayed.
+A pink card means they cancelled.
+
+11
+00:00:40,710 --> 00:00:44,680
+There are twenty cards in all. Four
+are pink, and sixteen are cyan.
+
+12
+00:00:45,130 --> 00:00:49,680
+Let's pick one card and look at it
+closely. It is Bea, on the first of March.
+
+13
+00:00:50,130 --> 00:00:56,120
+This line is renewal day. On the left is
+the past. On the right is the future.
+
+14
+00:00:56,570 --> 00:01:00,110
+On the left, we can see what Bea did
+in the thirty days before that day.
+
+15
+00:01:00,560 --> 00:01:03,660
+She played music for two
+hours. That's very little.
+
+16
+00:01:04,110 --> 00:01:05,980
+She asked the app for help once.
+
+17
+00:01:06,430 --> 00:01:09,110
+We also know she has been
+a member for three months.
+
+18
+00:01:09,560 --> 00:01:12,000
+Now look to the right, into the future.
+
+19
+00:01:12,450 --> 00:01:17,020
+On the twelfth of March, Bea cancelled.
+That's eleven days after renewal day.
+
+20
+00:01:17,470 --> 00:01:22,594
+Eleven days is inside the thirty days.
+So the answer for this card is: yes,
+
+21
+00:01:22,594 --> 00:01:23,550
+she cancelled.
+
+22
+00:01:24,000 --> 00:01:26,330
+Notice that the card
+has two kinds of facts.
+
+23
+00:01:26,780 --> 00:01:29,660
+Some facts we know on
+renewal day. They are clues.
+
+24
+00:01:30,110 --> 00:01:33,540
+One fact we only learn later.
+It's the answer we hope to guess.
+
+25
+00:01:33,990 --> 00:01:35,900
+These two kinds of facts have names.
+
+26
+00:01:36,350 --> 00:01:38,140
+The clues are called features.
+
+27
+00:01:38,140 --> 00:01:41,540
+A feature is something we know
+on the day we must decide.
+
+28
+00:01:41,990 --> 00:01:45,640
+The answer is called the label. The
+label is the thing we want to predict.
+
+29
+00:01:46,090 --> 00:01:48,920
+Predict means to make a
+careful guess before you know.
+
+30
+00:01:49,370 --> 00:01:52,207
+Think of a doctor. The
+symptoms are the clues.
+
+31
+00:01:52,207 --> 00:01:54,550
+The illness found later is the answer.
+
+32
+00:01:55,000 --> 00:01:57,630
+Let's sort Bea's card, one fact at a time.
+
+33
+00:01:58,080 --> 00:02:01,750
+Two hours played: known on
+renewal day. So it's a feature.
+
+34
+00:02:02,200 --> 00:02:06,090
+One help request: known on
+renewal day. Another feature.
+
+35
+00:02:06,540 --> 00:02:10,140
+Cancelled: yes. Learned only
+later. That's the label.
+
+36
+00:02:10,590 --> 00:02:15,030
+One card, with its features and
+its label, is called one example.
+
+37
+00:02:15,480 --> 00:02:20,920
+Our table keeps two features for every
+card: hours played and help requests.
+
+38
+00:02:21,370 --> 00:02:26,180
+So the table holds twenty examples.
+Each has two features and one label.
+
+39
+00:02:26,630 --> 00:02:31,760
+Here is the short version. On
+screen: example = features + label.
+
+40
+00:02:32,210 --> 00:02:36,300
+Read it as: one example is
+its features, plus its label.
+
+41
+00:02:36,750 --> 00:02:40,900
+Why split facts this way? Because a
+computer can learn from many examples.
+
+42
+00:02:41,350 --> 00:02:44,290
+It looks for a rule that links
+the clues to the answers.
+
+43
+00:02:44,740 --> 00:02:49,340
+For example: "Very few hours played?
+Then this customer may cancel."
+
+44
+00:02:49,790 --> 00:02:52,280
+A rule learned from
+examples is called a model.
+
+45
+00:02:52,730 --> 00:02:55,865
+On a new renewal day, the
+label is still unknown.
+
+46
+00:02:55,865 --> 00:02:58,360
+The model guesses it from the features.
+
+47
+00:02:58,810 --> 00:03:00,946
+That's what features and labels are for:
+
+48
+00:03:00,946 --> 00:03:03,990
+they turn a question into
+something a computer can learn.
+
+49
+00:03:04,440 --> 00:03:05,440
+Now, a common trap.
+
+50
+00:03:05,890 --> 00:03:09,140
+Imagine adding a column called
+"cancel date" to the table.
+
+51
+00:03:09,590 --> 00:03:14,460
+It would make guessing very easy. But on
+renewal day, that date doesn't exist yet.
+
+52
+00:03:14,910 --> 00:03:17,910
+It's the answer in disguise.
+So it can never be a feature.
+
+53
+00:03:18,360 --> 00:03:22,710
+Always ask: would I really know
+this fact on the day I must decide?
+
+54
+00:03:23,160 --> 00:03:26,830
+In the coming lessons, we'll see how
+to keep the future out of our clues.
+
+55
+00:03:27,280 --> 00:03:29,836
+To sum up: features are
+what you know on the day,
+
+56
+00:03:29,836 --> 00:03:32,340
+and the label is the answer
+you want to predict.

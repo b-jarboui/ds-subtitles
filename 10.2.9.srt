@@ -1,0 +1,212 @@
+1
+00:00:00,800 --> 00:00:04,220
+Imagine you want to know how far
+a rent prediction usually misses.
+
+2
+00:00:04,670 --> 00:00:08,280
+Are the misses about the same size
+for small and large apartments?
+
+3
+00:00:08,730 --> 00:00:12,430
+Look at the same twelve
+listings, grouped by floor area.
+
+4
+00:00:12,880 --> 00:00:16,820
+This time a curved rule passes through
+the average rent for each size.
+
+5
+00:00:17,270 --> 00:00:20,520
+The predicted rent for a listing
+is called its fitted rent.
+
+6
+00:00:20,970 --> 00:00:24,423
+The fitted amounts are one
+thousand, one thousand one hundred,
+
+7
+00:00:24,423 --> 00:00:26,540
+and one thousand four hundred dollars.
+
+8
+00:00:26,990 --> 00:00:30,080
+Each listing gets the fitted
+rent of its own size group.
+
+9
+00:00:30,530 --> 00:00:34,620
+Use the signed gap from fitted
+rent to asking rent for each dot.
+
+10
+00:00:35,070 --> 00:00:39,820
+That gap is the residual, positive
+above the prediction and negative below.
+
+11
+00:00:40,270 --> 00:00:43,520
+A listing with the predicted
+rent has a residual of zero.
+
+12
+00:00:43,970 --> 00:00:47,650
+Place fitted rent along the
+bottom and residual up the side.
+
+13
+00:00:48,100 --> 00:00:52,290
+Every size group now has its
+average residual on the zero line.
+
+14
+00:00:52,740 --> 00:00:57,714
+For small apartments, the four
+gaps are minus twenty, zero, zero,
+
+15
+00:00:57,714 --> 00:00:59,550
+and plus twenty dollars.
+
+16
+00:01:00,000 --> 00:01:02,870
+Draw a band from the
+lowest dot to the highest.
+
+17
+00:01:03,320 --> 00:01:05,960
+The small band reaches
+across forty dollars.
+
+18
+00:01:06,410 --> 00:01:12,830
+For medium apartments, the gaps are minus
+forty, zero, zero, and plus forty dollars.
+
+19
+00:01:13,280 --> 00:01:15,550
+That band reaches across eighty dollars.
+
+20
+00:01:16,000 --> 00:01:20,679
+For large apartments, the gaps
+are minus eighty, zero, zero,
+
+21
+00:01:20,679 --> 00:01:22,550
+and plus eighty dollars.
+
+22
+00:01:23,000 --> 00:01:26,030
+The large band reaches across
+one hundred and sixty dollars.
+
+23
+00:01:26,480 --> 00:01:28,390
+The bands widen like an open fan.
+
+24
+00:01:28,840 --> 00:01:33,470
+Even with all three centers at zero,
+the dots spread differently around them.
+
+25
+00:01:33,920 --> 00:01:36,280
+A number times itself is its square.
+
+26
+00:01:36,730 --> 00:01:40,150
+Squaring stops positive and
+negative gaps from canceling.
+
+27
+00:01:40,600 --> 00:01:43,570
+We can measure spread with the
+average of the squared gaps.
+
+28
+00:01:44,020 --> 00:01:47,850
+In the small group, each twenty-dollar
+gap gives four hundred when squared.
+
+29
+00:01:48,300 --> 00:01:50,270
+The two zero gaps add nothing.
+
+30
+00:01:50,720 --> 00:01:53,140
+The four squared gaps total eight hundred.
+
+31
+00:01:53,590 --> 00:01:58,180
+Share eight hundred equally across
+four listings to get two hundred.
+
+32
+00:01:58,630 --> 00:02:02,420
+For the medium group, the average
+squared gap is eight hundred.
+
+33
+00:02:02,870 --> 00:02:05,690
+For the large group, it is
+three thousand two hundred.
+
+34
+00:02:06,140 --> 00:02:09,237
+The average squared gaps give
+clues about error variance,
+
+35
+00:02:09,237 --> 00:02:11,410
+the spread of errors on a squared scale.
+
+36
+00:02:11,860 --> 00:02:16,273
+When the underlying error spread
+changes with a detail like area,
+
+37
+00:02:16,273 --> 00:02:18,310
+we call it heteroskedasticity.
+
+38
+00:02:18,760 --> 00:02:22,240
+Here the fan gives a clue that
+the error spread grows with size.
+
+39
+00:02:22,690 --> 00:02:27,813
+The short rule says average squared gap
+equals the total of squared gaps divided by
+
+40
+00:02:27,813 --> 00:02:28,430
+the count.
+
+41
+00:02:28,880 --> 00:02:33,170
+Use this plot to check whether some fitted
+rents have larger errors around them.
+
+42
+00:02:33,620 --> 00:02:36,890
+The trap is to look only at
+each group's average residual.
+
+43
+00:02:37,340 --> 00:02:41,410
+All three averages are zero, and
+still the bands have different widths.
+
+44
+00:02:41,860 --> 00:02:45,906
+A fan of residuals gives you a clue
+that the error spread changes across
+
+45
+00:02:45,906 --> 00:02:46,580
+predictions.

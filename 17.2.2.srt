@@ -1,0 +1,269 @@
+1
+00:00:00,800 --> 00:00:05,430
+Imagine we are teaching our neural
+network to read digits on parcel labels.
+
+2
+00:00:05,880 --> 00:00:10,320
+Here are our ten training cards, with
+pictures of the digits zero to nine.
+
+3
+00:00:10,770 --> 00:00:14,820
+Last time, we learned how to train our
+network using a small group of cards.
+
+4
+00:00:15,270 --> 00:00:17,480
+We call each small group a mini-batch.
+
+5
+00:00:17,930 --> 00:00:20,620
+But how can we make sure every
+card takes part in training?
+
+6
+00:00:21,070 --> 00:00:24,180
+Let us place our ten cards
+in a row, from zero to nine.
+
+7
+00:00:24,630 --> 00:00:29,000
+Below the cards, you can see our network,
+with its neurons and connections.
+
+8
+00:00:29,450 --> 00:00:32,290
+We decide to use two
+cards for each mini-batch.
+
+9
+00:00:32,740 --> 00:00:35,400
+We take the first two cards, zero and one.
+
+10
+00:00:35,850 --> 00:00:37,847
+Both pictures pass through the network,
+
+11
+00:00:37,847 --> 00:00:40,510
+and the network makes a
+prediction for each picture.
+
+12
+00:00:40,960 --> 00:00:44,850
+We measure the loss for each
+prediction to find how wrong it is.
+
+13
+00:00:45,300 --> 00:00:48,280
+We work backwards to find the
+gradients for the weights.
+
+14
+00:00:48,730 --> 00:00:52,430
+We use the mean gradient for each
+weight to calculate its change.
+
+15
+00:00:52,880 --> 00:00:56,560
+The weights change once, using
+information from both cards.
+
+16
+00:00:57,010 --> 00:01:00,900
+We call this change an update, and
+one update is one training step.
+
+17
+00:01:01,350 --> 00:01:05,640
+Let us move these two cards to the right,
+so we can see which cards we have used.
+
+18
+00:01:06,090 --> 00:01:08,950
+We have made one update and
+used two of our ten cards.
+
+19
+00:01:09,400 --> 00:01:11,890
+Next, we take the cards for two and three.
+
+20
+00:01:12,340 --> 00:01:16,110
+The network uses its new weights
+to make fresh predictions.
+
+21
+00:01:16,560 --> 00:01:20,910
+We measure the loss, find fresh
+gradients and update the weights again.
+
+22
+00:01:21,360 --> 00:01:24,360
+We have now made two
+updates and used four cards.
+
+23
+00:01:24,810 --> 00:01:26,890
+Next come the cards for four and five.
+
+24
+00:01:27,340 --> 00:01:30,900
+We repeat the training step and
+update the weights a third time.
+
+25
+00:01:31,350 --> 00:01:33,260
+Six cards have now taken part in training.
+
+26
+00:01:33,710 --> 00:01:35,330
+Let us continue a little faster.
+
+27
+00:01:35,780 --> 00:01:39,290
+The cards for six and seven
+give us our fourth update.
+
+28
+00:01:39,740 --> 00:01:42,740
+The cards for eight and nine
+give us our fifth update.
+
+29
+00:01:43,190 --> 00:01:44,700
+Look at our two groups of cards.
+
+30
+00:01:45,150 --> 00:01:48,300
+No cards remain on the left, and
+all ten cards are on the right.
+
+31
+00:01:48,750 --> 00:01:51,550
+We have used every training
+card exactly once.
+
+32
+00:01:52,000 --> 00:01:55,240
+One complete pass through the
+training data is called an epoch.
+
+33
+00:01:55,690 --> 00:01:58,270
+Our first epoch contains five updates.
+
+34
+00:01:58,720 --> 00:02:02,440
+But one epoch does not always give
+the network enough time to learn.
+
+35
+00:02:02,890 --> 00:02:07,570
+Let us return all ten cards to the left,
+while keeping the weights we have learned.
+
+36
+00:02:08,020 --> 00:02:12,660
+Before the next epoch, let us mix the
+cards, like mixing a deck of playing cards.
+
+37
+00:02:13,110 --> 00:02:16,020
+Changing the order of the cards
+at random is called shuffling.
+
+38
+00:02:16,470 --> 00:02:17,390
+Look at our new order.
+
+39
+00:02:17,840 --> 00:02:22,090
+Our first pair is three and
+zero, followed by eight and one.
+
+40
+00:02:22,540 --> 00:02:25,740
+Then come five and two,
+followed by nine and four.
+
+41
+00:02:26,190 --> 00:02:28,680
+Our final pair is six and seven.
+
+42
+00:02:29,130 --> 00:02:32,130
+We train the network using
+each pair in this new order.
+
+43
+00:02:32,580 --> 00:02:36,730
+Once again, five updates use
+all ten cards exactly once.
+
+44
+00:02:37,180 --> 00:02:40,830
+We have now completed two epochs
+and made ten updates in total.
+
+45
+00:02:41,280 --> 00:02:43,509
+When the cards split evenly into batches,
+
+46
+00:02:43,509 --> 00:02:46,500
+we can find the number of
+updates with a short formula.
+
+47
+00:02:46,950 --> 00:02:51,784
+Updates per epoch equals the number of
+training cards divided by the number of cards
+
+48
+00:02:51,784 --> 00:02:52,360
+per batch.
+
+49
+00:02:52,810 --> 00:02:56,040
+Here, ten divided by two
+gives five updates per epoch.
+
+50
+00:02:56,490 --> 00:03:01,239
+Counting epochs tells us how many complete
+passes the network has made through the
+
+51
+00:03:01,239 --> 00:03:02,050
+training data.
+
+52
+00:03:02,500 --> 00:03:06,554
+Shuffling helps the network learn from
+different groups of cards instead of
+
+53
+00:03:06,554 --> 00:03:07,960
+repeating the same groups.
+
+54
+00:03:08,410 --> 00:03:13,070
+But more epochs do not always mean
+the network reads new pictures better.
+
+55
+00:03:13,520 --> 00:03:17,630
+We need to measure the loss on new pictures
+to check whether learning is useful.
+
+56
+00:03:18,080 --> 00:03:21,448
+Remember: an epoch uses
+every training card once,
+
+57
+00:03:21,448 --> 00:03:25,090
+and shuffling changes the
+order before the next pass.

@@ -1,0 +1,416 @@
+1
+00:00:00,800 --> 00:00:05,625
+Imagine our pottery studio wants a computer
+to generate shapes that look like its
+
+2
+00:00:05,625 --> 00:00:06,280
+collection.
+
+3
+00:00:06,730 --> 00:00:10,600
+Look at the four original
+shapes: two bowls and two vases.
+
+4
+00:00:11,050 --> 00:00:14,480
+Each kind of pottery makes up
+fifty percent of the collection.
+
+5
+00:00:14,930 --> 00:00:18,690
+This time we use a different
+generator, which produces only vases.
+
+6
+00:00:19,140 --> 00:00:22,540
+How can the generator learn to
+produce a better mixture of shapes?
+
+7
+00:00:22,990 --> 00:00:26,350
+Imagine two students learning
+together, with different jobs.
+
+8
+00:00:26,800 --> 00:00:31,110
+One student creates pottery designs that
+could belong to the original collection.
+
+9
+00:00:31,560 --> 00:00:35,810
+The other student tries to recognise
+which designs come from the original
+
+10
+00:00:35,810 --> 00:00:36,450
+collection.
+
+11
+00:00:36,900 --> 00:00:41,660
+Every time one student improves, the
+other student has something new to learn.
+
+12
+00:00:42,110 --> 00:00:45,390
+We can give these two jobs to
+two small neural networks.
+
+13
+00:00:45,840 --> 00:00:50,270
+The first network receives a random number
+and uses that number to choose a pottery
+
+14
+00:00:50,270 --> 00:00:50,590
+shape.
+
+15
+00:00:51,040 --> 00:00:53,790
+We already know this
+network as the generator.
+
+16
+00:00:54,240 --> 00:00:58,515
+The second network receives a pottery
+shape and gives the shape a number between
+
+17
+00:00:58,515 --> 00:00:59,210
+zero and one.
+
+18
+00:00:59,660 --> 00:01:03,797
+A value of one means the network thinks
+the shape comes from the original
+
+19
+00:01:03,797 --> 00:01:04,420
+collection.
+
+20
+00:01:04,870 --> 00:01:09,380
+A value of zero means the network thinks
+the generator produced the shape.
+
+21
+00:01:09,830 --> 00:01:12,428
+This second network is
+called the discriminator,
+
+22
+00:01:12,428 --> 00:01:15,080
+and its number is called
+the discriminator score.
+
+23
+00:01:15,530 --> 00:01:19,270
+Look at our two networks, with
+numbers inside their neurons.
+
+24
+00:01:19,720 --> 00:01:23,090
+Both networks begin with numbers
+that training can change.
+
+25
+00:01:23,540 --> 00:01:26,990
+The generator begins with a
+probability of zero for bowls.
+
+26
+00:01:27,440 --> 00:01:32,238
+The discriminator begins with a discriminator
+score of zero point five for both
+
+27
+00:01:32,238 --> 00:01:33,270
+kinds of pottery.
+
+28
+00:01:33,720 --> 00:01:37,840
+This means the discriminator cannot
+yet tell which source is more likely.
+
+29
+00:01:38,290 --> 00:01:40,670
+To measure the discriminator's loss,
+
+30
+00:01:40,670 --> 00:01:45,761
+we compare each discriminator score with
+its target: one for original shapes,
+
+31
+00:01:45,761 --> 00:01:47,480
+zero for generated shapes.
+
+32
+00:01:47,930 --> 00:01:50,907
+We square each difference
+and find the average,
+
+33
+00:01:50,907 --> 00:01:53,250
+giving both sources equal importance.
+
+34
+00:01:53,700 --> 00:01:55,752
+The generator has a different goal:
+
+35
+00:01:55,752 --> 00:01:59,270
+its shapes should receive
+discriminator scores close to one.
+
+36
+00:01:59,720 --> 00:02:04,732
+Its loss is the average squared difference
+between those discriminator scores and
+
+37
+00:02:04,732 --> 00:02:04,980
+one.
+
+38
+00:02:05,430 --> 00:02:09,800
+Training two networks with competing
+goals is called adversarial training.
+
+39
+00:02:10,250 --> 00:02:15,640
+We train the discriminator first, using
+original shapes and generated shapes.
+
+40
+00:02:16,090 --> 00:02:19,299
+Both networks use a learning
+rate of zero point five,
+
+41
+00:02:19,299 --> 00:02:21,540
+which sets the size of their changes.
+
+42
+00:02:21,990 --> 00:02:23,714
+In the first training step,
+
+43
+00:02:23,714 --> 00:02:28,310
+the discriminator increases its weight
+from zero to zero point two five.
+
+44
+00:02:28,760 --> 00:02:32,560
+The discriminator score for bowls
+becomes zero point seven five.
+
+45
+00:02:33,010 --> 00:02:36,770
+The discriminator score for vases
+becomes zero point two five.
+
+46
+00:02:37,220 --> 00:02:42,176
+The discriminator's loss falls from zero
+point two five to about zero point one
+
+47
+00:02:42,176 --> 00:02:42,490
+nine.
+
+48
+00:02:42,940 --> 00:02:48,848
+The generator now has a loss of about zero
+point five six because it produces only
+
+49
+00:02:48,848 --> 00:02:49,280
+vases.
+
+50
+00:02:49,730 --> 00:02:54,640
+Watch the gradient travel backwards from
+the discriminator into the generator.
+
+51
+00:02:55,090 --> 00:03:00,250
+The generator increases its probability of
+bowls by twenty-five percentage points.
+
+52
+00:03:00,700 --> 00:03:03,165
+It now produces twenty-five percent bowls,
+
+53
+00:03:03,165 --> 00:03:06,040
+and its loss falls to
+about zero point four four.
+
+54
+00:03:06,490 --> 00:03:07,684
+In the second step,
+
+55
+00:03:07,684 --> 00:03:12,020
+the discriminator notices that the
+generator now produces some bowls.
+
+56
+00:03:12,470 --> 00:03:15,600
+Its weight decreases to
+zero point one two five.
+
+57
+00:03:16,050 --> 00:03:20,454
+Bowls now get a discriminator
+score of zero point six two five,
+
+58
+00:03:20,454 --> 00:03:23,390
+and vases get zero point three seven five.
+
+59
+00:03:23,840 --> 00:03:28,850
+The discriminator's loss falls from zero
+point two five to about zero point two
+
+60
+00:03:28,850 --> 00:03:29,230
+three.
+
+61
+00:03:29,680 --> 00:03:34,219
+The generator increases its probability
+of bowls by another twelve point five
+
+62
+00:03:34,219 --> 00:03:35,280
+percentage points.
+
+63
+00:03:35,730 --> 00:03:39,460
+It now produces thirty-seven
+point five percent bowls.
+
+64
+00:03:39,910 --> 00:03:41,670
+During this generator update,
+
+65
+00:03:41,670 --> 00:03:46,160
+its loss falls from about zero point
+three three to zero point three zero.
+
+66
+00:03:46,610 --> 00:03:47,907
+In the third step,
+
+67
+00:03:47,907 --> 00:03:52,880
+the discriminator reduces its weight
+to zero point zero six two five.
+
+68
+00:03:53,330 --> 00:03:58,055
+Bowls now get a discriminator score
+of zero point five six two five,
+
+69
+00:03:58,055 --> 00:04:01,320
+and vases get zero point
+four three seven five.
+
+70
+00:04:01,770 --> 00:04:06,548
+The generator increases its bowl
+probability by another six point two five
+
+71
+00:04:06,548 --> 00:04:07,710
+percentage points.
+
+72
+00:04:08,160 --> 00:04:12,268
+The bowl probability reaches
+forty-three point seven five percent,
+
+73
+00:04:12,268 --> 00:04:15,940
+and the generator's loss falls
+to about zero point two six.
+
+74
+00:04:16,390 --> 00:04:21,744
+Watch the training continue as the
+generator approaches fifty percent bowls and
+
+75
+00:04:21,744 --> 00:04:23,100
+fifty percent vases.
+
+76
+00:04:23,550 --> 00:04:28,637
+Both discriminator scores approach zero
+point five because neither shape family
+
+77
+00:04:28,637 --> 00:04:29,860
+reveals its source.
+
+78
+00:04:30,310 --> 00:04:33,293
+We can describe the generator's
+loss with a formula:
+
+79
+00:04:33,293 --> 00:04:36,620
+the average of one minus the
+discriminator score, squared.
+
+80
+00:04:37,070 --> 00:04:41,126
+Our small generator learns by
+changing probabilities directly,
+
+81
+00:04:41,126 --> 00:04:44,200
+rather than changing
+individual random choices.
+
+82
+00:04:44,650 --> 00:04:49,857
+Together, these two competing networks
+form a generative adversarial network,
+
+83
+00:04:49,857 --> 00:04:50,330
+or GAN.
+
+84
+00:04:50,780 --> 00:04:55,997
+Adversarial training helps generators
+learn to produce examples that resemble
+
+85
+00:04:55,997 --> 00:04:57,420
+original collections.
+
+86
+00:04:57,870 --> 00:05:01,244
+But real adversarial networks
+do not always settle,
+
+87
+00:05:01,244 --> 00:05:03,560
+and their losses may rise and fall.
+
+88
+00:05:04,010 --> 00:05:08,255
+Remember: the discriminator learns
+to recognise generated examples,
+
+89
+00:05:08,255 --> 00:05:11,930
+and the generator learns to
+make more convincing examples.

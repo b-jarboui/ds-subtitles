@@ -1,0 +1,357 @@
+1
+00:00:00,800 --> 00:00:06,123
+Imagine that our museum wants to find
+similar pottery photos without asking someone
+
+2
+00:00:06,123 --> 00:00:07,470
+to label every photo.
+
+3
+00:00:07,920 --> 00:00:12,920
+Two photos of the same vessel may look
+different because of lighting or damage.
+
+4
+00:00:13,370 --> 00:00:17,870
+Can a computer learn which differences
+matter and which differences to ignore?
+
+5
+00:00:18,320 --> 00:00:23,380
+Let's look at vessel A, with brightness
+numbers four, zero, four, zero.
+
+6
+00:00:23,830 --> 00:00:28,090
+Now cover its top row with grey,
+giving us two, two, four, zero.
+
+7
+00:00:28,540 --> 00:00:32,170
+We call these two pictures
+two views of the same vessel.
+
+8
+00:00:32,620 --> 00:00:38,240
+Beside them, place vessel B, with
+brightness numbers zero, four, zero, four.
+
+9
+00:00:38,690 --> 00:00:41,563
+Imagine placing these
+three pictures on a map,
+
+10
+00:00:41,563 --> 00:00:44,560
+where nearby pictures
+represent similar vessels.
+
+11
+00:00:45,010 --> 00:00:49,750
+We want the two views of vessel A close
+together, even though one has a grey patch.
+
+12
+00:00:50,200 --> 00:00:54,250
+We want the picture of vessel B farther
+away because it shows a different vessel.
+
+13
+00:00:54,700 --> 00:00:59,433
+Learning by comparing matching and different
+examples this way is called contrastive
+
+14
+00:00:59,433 --> 00:00:59,940
+learning.
+
+15
+00:01:00,390 --> 00:01:04,530
+Let's build a small neural network
+that gives each picture two numbers.
+
+16
+00:01:04,980 --> 00:01:08,020
+These two numbers tell us where
+to place the picture on the map.
+
+17
+00:01:08,470 --> 00:01:12,630
+First, subtract the bottom-right brightness
+from the bottom-left brightness,
+
+18
+00:01:12,630 --> 00:01:13,780
+then divide by eight.
+
+19
+00:01:14,230 --> 00:01:17,060
+For both views of vessel
+A, this gives one half.
+
+20
+00:01:17,510 --> 00:01:20,450
+For vessel B, this
+gives negative one half.
+
+21
+00:01:20,900 --> 00:01:23,707
+Next, find the difference
+between the top squares,
+
+22
+00:01:23,707 --> 00:01:26,850
+ignoring whether the difference
+is positive or negative.
+
+23
+00:01:27,300 --> 00:01:28,930
+Divide this difference by four.
+
+24
+00:01:29,380 --> 00:01:32,976
+This gives one for the original
+pictures of both vessels,
+
+25
+00:01:32,976 --> 00:01:38,276
+but zero for the covered picture. In our
+example, these first steps are fixed rules.
+
+26
+00:01:38,276 --> 00:01:39,980
+Only the two weights learn.
+
+27
+00:01:40,430 --> 00:01:44,600
+Draw two input neurons on the left
+and two output neurons on the right.
+
+28
+00:01:45,050 --> 00:01:49,693
+Each input neuron connects to its matching
+output neuron through an adjustable
+
+29
+00:01:49,693 --> 00:01:50,110
+weight.
+
+30
+00:01:50,560 --> 00:01:55,090
+Both weights start at two, and we use
+the same network for every picture.
+
+31
+00:01:55,540 --> 00:01:58,790
+Each output neuron multiplies
+its input number by its weight.
+
+32
+00:01:59,240 --> 00:02:03,410
+The first output tells us how far to
+move right or left from the centre.
+
+33
+00:02:03,860 --> 00:02:07,460
+The second output tells us how
+far to move up from the centre.
+
+34
+00:02:07,910 --> 00:02:09,470
+Vessel A sits at one, two.
+
+35
+00:02:09,920 --> 00:02:11,890
+Its covered view sits at one, zero.
+
+36
+00:02:12,340 --> 00:02:14,790
+Vessel B sits at negative one, two.
+
+37
+00:02:15,240 --> 00:02:18,970
+The distance between the two
+views of vessel A is two units.
+
+38
+00:02:19,420 --> 00:02:24,840
+The distance between the original pictures
+of vessels A and B is also two units.
+
+39
+00:02:25,290 --> 00:02:30,272
+We want the matching views to meet and
+the different vessels to sit at least four
+
+40
+00:02:30,272 --> 00:02:31,010
+units apart.
+
+41
+00:02:31,460 --> 00:02:34,140
+Our first distance should
+be zero, but it is two.
+
+42
+00:02:34,590 --> 00:02:38,420
+Our second distance should be at
+least four, but it falls short by two.
+
+43
+00:02:38,870 --> 00:02:43,040
+We square both unwanted
+distances, giving four and four.
+
+44
+00:02:43,490 --> 00:02:45,800
+Adding these numbers
+gives a loss of eight.
+
+45
+00:02:46,250 --> 00:02:50,640
+We measure the slope of the loss for each
+weight to find how to reduce the loss.
+
+46
+00:02:51,090 --> 00:02:55,610
+The first weight has a slope of negative
+four, and the second has a slope of four.
+
+47
+00:02:56,060 --> 00:03:00,920
+We use a learning rate of one quarter to
+control the size of each weight change.
+
+48
+00:03:01,370 --> 00:03:04,654
+In our first step, the first
+weight increases by one,
+
+49
+00:03:04,654 --> 00:03:06,760
+while the second decreases by one.
+
+50
+00:03:07,210 --> 00:03:09,270
+The weights become three and one.
+
+51
+00:03:09,720 --> 00:03:13,590
+Watch the matching views move closer,
+leaving one unit between them.
+
+52
+00:03:14,040 --> 00:03:18,620
+The different vessels move farther
+apart, leaving three units between them.
+
+53
+00:03:19,070 --> 00:03:22,410
+The loss falls to two: one
+squared plus one squared.
+
+54
+00:03:22,860 --> 00:03:26,603
+In our second step, the first
+weight increases by one half,
+
+55
+00:03:26,603 --> 00:03:28,950
+and the second decreases by one half.
+
+56
+00:03:29,400 --> 00:03:32,910
+The weights become three point
+five and zero point five.
+
+57
+00:03:33,360 --> 00:03:36,193
+The matching distance
+becomes zero point five,
+
+58
+00:03:36,193 --> 00:03:39,581
+the different-vessel distance
+becomes three point five,
+
+59
+00:03:39,581 --> 00:03:41,860
+and the loss becomes zero point five.
+
+60
+00:03:42,310 --> 00:03:46,115
+In our third step, the first
+weight increases by one quarter,
+
+61
+00:03:46,115 --> 00:03:48,610
+and the second decreases by one quarter.
+
+62
+00:03:49,060 --> 00:03:52,900
+The weights become three point
+seven five and zero point two five.
+
+63
+00:03:53,350 --> 00:03:57,929
+The distances become zero point two
+five and three point seven five,
+
+64
+00:03:57,929 --> 00:04:00,960
+and the loss becomes
+zero point one two five.
+
+65
+00:04:01,410 --> 00:04:05,031
+Watch the remaining steps: the
+first weight approaches four,
+
+66
+00:04:05,031 --> 00:04:08,470
+the second approaches zero,
+and the loss approaches zero.
+
+67
+00:04:08,920 --> 00:04:13,716
+Our loss formula adds the squared matching
+distance and the squared shortfall from
+
+68
+00:04:13,716 --> 00:04:15,120
+our required separation.
+
+69
+00:04:15,570 --> 00:04:20,600
+At weights four and zero, both
+views of vessel A meet at two, zero.
+
+70
+00:04:21,050 --> 00:04:23,359
+Vessel B sits at negative two, zero,
+
+71
+00:04:23,359 --> 00:04:28,170
+so we can use these learned positions
+to compare and find similar pictures.
+
+72
+00:04:28,620 --> 00:04:31,588
+But if our covered views
+hide important details,
+
+73
+00:04:31,588 --> 00:04:34,680
+the network may learn to
+ignore those details too.
+
+74
+00:04:35,130 --> 00:04:39,866
+Contrastive learning builds useful
+representations by bringing matching examples
+
+75
+00:04:39,866 --> 00:04:42,530
+together and moving
+different examples apart.

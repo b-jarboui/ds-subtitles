@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:05,000
+Last lesson, we compared two groups
+with ranks. Now we have three.
+
+2
+00:00:05,450 --> 00:00:10,200
+The desk timed four tickets in each
+queue: Billing, Technical and Account.
+
+3
+00:00:10,650 --> 00:00:14,250
+Billing took three, five,
+six and nine minutes.
+
+4
+00:00:14,700 --> 00:00:19,280
+Technical took twelve, fifteen,
+twenty and forty-five minutes.
+
+5
+00:00:19,730 --> 00:00:23,670
+Account took four, seven,
+ten and fourteen minutes.
+
+6
+00:00:24,120 --> 00:00:27,410
+Your question: do the three
+queues differ in handling time?
+
+7
+00:00:27,860 --> 00:00:31,127
+Look at that forty-five.
+One ticket took very long.
+
+8
+00:00:31,127 --> 00:00:33,690
+It would drag the Technical mean far up.
+
+9
+00:00:34,140 --> 00:00:35,946
+With only four tickets per queue,
+
+10
+00:00:35,946 --> 00:00:38,900
+one value like that can
+mislead a test built on means.
+
+11
+00:00:39,350 --> 00:00:41,780
+So, again, let's use ranks.
+
+12
+00:00:42,230 --> 00:00:47,590
+Step one: pour all twelve tickets into
+one line, from shortest to longest.
+
+13
+00:00:48,040 --> 00:00:52,520
+Each queue keeps its colour: blue
+for Billing, violet for Technical,
+
+14
+00:00:52,520 --> 00:00:53,640
+teal for Account.
+
+15
+00:00:54,090 --> 00:00:58,540
+Step two: rank them, one for the
+shortest, twelve for the longest.
+
+16
+00:00:58,990 --> 00:01:02,340
+Billing gets ranks one,
+three, four and six.
+
+17
+00:01:02,790 --> 00:01:06,490
+Technical gets ranks eight,
+ten, eleven and twelve.
+
+18
+00:01:06,940 --> 00:01:09,960
+Account gets ranks two,
+five, seven and nine.
+
+19
+00:01:10,410 --> 00:01:13,712
+See the forty-five-minute
+ticket? It is just rank twelve,
+
+20
+00:01:13,712 --> 00:01:16,030
+only one above the twenty-minute ticket.
+
+21
+00:01:16,480 --> 00:01:19,080
+Step three: add the ranks in each queue.
+
+22
+00:01:19,530 --> 00:01:25,470
+Billing: fourteen. Technical: forty-one.
+Account: twenty-three. All together:
+
+23
+00:01:25,470 --> 00:01:26,550
+seventy-eight.
+
+24
+00:01:27,000 --> 00:01:31,500
+Step four: find each queue's mean
+rank. Divide each sum by four.
+
+25
+00:01:31,950 --> 00:01:37,004
+Billing: three and a half. Technical:
+ten and a quarter. Account:
+
+26
+00:01:37,004 --> 00:01:38,870
+five and three quarters.
+
+27
+00:01:39,320 --> 00:01:43,504
+If the queues were all alike, each mean
+rank would sit near the middle rank,
+
+28
+00:01:43,504 --> 00:01:44,330
+six and a half.
+
+29
+00:01:44,780 --> 00:01:48,950
+Now we need one number for how far the
+mean ranks are from the middle, overall.
+
+30
+00:01:49,400 --> 00:01:53,023
+It works like the between-group
+part of an analysis of variance,
+
+31
+00:01:53,023 --> 00:01:56,080
+from the last chapter. But
+it uses ranks, not minutes.
+
+32
+00:01:56,530 --> 00:02:02,044
+For each queue, take the gap between its
+mean rank and six and a half. Square it,
+
+33
+00:02:02,044 --> 00:02:04,290
+and multiply by the four tickets.
+
+34
+00:02:04,740 --> 00:02:06,996
+Add these up for the three queues,
+
+35
+00:02:06,996 --> 00:02:10,580
+then scale the total so it
+follows a known luck curve.
+
+36
+00:02:11,030 --> 00:02:15,490
+The result is called H. Here, H
+is about seven point two seven.
+
+37
+00:02:15,940 --> 00:02:19,229
+If the queues were the same,
+H would usually be small.
+
+38
+00:02:19,229 --> 00:02:22,030
+Its luck curve is close
+to a chi-square curve.
+
+39
+00:02:22,480 --> 00:02:27,450
+Degrees of freedom: the number of groups
+minus one. Three minus one is two.
+
+40
+00:02:27,900 --> 00:02:29,503
+With two degrees of freedom,
+
+41
+00:02:29,503 --> 00:02:33,910
+seven point two seven or more happens
+by luck about three times in a hundred.
+
+42
+00:02:34,360 --> 00:02:38,508
+So we reject the null. At least
+one queue's times tend to differ.
+
+43
+00:02:38,508 --> 00:02:40,040
+Technical looks slowest.
+
+44
+00:02:40,490 --> 00:02:45,510
+This is called the Kruskal–Wallis test,
+after the statisticians Kruskal and Wallis.
+
+45
+00:02:45,960 --> 00:02:50,183
+The formula: H equals twelve,
+divided by N times N plus one,
+
+46
+00:02:50,183 --> 00:02:55,250
+times the sum over the queues of group
+size times mean-rank gap squared.
+
+47
+00:02:55,700 --> 00:02:58,860
+Here N is the total number
+of tickets, twelve,
+
+48
+00:02:58,860 --> 00:03:03,600
+and the mean-rank gap is each queue's
+mean rank minus six and a half.
+
+49
+00:03:04,050 --> 00:03:06,720
+You do not need to work this
+by hand. Software does it.
+
+50
+00:03:07,170 --> 00:03:12,200
+Read it: a scaled measure of how far each
+group's ranks sit from the overall middle.
+
+51
+00:03:12,650 --> 00:03:16,167
+What is it for? Comparing
+three or more separate groups,
+
+52
+00:03:16,167 --> 00:03:18,930
+when you trust only the
+order of the values.
+
+53
+00:03:19,380 --> 00:03:22,620
+It is the rank version of
+one-way analysis of variance.
+
+54
+00:03:23,070 --> 00:03:27,810
+Here is a common trap: a small p-value
+does not say which queues differ.
+
+55
+00:03:28,260 --> 00:03:32,476
+It only says the queues are not all
+alike. To find which pairs differ,
+
+56
+00:03:32,476 --> 00:03:36,270
+you need follow-up comparisons,
+with care for repeated testing.
+
+57
+00:03:36,720 --> 00:03:41,371
+Also, with only four per group, the
+chi-square curve is an approximation.
+
+58
+00:03:41,371 --> 00:03:44,620
+Software can give an exact
+answer for small groups.
+
+59
+00:03:45,070 --> 00:03:46,151
+In one sentence:
+
+60
+00:03:46,151 --> 00:03:51,419
+the Kruskal–Wallis test ranks all groups
+together and asks if their mean ranks
+
+61
+00:03:51,419 --> 00:03:53,040
+spread too far for luck.

@@ -1,0 +1,221 @@
+1
+00:00:00,800 --> 00:00:04,900
+Last lesson, the machine was perfect,
+and we counted false alarms.
+
+2
+00:00:05,350 --> 00:00:08,490
+Now flip it. Suppose the
+machine really did drift.
+
+3
+00:00:08,940 --> 00:00:13,560
+Its long-run mean is now five hundred
+and two grams: two grams too much.
+
+4
+00:00:14,010 --> 00:00:16,660
+Will our inspection of
+sixteen bottles notice?
+
+5
+00:00:17,110 --> 00:00:21,240
+Let's simulate again, now with a
+drifted machine at five hundred and two.
+
+6
+00:00:21,690 --> 00:00:27,760
+Each inspection gives a z, using the same
+ruler: one standard error is one gram.
+
+7
+00:00:28,210 --> 00:00:32,776
+Because the true mean is two grams
+high, the hill of z values moves.
+
+8
+00:00:32,776 --> 00:00:34,790
+Its centre is now at plus two.
+
+9
+00:00:35,240 --> 00:00:40,170
+We keep the same alarm rule: z beyond
+plus or minus one point nine six.
+
+10
+00:00:40,620 --> 00:00:42,375
+Look where the cut-off falls:
+
+11
+00:00:42,375 --> 00:00:46,550
+one point nine six is almost exactly
+at the centre of the moved hill.
+
+12
+00:00:47,000 --> 00:00:50,680
+So roughly half the dots land
+beyond it, and raise an alarm.
+
+13
+00:00:51,130 --> 00:00:56,294
+We run a thousand inspections, and
+colour every alarm green: a real drift,
+
+14
+00:00:56,294 --> 00:00:57,480
+correctly caught.
+
+15
+00:00:57,930 --> 00:01:01,040
+About five hundred and sixteen
+of the thousand raise an alarm.
+
+16
+00:01:01,490 --> 00:01:03,180
+That is about fifty-two percent.
+
+17
+00:01:03,630 --> 00:01:08,110
+The other forty-eight percent stay
+silent, even though the drift is real.
+
+18
+00:01:08,560 --> 00:01:13,010
+A silent inspection here is a mistake
+too. It is called a type two error.
+
+19
+00:01:13,460 --> 00:01:18,326
+A type two error means keeping the null
+when the null is false. In plain words,
+
+20
+00:01:18,326 --> 00:01:19,250
+a missed drift.
+
+21
+00:01:19,700 --> 00:01:22,240
+The chance of catching
+the drift is called power.
+
+22
+00:01:22,690 --> 00:01:26,010
+Power equals one minus the
+chance of a type two error.
+
+23
+00:01:26,460 --> 00:01:29,036
+Here: power is about fifty-two percent,
+
+24
+00:01:29,036 --> 00:01:32,470
+and the type two error is
+about forty-eight percent.
+
+25
+00:01:32,920 --> 00:01:37,730
+So, for a two-gram drift, our inspection
+is little better than a coin flip.
+
+26
+00:01:38,180 --> 00:01:40,950
+Notice: power depends on
+the size of the drift.
+
+27
+00:01:41,400 --> 00:01:45,460
+Let's move the true mean to five
+hundred and three: a three-gram drift.
+
+28
+00:01:45,910 --> 00:01:49,170
+The hill now centres at plus
+three, well past the cut-off.
+
+29
+00:01:49,620 --> 00:01:53,103
+About eighty-five percent of
+inspections raise an alarm.
+
+30
+00:01:53,103 --> 00:01:55,280
+Power is about eighty-five percent.
+
+31
+00:01:55,730 --> 00:01:57,890
+Bigger drifts are easier to catch.
+
+32
+00:01:58,340 --> 00:02:03,710
+In short: power is the chance the test
+rejects the null, at one specific true mean.
+
+33
+00:02:04,160 --> 00:02:08,187
+So power is never one single
+number for a test. You must say:
+
+34
+00:02:08,187 --> 00:02:09,970
+power to catch which drift?
+
+35
+00:02:10,420 --> 00:02:11,172
+What is it for?
+
+36
+00:02:11,172 --> 00:02:15,080
+Power tells you whether your test can
+actually see the problem you care about.
+
+37
+00:02:15,530 --> 00:02:19,800
+A test with low power often stays
+silent, even when something is wrong.
+
+38
+00:02:20,250 --> 00:02:24,870
+Here is the trap: a silent test
+does not mean a healthy machine.
+
+39
+00:02:25,320 --> 00:02:27,503
+With power of fifty-two percent,
+
+40
+00:02:27,503 --> 00:02:31,460
+a real two-gram drift goes
+unnoticed almost half the time.
+
+41
+00:02:31,910 --> 00:02:34,851
+And making alpha smaller,
+to cut false alarms,
+
+42
+00:02:34,851 --> 00:02:37,920
+pushes the cut-off out
+and lowers power further.
+
+43
+00:02:38,370 --> 00:02:42,451
+The two mistakes pull against each
+other. With the same number of bottles,
+
+44
+00:02:42,451 --> 00:02:44,050
+cutting one raises the other.
+
+45
+00:02:44,500 --> 00:02:49,520
+The way out is more data. In the next
+lesson, we work out how many bottles we need.
+
+46
+00:02:49,970 --> 00:02:55,227
+In one sentence: power is the chance of
+catching a real drift of a stated size;
+
+47
+00:02:55,227 --> 00:02:57,290
+missing it is a type two error.

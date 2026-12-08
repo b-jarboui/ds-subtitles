@@ -1,0 +1,370 @@
+1
+00:00:00,800 --> 00:00:05,352
+Imagine your bike shop's price rule
+now looks at three facts: age,
+
+2
+00:00:05,352 --> 00:00:06,800
+mileage and stickers.
+
+3
+00:00:07,250 --> 00:00:09,600
+Mileage means how far
+the bike has been ridden.
+
+4
+00:00:10,050 --> 00:00:11,670
+Each fact is called a feature.
+
+5
+00:00:12,120 --> 00:00:16,630
+Here are the same six training bikes,
+with known prices in hundreds of dollars.
+
+6
+00:00:17,080 --> 00:00:20,900
+One warning: the number of stickers
+doesn't really change the price.
+
+7
+00:00:21,350 --> 00:00:26,730
+Now look at age and mileage. Bike one:
+one year, two thousand kilometers.
+
+8
+00:00:27,180 --> 00:00:33,230
+Bike six: six years, twelve thousand
+kilometers. Mileage is always twice the age.
+
+9
+00:00:33,680 --> 00:00:37,440
+So when a bike loses value,
+is it the age, or the riding?
+
+10
+00:00:37,890 --> 00:00:40,310
+The rule gives each feature a weight.
+
+11
+00:00:40,760 --> 00:00:44,870
+A plus weight pushes the guessed price
+up. A minus weight pulls it down.
+
+12
+00:00:45,320 --> 00:00:49,486
+Age is counted in years, and
+mileage in thousands of kilometers,
+
+13
+00:00:49,486 --> 00:00:51,960
+so their numbers have different sizes.
+
+14
+00:00:52,410 --> 00:00:54,682
+Soon we'll charge a cost for big weights,
+
+15
+00:00:54,682 --> 00:00:57,120
+and that cost must be
+fair to every feature.
+
+16
+00:00:57,570 --> 00:01:01,101
+So first we rescale each
+feature to the same spread,
+
+17
+00:01:01,101 --> 00:01:04,360
+like converting everything
+into one shared unit.
+
+18
+00:01:04,810 --> 00:01:05,485
+On screen,
+
+19
+00:01:05,485 --> 00:01:10,480
+each bike now has an age bar and a
+mileage bar of exactly the same height.
+
+20
+00:01:10,930 --> 00:01:14,880
+Training error means how far the
+rule's guesses miss the known prices.
+
+21
+00:01:15,330 --> 00:01:18,870
+The usual fit makes the training
+error as small as possible.
+
+22
+00:01:19,320 --> 00:01:21,990
+Take a bike whose two bars
+both have height one.
+
+23
+00:01:22,440 --> 00:01:27,120
+Weights minus three for age and plus one
+for mileage give a total of minus two.
+
+24
+00:01:27,570 --> 00:01:32,120
+Weights minus one and minus one
+also make minus two. Same guess.
+
+25
+00:01:32,570 --> 00:01:37,180
+Moving weight from age to mileage never
+changes a guess, because the bars are equal.
+
+26
+00:01:37,630 --> 00:01:42,830
+So many splits fit the bikes equally
+well. The usual fit has no single answer.
+
+27
+00:01:43,280 --> 00:01:46,640
+It might land on age minus
+three, and mileage plus one.
+
+28
+00:01:47,090 --> 00:01:52,330
+That plus weight on mileage says more
+riding makes a bike pricier. Nonsense.
+
+29
+00:01:52,780 --> 00:01:55,830
+It also gives stickers a
+weight of zero point three.
+
+30
+00:01:56,280 --> 00:01:58,370
+That's just chance: with only six bikes,
+
+31
+00:01:58,370 --> 00:02:01,140
+sticker counts happen to
+line up a little with price.
+
+32
+00:02:01,590 --> 00:02:06,810
+We want age and mileage to share the blame,
+like two friends carrying one heavy box.
+
+33
+00:02:07,260 --> 00:02:12,700
+If one friend lifts it all, the strain is
+huge. Split it, and each strain is small.
+
+34
+00:02:13,150 --> 00:02:18,087
+Strain grows faster than the load. So
+each weight costs its size times itself,
+
+35
+00:02:18,087 --> 00:02:19,100
+called squaring.
+
+36
+00:02:19,550 --> 00:02:25,493
+Only the size counts, not the sign. Size
+three costs three times three: nine.
+
+37
+00:02:25,493 --> 00:02:26,960
+Size one costs one.
+
+38
+00:02:27,410 --> 00:02:31,700
+So minus three and plus one
+cost nine plus one: ten.
+
+39
+00:02:32,150 --> 00:02:38,140
+Minus one and minus one cost one plus
+one: just two. Sharing is cheapest.
+
+40
+00:02:38,590 --> 00:02:40,760
+This extra cost is called the penalty.
+
+41
+00:02:41,210 --> 00:02:44,870
+Fitting with this squared-weight
+penalty is called ridge regression.
+
+42
+00:02:45,320 --> 00:02:48,990
+A knob sets how much the penalty
+counts against the training error.
+
+43
+00:02:49,440 --> 00:02:52,710
+The knob is called lambda, the
+same one you met last lesson.
+
+44
+00:02:53,160 --> 00:02:57,946
+At lambda zero, the penalty doesn't
+count. The wild weights cost about ten,
+
+45
+00:02:57,946 --> 00:02:59,350
+but nobody charges it.
+
+46
+00:02:59,800 --> 00:03:05,282
+At lambda zero point one, age and mileage
+each get about minus zero point nine.
+
+47
+00:03:05,282 --> 00:03:07,780
+Stickers stay near zero point three.
+
+48
+00:03:08,230 --> 00:03:14,330
+Together they make almost minus two, now
+shared evenly. Both say older is cheaper.
+
+49
+00:03:14,780 --> 00:03:19,490
+The weights now cost only about two,
+and the training error barely moves.
+
+50
+00:03:19,940 --> 00:03:24,735
+At lambda one, age and mileage
+each get minus zero point six.
+
+51
+00:03:24,735 --> 00:03:27,250
+Stickers drop to zero point one.
+
+52
+00:03:27,700 --> 00:03:31,667
+Together that's minus one point
+two, smaller than minus two.
+
+53
+00:03:31,667 --> 00:03:33,320
+The cost falls below one.
+
+54
+00:03:33,770 --> 00:03:38,180
+But now the guesses miss the six
+bikes more: the training error rises.
+
+55
+00:03:38,630 --> 00:03:42,920
+Each turn of the knob trades a little
+fit for smaller, steadier weights.
+
+56
+00:03:43,370 --> 00:03:48,410
+So, back to our question. The data
+alone can't separate age from riding.
+
+57
+00:03:48,860 --> 00:03:53,750
+Ridge splits the blame evenly by
+choice, because sharing is cheapest.
+
+58
+00:03:54,200 --> 00:03:59,170
+Here is the short version. On screen,
+the weights are labeled beta one,
+
+59
+00:03:59,170 --> 00:04:01,830
+two and three. Beta is a Greek letter.
+
+60
+00:04:02,280 --> 00:04:04,910
+Ridge picks the weights with
+the smallest total score.
+
+61
+00:04:05,360 --> 00:04:10,350
+That score is the training error, plus
+lambda times the squared weights added up.
+
+62
+00:04:10,800 --> 00:04:14,216
+What is ridge for? Use it
+when features move together,
+
+63
+00:04:14,216 --> 00:04:16,240
+or when there are many features.
+
+64
+00:04:16,690 --> 00:04:20,960
+Its weights are steady: swap in a few
+different bikes, and they barely change.
+
+65
+00:04:21,410 --> 00:04:24,340
+Steady weights usually make
+better guesses on new bikes.
+
+66
+00:04:24,790 --> 00:04:28,657
+To pick lambda, fit on some bikes, check
+the guesses on bikes you held back,
+
+67
+00:04:28,657 --> 00:04:29,980
+and keep the best setting.
+
+68
+00:04:30,430 --> 00:04:32,010
+This is called cross-validation.
+
+69
+00:04:32,460 --> 00:04:37,140
+Now the trap. The sticker weight shrank
+from zero point three to zero point one.
+
+70
+00:04:37,590 --> 00:04:41,720
+Ridge shrinks a useless feature,
+but never all the way to zero.
+
+71
+00:04:42,170 --> 00:04:47,519
+And too much lambda squashes the useful
+weights too, so guesses miss more,
+
+72
+00:04:47,519 --> 00:04:48,820
+even on new bikes.
+
+73
+00:04:49,270 --> 00:04:53,037
+To drop a feature completely,
+you need a different penalty,
+
+74
+00:04:53,037 --> 00:04:55,910
+in a method called lasso.
+That's next lesson.
+
+75
+00:04:56,360 --> 00:04:59,295
+In Try it, slide lambda
+and watch the weights,
+
+76
+00:04:59,295 --> 00:05:02,230
+their cost and the training
+error change live.
+
+77
+00:05:02,680 --> 00:05:05,656
+Recap: ridge charges a
+cost for squared weights,
+
+78
+00:05:05,656 --> 00:05:09,190
+so linked features share the
+work and all weights shrink.

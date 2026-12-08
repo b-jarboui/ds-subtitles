@@ -1,0 +1,218 @@
+1
+00:00:00,800 --> 00:00:04,610
+Imagine you want to compare Cedar and
+Station at the same apartment size.
+
+2
+00:00:05,060 --> 00:00:08,390
+How can a rent rule use a
+neighborhood name in a calculation?
+
+3
+00:00:08,840 --> 00:00:11,390
+Put the two forty-square-metre
+cards side by side.
+
+4
+00:00:11,840 --> 00:00:16,270
+They show buildings of the same age and
+apartments with the same walk to transit.
+
+5
+00:00:16,720 --> 00:00:19,630
+The Cedar listing asks nine
+hundred and eighty dollars.
+
+6
+00:00:20,080 --> 00:00:23,350
+The Station listing asks one
+thousand and twenty dollars.
+
+7
+00:00:23,800 --> 00:00:26,740
+Now place a switch on each
+card, like a switch for a light.
+
+8
+00:00:27,190 --> 00:00:29,890
+The switch asks whether the
+apartment is in Station.
+
+9
+00:00:30,340 --> 00:00:33,580
+On the Cedar card the switch
+is off, so write zero.
+
+10
+00:00:34,030 --> 00:00:36,870
+On the Station card the
+switch is on, so write one.
+
+11
+00:00:37,320 --> 00:00:40,510
+A detail that can change
+between cards is a variable.
+
+12
+00:00:40,960 --> 00:00:44,520
+A zero-or-one variable that marks
+a group is an indicator variable.
+
+13
+00:00:44,970 --> 00:00:48,570
+The group with the switch off is the
+starting group, called the reference.
+
+14
+00:00:49,020 --> 00:00:50,520
+Cedar is our reference.
+
+15
+00:00:50,970 --> 00:00:54,340
+Bring back the other matched
+pair, at fifty square metres.
+
+16
+00:00:54,790 --> 00:00:58,130
+Station asks forty dollars
+more in the smaller pair.
+
+17
+00:00:58,580 --> 00:01:02,010
+Station asks eighty dollars
+more in the larger pair.
+
+18
+00:01:02,460 --> 00:01:05,630
+Our fitted rule uses
+one gap for both pairs.
+
+19
+00:01:06,080 --> 00:01:11,470
+In these matched pairs, the fitted gap is
+halfway between forty and eighty dollars.
+
+20
+00:01:11,920 --> 00:01:14,550
+That makes the Station gap sixty dollars.
+
+21
+00:01:15,000 --> 00:01:18,260
+The rule starts at nine hundred and
+seventy dollars for small Cedar.
+
+22
+00:01:18,710 --> 00:01:22,160
+A size step is ten extra
+square metres above forty.
+
+23
+00:01:22,610 --> 00:01:27,660
+At forty square metres, there is no
+extra area, so there are zero size steps.
+
+24
+00:01:28,110 --> 00:01:32,950
+In Cedar, sixty dollars times zero
+adds nothing to the starting rent.
+
+25
+00:01:33,400 --> 00:01:37,780
+In Station, sixty dollars
+times one adds sixty dollars.
+
+26
+00:01:38,230 --> 00:01:41,980
+The result for small Station is
+one thousand and thirty dollars.
+
+27
+00:01:42,430 --> 00:01:47,060
+For fifty square metres, both
+predictions rise by one hundred dollars.
+
+28
+00:01:47,510 --> 00:01:49,190
+Now say the full rule in short.
+
+29
+00:01:49,640 --> 00:01:54,385
+Predicted rent equals the starting rent
+plus the size amount plus the neighborhood
+
+30
+00:01:54,385 --> 00:01:54,790
+amount.
+
+31
+00:01:55,240 --> 00:01:59,673
+The size amount is one hundred dollars
+times the number of ten-square-metre steps
+
+32
+00:01:59,673 --> 00:02:00,330
+above forty.
+
+33
+00:02:00,780 --> 00:02:04,410
+The neighborhood amount is sixty
+dollars times the Station indicator.
+
+34
+00:02:04,860 --> 00:02:07,240
+You can choose Station as
+the reference instead.
+
+35
+00:02:07,690 --> 00:02:10,470
+The switch now asks whether
+the apartment is in Cedar.
+
+36
+00:02:10,920 --> 00:02:14,680
+Start at one thousand and thirty
+dollars for forty square metres.
+
+37
+00:02:15,130 --> 00:02:18,240
+The Cedar switch now subtracts
+sixty dollars when it is on.
+
+38
+00:02:18,690 --> 00:02:22,850
+At forty square metres, Cedar still
+gets nine hundred and seventy dollars.
+
+39
+00:02:23,300 --> 00:02:25,940
+Both forty-square-metre
+predictions stay the same.
+
+40
+00:02:26,390 --> 00:02:30,170
+The size amount also stays the
+same, so all the predictions agree.
+
+41
+00:02:30,620 --> 00:02:34,560
+Use indicators when the calculator
+needs a number for a named group.
+
+42
+00:02:35,010 --> 00:02:37,710
+The one on the switch only
+marks membership in a group.
+
+43
+00:02:38,160 --> 00:02:42,846
+Numbering more neighborhoods in a row
+would force an equal rent gap between each
+
+44
+00:02:42,846 --> 00:02:43,900
+pair of neighbors.
+
+45
+00:02:44,350 --> 00:02:49,330
+An indicator uses a zero-or-one switch to
+apply a group difference from a reference.

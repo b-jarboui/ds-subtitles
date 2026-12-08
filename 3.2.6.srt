@@ -1,0 +1,248 @@
+1
+00:00:00,800 --> 00:00:03,872
+Remember sensor C, under
+the greenhouse roof.
+
+2
+00:00:03,872 --> 00:00:07,900
+It stops sending when the air
+is above thirty-five degrees.
+
+3
+00:00:08,350 --> 00:00:12,830
+On one hot summer day, the gardener hangs
+a reliable thermometer right next to it.
+
+4
+00:00:13,280 --> 00:00:17,440
+So, just this once, we know the
+true temperature every hour.
+
+5
+00:00:17,890 --> 00:00:22,710
+Let's see the true readings, from eight
+in the morning to three in the afternoon.
+
+6
+00:00:23,160 --> 00:00:27,120
+Eight: eighteen degrees. Nine:
+twenty-two. Ten: twenty-eight.
+
+7
+00:00:27,570 --> 00:00:32,450
+Eleven: thirty-seven. Twelve:
+forty. One o'clock: thirty-eight.
+
+8
+00:00:32,900 --> 00:00:35,830
+Two: thirty-two. Three: twenty-five.
+
+9
+00:00:36,280 --> 00:00:39,730
+The dots rise to a hot peak
+around noon, then fall again.
+
+10
+00:00:40,180 --> 00:00:42,970
+Let's find the true
+mean. First, the total.
+
+11
+00:00:43,420 --> 00:00:47,500
+Eighteen plus twenty-two makes forty.
+Plus twenty-eight makes sixty-eight.
+
+12
+00:00:47,950 --> 00:00:50,534
+Plus thirty-seven makes
+one hundred and five.
+
+13
+00:00:50,534 --> 00:00:53,060
+Plus forty makes one
+hundred and forty-five.
+
+14
+00:00:53,510 --> 00:00:55,960
+Plus thirty-eight makes one
+hundred and eighty-three.
+
+15
+00:00:56,410 --> 00:00:59,059
+Plus thirty-two makes
+two hundred and fifteen.
+
+16
+00:00:59,059 --> 00:01:01,650
+Plus twenty-five makes
+two hundred and forty.
+
+17
+00:01:02,100 --> 00:01:05,680
+Two hundred and forty divided by
+eight hours is thirty degrees.
+
+18
+00:01:06,130 --> 00:01:08,530
+Now let's see what sensor C actually sent.
+
+19
+00:01:08,980 --> 00:01:14,910
+At eleven, twelve and one, the air was
+above thirty-five. Sensor C sent nothing.
+
+20
+00:01:15,360 --> 00:01:19,550
+Those three hottest dots turn
+into hollow, dashed circles.
+
+21
+00:01:20,000 --> 00:01:25,000
+What does a busy analyst, a person who
+studies the data, often do? Ignore the gaps,
+
+22
+00:01:25,000 --> 00:01:27,410
+and use only the rows that are complete.
+
+23
+00:01:27,860 --> 00:01:30,940
+A row with no missing values
+is called a complete case.
+
+24
+00:01:31,390 --> 00:01:34,920
+Using only those rows is
+called complete-case analysis.
+
+25
+00:01:35,370 --> 00:01:39,856
+Sensor C's complete cases are
+eighteen, twenty-two, twenty-eight,
+
+26
+00:01:39,856 --> 00:01:41,720
+thirty-two and twenty-five.
+
+27
+00:01:42,170 --> 00:01:45,727
+Eighteen plus twenty-two plus
+twenty-eight makes sixty-eight.
+
+28
+00:01:45,727 --> 00:01:47,710
+Plus thirty-two makes one hundred.
+
+29
+00:01:48,160 --> 00:01:50,990
+Plus twenty-five makes one
+hundred and twenty-five.
+
+30
+00:01:51,440 --> 00:01:55,590
+One hundred and twenty-five divided
+by five is twenty-five degrees.
+
+31
+00:01:56,040 --> 00:02:00,200
+The truth was thirty. The complete-case
+mean is five degrees too cool.
+
+32
+00:02:00,650 --> 00:02:05,560
+Why? The gaps were not a fair handful.
+They were exactly the hottest hours.
+
+33
+00:02:06,010 --> 00:02:09,641
+Think of a class photo where the
+tallest students were asked to step out.
+
+34
+00:02:09,641 --> 00:02:11,630
+The class would look shorter than it is.
+
+35
+00:02:12,080 --> 00:02:16,638
+When a method misses the truth in
+the same direction, again and again,
+
+36
+00:02:16,638 --> 00:02:17,940
+that is called bias.
+
+37
+00:02:18,390 --> 00:02:20,720
+This kind is called complete-case bias.
+
+38
+00:02:21,170 --> 00:02:25,215
+In the last lesson, we called gaps
+like these missing not at random:
+
+39
+00:02:25,215 --> 00:02:26,880
+the heat itself caused them.
+
+40
+00:02:27,330 --> 00:02:30,610
+That is exactly when
+complete-case analysis goes wrong.
+
+41
+00:02:31,060 --> 00:02:34,529
+If the gaps were coin flips,
+missing completely at random,
+
+42
+00:02:34,529 --> 00:02:37,100
+the complete cases
+would be a fair handful.
+
+43
+00:02:37,550 --> 00:02:40,550
+The mean would wobble a little,
+but it would not lean one way.
+
+44
+00:02:41,000 --> 00:02:45,400
+In short: the error equals the
+complete-case mean minus the true mean.
+
+45
+00:02:45,850 --> 00:02:51,090
+Here, twenty-five minus thirty is minus
+five degrees. Minus means too low.
+
+46
+00:02:51,540 --> 00:02:55,850
+What is it for? This check tells you
+whether you can simply drop rows with gaps.
+
+47
+00:02:56,300 --> 00:03:00,100
+Ask first: could the reason for the
+gap be linked to the value I want?
+
+48
+00:03:00,550 --> 00:03:05,612
+Here is a common trap: the complete-case
+result looks clean. It has no gaps,
+
+49
+00:03:05,612 --> 00:03:07,210
+so it feels trustworthy.
+
+50
+00:03:07,660 --> 00:03:10,180
+But a clean table can
+hide a crooked answer.
+
+51
+00:03:10,630 --> 00:03:11,714
+In one sentence:
+
+52
+00:03:11,714 --> 00:03:16,320
+dropping rows with gaps is safe only
+when the gaps happen by chance.

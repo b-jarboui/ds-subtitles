@@ -1,0 +1,387 @@
+1
+00:00:00,800 --> 00:00:04,170
+Imagine a museum with
+thousands of pottery photos.
+
+2
+00:00:04,620 --> 00:00:07,938
+Can a computer describe each
+photo with fewer numbers,
+
+3
+00:00:07,938 --> 00:00:11,010
+without anyone telling the
+computer what it shows?
+
+4
+00:00:11,460 --> 00:00:16,340
+Let's start with two tiny teaching
+pictures of two vessels, called A and B.
+
+5
+00:00:16,790 --> 00:00:18,540
+Each picture has four squares,
+
+6
+00:00:18,540 --> 00:00:21,690
+with brightness from zero
+for black to four for white.
+
+7
+00:00:22,140 --> 00:00:27,260
+Read vessel A across each
+row: four, zero, four, zero.
+
+8
+00:00:27,710 --> 00:00:31,240
+Now vessel B: zero, four, zero, four.
+
+9
+00:00:31,690 --> 00:00:36,150
+These brightness numbers are our data, the
+information we collect from the pictures.
+
+10
+00:00:36,600 --> 00:00:39,201
+Imagine packing four
+numbers into one number,
+
+11
+00:00:39,201 --> 00:00:41,860
+then using that number
+to rebuild the picture.
+
+12
+00:00:42,310 --> 00:00:46,270
+Let's draw four circles on the left, one
+in the middle, and four on the right.
+
+13
+00:00:46,720 --> 00:00:50,500
+Remember: each circle holds a
+number and is called a neuron.
+
+14
+00:00:50,950 --> 00:00:53,269
+The lines between neurons carry numbers,
+
+15
+00:00:53,269 --> 00:00:56,690
+and their weights control how
+much each number contributes.
+
+16
+00:00:57,140 --> 00:01:00,697
+Together, these connected
+neurons form a neural network,
+
+17
+00:01:00,697 --> 00:01:02,730
+as you saw in chapter seventeen.
+
+18
+00:01:03,180 --> 00:01:06,680
+The left neurons receive the four
+brightness numbers from vessel A.
+
+19
+00:01:07,130 --> 00:01:10,629
+The first part of the network
+turns these four numbers into one,
+
+20
+00:01:10,629 --> 00:01:12,050
+so we call it the encoder.
+
+21
+00:01:12,500 --> 00:01:16,717
+The second part uses that one number
+to rebuild four brightness numbers,
+
+22
+00:01:16,717 --> 00:01:18,240
+so we call it the decoder.
+
+23
+00:01:18,690 --> 00:01:22,510
+The narrow middle is called a bottleneck,
+like the narrow neck of a bottle.
+
+24
+00:01:22,960 --> 00:01:28,390
+A network that learns to rebuild its own
+input this way is called an autoencoder.
+
+25
+00:01:28,840 --> 00:01:32,760
+Our small network has just one
+adjustable weight, which starts at zero.
+
+26
+00:01:33,210 --> 00:01:37,148
+Inside the encoder, we add the
+two left brightness numbers:
+
+27
+00:01:37,148 --> 00:01:38,950
+four plus four makes eight.
+
+28
+00:01:39,400 --> 00:01:44,080
+We add the two right brightness
+numbers: zero plus zero makes zero.
+
+29
+00:01:44,530 --> 00:01:48,040
+We subtract the right total from
+the left total, leaving eight.
+
+30
+00:01:48,490 --> 00:01:50,870
+We divide eight by four, leaving two.
+
+31
+00:01:51,320 --> 00:01:56,680
+We multiply two by our adjustable weight,
+zero, so the middle neuron holds zero.
+
+32
+00:01:57,130 --> 00:02:00,770
+The decoder starts with
+brightness two for every square.
+
+33
+00:02:01,220 --> 00:02:05,841
+The decoder adds the middle number to the
+left squares and subtracts it from the
+
+34
+00:02:05,841 --> 00:02:06,650
+right squares.
+
+35
+00:02:07,100 --> 00:02:12,080
+Since the middle number is zero, all four
+rebuilt squares have brightness two.
+
+36
+00:02:12,530 --> 00:02:16,740
+Now compare the rebuilt picture with
+the original picture, square by square.
+
+37
+00:02:17,190 --> 00:02:21,230
+Every rebuilt square is wrong
+by two brightness units.
+
+38
+00:02:21,680 --> 00:02:25,314
+We multiply each difference
+by itself, called squaring,
+
+39
+00:02:25,314 --> 00:02:27,560
+which gives four for every square.
+
+40
+00:02:28,010 --> 00:02:31,940
+We add these four results and divide
+by four, giving a mean of four.
+
+41
+00:02:32,390 --> 00:02:37,500
+This number measures how poorly we rebuild
+the picture, and we call it the loss.
+
+42
+00:02:37,950 --> 00:02:39,960
+Vessel B gives the same loss,
+
+43
+00:02:39,960 --> 00:02:43,980
+so the loss across our two
+training pictures is also four.
+
+44
+00:02:44,430 --> 00:02:47,860
+To reduce the loss, we need to
+change our adjustable weight.
+
+45
+00:02:48,310 --> 00:02:51,998
+We measure how fast the loss
+changes as the weight increases,
+
+46
+00:02:51,998 --> 00:02:53,570
+which is called the slope.
+
+47
+00:02:54,020 --> 00:02:59,420
+At weight zero, the slope is negative
+eight, telling us to increase the weight.
+
+48
+00:02:59,870 --> 00:03:04,453
+We choose a learning rate of one sixteenth
+to control the size of each weight
+
+49
+00:03:04,453 --> 00:03:04,870
+change.
+
+50
+00:03:05,320 --> 00:03:09,040
+We multiply the slope by the learning
+rate and subtract the result from the old
+
+51
+00:03:09,040 --> 00:03:09,370
+weight.
+
+52
+00:03:09,820 --> 00:03:14,061
+In our first learning step, the
+weight increases by zero point five,
+
+53
+00:03:14,061 --> 00:03:15,620
+reaching zero point five.
+
+54
+00:03:16,070 --> 00:03:18,640
+The middle number for
+vessel A becomes one.
+
+55
+00:03:19,090 --> 00:03:23,070
+The rebuilt picture now
+reads three, one, three, one.
+
+56
+00:03:23,520 --> 00:03:27,500
+Every square is wrong by one, so
+the loss falls from four to one.
+
+57
+00:03:27,950 --> 00:03:31,035
+In our second step, the
+slope is negative four,
+
+58
+00:03:31,035 --> 00:03:34,120
+so the weight increases
+by zero point two five.
+
+59
+00:03:34,570 --> 00:03:37,230
+The weight reaches zero point seven five,
+
+60
+00:03:37,230 --> 00:03:40,150
+and the middle number
+becomes one point five.
+
+61
+00:03:40,600 --> 00:03:46,201
+The rebuilt picture reads three point
+five, zero point five, three point five,
+
+62
+00:03:46,201 --> 00:03:47,350
+zero point five.
+
+63
+00:03:47,800 --> 00:03:53,220
+Every square is wrong by zero point five,
+so the loss becomes zero point two five.
+
+64
+00:03:53,670 --> 00:03:56,862
+In our third step, the
+slope is negative two,
+
+65
+00:03:56,862 --> 00:04:00,480
+so the weight increases by
+zero point one two five.
+
+66
+00:04:00,930 --> 00:04:03,956
+The weight reaches zero
+point eight seven five,
+
+67
+00:04:03,956 --> 00:04:07,240
+and the middle number
+becomes one point seven five.
+
+68
+00:04:07,690 --> 00:04:12,344
+The rebuilt picture reads three point
+seven five, zero point two five,
+
+69
+00:04:12,344 --> 00:04:15,270
+three point seven five,
+zero point two five.
+
+70
+00:04:15,720 --> 00:04:19,360
+The loss falls again, to zero
+point zero six two five.
+
+71
+00:04:19,810 --> 00:04:23,401
+Watch the remaining learning
+steps: the weight approaches one,
+
+72
+00:04:23,401 --> 00:04:25,080
+and the loss approaches zero.
+
+73
+00:04:25,530 --> 00:04:29,113
+Our loss formula is the sum of
+squared brightness differences,
+
+74
+00:04:29,113 --> 00:04:31,020
+divided by the number of squares.
+
+75
+00:04:31,470 --> 00:04:34,986
+At weight one, vessel A
+becomes the middle number two,
+
+76
+00:04:34,986 --> 00:04:37,200
+and vessel B becomes negative two.
+
+77
+00:04:37,650 --> 00:04:40,652
+These smaller descriptions
+are called representations,
+
+78
+00:04:40,652 --> 00:04:43,710
+and they help us store
+information or compare pictures.
+
+79
+00:04:44,160 --> 00:04:48,518
+But rebuilding a picture well does not
+prove that the network understands the
+
+80
+00:04:48,518 --> 00:04:49,990
+vessel's shape or history.
+
+81
+00:04:50,440 --> 00:04:56,026
+An autoencoder learns a smaller representation
+by practising how to rebuild its own
+
+82
+00:04:56,026 --> 00:04:56,430
+input.

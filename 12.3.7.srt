@@ -1,0 +1,278 @@
+1
+00:00:00,800 --> 00:00:04,510
+Imagine you want to improve your
+model for predicting used-bike prices.
+
+2
+00:00:04,960 --> 00:00:08,530
+Here are the six bikes from our shop,
+with their ages and sale prices.
+
+3
+00:00:08,980 --> 00:00:12,680
+Our model has two settings that
+we choose before learning begins.
+
+4
+00:00:13,130 --> 00:00:17,590
+The first setting is the penalty weight,
+which helps prevent large coefficients.
+
+5
+00:00:18,040 --> 00:00:22,650
+The second is a smoothing setting, which
+helps control how much the curve bends.
+
+6
+00:00:23,100 --> 00:00:26,830
+The penalty weight can be any
+number between zero and ten.
+
+7
+00:00:27,280 --> 00:00:30,780
+The smoothing setting can be
+any number between zero and one.
+
+8
+00:00:31,230 --> 00:00:33,890
+Let's draw a map of all
+our possible choices.
+
+9
+00:00:34,340 --> 00:00:37,030
+The penalty weight increases
+from left to right.
+
+10
+00:00:37,480 --> 00:00:40,430
+The smoothing setting
+increases from bottom to top.
+
+11
+00:00:40,880 --> 00:00:44,580
+Each point on this map represents
+one possible pair of settings.
+
+12
+00:00:45,030 --> 00:00:47,510
+There are too many possible
+pairs to test them all.
+
+13
+00:00:47,960 --> 00:00:50,610
+Imagine you only have
+time to test four pairs.
+
+14
+00:00:51,060 --> 00:00:53,140
+Each test of a pair is called a trial.
+
+15
+00:00:53,590 --> 00:00:56,540
+The number of trials you can afford
+is called your trial budget.
+
+16
+00:00:56,990 --> 00:00:59,857
+We measure each pair
+using cross-validation,
+
+17
+00:00:59,857 --> 00:01:02,920
+where each fold takes a
+turn as the test group.
+
+18
+00:01:03,370 --> 00:01:08,110
+A smaller mean squared error means
+better predictions on these test groups.
+
+19
+00:01:08,560 --> 00:01:11,990
+Let's first try four points
+arranged in a regular pattern.
+
+20
+00:01:12,440 --> 00:01:14,800
+Choose penalty weights of one and nine.
+
+21
+00:01:15,250 --> 00:01:18,870
+Choose smoothing settings of zero
+point two and zero point eight.
+
+22
+00:01:19,320 --> 00:01:21,700
+These choices form four pairs on our map.
+
+23
+00:01:22,150 --> 00:01:25,700
+Testing settings in this regular
+pattern is called grid search.
+
+24
+00:01:26,150 --> 00:01:29,270
+We use example scores to
+compare the two search methods.
+
+25
+00:01:29,720 --> 00:01:34,820
+The first pair uses one and zero point
+two, giving a score of two point two.
+
+26
+00:01:35,270 --> 00:01:40,140
+The second uses one and zero point
+eight, also giving two point two.
+
+27
+00:01:40,590 --> 00:01:45,210
+The third uses nine and zero point
+two, giving three point four.
+
+28
+00:01:45,660 --> 00:01:50,420
+The fourth uses nine and zero point
+eight, also giving three point four.
+
+29
+00:01:50,870 --> 00:01:52,780
+Our best score is two point two.
+
+30
+00:01:53,230 --> 00:01:58,110
+Notice that changing the smoothing setting
+makes no difference in these four trials.
+
+31
+00:01:58,560 --> 00:02:01,630
+Changing the penalty weight
+makes a much bigger difference.
+
+32
+00:02:02,080 --> 00:02:06,780
+Yet we spend four trials testing
+only two different penalty weights.
+
+33
+00:02:07,230 --> 00:02:09,480
+Can we use our four trials differently?
+
+34
+00:02:09,930 --> 00:02:14,720
+Imagine choosing points on our map by chance,
+rather than following a fixed pattern.
+
+35
+00:02:15,170 --> 00:02:19,220
+Choosing and testing settings in
+this way is called random search.
+
+36
+00:02:19,670 --> 00:02:22,810
+Let's start again with the
+same budget of four trials.
+
+37
+00:02:23,260 --> 00:02:27,270
+Our first random pair uses zero
+point five and zero point seven.
+
+38
+00:02:27,720 --> 00:02:31,420
+The score is two point four, which
+becomes our best score so far.
+
+39
+00:02:31,870 --> 00:02:34,700
+Our second pair uses
+two and zero point one.
+
+40
+00:02:35,150 --> 00:02:38,820
+The score is one point six,
+which becomes our new best score.
+
+41
+00:02:39,270 --> 00:02:42,100
+Our third pair uses four
+and zero point nine.
+
+42
+00:02:42,550 --> 00:02:46,370
+The score is two point one, so our
+best score stays at one point six.
+
+43
+00:02:46,820 --> 00:02:49,760
+Our fourth pair uses
+eight and zero point four.
+
+44
+00:02:50,210 --> 00:02:53,970
+The score is three point one, so
+our best score does not change.
+
+45
+00:02:54,420 --> 00:02:57,430
+Look at the small graph of our
+best score after each trial.
+
+46
+00:02:57,880 --> 00:03:01,920
+The best score falls from two point four
+to one point six, then stays there.
+
+47
+00:03:02,370 --> 00:03:05,630
+Both search methods use
+exactly four trials.
+
+48
+00:03:06,080 --> 00:03:10,370
+But random search tests four different
+penalty weights, instead of just two.
+
+49
+00:03:10,820 --> 00:03:13,560
+We can write our decision
+rule in one short line.
+
+50
+00:03:14,010 --> 00:03:18,830
+Best score equals the smallest
+cross-validation score among all tested pairs.
+
+51
+00:03:19,280 --> 00:03:24,280
+In this example, random search finds a
+better pair, with a score of one point six.
+
+52
+00:03:24,730 --> 00:03:29,590
+Random search is especially useful when
+some settings matter much more than others.
+
+53
+00:03:30,040 --> 00:03:33,600
+We often do not know which settings
+matter most before we start.
+
+54
+00:03:34,050 --> 00:03:38,920
+But random search can miss good settings,
+especially when we have very few trials.
+
+55
+00:03:39,370 --> 00:03:44,360
+In the next lesson, we will use earlier
+trial results to help choose the next pair.
+
+56
+00:03:44,810 --> 00:03:48,672
+Random search helps you explore different
+settings and keep the best pair you find
+
+57
+00:03:48,672 --> 00:03:49,850
+within your trial budget.

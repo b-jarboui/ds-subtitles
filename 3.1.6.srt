@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:03,750
+The owner now asks: which
+kinds of books sell best?
+
+2
+00:00:04,200 --> 00:00:08,069
+Our sales table shows book
+codes, like B one and B two.
+
+3
+00:00:08,069 --> 00:00:10,390
+It does not show titles or kinds.
+
+4
+00:00:10,840 --> 00:00:14,290
+That information lives in a
+second table: the catalog.
+
+5
+00:00:14,740 --> 00:00:17,530
+Let's look at the catalog.
+One row for each book.
+
+6
+00:00:17,980 --> 00:00:20,270
+B one: Garden Guide, a gardening book.
+
+7
+00:00:20,720 --> 00:00:23,150
+B two: Star Atlas, a science book.
+
+8
+00:00:23,600 --> 00:00:26,420
+B three: Easy Soups, a cooking book.
+
+9
+00:00:26,870 --> 00:00:31,940
+Notice that B four is not there. It is a
+new book, not yet added to the catalog.
+
+10
+00:00:32,390 --> 00:00:37,190
+Both tables share one column: the book
+code. That shared column will connect them.
+
+11
+00:00:37,640 --> 00:00:39,990
+Let's take the first
+sales row: book B one.
+
+12
+00:00:40,440 --> 00:00:44,180
+We look for B one in the catalog.
+Found: Garden Guide, gardening.
+
+13
+00:00:44,630 --> 00:00:46,730
+We glue that title next to the sales row.
+
+14
+00:00:47,180 --> 00:00:51,810
+Next sales row: B two. Found:
+Star Atlas, science. Glued.
+
+15
+00:00:52,260 --> 00:00:54,480
+Then B three: Easy Soups.
+
+16
+00:00:54,930 --> 00:00:57,230
+Then B two again: Star Atlas.
+
+17
+00:00:57,680 --> 00:01:00,010
+Then B three again: Easy Soups.
+
+18
+00:01:00,460 --> 00:01:04,400
+A catalog row can be used more than
+once. Each sale just looks it up.
+
+19
+00:01:04,850 --> 00:01:07,430
+Now the last sales row: book B four.
+
+20
+00:01:07,880 --> 00:01:10,300
+We look in the catalog.
+There is no B four.
+
+21
+00:01:10,750 --> 00:01:11,990
+What should happen to this sale?
+
+22
+00:01:12,440 --> 00:01:16,020
+Combining two tables by matching
+a shared column is called a join.
+
+23
+00:01:16,470 --> 00:01:19,860
+The shared column, here the book
+code, is called the join key.
+
+24
+00:01:20,310 --> 00:01:22,840
+It is like matching name
+tags to a guest list.
+
+25
+00:01:23,290 --> 00:01:25,710
+There are two common choices
+when a match is missing.
+
+26
+00:01:26,160 --> 00:01:30,550
+Choice one, an inner join, keeps
+only rows that found a match.
+
+27
+00:01:31,000 --> 00:01:34,580
+The B four sale disappears.
+We keep five rows.
+
+28
+00:01:35,030 --> 00:01:38,980
+The table we name first, here
+sales, is called the left table.
+
+29
+00:01:39,430 --> 00:01:43,670
+Choice two, a left join, keeps
+every row of the left table.
+
+30
+00:01:44,120 --> 00:01:48,430
+The B four sale stays. Its
+title and kind are left empty.
+
+31
+00:01:48,880 --> 00:01:53,594
+An empty cell like this is called a
+missing value. In SQL it is written NULL,
+
+32
+00:01:53,594 --> 00:01:54,880
+which means no value.
+
+33
+00:01:55,330 --> 00:02:00,640
+Let's predict the left join before we see
+it. Each book is in the catalog only once.
+
+34
+00:02:01,090 --> 00:02:04,100
+So six sales rows go in,
+and six rows come out.
+
+35
+00:02:04,550 --> 00:02:08,230
+Five rows with a title, and
+one row with an empty title.
+
+36
+00:02:08,680 --> 00:02:11,970
+Now the money. The sales add up to
+one hundred and thirty dollars.
+
+37
+00:02:12,420 --> 00:02:15,480
+With the left join, the total
+stays one hundred and thirty.
+
+38
+00:02:15,930 --> 00:02:19,770
+With the inner join, we lose the
+twenty-five dollar sale of B four.
+
+39
+00:02:20,220 --> 00:02:24,090
+One hundred and thirty minus
+twenty-five leaves one hundred and five.
+
+40
+00:02:24,540 --> 00:02:29,309
+Now every sale carries its kind of book,
+so the owner's question can be answered.
+
+41
+00:02:29,309 --> 00:02:31,840
+Adding up per kind
+comes in a later lesson.
+
+42
+00:02:32,290 --> 00:02:36,540
+In SQL, we write: FROM sales LEFT
+JOIN catalog ON the book code.
+
+43
+00:02:36,990 --> 00:02:39,362
+In everyday words: keep every sale,
+
+44
+00:02:39,362 --> 00:02:43,090
+and add the catalog details
+where the book codes match.
+
+45
+00:02:43,540 --> 00:02:48,211
+Joins are what let you combine facts from
+different sources into one table for
+
+46
+00:02:48,211 --> 00:02:48,750
+analysis.
+
+47
+00:02:49,200 --> 00:02:53,630
+Use a left join when every row
+of your main table must survive.
+
+48
+00:02:54,080 --> 00:02:59,430
+Here is the common trap. An inner join
+drops rows quietly, with no warning.
+
+49
+00:02:59,880 --> 00:03:02,780
+Your sales total shrinks,
+and nobody notices.
+
+50
+00:03:03,230 --> 00:03:08,030
+So always count rows before and after
+a join, and look at any empty cells.
+
+51
+00:03:08,480 --> 00:03:12,600
+Next, we will see what happens when
+the catalog has the same key twice.
+
+52
+00:03:13,050 --> 00:03:17,151
+In one sentence: a join adds
+details by matching a key,
+
+53
+00:03:17,151 --> 00:03:19,910
+and a left join keeps every main row.

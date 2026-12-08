@@ -1,0 +1,305 @@
+1
+00:00:00,800 --> 00:00:03,150
+Imagine you run a shop
+that sells used bikes.
+
+2
+00:00:03,600 --> 00:00:06,320
+You want to predict the price
+of the next bike that arrives.
+
+3
+00:00:06,770 --> 00:00:09,140
+Look at six bikes that your
+shop has already sold.
+
+4
+00:00:09,590 --> 00:00:13,260
+We measure age in years and
+price in hundreds of dollars.
+
+5
+00:00:13,710 --> 00:00:16,810
+The first bike is one year
+old, with a price of ten.
+
+6
+00:00:17,260 --> 00:00:20,210
+The second is two years
+old, with a price of six.
+
+7
+00:00:20,660 --> 00:00:23,700
+The third is three years
+old, with a price of eight.
+
+8
+00:00:24,150 --> 00:00:27,270
+The fourth is four years
+old, with a price of seven.
+
+9
+00:00:27,720 --> 00:00:30,700
+The fifth is five years
+old, with a price of three.
+
+10
+00:00:31,150 --> 00:00:34,140
+The sixth is six years
+old, with a price of five.
+
+11
+00:00:34,590 --> 00:00:36,910
+Each dot shows the age
+and price of one bike.
+
+12
+00:00:37,360 --> 00:00:39,820
+We can use a straight
+line to predict prices.
+
+13
+00:00:40,270 --> 00:00:44,220
+We can also use a gently bending curve,
+or a curve that bends much more.
+
+14
+00:00:44,670 --> 00:00:48,420
+Each of these is a model, a
+tool that makes predictions.
+
+15
+00:00:48,870 --> 00:00:52,750
+But which model makes better
+predictions for bikes it has never seen?
+
+16
+00:00:53,200 --> 00:00:56,950
+We can answer this question by hiding
+some bike prices while the model learns.
+
+17
+00:00:57,400 --> 00:01:01,530
+Think of a student who learns from some
+questions and takes a test with different
+
+18
+00:01:01,530 --> 00:01:02,040
+questions.
+
+19
+00:01:02,490 --> 00:01:05,260
+Let's divide our six bikes
+into three groups of two.
+
+20
+00:01:05,710 --> 00:01:08,090
+Bikes one and two form the first group.
+
+21
+00:01:08,540 --> 00:01:11,170
+Bikes three and four
+form the second group.
+
+22
+00:01:11,620 --> 00:01:13,860
+Bikes five and six form the third group.
+
+23
+00:01:14,310 --> 00:01:15,650
+Each group is called a fold.
+
+24
+00:01:16,100 --> 00:01:20,380
+We give each fold a turn as the test group,
+while the model learns from the others.
+
+25
+00:01:20,830 --> 00:01:25,670
+This method is called K-fold cross-validation,
+where K is the number of folds.
+
+26
+00:01:26,120 --> 00:01:28,140
+In our example, K is three.
+
+27
+00:01:28,590 --> 00:01:31,230
+First, hide the prices
+of bikes one and two.
+
+28
+00:01:31,680 --> 00:01:34,107
+Fit each model using the other four bikes,
+
+29
+00:01:34,107 --> 00:01:36,880
+which means choosing its
+shape from those bikes.
+
+30
+00:01:37,330 --> 00:01:38,472
+With only four bikes,
+
+31
+00:01:38,472 --> 00:01:42,280
+the bendiest curve we can fit passes
+exactly through all four of them.
+
+32
+00:01:42,730 --> 00:01:46,050
+Now ask each model to predict
+the two hidden prices.
+
+33
+00:01:46,500 --> 00:01:50,740
+For each prediction, subtract the
+real price from the predicted price.
+
+34
+00:01:51,190 --> 00:01:53,317
+Multiply each difference by itself,
+
+35
+00:01:53,317 --> 00:01:56,720
+so both kinds of mistake give
+a positive number or zero.
+
+36
+00:01:57,170 --> 00:02:01,070
+Find the mean of these numbers, a
+score called the mean squared error.
+
+37
+00:02:01,520 --> 00:02:05,970
+A smaller score means the predictions
+are closer to the real prices overall.
+
+38
+00:02:06,420 --> 00:02:09,382
+Look where the hidden bikes
+sit: at the young end,
+
+39
+00:02:09,382 --> 00:02:11,810
+outside the ages the models learned from.
+
+40
+00:02:12,260 --> 00:02:15,500
+On the first fold, the straight
+line scores about four and a half.
+
+41
+00:02:15,950 --> 00:02:20,840
+The gently bending curve swings up, far
+too high, and scores about fifty-nine.
+
+42
+00:02:21,290 --> 00:02:26,310
+The bendy curve dives far below zero
+and scores about one thousand and fifty.
+
+43
+00:02:26,760 --> 00:02:31,680
+Now hide bikes three and four, and fit each
+model again using the other four bikes.
+
+44
+00:02:32,130 --> 00:02:35,770
+On this second fold, the straight
+line scores about two point three.
+
+45
+00:02:36,220 --> 00:02:38,620
+The gently bending curve
+scores about twenty.
+
+46
+00:02:39,070 --> 00:02:41,660
+The bendy curve also scores about twenty.
+
+47
+00:02:42,110 --> 00:02:44,284
+Finally, hide bikes five and six,
+
+48
+00:02:44,284 --> 00:02:47,710
+and fit each model again
+using the first four bikes.
+
+49
+00:02:48,160 --> 00:02:51,690
+On this third fold, the straight line
+scores about four and a half again.
+
+50
+00:02:52,140 --> 00:02:54,740
+The gently bending curve
+scores about fifty-nine.
+
+51
+00:02:55,190 --> 00:02:58,050
+The bendy curve scores about
+one thousand and fifty.
+
+52
+00:02:58,500 --> 00:03:01,200
+Look: every bike now has
+a turn in a test group.
+
+53
+00:03:01,650 --> 00:03:05,050
+The straight line's three scores
+add to about eleven point three.
+
+54
+00:03:05,500 --> 00:03:09,630
+Divided by three, that gives a mean
+score of about three point eight.
+
+55
+00:03:10,080 --> 00:03:14,870
+The gently bending curve's three scores
+add to about one hundred and thirty-nine.
+
+56
+00:03:15,320 --> 00:03:18,230
+Divided by three, that
+gives about forty-six.
+
+57
+00:03:18,680 --> 00:03:23,240
+The bendy curve's scores add to over two
+thousand, a mean of about seven hundred.
+
+58
+00:03:23,690 --> 00:03:28,428
+Our formula is: cross-validation score
+equals the sum of the fold scores,
+
+59
+00:03:28,428 --> 00:03:30,440
+divided by the number of folds.
+
+60
+00:03:30,890 --> 00:03:35,290
+We choose the straight line, because its
+mean test score is by far the smallest.
+
+61
+00:03:35,740 --> 00:03:39,781
+With only four bikes to learn from,
+the curves swing wildly at the ends,
+
+62
+00:03:39,781 --> 00:03:41,240
+while the line stays calm.
+
+63
+00:03:41,690 --> 00:03:46,707
+K-fold cross-validation helps you choose
+a model by giving every group of data a
+
+64
+00:03:46,707 --> 00:03:48,150
+turn as the test group.

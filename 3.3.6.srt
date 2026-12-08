@@ -1,0 +1,263 @@
+1
+00:00:00,800 --> 00:00:03,350
+The university now does everything right.
+
+2
+00:00:03,800 --> 00:00:08,610
+It uses the full roster, and picks one
+hundred students by a fair random draw.
+
+3
+00:00:09,060 --> 00:00:11,570
+Each of the hundred gets
+the survey by email.
+
+4
+00:00:12,020 --> 00:00:15,050
+Let's peek at these hundred
+students, the way we did before.
+
+5
+00:00:15,500 --> 00:00:18,857
+Fifty of them have short
+trips, under thirty minutes.
+
+6
+00:00:18,857 --> 00:00:20,820
+Their mean is eighteen minutes.
+
+7
+00:00:21,270 --> 00:00:27,030
+The other fifty have long trips, thirty
+minutes or more. Their mean is forty-two.
+
+8
+00:00:27,480 --> 00:00:29,896
+Fifty times eighteen is nine hundred.
+
+9
+00:00:29,896 --> 00:00:33,160
+Fifty times forty-two is
+two thousand one hundred.
+
+10
+00:00:33,610 --> 00:00:38,847
+Together, three thousand minutes for one
+hundred students. Thirty minutes each,
+
+11
+00:00:38,847 --> 00:00:39,510
+the truth.
+
+12
+00:00:39,960 --> 00:00:41,270
+Now the replies arrive.
+
+13
+00:00:41,720 --> 00:00:46,480
+Short-trip students reply four times
+out of five. That is forty replies.
+
+14
+00:00:46,930 --> 00:00:52,140
+Long-trip students reply only two times
+out of five. That is twenty replies.
+
+15
+00:00:52,590 --> 00:00:55,838
+Why? Students who travel
+far are busy and tired.
+
+16
+00:00:55,838 --> 00:00:59,290
+Some read the email on a
+crowded bus and forget it.
+
+17
+00:00:59,740 --> 00:01:04,555
+Sixty replies in all. The share of people
+who replied is called the response rate.
+
+18
+00:01:04,555 --> 00:01:05,730
+Here, sixty percent.
+
+19
+00:01:06,180 --> 00:01:08,160
+Let's light up only the dots that replied.
+
+20
+00:01:08,610 --> 00:01:12,560
+The short-trip side is bright.
+The long-trip side is mostly grey.
+
+21
+00:01:13,010 --> 00:01:14,850
+Now let's find the mean of the replies.
+
+22
+00:01:15,300 --> 00:01:18,990
+Forty replies times eighteen
+minutes is seven hundred and twenty.
+
+23
+00:01:19,440 --> 00:01:23,440
+Twenty replies times forty-two
+minutes is eight hundred and forty.
+
+24
+00:01:23,890 --> 00:01:26,900
+Together, one thousand five
+hundred and sixty minutes.
+
+25
+00:01:27,350 --> 00:01:30,800
+Divided by sixty replies,
+that is twenty-six minutes.
+
+26
+00:01:31,250 --> 00:01:36,280
+Our survey says twenty-six. The truth
+is thirty. Four minutes too low.
+
+27
+00:01:36,730 --> 00:01:40,970
+The draw was fair. The list was full.
+The problem came after the draw.
+
+28
+00:01:41,420 --> 00:01:45,730
+When the people who do not answer are
+different from those who do, the answer leans.
+
+29
+00:01:46,180 --> 00:01:48,330
+This is called nonresponse bias.
+
+30
+00:01:48,780 --> 00:01:52,150
+A nonresponse is a chosen
+person who did not answer.
+
+31
+00:01:52,600 --> 00:01:57,610
+Can we repair it? One way is to follow up:
+remind the silent students, or call them.
+
+32
+00:01:58,060 --> 00:02:02,700
+Another way is to give each reply a weight,
+the way we did with the two campuses.
+
+33
+00:02:03,150 --> 00:02:07,330
+Forty short-trip replies must speak
+for all fifty short-trip students.
+
+34
+00:02:07,780 --> 00:02:12,063
+So each short-trip reply stands for
+fifty divided by forty students.
+
+35
+00:02:12,063 --> 00:02:13,700
+That is one and a quarter.
+
+36
+00:02:14,150 --> 00:02:18,170
+Twenty long-trip replies must
+speak for fifty long-trip students.
+
+37
+00:02:18,620 --> 00:02:22,924
+So each long-trip reply stands for
+fifty divided by twenty students.
+
+38
+00:02:22,924 --> 00:02:24,380
+That is two and a half.
+
+39
+00:02:24,830 --> 00:02:27,900
+With these weights, the
+estimate climbs back to thirty.
+
+40
+00:02:28,350 --> 00:02:30,194
+This repair needs one thing:
+
+41
+00:02:30,194 --> 00:02:35,330
+we must know which group each chosen
+student belongs to, even the silent ones.
+
+42
+00:02:35,780 --> 00:02:37,890
+Here is the idea in one line.
+
+43
+00:02:38,340 --> 00:02:42,550
+Nonresponse bias appears when the chance
+of replying depends on the answer itself.
+
+44
+00:02:43,000 --> 00:02:48,000
+In everyday words: if the people who stay
+silent are different, the result leans.
+
+45
+00:02:48,450 --> 00:02:50,697
+This is what checking nonresponse is for:
+
+46
+00:02:50,697 --> 00:02:53,930
+it tells you whether your
+replies still speak for everyone.
+
+47
+00:02:54,380 --> 00:02:59,055
+Here is a common trap. A big pile of
+replies, or a high response rate,
+
+48
+00:02:59,055 --> 00:03:00,190
+looks convincing.
+
+49
+00:03:00,640 --> 00:03:03,830
+What matters most is whether
+the silent people are different.
+
+50
+00:03:04,280 --> 00:03:08,437
+But many replies from the wrong mix can be
+worse than fewer replies from the right
+
+51
+00:03:08,437 --> 00:03:08,640
+mix.
+
+52
+00:03:09,090 --> 00:03:13,020
+Always ask: who did not reply, and
+could their answers be different?
+
+53
+00:03:13,470 --> 00:03:15,861
+Next, we will look at
+the answers themselves.
+
+54
+00:03:15,861 --> 00:03:18,730
+Are the people who reply
+telling us the right numbers?
+
+55
+00:03:19,180 --> 00:03:23,074
+In one sentence: when the people
+who do not answer are different,
+
+56
+00:03:23,074 --> 00:03:25,710
+a fair draw can still
+give a leaning result.

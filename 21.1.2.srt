@@ -1,0 +1,258 @@
+1
+00:00:00,800 --> 00:00:05,860
+Our library assistant does more than
+answer questions. It also takes requests.
+
+2
+00:00:06,310 --> 00:00:09,588
+A visitor writes: please
+renew The Hobbit for me.
+
+3
+00:00:09,588 --> 00:00:12,130
+My card number is four four one seven.
+
+4
+00:00:12,580 --> 00:00:14,840
+To renew means to make a loan last longer.
+
+5
+00:00:15,290 --> 00:00:19,450
+The renewal is done by the library's
+computer system, not by the model.
+
+6
+00:00:19,900 --> 00:00:24,350
+That system cannot read a friendly
+sentence. It needs a filled-in form.
+
+7
+00:00:24,800 --> 00:00:27,350
+Picture a paper form with three boxes.
+
+8
+00:00:27,800 --> 00:00:33,440
+Box one: action. You tick one of three
+choices: renew, reserve, or hours,
+
+9
+00:00:33,440 --> 00:00:35,140
+meaning opening hours.
+
+10
+00:00:35,590 --> 00:00:39,560
+Box two: title, the name of
+the book, written as text.
+
+11
+00:00:40,010 --> 00:00:43,900
+Box three: card, a number
+with exactly four digits.
+
+12
+00:00:44,350 --> 00:00:47,760
+Let's ask the model to fill the
+form from the visitor's sentence.
+
+13
+00:00:48,210 --> 00:00:49,040
+Action: renew.
+
+14
+00:00:49,490 --> 00:00:50,590
+Title: The Hobbit.
+
+15
+00:00:51,040 --> 00:00:53,110
+Card: four four one seven.
+
+16
+00:00:53,560 --> 00:00:56,880
+The computer version looks just
+like this list: each box name,
+
+17
+00:00:56,880 --> 00:00:58,380
+followed by what goes in it.
+
+18
+00:00:58,830 --> 00:01:01,179
+What goes into a box is called its value.
+
+19
+00:01:01,179 --> 00:01:03,700
+Renew is the value of
+the box called action.
+
+20
+00:01:04,150 --> 00:01:09,140
+A fixed form like this, with named boxes
+and allowed values, is called a schema.
+
+21
+00:01:09,590 --> 00:01:12,530
+An answer that fills a schema
+is called structured output.
+
+22
+00:01:12,980 --> 00:01:17,060
+But how do we make sure the model really
+fills the form, and does not chat instead?
+
+23
+00:01:17,510 --> 00:01:22,310
+Remember that a token is a small piece
+of text, often a word or part of a word.
+
+24
+00:01:22,760 --> 00:01:27,630
+And the model writes one token at a time,
+picking from many possible next tokens.
+
+25
+00:01:28,080 --> 00:01:33,390
+Here is the idea. At each step, we hide
+every token that would break the form.
+
+26
+00:01:33,840 --> 00:01:39,461
+Right after the word action, only three
+choices stay possible: renew, reserve,
+
+27
+00:01:39,461 --> 00:01:40,110
+or hours.
+
+28
+00:01:40,560 --> 00:01:43,680
+The model must pick one of them.
+Chatting is not even possible.
+
+29
+00:01:44,130 --> 00:01:48,500
+Inside the title box, any text is
+allowed, until the box is closed.
+
+30
+00:01:48,950 --> 00:01:53,820
+Right after the word card, only digits
+stay possible, and exactly four of them.
+
+31
+00:01:54,270 --> 00:01:58,239
+This is called constrained
+decoding. Constrained means limited.
+
+32
+00:01:58,239 --> 00:02:00,570
+Decoding is choosing the next tokens.
+
+33
+00:02:01,020 --> 00:02:05,103
+It is like a form on a website that will
+not let you type letters in a phone number
+
+34
+00:02:05,103 --> 00:02:05,300
+box.
+
+35
+00:02:05,750 --> 00:02:09,156
+After the model finishes, the
+program around it, called the app,
+
+36
+00:02:09,156 --> 00:02:10,540
+checks the form once more.
+
+37
+00:02:10,990 --> 00:02:14,909
+Are all three boxes there? Is the
+action one of the three choices?
+
+38
+00:02:14,909 --> 00:02:16,750
+Does the card have four digits?
+
+39
+00:02:17,200 --> 00:02:21,640
+Here, every check passes. The
+request goes to the library system,
+
+40
+00:02:21,640 --> 00:02:23,280
+and the loan is renewed.
+
+41
+00:02:23,730 --> 00:02:28,519
+In words: structured output is the
+model's answer, forced to fit a schema,
+
+42
+00:02:28,519 --> 00:02:29,360
+then checked.
+
+43
+00:02:29,810 --> 00:02:32,187
+This is what structured output is for:
+
+44
+00:02:32,187 --> 00:02:35,190
+letting a program use the
+model's answer safely.
+
+45
+00:02:35,640 --> 00:02:39,650
+A program can read box three and know
+it holds a card number, every time.
+
+46
+00:02:40,100 --> 00:02:43,930
+Here is a common trap. A valid
+form can still hold a wrong value.
+
+47
+00:02:44,380 --> 00:02:49,540
+Imagine the model writes the card as four
+four seven one, with two digits swapped.
+
+48
+00:02:49,990 --> 00:02:52,860
+It is still four digits.
+Every check passes.
+
+49
+00:02:53,310 --> 00:02:54,490
+But it is someone else's card.
+
+50
+00:02:54,940 --> 00:02:58,290
+The schema checks the shape of the
+answer, not whether it is true.
+
+51
+00:02:58,740 --> 00:03:04,030
+So, for important actions, also compare
+the value with the visitor's own words,
+
+52
+00:03:04,030 --> 00:03:05,570
+or ask them to confirm.
+
+53
+00:03:06,020 --> 00:03:07,938
+Next, we turn to the guide itself:
+
+54
+00:03:07,938 --> 00:03:11,210
+how does the assistant find
+the right page for a question?
+
+55
+00:03:11,660 --> 00:03:15,814
+In one sentence: structured output
+makes the model fill a fixed form,
+
+56
+00:03:15,814 --> 00:03:17,740
+so a program can use its answer.

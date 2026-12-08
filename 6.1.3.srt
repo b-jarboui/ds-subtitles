@@ -1,0 +1,277 @@
+1
+00:00:00,800 --> 00:00:05,030
+In the last lesson, two recipes guessed
+the bottle plant's average fill.
+
+2
+00:00:05,480 --> 00:00:10,340
+Recipe A, the inspector's, takes
+the plain average of four bottles.
+
+3
+00:00:10,790 --> 00:00:15,615
+Recipe B, the manager's, goes halfway
+from that average to the dial setting,
+
+4
+00:00:15,615 --> 00:00:16,440
+five hundred.
+
+5
+00:00:16,890 --> 00:00:22,090
+Recipe A was unbiased. Recipe
+B leaned half a millilitre low.
+
+6
+00:00:22,540 --> 00:00:26,600
+But the pink dots of recipe B looked
+closer together. Let's check.
+
+7
+00:00:27,050 --> 00:00:30,910
+Here are the four samples again,
+cyan for A and pink for B.
+
+8
+00:00:31,360 --> 00:00:34,240
+A's dots sit around their
+middle, five hundred and one.
+
+9
+00:00:34,690 --> 00:00:38,010
+Sample one: A is one
+millilitre above that middle.
+
+10
+00:00:38,460 --> 00:00:44,660
+Sample two: one below. Sample three:
+half above. Sample four: half below.
+
+11
+00:00:45,110 --> 00:00:48,050
+Now B. Its middle is
+five hundred and a half.
+
+12
+00:00:48,500 --> 00:00:51,830
+Sample one: B is half a
+millilitre above that middle.
+
+13
+00:00:52,280 --> 00:00:59,210
+Sample two: half below. Sample three: a
+quarter above. Sample four: a quarter below.
+
+14
+00:00:59,660 --> 00:01:04,890
+Look at the pattern. Every distance
+for B is exactly half of A's distance.
+
+15
+00:01:05,340 --> 00:01:10,990
+Why? Recipe B goes halfway to the dial.
+So it also cuts every jump in half.
+
+16
+00:01:11,440 --> 00:01:15,733
+Think of a dog that always walks
+halfway between you and its home.
+
+17
+00:01:15,733 --> 00:01:18,790
+If you step two metres
+away, it steps only one.
+
+18
+00:01:19,240 --> 00:01:23,050
+So B's guesses scatter less. How
+do we put a number on scatter?
+
+19
+00:01:23,500 --> 00:01:27,420
+We already know a tool for this: the
+variance, from the unit on spread.
+
+20
+00:01:27,870 --> 00:01:33,180
+Recall: take each distance from the
+middle, multiply it by itself, and average.
+
+21
+00:01:33,630 --> 00:01:38,740
+Squaring means multiplying a number by
+itself. It makes every distance positive.
+
+22
+00:01:39,190 --> 00:01:43,550
+Now we use it on the guesses of a
+recipe, over many, many samples.
+
+23
+00:01:44,000 --> 00:01:48,461
+The spread of an estimator's guesses around
+their own long-run middle is called the
+
+24
+00:01:48,461 --> 00:01:49,590
+estimator's variance.
+
+25
+00:01:50,040 --> 00:01:54,473
+For recipe A, we met this spread
+before, in the unit on simulation.
+
+26
+00:01:54,473 --> 00:01:56,590
+It is called the standard error.
+
+27
+00:01:57,040 --> 00:02:00,696
+The standard error is the standard
+deviation of a sample mean:
+
+28
+00:02:00,696 --> 00:02:04,470
+how far the average typically
+moves from one sample to the next.
+
+29
+00:02:04,920 --> 00:02:08,630
+One bottle varies with a standard
+deviation of two millilitres.
+
+30
+00:02:09,080 --> 00:02:13,890
+The average of four bottles varies less:
+two divided by the square root of four.
+
+31
+00:02:14,340 --> 00:02:18,650
+The square root of four is two,
+because two times two is four.
+
+32
+00:02:18,650 --> 00:02:21,430
+So two divided by two is one millilitre.
+
+33
+00:02:21,880 --> 00:02:27,520
+So A's standard error is one millilitre.
+Its variance is one times one: one.
+
+34
+00:02:27,970 --> 00:02:34,500
+Recipe B halves every distance. So its
+standard deviation is half a millilitre.
+
+35
+00:02:34,950 --> 00:02:38,060
+Its variance is a half
+times a half: one quarter.
+
+36
+00:02:38,510 --> 00:02:41,439
+Half the distance gives a
+quarter of the variance,
+
+37
+00:02:41,439 --> 00:02:43,430
+because the distances are squared.
+
+38
+00:02:43,880 --> 00:02:50,050
+So, measured by variance, recipe B scatters
+only a quarter as much as recipe A.
+
+39
+00:02:50,500 --> 00:02:55,620
+On screen, let's run a thousand days.
+Two piles of dots grow into two hills.
+
+40
+00:02:56,070 --> 00:02:59,390
+The cyan hill is wide, centred
+on five hundred and one.
+
+41
+00:02:59,840 --> 00:03:03,300
+The pink hill is narrow, centred
+on five hundred and a half.
+
+42
+00:03:03,750 --> 00:03:04,449
+In a formula:
+
+43
+00:03:04,449 --> 00:03:08,807
+variance of an estimator equals the long-run
+average of the squared distance from
+
+44
+00:03:08,807 --> 00:03:09,990
+its own long-run mean.
+
+45
+00:03:10,440 --> 00:03:14,411
+In words: how widely the guesses
+wander from their own centre,
+
+46
+00:03:14,411 --> 00:03:16,460
+measured with squared distances.
+
+47
+00:03:16,910 --> 00:03:17,914
+What is it for?
+
+48
+00:03:17,914 --> 00:03:22,800
+A small variance means the recipe
+gives nearly the same answer every day.
+
+49
+00:03:22,800 --> 00:03:23,670
+It is steady.
+
+50
+00:03:24,120 --> 00:03:28,800
+When two recipes have no bias, choose
+the one with the smaller variance.
+
+51
+00:03:29,250 --> 00:03:33,885
+Here is a common trap. Variance measures
+distance from the recipe's own centre,
+
+52
+00:03:33,885 --> 00:03:35,000
+not from the truth.
+
+53
+00:03:35,450 --> 00:03:38,760
+The pink hill is tight, but its
+centre is not on the gold line.
+
+54
+00:03:39,210 --> 00:03:43,890
+A clock that is always five minutes
+slow is very steady, and always wrong.
+
+55
+00:03:44,340 --> 00:03:49,370
+So which recipe is better overall: A
+with no lean, or B with less scatter?
+
+56
+00:03:49,820 --> 00:03:53,560
+In the next lesson, we join bias
+and variance into one score.
+
+57
+00:03:54,010 --> 00:03:55,045
+In one sentence:
+
+58
+00:03:55,045 --> 00:04:00,480
+an estimator's variance measures how much
+its guesses scatter from sample to sample.

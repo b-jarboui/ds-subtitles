@@ -1,0 +1,198 @@
+1
+00:00:00,800 --> 00:00:03,860
+You like roomy apartments
+and prefer newer buildings.
+
+2
+00:00:04,310 --> 00:00:07,750
+How could you turn those preferences
+into one score for a listing?
+
+3
+00:00:08,200 --> 00:00:10,180
+Put apartment B's card on the table.
+
+4
+00:00:10,630 --> 00:00:14,440
+It shows six area chunks and
+two years of building age.
+
+5
+00:00:14,890 --> 00:00:17,740
+Each area chunk stands
+for ten square metres.
+
+6
+00:00:18,190 --> 00:00:21,160
+Imagine keeping a little
+points ledger beside the card.
+
+7
+00:00:21,610 --> 00:00:24,960
+Give the apartment two
+points for every area chunk.
+
+8
+00:00:25,410 --> 00:00:28,120
+Take away one point for every year of age.
+
+9
+00:00:28,570 --> 00:00:32,540
+Put both instructions directly
+below the numbers they belong to.
+
+10
+00:00:32,990 --> 00:00:35,110
+The number of points per
+step is called a weight.
+
+11
+00:00:35,560 --> 00:00:37,520
+Our area weight is two.
+
+12
+00:00:37,970 --> 00:00:40,020
+Our age weight is negative one.
+
+13
+00:00:40,470 --> 00:00:43,850
+On the points ledger, that means
+one step down for each year.
+
+14
+00:00:44,300 --> 00:00:45,590
+Look at the area first.
+
+15
+00:00:46,040 --> 00:00:49,160
+B has six chunks, so put two
+points next to each chunk.
+
+16
+00:00:49,610 --> 00:00:51,990
+Six times two gives twelve area points.
+
+17
+00:00:52,440 --> 00:00:56,610
+Keep the twelve area points
+visible as we move to the age line.
+
+18
+00:00:57,060 --> 00:01:00,490
+B has two years, so take
+away a point for each year.
+
+19
+00:01:00,940 --> 00:01:04,230
+Two times negative one gives
+negative two age points.
+
+20
+00:01:04,680 --> 00:01:07,080
+Add the area and age contributions.
+
+21
+00:01:07,530 --> 00:01:10,420
+Start at twelve on the
+ledger and step down twice.
+
+22
+00:01:10,870 --> 00:01:12,330
+B lands at ten points.
+
+23
+00:01:12,780 --> 00:01:17,350
+The whole match, multiply, and
+add rule is called a dot product.
+
+24
+00:01:17,800 --> 00:01:21,490
+A feature vector is our ordered
+list of apartment measurements.
+
+25
+00:01:21,940 --> 00:01:25,530
+A weight vector is our ordered
+list of points per feature step.
+
+26
+00:01:25,980 --> 00:01:29,060
+The lists line up with
+area first and age second.
+
+27
+00:01:29,510 --> 00:01:34,760
+Rent stays on the card because our points
+rule gives weights only to area and age.
+
+28
+00:01:35,210 --> 00:01:39,760
+We can put the rule in a formula, which
+is a short way to write the calculation.
+
+29
+00:01:40,210 --> 00:01:43,870
+A dot product equals the sum of
+the products of the matching pairs.
+
+30
+00:01:44,320 --> 00:01:48,960
+For our score, that means area times
+its weight plus age times its weight.
+
+31
+00:01:49,410 --> 00:01:52,160
+The same calculation gives C four points.
+
+32
+00:01:52,610 --> 00:01:55,970
+A ends up at negative eight,
+or eight points below zero.
+
+33
+00:01:56,420 --> 00:01:58,590
+B has the highest score
+under this points rule.
+
+34
+00:01:59,040 --> 00:02:03,490
+Use a dot product when each feature should
+contribute points at a rate you set.
+
+35
+00:02:03,940 --> 00:02:08,124
+A common slip is to match weights by
+position after putting the measurements in a
+
+36
+00:02:08,124 --> 00:02:08,950
+different order.
+
+37
+00:02:09,400 --> 00:02:13,000
+Keep the area weight under area
+and the age weight under age.
+
+38
+00:02:13,450 --> 00:02:16,070
+In Try it, check that
+B lands at ten points.
+
+39
+00:02:16,520 --> 00:02:19,200
+Then move a weight until
+C has the highest score.
+
+40
+00:02:19,650 --> 00:02:23,410
+Tap New data to try the same
+rule on different listings.
+
+41
+00:02:23,860 --> 00:02:29,371
+A dot product multiplies matching entries
+and adds their contributions into one
+
+42
+00:02:29,371 --> 00:02:29,790
+score.

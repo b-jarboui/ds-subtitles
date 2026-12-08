@@ -1,0 +1,276 @@
+1
+00:00:00,800 --> 00:00:04,050
+A visitor does not want to type.
+They just speak to the campus guide.
+
+2
+00:00:04,500 --> 00:00:08,350
+Where is the library? The question
+lasts one point two seconds.
+
+3
+00:00:08,800 --> 00:00:12,580
+A language model reads tokens.
+How can it work with a voice?
+
+4
+00:00:13,030 --> 00:00:17,556
+Let's see what a voice is first. Sound
+is the air pushing forward and back,
+
+5
+00:00:17,556 --> 00:00:18,160
+very fast.
+
+6
+00:00:18,610 --> 00:00:22,110
+A microphone measures this
+push, again and again.
+
+7
+00:00:22,560 --> 00:00:25,780
+It takes sixteen thousand
+measurements every second.
+
+8
+00:00:26,230 --> 00:00:31,038
+One point two seconds times sixteen
+thousand is nineteen thousand two hundred
+
+9
+00:00:31,038 --> 00:00:31,850
+measurements.
+
+10
+00:00:32,300 --> 00:00:36,790
+Let's draw them as a wave: up when the
+air pushes, down when it pulls back.
+
+11
+00:00:37,240 --> 00:00:38,680
+That is a lot of numbers.
+
+12
+00:00:38,680 --> 00:00:42,480
+And one measurement alone tells
+you almost nothing about the word.
+
+13
+00:00:42,930 --> 00:00:47,840
+Think of a film. It is a row of still
+pictures, shown one after another.
+
+14
+00:00:48,290 --> 00:00:53,770
+We will do the same with sound: cut it into
+short slices, and describe each slice.
+
+15
+00:00:54,220 --> 00:00:55,670
+Each slice is called a frame.
+
+16
+00:00:56,120 --> 00:01:01,750
+A frame lasts twenty-five milliseconds. A
+millisecond is one thousandth of a second.
+
+17
+00:01:02,200 --> 00:01:06,690
+In twenty-five milliseconds, the microphone
+takes four hundred measurements.
+
+18
+00:01:07,140 --> 00:01:12,600
+A new frame starts every ten milliseconds.
+So neighbouring frames overlap a little.
+
+19
+00:01:13,050 --> 00:01:17,380
+That way, a sound cut at the edge of
+one frame is whole in the next one.
+
+20
+00:01:17,830 --> 00:01:22,950
+One new frame every ten milliseconds
+makes one hundred frames each second.
+
+21
+00:01:23,400 --> 00:01:26,280
+One point two seconds gives
+one hundred and twenty frames.
+
+22
+00:01:26,730 --> 00:01:29,000
+Now, how do we describe one frame?
+
+23
+00:01:29,450 --> 00:01:34,350
+Pitch means how low or high a sound
+is. A hum is low. A whistle is high.
+
+24
+00:01:34,800 --> 00:01:39,070
+Every sound mixes many pitches at
+once, some loud and some quiet.
+
+25
+00:01:39,520 --> 00:01:43,910
+Picture the bars on a music player, one
+bar for each pitch, from low to high.
+
+26
+00:01:44,360 --> 00:01:49,319
+For each frame, we sort the sound into
+eighty groups of pitches, called bands,
+
+27
+00:01:49,319 --> 00:01:51,480
+and measure how loud each band is.
+
+28
+00:01:51,930 --> 00:01:54,850
+So each frame becomes a
+list of eighty numbers.
+
+29
+00:01:55,300 --> 00:01:59,913
+One hundred and twenty frames times eighty
+numbers is nine thousand six hundred
+
+30
+00:01:59,913 --> 00:02:00,380
+numbers.
+
+31
+00:02:00,830 --> 00:02:04,120
+Let's stand the frames side
+by side as glowing columns.
+
+32
+00:02:04,570 --> 00:02:08,960
+Time runs left to right. Pitch runs
+bottom to top. Bright means loud.
+
+33
+00:02:09,410 --> 00:02:11,140
+This picture is called a spectrogram.
+
+34
+00:02:11,590 --> 00:02:15,940
+Each frame also keeps its time.
+Frame one starts at zero seconds.
+
+35
+00:02:16,390 --> 00:02:20,060
+Frame sixty-six starts at
+zero point six five seconds.
+
+36
+00:02:20,510 --> 00:02:22,790
+So we can say where
+each word sits in time.
+
+37
+00:02:23,240 --> 00:02:25,160
+Where takes frames one to thirty.
+
+38
+00:02:25,610 --> 00:02:27,940
+Is takes frames thirty-one to fifty.
+
+39
+00:02:28,390 --> 00:02:31,010
+The takes frames fifty-one to sixty-five.
+
+40
+00:02:31,460 --> 00:02:36,500
+Library takes frames sixty-six to one
+hundred and twenty: the longest word.
+
+41
+00:02:36,950 --> 00:02:42,467
+Thirty plus twenty plus fifteen plus
+fifty-five makes one hundred and twenty.
+
+42
+00:02:42,467 --> 00:02:43,900
+Every frame is used.
+
+43
+00:02:44,350 --> 00:02:48,650
+The model is not told where the words
+start. We marked them only to help you see.
+
+44
+00:02:49,100 --> 00:02:53,154
+A row of frames like this, each
+with its numbers and its time,
+
+45
+00:02:53,154 --> 00:02:54,920
+is a speech representation.
+
+46
+00:02:55,370 --> 00:03:00,550
+Representation means a way of writing
+something down as numbers a computer can use.
+
+47
+00:03:01,000 --> 00:03:06,420
+Here is the short version. Number of frames
+equals the seconds, times one hundred.
+
+48
+00:03:06,870 --> 00:03:09,810
+One point two times one hundred
+is one hundred and twenty.
+
+49
+00:03:10,260 --> 00:03:14,110
+What is this for? It is the first
+step for any model that listens.
+
+50
+00:03:14,560 --> 00:03:19,520
+The spectrogram shows the pattern of each
+sound far more clearly than the raw wave.
+
+51
+00:03:19,970 --> 00:03:23,830
+In the next lesson, we will feed
+these frames into a language model.
+
+52
+00:03:24,280 --> 00:03:27,980
+Here is a common trap. Frames
+count time, not words.
+
+53
+00:03:28,430 --> 00:03:32,180
+Say the same question slowly,
+in two point four seconds.
+
+54
+00:03:32,630 --> 00:03:37,000
+Now it makes two hundred and forty
+frames, for the same four words.
+
+55
+00:03:37,450 --> 00:03:41,550
+Pauses and silence make frames
+too, even though nothing is said.
+
+56
+00:03:42,000 --> 00:03:45,420
+So never read the number of
+frames as the number of words.
+
+57
+00:03:45,870 --> 00:03:49,527
+In one sentence: speech is
+cut into short frames in time,
+
+58
+00:03:49,527 --> 00:03:53,120
+and each frame becomes eighty
+numbers about its pitches.

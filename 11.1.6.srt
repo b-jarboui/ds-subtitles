@@ -1,0 +1,243 @@
+1
+00:00:00,800 --> 00:00:04,610
+So far, our bakery's sales have
+a trend and a weekly pattern.
+
+2
+00:00:05,060 --> 00:00:09,200
+Remember, a forecast is a guess
+about the future, made from data.
+
+3
+00:00:09,650 --> 00:00:13,588
+Many forecasting tools need a
+calmer series. Today's question:
+
+4
+00:00:13,588 --> 00:00:15,430
+when is a series calm enough?
+
+5
+00:00:15,880 --> 00:00:18,850
+Let's cut the four weeks into
+two halves and compare them.
+
+6
+00:00:19,300 --> 00:00:23,000
+The first two weeks average
+fifty-three and a half loaves a day.
+
+7
+00:00:23,450 --> 00:00:26,740
+The last two weeks average
+sixty-seven and a half.
+
+8
+00:00:27,190 --> 00:00:30,150
+The middle of the data has
+moved up by fourteen loaves.
+
+9
+00:00:30,600 --> 00:00:33,334
+If you learned the bakery's
+habits from the first half,
+
+10
+00:00:33,334 --> 00:00:35,620
+you would expect too few
+loaves in the second.
+
+11
+00:00:36,070 --> 00:00:40,810
+The past is not a fair guide to the future
+here, because the level keeps moving.
+
+12
+00:00:41,260 --> 00:00:44,240
+Now let's look at a different series
+built from the same notebook.
+
+13
+00:00:44,690 --> 00:00:49,830
+For each day, take its sales minus the
+sales on the same weekday one week before.
+
+14
+00:00:50,280 --> 00:00:56,459
+This is the seven-day change. For example,
+Saturday of week two sold seventy-five,
+
+15
+00:00:56,459 --> 00:01:00,830
+the Saturday before sold
+sixty-seven. The change is eight.
+
+16
+00:01:01,280 --> 00:01:04,950
+Week one has no week before it,
+so we get twenty-one changes.
+
+17
+00:01:05,400 --> 00:01:07,820
+Let's draw them as a line through time.
+
+18
+00:01:08,270 --> 00:01:10,020
+They all stay between four and nine.
+
+19
+00:01:10,470 --> 00:01:14,593
+Week two's changes average seven.
+Week three's average seven.
+
+20
+00:01:14,593 --> 00:01:16,350
+Week four's average seven.
+
+21
+00:01:16,800 --> 00:01:20,053
+This line does not climb. It
+wobbles around the same middle,
+
+22
+00:01:20,053 --> 00:01:22,330
+with the same size of wobble, all the way.
+
+23
+00:01:22,780 --> 00:01:27,980
+A series like this, whose behaviour stays
+the same over time, is called stationary.
+
+24
+00:01:28,430 --> 00:01:30,900
+Stationary means two things stay steady.
+
+25
+00:01:31,350 --> 00:01:35,610
+First, the average level stays the
+same in every part of the series.
+
+26
+00:01:36,060 --> 00:01:41,081
+Second, the size of the wobble, and the
+way each value is linked to earlier values,
+
+27
+00:01:41,081 --> 00:01:42,170
+stay the same too.
+
+28
+00:01:42,620 --> 00:01:43,346
+For example,
+
+29
+00:01:43,346 --> 00:01:48,310
+the link between a day and the day before
+is as strong at the start as at the end.
+
+30
+00:01:48,760 --> 00:01:53,690
+Think of a calm lake. Small ripples come
+and go, but the water level stays put.
+
+31
+00:01:54,140 --> 00:01:57,893
+A river in flood is different.
+The water level keeps rising,
+
+32
+00:01:57,893 --> 00:02:00,020
+so yesterday's level misleads you.
+
+33
+00:02:00,470 --> 00:02:04,670
+The seven-day changes are the calm lake.
+The raw sales are the rising river.
+
+34
+00:02:05,120 --> 00:02:08,420
+How can you check a series?
+A quick test in three steps.
+
+35
+00:02:08,870 --> 00:02:12,110
+Step one: cut it into
+parts, for example halves.
+
+36
+00:02:12,560 --> 00:02:16,490
+Step two: compare the averages
+of the parts. Do they match?
+
+37
+00:02:16,940 --> 00:02:21,919
+Step three: compare the size of the wobble
+and the autocorrelation in each part.
+
+38
+00:02:21,919 --> 00:02:22,790
+Do they match?
+
+39
+00:02:23,240 --> 00:02:27,756
+If both match, the series looks
+stationary. With only a few weeks of data,
+
+40
+00:02:27,756 --> 00:02:29,220
+looks is all we can say.
+
+41
+00:02:29,670 --> 00:02:33,950
+This is what stationarity is for:
+when the behaviour is steady,
+
+42
+00:02:33,950 --> 00:02:36,600
+the past is a fair guide to the future.
+
+43
+00:02:37,050 --> 00:02:40,710
+Many forecasting methods assume it,
+so we check it before we use them.
+
+44
+00:02:41,160 --> 00:02:44,620
+Here is a common trap: thinking
+stationary means flat.
+
+45
+00:02:45,070 --> 00:02:47,181
+A stationary series can wobble a lot.
+
+46
+00:02:47,181 --> 00:02:50,490
+What matters is that it wobbles
+the same way all the time.
+
+47
+00:02:50,940 --> 00:02:56,260
+And a trend or a seasonal pattern breaks
+stationarity, even when the data look tidy.
+
+48
+00:02:56,710 --> 00:03:01,331
+The seven-day change was a way to turn
+the rising river into a calm lake.
+
+49
+00:03:01,331 --> 00:03:03,420
+Next lesson shows how this works.
+
+50
+00:03:03,870 --> 00:03:04,876
+In one sentence:
+
+51
+00:03:04,876 --> 00:03:09,907
+a series is stationary when its average
+level and its links to the past stay the
+
+52
+00:03:09,907 --> 00:03:10,850
+same over time.

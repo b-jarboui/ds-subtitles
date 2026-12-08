@@ -1,0 +1,275 @@
+1
+00:00:00,800 --> 00:00:03,850
+A tile workshop wants a
+camera to spot chipped tiles.
+
+2
+00:00:04,300 --> 00:00:07,940
+The workshop has few photos, and
+every chip sits on the right.
+
+3
+00:00:08,390 --> 00:00:10,860
+How can you teach the
+camera to spot left chips?
+
+4
+00:00:11,310 --> 00:00:15,620
+One tile photo has four rows top to
+bottom, four columns left to right.
+
+5
+00:00:16,070 --> 00:00:20,030
+Brightness is four for the bright
+surface and one for a dark chip.
+
+6
+00:00:20,480 --> 00:00:23,080
+Top and bottom rows hold all fours.
+
+7
+00:00:23,530 --> 00:00:26,500
+Rows two and three read
+four, four, one, one.
+
+8
+00:00:26,950 --> 00:00:29,270
+The chip sits in columns three and four.
+
+9
+00:00:29,720 --> 00:00:31,660
+The workshop marks this photo chipped.
+
+10
+00:00:32,110 --> 00:00:34,080
+That answer tag is called a label.
+
+11
+00:00:34,530 --> 00:00:36,690
+Imagine a mirror beside the right edge.
+
+12
+00:00:37,140 --> 00:00:41,610
+Left and right swap: the chip moves
+left, and the tile stays chipped.
+
+13
+00:00:42,060 --> 00:00:46,350
+Changing real photos to make new
+ones is called data augmentation.
+
+14
+00:00:46,800 --> 00:00:50,590
+Each change, like a mirror flip,
+is called a transformation.
+
+15
+00:00:51,040 --> 00:00:54,250
+Mirror the tile by reading
+each row right to left.
+
+16
+00:00:54,700 --> 00:00:58,810
+Row two flips from four, four, one,
+one into one, one, four, four.
+
+17
+00:00:59,260 --> 00:01:03,750
+Row three flips too. The top
+and bottom rows stay all fours.
+
+18
+00:01:04,200 --> 00:01:08,250
+The chip stays visible in columns one
+and two, keeping the label chipped.
+
+19
+00:01:08,700 --> 00:01:12,870
+When we mirror, the new column
+number is five minus the old one.
+
+20
+00:01:13,320 --> 00:01:17,940
+So column four becomes column one,
+and column three becomes column two.
+
+21
+00:01:18,390 --> 00:01:21,230
+Now watch this mirrored
+photo teach the camera.
+
+22
+00:01:21,680 --> 00:01:26,580
+Its neural network has number circles,
+called neurons, in three layers.
+
+23
+00:01:27,030 --> 00:01:32,280
+Numbers flow left to right: input,
+an inside hidden layer, then output.
+
+24
+00:01:32,730 --> 00:01:37,030
+Lines carry numbers called weights.
+Thicker lines show bigger weights.
+
+25
+00:01:37,480 --> 00:01:40,440
+Cyan lines are positive.
+Pink lines are negative.
+
+26
+00:01:40,890 --> 00:01:45,870
+Each weight multiplies its neuron's
+number. The next neuron adds those results.
+
+27
+00:01:46,320 --> 00:01:50,710
+Cyan and pink weights spot a
+dark chip beside bright surface.
+
+28
+00:01:51,160 --> 00:01:55,220
+The top hidden neuron reads one for
+right chips, the bottom for left.
+
+29
+00:01:55,670 --> 00:01:59,620
+On our mirrored tile, top reads
+zero and bottom reads one.
+
+30
+00:02:00,070 --> 00:02:03,190
+The output scores zero for clean
+to one hundred for chipped.
+
+31
+00:02:03,640 --> 00:02:06,250
+With label chipped, the
+target is one hundred.
+
+32
+00:02:06,700 --> 00:02:10,160
+Earlier right chips set the
+top cyan weight to one hundred.
+
+33
+00:02:10,610 --> 00:02:13,780
+With no left chips yet, the
+bottom weight starts at zero.
+
+34
+00:02:14,230 --> 00:02:15,860
+Watch two training steps.
+
+35
+00:02:16,310 --> 00:02:22,140
+Step one: top zero times one hundred,
+plus bottom one times zero, gives zero.
+
+36
+00:02:22,590 --> 00:02:25,760
+The error is one hundred
+minus zero, or one hundred.
+
+37
+00:02:26,210 --> 00:02:28,530
+The error curve plots each error.
+
+38
+00:02:28,980 --> 00:02:33,810
+An orange correction signal flows
+right to left, taking half, fifty.
+
+39
+00:02:34,260 --> 00:02:37,620
+Here, a step of half the
+error never passes the target.
+
+40
+00:02:38,070 --> 00:02:42,870
+Only the bottom neuron reads one, so
+only the bottom weight grows to fifty.
+
+41
+00:02:43,320 --> 00:02:48,880
+Its cyan line thickens; bottom one
+times fifty gives prediction fifty.
+
+42
+00:02:49,330 --> 00:02:53,430
+Step two: error is one
+hundred minus fifty, or fifty.
+
+43
+00:02:53,880 --> 00:02:57,288
+The orange correction signal
+adds half, twenty-five,
+
+44
+00:02:57,288 --> 00:03:00,040
+raising the bottom weight to seventy-five.
+
+45
+00:03:00,490 --> 00:03:05,000
+Bottom one times seventy-five
+gives prediction seventy-five.
+
+46
+00:03:05,450 --> 00:03:08,140
+Now we speed up the
+animation on both photos.
+
+47
+00:03:08,590 --> 00:03:13,500
+The error curve drops toward zero while
+the bottom weight climbs to one hundred.
+
+48
+00:03:13,950 --> 00:03:18,620
+Both cyan weights now hold one hundred,
+so the camera spots both sides.
+
+49
+00:03:19,070 --> 00:03:23,590
+Use data augmentation when you have
+few photos, without taking new ones.
+
+50
+00:03:24,040 --> 00:03:27,840
+One trap: not every transformation
+keeps the label true.
+
+51
+00:03:28,290 --> 00:03:30,810
+Removing part of a photo
+is called cropping.
+
+52
+00:03:31,260 --> 00:03:36,200
+Crop the original photo to columns
+one and two, and the chip disappears.
+
+53
+00:03:36,650 --> 00:03:40,680
+Only bright squares remain, so
+the label chipped no longer fits.
+
+54
+00:03:41,130 --> 00:03:45,790
+In Try it, mirror the tile and press
+Step to watch the error curve drop.
+
+55
+00:03:46,240 --> 00:03:48,850
+Then crop to two columns
+and check the label.
+
+56
+00:03:49,300 --> 00:03:49,875
+In short,
+
+57
+00:03:49,875 --> 00:03:55,180
+data augmentation makes new photos with
+transformations that keep every label true.

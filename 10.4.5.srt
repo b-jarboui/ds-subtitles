@@ -1,0 +1,279 @@
+1
+00:00:00,800 --> 00:00:04,570
+A clinic wants one number for the chance
+that an appointment will be missed.
+
+2
+00:00:05,020 --> 00:00:07,760
+Look at the forty appointment
+dots on the clinic's screen.
+
+3
+00:00:08,210 --> 00:00:10,450
+Ten red dots mark missed appointments.
+
+4
+00:00:10,900 --> 00:00:13,390
+Thirty white dots mark kept appointments.
+
+5
+00:00:13,840 --> 00:00:17,400
+Model A gives all appointments
+one shared chance of being missed.
+
+6
+00:00:17,850 --> 00:00:20,610
+Ten misses out of forty give
+a share of one in four.
+
+7
+00:00:21,060 --> 00:00:25,090
+Other clinics in the network
+usually see about one miss in ten.
+
+8
+00:00:25,540 --> 00:00:30,290
+The clinic decides to give that
+experience the weight of twenty pretend
+
+9
+00:00:30,290 --> 00:00:31,160
+appointments.
+
+10
+00:00:31,610 --> 00:00:34,100
+Two of the pretend dots
+are red for missed.
+
+11
+00:00:34,550 --> 00:00:36,020
+Eighteen are white for kept.
+
+12
+00:00:36,470 --> 00:00:40,160
+Give the pretend dots an outline so
+you can tell them from the real ones.
+
+13
+00:00:40,610 --> 00:00:43,800
+Draw a line of possible
+chances from zero to one.
+
+14
+00:00:44,250 --> 00:00:48,570
+Show how much weight each chance gets
+before the clinic sees its own record.
+
+15
+00:00:49,020 --> 00:00:50,920
+This starting curve is called the prior.
+
+16
+00:00:51,370 --> 00:00:55,610
+A higher curve shows which chances the
+clinic gives more weight at the start.
+
+17
+00:00:56,060 --> 00:01:01,183
+The likelihood is a fit score showing how
+well each possible chance matches the real
+
+18
+00:01:01,183 --> 00:01:01,610
+record.
+
+19
+00:01:02,060 --> 00:01:05,690
+For any chance, multiply its
+starting weight by its fit score.
+
+20
+00:01:06,140 --> 00:01:09,890
+The results trace the shape of a
+new curve, called the posterior.
+
+21
+00:01:10,340 --> 00:01:13,660
+We are looking for the chance
+directly below its highest point.
+
+22
+00:01:14,110 --> 00:01:16,290
+The chance at the highest
+point is called the mode.
+
+23
+00:01:16,740 --> 00:01:21,380
+Finding that chance is called maximum
+a posteriori estimation, or MAP.
+
+24
+00:01:21,830 --> 00:01:25,680
+Let's compare a few possible chances
+before we find the exact peak.
+
+25
+00:01:26,130 --> 00:01:28,370
+Draw the curve for the
+real appointments first.
+
+26
+00:01:28,820 --> 00:01:31,980
+It peaks at one quarter,
+or zero point two five.
+
+27
+00:01:32,430 --> 00:01:36,200
+The prior curve peaks at one
+tenth, or zero point one.
+
+28
+00:01:36,650 --> 00:01:40,560
+Take the log of a product to turn
+multiplication into addition.
+
+29
+00:01:41,010 --> 00:01:43,650
+Set the top of each log curve to zero.
+
+30
+00:01:44,100 --> 00:01:48,400
+These scores are heights below each
+curve's top, so they can be below zero.
+
+31
+00:01:48,850 --> 00:01:53,780
+At zero point one, the record's log
+score is about minus three point seven.
+
+32
+00:01:54,230 --> 00:01:57,520
+The prior is at its peak
+there, so its score is zero.
+
+33
+00:01:57,970 --> 00:02:00,750
+Add them and get about
+minus three point seven.
+
+34
+00:02:01,200 --> 00:02:06,240
+At zero point two, the record's log
+score is about minus zero point three.
+
+35
+00:02:06,690 --> 00:02:09,870
+The prior's score is about
+minus zero point seven.
+
+36
+00:02:10,320 --> 00:02:12,210
+Together they make about minus one.
+
+37
+00:02:12,660 --> 00:02:16,680
+At zero point two five, the
+record's log score is zero.
+
+38
+00:02:17,130 --> 00:02:20,330
+The prior's score is about
+minus one point four five.
+
+39
+00:02:20,780 --> 00:02:23,330
+The sum is about minus
+one point four five.
+
+40
+00:02:23,780 --> 00:02:28,230
+Among these three choices, the score
+closest to zero is the largest.
+
+41
+00:02:28,680 --> 00:02:33,093
+Here the prior scores each chance as
+if we had seen those twenty pretend
+
+42
+00:02:33,093 --> 00:02:33,890
+appointments.
+
+43
+00:02:34,340 --> 00:02:38,828
+Multiplying the two scores works just
+like scoring the real and pretend dots
+
+44
+00:02:38,828 --> 00:02:39,360
+together.
+
+45
+00:02:39,810 --> 00:02:43,770
+Ten real misses plus two
+pretend misses make twelve.
+
+46
+00:02:44,220 --> 00:02:48,250
+Forty real appointments plus twenty
+pretend appointments make sixty.
+
+47
+00:02:48,700 --> 00:02:50,730
+Twelve out of sixty is one in five.
+
+48
+00:02:51,180 --> 00:02:55,513
+The combined curve peaks here because it
+behaves like the fit curve for all sixty
+
+49
+00:02:55,513 --> 00:02:55,780
+dots.
+
+50
+00:02:56,230 --> 00:02:59,310
+Each score can shift by the
+same amount, called a constant.
+
+51
+00:02:59,760 --> 00:03:05,043
+Read the formula as log posterior equals
+log likelihood plus log prior plus a
+
+52
+00:03:05,043 --> 00:03:05,660
+constant.
+
+53
+00:03:06,110 --> 00:03:10,770
+Every score keeps the same order, so
+the peak stays over the same chance.
+
+54
+00:03:11,220 --> 00:03:15,503
+Use MAP when you want one chance that
+reflects both the record and earlier
+
+55
+00:03:15,503 --> 00:03:16,140
+experience.
+
+56
+00:03:16,590 --> 00:03:21,070
+The trap is to treat the highest point as
+a sign that we know the chance exactly.
+
+57
+00:03:21,520 --> 00:03:25,220
+The width of the curve shows
+how much uncertainty remains.
+
+58
+00:03:25,670 --> 00:03:29,958
+MAP picks the chance at the top of the
+curve formed by combining earlier experience
+
+59
+00:03:29,958 --> 00:03:31,250
+with the clinic's record.

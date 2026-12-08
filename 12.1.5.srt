@@ -1,0 +1,204 @@
+1
+00:00:00,800 --> 00:00:03,770
+Our hours rule scores well
+on old renewal cards.
+
+2
+00:00:04,220 --> 00:00:06,940
+How can we check the rule
+on renewals it hasn't seen?
+
+3
+00:00:07,390 --> 00:00:09,080
+Put all twenty cards on the table.
+
+4
+00:00:09,530 --> 00:00:11,870
+Shuffle them as you
+would before a card game.
+
+5
+00:00:12,320 --> 00:00:14,980
+Draw five by chance and put them in a box.
+
+6
+00:00:15,430 --> 00:00:19,440
+Close the box so those cards stay
+out of the work of making the rule.
+
+7
+00:00:19,890 --> 00:00:22,000
+Leave the other fifteen
+cards on the table.
+
+8
+00:00:22,450 --> 00:00:25,670
+Think of these as practice questions
+you can use before an exam.
+
+9
+00:00:26,120 --> 00:00:27,660
+A set is a group of cards.
+
+10
+00:00:28,110 --> 00:00:30,250
+The cards you can learn from
+make up the training set.
+
+11
+00:00:30,700 --> 00:00:33,510
+The set you save for the
+final check is the test set.
+
+12
+00:00:33,960 --> 00:00:38,210
+For this example, take the hours
+rule as the rule we plan to test.
+
+13
+00:00:38,660 --> 00:00:42,720
+It guesses cancel below five hours
+and stay at five hours or more.
+
+14
+00:00:43,170 --> 00:00:47,140
+On the training cards, it gets
+fourteen of the fifteen guesses right.
+
+15
+00:00:47,590 --> 00:00:51,000
+The rule guesses cancel for
+Dina in March, but she stayed.
+
+16
+00:00:51,450 --> 00:00:54,120
+Now keep the rule fixed
+and open the test box.
+
+17
+00:00:54,570 --> 00:00:57,310
+Bea played six hours before
+her February renewal.
+
+18
+00:00:57,760 --> 00:01:00,060
+The rule guesses stay, and Bea stayed.
+
+19
+00:01:00,510 --> 00:01:03,620
+Chen played three hours
+before his April renewal.
+
+20
+00:01:04,070 --> 00:01:06,770
+The rule guesses cancel,
+and Chen cancelled.
+
+21
+00:01:07,220 --> 00:01:10,330
+Ali played twenty-one hours
+before his May renewal.
+
+22
+00:01:10,780 --> 00:01:13,000
+The rule guesses stay, and Ali stayed.
+
+23
+00:01:13,450 --> 00:01:16,250
+Dina played sixteen hours
+before her June renewal.
+
+24
+00:01:16,700 --> 00:01:19,190
+The rule guesses stay, and Dina stayed.
+
+25
+00:01:19,640 --> 00:01:22,330
+Eli played six hours
+before his June renewal.
+
+26
+00:01:22,780 --> 00:01:25,080
+The rule guesses stay, but Eli cancelled.
+
+27
+00:01:25,530 --> 00:01:27,840
+The rule gets four of the
+five test cards right.
+
+28
+00:01:28,290 --> 00:01:31,620
+Four out of five has the same
+share as eighty out of a hundred.
+
+29
+00:01:32,070 --> 00:01:35,290
+That gives the hours rule
+eighty percent accuracy.
+
+30
+00:01:35,740 --> 00:01:41,190
+Now check always stay, our simple rule
+for comparison, on the same five cards.
+
+31
+00:01:41,640 --> 00:01:44,050
+It gets Bea, Ali, and Dina right.
+
+32
+00:01:44,500 --> 00:01:46,930
+That's three out of
+five, or sixty percent.
+
+33
+00:01:47,380 --> 00:01:51,080
+The hours rule gets one more test
+guess right than the baseline.
+
+34
+00:01:51,530 --> 00:01:55,980
+The training score shows how well the
+rule matches the cards used for learning.
+
+35
+00:01:56,430 --> 00:02:01,070
+The test score gives a first idea of how
+well the rule works on unseen renewals.
+
+36
+00:02:01,520 --> 00:02:05,110
+How well a rule works on new
+cases is called generalization.
+
+37
+00:02:05,560 --> 00:02:07,350
+Five cards give us only a rough idea.
+
+38
+00:02:07,800 --> 00:02:11,600
+Some of these new renewals may come
+from customers already in training.
+
+39
+00:02:12,050 --> 00:02:16,190
+Here's a trap: you may want to change
+the rule after seeing Eli's answer.
+
+40
+00:02:16,640 --> 00:02:18,920
+Then Eli's card has helped
+you choose the rule.
+
+41
+00:02:19,370 --> 00:02:22,140
+You would need fresh test
+cards for a fair final check.
+
+42
+00:02:22,590 --> 00:02:27,282
+Set test cards aside before learning so
+they can check your fixed rule on unseen
+
+43
+00:02:27,282 --> 00:02:27,810
+renewals.

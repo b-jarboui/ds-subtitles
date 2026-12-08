@@ -1,0 +1,221 @@
+1
+00:00:00,800 --> 00:00:05,100
+Imagine your city gives out passes
+that make it cheaper to take the bus.
+
+2
+00:00:05,550 --> 00:00:09,685
+The city wants to know whether getting a
+pass changes the time it takes to get to
+
+3
+00:00:09,685 --> 00:00:09,940
+work.
+
+4
+00:00:10,390 --> 00:00:12,750
+We'll look at two
+workplaces, Central and Hill.
+
+5
+00:00:13,200 --> 00:00:17,250
+Put the commuters from Central on one
+row and those from Hill on another.
+
+6
+00:00:17,700 --> 00:00:21,790
+Each dot stands for one commuter,
+a person who travels to work.
+
+7
+00:00:22,240 --> 00:00:25,020
+A dot with a ring means
+that person got a pass.
+
+8
+00:00:25,470 --> 00:00:28,300
+At Central, six of the
+eight dots have rings.
+
+9
+00:00:28,750 --> 00:00:31,160
+At Hill, two of the eight dots have rings.
+
+10
+00:00:31,610 --> 00:00:36,140
+The city also wrote down how many
+minutes each person took to get to work.
+
+11
+00:00:36,590 --> 00:00:38,170
+Call that number their commute time.
+
+12
+00:00:38,620 --> 00:00:42,140
+Those records are our data, the
+information the city collected.
+
+13
+00:00:42,590 --> 00:00:46,470
+Now imagine putting the records beside
+a sketch of the city's best guesses.
+
+14
+00:00:46,920 --> 00:00:50,800
+The sketch works like a map that shows
+which way each influence might go.
+
+15
+00:00:51,250 --> 00:00:54,500
+An influence is a way one
+thing can change another.
+
+16
+00:00:54,950 --> 00:00:58,820
+Start with a card for workplace
+location, meaning where the person works.
+
+17
+00:00:59,270 --> 00:01:03,250
+Next to it, put a card for pass receipt,
+meaning whether they got a pass.
+
+18
+00:01:03,700 --> 00:01:06,790
+The city chose which workplaces
+got the most passes.
+
+19
+00:01:07,240 --> 00:01:09,890
+So where you work may change
+whether you get a pass.
+
+20
+00:01:10,340 --> 00:01:13,770
+Draw an arrow from workplace
+location to pass receipt.
+
+21
+00:01:14,220 --> 00:01:15,610
+Add a card for commute time.
+
+22
+00:01:16,060 --> 00:01:18,600
+The roads into Hill may make trips longer.
+
+23
+00:01:19,050 --> 00:01:23,070
+Draw another arrow from workplace
+location, this time to commute time.
+
+24
+00:01:23,520 --> 00:01:25,140
+A pass might change how you travel.
+
+25
+00:01:25,590 --> 00:01:28,320
+Draw an arrow from pass
+receipt to commute time.
+
+26
+00:01:28,770 --> 00:01:31,290
+That is the arrow the city
+wants to investigate.
+
+27
+00:01:31,740 --> 00:01:35,250
+Each arrow points from a possible
+cause to what it could change.
+
+28
+00:01:35,700 --> 00:01:38,040
+This sketch is called a causal diagram,
+
+29
+00:01:38,040 --> 00:01:41,580
+a picture of how you think
+causes and results fit together.
+
+30
+00:01:42,030 --> 00:01:47,430
+Trace the first arrow with your finger,
+from workplace location to pass receipt.
+
+31
+00:01:47,880 --> 00:01:51,850
+Now go back to the workplace card and
+follow the other arrow to commute time.
+
+32
+00:01:52,300 --> 00:01:55,680
+The arrowheads tell you which
+way each influence would go.
+
+33
+00:01:56,130 --> 00:01:59,020
+Notice that two arrows
+point into commute time.
+
+34
+00:01:59,470 --> 00:02:02,950
+So two possible influences can
+belong in the same picture.
+
+35
+00:02:03,400 --> 00:02:08,540
+Leaving an arrow out is also a guess: it
+says one card does not change the other.
+
+36
+00:02:08,990 --> 00:02:13,930
+A causal diagram helps you decide what to
+compare before you look at commute times.
+
+37
+00:02:14,380 --> 00:02:17,220
+It also lets other people see
+your guesses and question them.
+
+38
+00:02:17,670 --> 00:02:20,550
+A common trap is treating
+an arrow as proof.
+
+39
+00:02:21,000 --> 00:02:25,000
+The six rings at Central and the two
+at Hill show what the city observed.
+
+40
+00:02:25,450 --> 00:02:29,680
+The arrows show what the city is
+assuming about how changes happen.
+
+41
+00:02:30,130 --> 00:02:34,330
+In Try it, drag arrows between the
+cards and watch the diagram update.
+
+42
+00:02:34,780 --> 00:02:37,450
+Draw the arrow for where
+the city hands out passes.
+
+43
+00:02:37,900 --> 00:02:41,350
+Then show how one workplace card
+can influence both other cards.
+
+44
+00:02:41,800 --> 00:02:47,065
+Tap New data for fresh commuter dots and
+ask whether the counts alone explain why
+
+45
+00:02:47,065 --> 00:02:49,080
+the passes went where they did.
+
+46
+00:02:49,530 --> 00:02:54,290
+A causal diagram points from possible
+causes to the things they could change.

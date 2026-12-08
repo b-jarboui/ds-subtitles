@@ -1,0 +1,274 @@
+1
+00:00:00,800 --> 00:00:05,240
+Imagine your depot wants to check how
+well its model predicts late deliveries.
+
+2
+00:00:05,690 --> 00:00:08,110
+Eight parcels leave the depot on Monday.
+
+3
+00:00:08,560 --> 00:00:12,500
+On Tuesday morning, you want to check
+whether the model's predictions were correct.
+
+4
+00:00:12,950 --> 00:00:15,410
+But what if some delivery
+results are still unknown?
+
+5
+00:00:15,860 --> 00:00:18,340
+Let's place Monday's eight
+parcel cards in a row.
+
+6
+00:00:18,790 --> 00:00:23,320
+Here are Nell, Oak, Pine, Reed,
+Sage, Teal, Vale and Wren.
+
+7
+00:00:23,770 --> 00:00:27,190
+Each parcel has a score that
+estimates its chance of late delivery.
+
+8
+00:00:27,640 --> 00:00:28,573
+For this check,
+
+9
+00:00:28,573 --> 00:00:33,240
+a score of fifty percent or higher
+counts as a prediction of late delivery.
+
+10
+00:00:33,690 --> 00:00:37,890
+A score below fifty percent counts
+as a prediction of on-time delivery.
+
+11
+00:00:38,340 --> 00:00:41,400
+Sage and Teal each have
+a score of sixty percent.
+
+12
+00:00:41,850 --> 00:00:44,610
+The model predicts that both
+parcels will arrive late.
+
+13
+00:00:45,060 --> 00:00:48,460
+All six other parcels have
+scores below fifty percent.
+
+14
+00:00:48,910 --> 00:00:51,840
+The model predicts that these
+six parcels will arrive on time.
+
+15
+00:00:52,290 --> 00:00:54,990
+Now let's open the delivery
+records on Tuesday morning.
+
+16
+00:00:55,440 --> 00:00:57,330
+Oak arrives on time, as predicted.
+
+17
+00:00:57,780 --> 00:00:59,790
+Pine arrives on time, as predicted.
+
+18
+00:01:00,240 --> 00:01:02,900
+Reed also arrives on time, as predicted.
+
+19
+00:01:03,350 --> 00:01:05,390
+Sage arrives late, as predicted.
+
+20
+00:01:05,840 --> 00:01:07,790
+Teal arrives late, as predicted.
+
+21
+00:01:08,240 --> 00:01:11,780
+Vale arrives late, but the model
+predicts an on-time delivery.
+
+22
+00:01:12,230 --> 00:01:15,250
+Place a green tick beside
+each correct prediction.
+
+23
+00:01:15,700 --> 00:01:19,100
+Place a red cross beside
+Vale's incorrect prediction.
+
+24
+00:01:19,550 --> 00:01:23,530
+But Nell and Wren still have
+no confirmed delivery results.
+
+25
+00:01:23,980 --> 00:01:27,000
+Place a question mark beside
+each of these two parcels.
+
+26
+00:01:27,450 --> 00:01:31,410
+We call the actual result that we
+compare with a prediction a label.
+
+27
+00:01:31,860 --> 00:01:35,419
+When a label becomes available
+some time after a prediction,
+
+28
+00:01:35,419 --> 00:01:37,020
+we call it a delayed label.
+
+29
+00:01:37,470 --> 00:01:41,470
+Think of a teacher checking answers before
+all the students return their work.
+
+30
+00:01:41,920 --> 00:01:44,460
+The teacher cannot yet check
+the answers that are missing.
+
+31
+00:01:44,910 --> 00:01:47,870
+On Tuesday morning, we
+can check six predictions.
+
+32
+00:01:48,320 --> 00:01:50,550
+Five of these six predictions are correct.
+
+33
+00:01:51,000 --> 00:01:55,600
+But we cannot yet measure how well the model
+predicts results for all eight parcels.
+
+34
+00:01:56,050 --> 00:02:00,420
+The depot's reporting schedule gives us
+all Monday's results by Wednesday morning.
+
+35
+00:02:00,870 --> 00:02:03,250
+Let's move our clock forward
+to Wednesday morning.
+
+36
+00:02:03,700 --> 00:02:07,080
+Nell's result is now
+available: Nell arrives late.
+
+37
+00:02:07,530 --> 00:02:11,870
+The model predicts an on-time delivery,
+so this prediction is incorrect.
+
+38
+00:02:12,320 --> 00:02:15,540
+Wren's result is also available:
+Wren arrives on time.
+
+39
+00:02:15,990 --> 00:02:19,930
+The model predicts an on-time delivery,
+so this prediction is correct.
+
+40
+00:02:20,380 --> 00:02:22,710
+Replace Nell's question
+mark with a red cross.
+
+41
+00:02:23,160 --> 00:02:25,340
+Replace Wren's question
+mark with a green tick.
+
+42
+00:02:25,790 --> 00:02:29,280
+We had five correct predictions,
+and now we have one more.
+
+43
+00:02:29,730 --> 00:02:33,050
+Five plus one equals
+six correct predictions.
+
+44
+00:02:33,500 --> 00:02:35,960
+All eight delivery
+results are now available.
+
+45
+00:02:36,410 --> 00:02:40,290
+Let's arrange the eight parcel
+cards into four equal groups of two.
+
+46
+00:02:40,740 --> 00:02:44,760
+Six correct predictions fill
+three of these four groups.
+
+47
+00:02:45,210 --> 00:02:50,100
+Three quarters of the predictions are
+correct, which means seventy-five percent.
+
+48
+00:02:50,550 --> 00:02:54,210
+We call the percentage of
+correct predictions accuracy.
+
+49
+00:02:54,660 --> 00:02:57,210
+We can write this calculation
+as a short formula.
+
+50
+00:02:57,660 --> 00:03:02,552
+Accuracy as a percentage equals the correct
+prediction count divided by the total
+
+51
+00:03:02,552 --> 00:03:05,210
+prediction count,
+multiplied by one hundred.
+
+52
+00:03:05,660 --> 00:03:10,940
+Six divided by eight, multiplied by one
+hundred, equals seventy-five percent.
+
+53
+00:03:11,390 --> 00:03:15,940
+Waiting for complete labels lets you measure
+accuracy for the whole dispatch group.
+
+54
+00:03:16,390 --> 00:03:20,590
+But do not treat a missing delivery
+result as an on-time delivery.
+
+55
+00:03:21,040 --> 00:03:25,920
+Missing results are unknown results,
+not correct or incorrect predictions.
+
+56
+00:03:26,370 --> 00:03:28,484
+Remember: when labels arrive late,
+
+57
+00:03:28,484 --> 00:03:32,090
+wait for the complete group
+before reporting its accuracy.

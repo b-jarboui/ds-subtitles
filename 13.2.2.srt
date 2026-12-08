@@ -1,0 +1,349 @@
+1
+00:00:00,800 --> 00:00:04,230
+Imagine you are looking at the
+same eight past loan applications.
+
+2
+00:00:04,680 --> 00:00:09,530
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+3
+00:00:09,980 --> 00:00:12,900
+Let's place the eight
+application cards inside a box.
+
+4
+00:00:13,350 --> 00:00:18,280
+Imagine turning the cards over, mixing
+them, and picking one without looking.
+
+5
+00:00:18,730 --> 00:00:21,950
+Will the card show a full
+repayment or a partial repayment?
+
+6
+00:00:22,400 --> 00:00:26,740
+There are four cards of each kind,
+so either outcome is equally likely.
+
+7
+00:00:27,190 --> 00:00:29,220
+It is difficult to guess
+which kind you will pick.
+
+8
+00:00:29,670 --> 00:00:32,527
+Now let's separate the cards
+using our first question:
+
+9
+00:00:32,527 --> 00:00:34,590
+does the borrower have a steady income?
+
+10
+00:00:35,040 --> 00:00:39,160
+The yes group contains applications
+two, three, four and five.
+
+11
+00:00:39,610 --> 00:00:43,710
+Three repaid everything, and only
+one repaid part of the loan.
+
+12
+00:00:44,160 --> 00:00:47,830
+If you pick a card from this group,
+full repayment is more likely.
+
+13
+00:00:48,280 --> 00:00:50,670
+You are now less uncertain
+about what you will see.
+
+14
+00:00:51,120 --> 00:00:54,450
+Let's make another group using
+applications three and four.
+
+15
+00:00:54,900 --> 00:00:57,070
+Both borrowers repaid everything.
+
+16
+00:00:57,520 --> 00:01:01,190
+Whichever card you pick from this group,
+you already know its repayment outcome.
+
+17
+00:01:01,640 --> 00:01:06,143
+Look at our three groups: an equally
+mixed group, a mostly matching group,
+
+18
+00:01:06,143 --> 00:01:08,090
+and a completely matching group.
+
+19
+00:01:08,540 --> 00:01:11,660
+Could we give each group a number
+that describes how uncertain we are?
+
+20
+00:01:12,110 --> 00:01:15,830
+Statisticians call this
+measure of uncertainty entropy.
+
+21
+00:01:16,280 --> 00:01:20,690
+To calculate entropy, we first need
+to know how likely each outcome is.
+
+22
+00:01:21,140 --> 00:01:23,343
+This likelihood is called probability,
+
+23
+00:01:23,343 --> 00:01:26,010
+and we can express it as
+a share of the cards.
+
+24
+00:01:26,460 --> 00:01:30,240
+In our original group, four out of
+eight cards show full repayment.
+
+25
+00:01:30,690 --> 00:01:34,000
+Its probability is one
+half, or zero point five.
+
+26
+00:01:34,450 --> 00:01:36,960
+Partial repayment has
+the same probability.
+
+27
+00:01:37,410 --> 00:01:41,460
+Now imagine measuring how surprising
+it is when we reveal a card.
+
+28
+00:01:41,910 --> 00:01:45,950
+An outcome that happens half the
+time has one unit of surprise.
+
+29
+00:01:46,400 --> 00:01:47,831
+We call this unit a bit,
+
+30
+00:01:47,831 --> 00:01:52,660
+the amount of information needed to
+distinguish two equally likely possibilities.
+
+31
+00:01:53,110 --> 00:01:57,560
+An outcome that happens one quarter
+of the time has two bits of surprise.
+
+32
+00:01:58,010 --> 00:02:01,980
+Each time the probability halves,
+the surprise increases by one bit.
+
+33
+00:02:02,430 --> 00:02:06,730
+Entropy is the average amount of surprise
+we expect before revealing a card.
+
+34
+00:02:07,180 --> 00:02:10,890
+In our original group, half the
+cards give one bit of surprise.
+
+35
+00:02:11,340 --> 00:02:14,010
+The other half also give
+one bit of surprise.
+
+36
+00:02:14,460 --> 00:02:18,480
+Half times one, plus half times
+one, gives one bit of entropy.
+
+37
+00:02:18,930 --> 00:02:21,092
+Now return to the steady-income group,
+
+38
+00:02:21,092 --> 00:02:24,050
+where three out of four
+borrowers repaid everything.
+
+39
+00:02:24,500 --> 00:02:28,129
+Full repayment has probability
+zero point seven five,
+
+40
+00:02:28,129 --> 00:02:32,100
+and partial repayment has
+probability zero point two five.
+
+41
+00:02:32,550 --> 00:02:37,400
+Full repayment is less surprising because
+it happens more often in this group.
+
+42
+00:02:37,850 --> 00:02:41,670
+Its surprise is approximately
+zero point four one five bits.
+
+43
+00:02:42,120 --> 00:02:47,230
+Partial repayment happens one quarter of
+the time, giving two bits of surprise.
+
+44
+00:02:47,680 --> 00:02:50,793
+Multiply the first surprise
+by its probability,
+
+45
+00:02:50,793 --> 00:02:53,840
+giving approximately zero
+point three one one.
+
+46
+00:02:54,290 --> 00:02:59,140
+Multiply the second surprise by its
+probability, giving zero point five.
+
+47
+00:02:59,590 --> 00:03:04,860
+Add these two contributions to get
+approximately zero point eight one one bits of
+
+48
+00:03:04,860 --> 00:03:05,380
+entropy.
+
+49
+00:03:05,830 --> 00:03:08,693
+Finally, consider
+applications three and four,
+
+50
+00:03:08,693 --> 00:03:11,120
+where both borrowers repaid everything.
+
+51
+00:03:11,570 --> 00:03:16,130
+Revealing either card brings no
+surprise, so the entropy is zero.
+
+52
+00:03:16,580 --> 00:03:20,633
+We can now write these calculations
+using a short mathematical rule called a
+
+53
+00:03:20,633 --> 00:03:21,060
+formula.
+
+54
+00:03:21,510 --> 00:03:24,924
+The surprise calculation uses
+a logarithm to base two,
+
+55
+00:03:24,924 --> 00:03:28,780
+which measures how many halvings
+produce a given probability.
+
+56
+00:03:29,230 --> 00:03:34,209
+Entropy equals the negative of the sum
+of each probability multiplied by its
+
+57
+00:03:34,209 --> 00:03:35,650
+logarithm to base two.
+
+58
+00:03:36,100 --> 00:03:39,275
+An outcome with probability
+zero contributes nothing,
+
+59
+00:03:39,275 --> 00:03:42,450
+because it cannot occur when
+drawing from this group.
+
+60
+00:03:42,900 --> 00:03:48,830
+Look at our three results: one, approximately
+zero point eight one one, and zero.
+
+61
+00:03:49,280 --> 00:03:50,922
+With two possible outcomes,
+
+62
+00:03:50,922 --> 00:03:54,390
+entropy is highest when both
+outcomes are equally likely.
+
+63
+00:03:54,840 --> 00:03:59,460
+Decision trees use entropy to measure
+how mixed the outcomes are within their
+
+64
+00:03:59,460 --> 00:03:59,880
+groups.
+
+65
+00:04:00,330 --> 00:04:05,890
+But be careful: a group where everyone
+repaid only part also has zero entropy.
+
+66
+00:04:06,340 --> 00:04:12,070
+Zero entropy means the recorded outcomes
+agree, not that everyone repaid everything.
+
+67
+00:04:12,520 --> 00:04:16,396
+It also does not guarantee that a new
+borrower will behave like the people in that
+
+68
+00:04:16,396 --> 00:04:16,680
+group.
+
+69
+00:04:17,130 --> 00:04:17,447
+Next,
+
+70
+00:04:17,447 --> 00:04:22,643
+we will use entropy to compare questions
+before choosing where to split a decision
+
+71
+00:04:22,643 --> 00:04:22,960
+tree.
+
+72
+00:04:23,410 --> 00:04:26,931
+Remember: entropy measures
+uncertainty about an outcome,
+
+73
+00:04:26,931 --> 00:04:30,200
+with more evenly mixed groups
+having higher entropy.

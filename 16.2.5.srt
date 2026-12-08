@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:04,490
+Imagine you manage our bakery
+with its North and South shops.
+
+2
+00:00:04,940 --> 00:00:08,130
+You want to see the amount of
+every sale made on Monday.
+
+3
+00:00:08,580 --> 00:00:11,450
+You do not need the shop names
+or the times of the sales.
+
+4
+00:00:11,900 --> 00:00:14,270
+Can the computer read just
+the information you need?
+
+5
+00:00:14,720 --> 00:00:18,600
+Let's look at Monday's five sales,
+after the late ticket B arrives.
+
+6
+00:00:19,050 --> 00:00:23,100
+Ticket A is from North, at nine
+in the morning, for four dollars.
+
+7
+00:00:23,550 --> 00:00:27,780
+Ticket B is from North, at eleven
+in the morning, for eight dollars.
+
+8
+00:00:28,230 --> 00:00:32,050
+Ticket C is from South, at ten
+in the morning, for six dollars.
+
+9
+00:00:32,500 --> 00:00:36,130
+Ticket D is from South,
+at noon, for ten dollars.
+
+10
+00:00:36,580 --> 00:00:40,960
+Ticket E is from South, at two in
+the afternoon, for fourteen dollars.
+
+11
+00:00:41,410 --> 00:00:43,560
+Let's arrange these tickets in a table.
+
+12
+00:00:44,010 --> 00:00:48,090
+Each horizontal line contains all
+the information about one sale.
+
+13
+00:00:48,540 --> 00:00:50,430
+We call each horizontal line a row.
+
+14
+00:00:50,880 --> 00:00:53,920
+Each vertical line contains
+one kind of information.
+
+15
+00:00:54,370 --> 00:00:56,150
+We call each vertical line a column.
+
+16
+00:00:56,600 --> 00:01:01,690
+Our table has four columns: ticket
+ID, shop, time of sale and amount.
+
+17
+00:01:02,140 --> 00:01:06,320
+Now imagine we save all the
+information about each sale together.
+
+18
+00:01:06,770 --> 00:01:11,590
+Ticket A goes into one small box,
+with all four pieces of information.
+
+19
+00:01:12,040 --> 00:01:15,950
+Ticket B goes into another box, with
+its four pieces of information.
+
+20
+00:01:16,400 --> 00:01:19,570
+We do the same for tickets C, D and E.
+
+21
+00:01:20,020 --> 00:01:24,130
+Keeping the information from each
+row together is called row storage.
+
+22
+00:01:24,580 --> 00:01:28,500
+To find all five amounts, we
+need to open all five boxes.
+
+23
+00:01:28,950 --> 00:01:31,920
+But each box also contains
+information we do not need.
+
+24
+00:01:32,370 --> 00:01:35,600
+Let's imagine a different way to
+arrange the same information.
+
+25
+00:01:36,050 --> 00:01:41,020
+Instead of one box for each sale, we use
+one box for each kind of information.
+
+26
+00:01:41,470 --> 00:01:47,700
+Into the first box, we place the
+ticket IDs: A, B, C, D and E.
+
+27
+00:01:48,150 --> 00:01:54,080
+Into the second box, we place the shop
+names: North, North, South, South and South.
+
+28
+00:01:54,530 --> 00:01:58,720
+Into the third box, we place the five
+times of sale in the same order.
+
+29
+00:01:59,170 --> 00:02:04,310
+Into the fourth box, we place four,
+eight, six, ten and fourteen dollars.
+
+30
+00:02:04,760 --> 00:02:09,130
+Notice that the information stays
+in the same order inside every box.
+
+31
+00:02:09,580 --> 00:02:12,270
+The first item in each
+box belongs to ticket A.
+
+32
+00:02:12,720 --> 00:02:16,340
+The second item in each box
+belongs to ticket B, and so on.
+
+33
+00:02:16,790 --> 00:02:21,060
+A group of information that the computer
+saves together is called a data block.
+
+34
+00:02:21,510 --> 00:02:25,880
+Saving information from the same column
+together is called columnar storage.
+
+35
+00:02:26,330 --> 00:02:30,430
+Now let's return to our question: what
+are the amounts of Monday's sales?
+
+36
+00:02:30,880 --> 00:02:32,950
+We already have Monday's tickets selected.
+
+37
+00:02:33,400 --> 00:02:36,160
+Step one: find the data
+block marked Amount.
+
+38
+00:02:36,610 --> 00:02:39,130
+Step two: open only that data block.
+
+39
+00:02:39,580 --> 00:02:42,210
+Step three: read the amounts one by one.
+
+40
+00:02:42,660 --> 00:02:43,430
+Four dollars.
+
+41
+00:02:43,880 --> 00:02:44,700
+Eight dollars.
+
+42
+00:02:45,150 --> 00:02:45,850
+Six dollars.
+
+43
+00:02:46,300 --> 00:02:47,060
+Ten dollars.
+
+44
+00:02:47,510 --> 00:02:48,740
+And fourteen dollars.
+
+45
+00:02:49,190 --> 00:02:53,210
+We have every amount we need, without
+opening the other three data blocks.
+
+46
+00:02:53,660 --> 00:02:57,990
+Look at our four data blocks: the
+computer reads one and skips three.
+
+47
+00:02:58,440 --> 00:03:02,250
+Imagine a table with millions
+of sales and many columns.
+
+48
+00:03:02,700 --> 00:03:06,260
+Reading only the columns you need can
+save a great deal of reading time.
+
+49
+00:03:06,710 --> 00:03:08,923
+This is what columnar storage is for:
+
+50
+00:03:08,923 --> 00:03:12,990
+helping the computer read selected
+kinds of information efficiently.
+
+51
+00:03:13,440 --> 00:03:17,700
+But imagine you want the ticket ID,
+shop, time of sale and amount together.
+
+52
+00:03:18,150 --> 00:03:21,230
+The computer must now read
+all four data blocks.
+
+53
+00:03:21,680 --> 00:03:26,070
+Columnar storage does not save the same
+amount of work for every question.
+
+54
+00:03:26,520 --> 00:03:30,503
+Remember: columnar storage keeps
+each kind of information together,
+
+55
+00:03:30,503 --> 00:03:33,000
+so you can read only the columns you need.

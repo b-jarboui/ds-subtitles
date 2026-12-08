@@ -1,0 +1,220 @@
+1
+00:00:00,800 --> 00:00:04,620
+Imagine you want to compare the cost of
+extra space from two starting rents.
+
+2
+00:00:05,070 --> 00:00:10,000
+Could extra space add the same percent even
+when it adds different dollar amounts?
+
+3
+00:00:10,450 --> 00:00:12,900
+Draw two bars for two rent predictions.
+
+4
+00:00:13,350 --> 00:00:15,370
+The first starts at one thousand dollars.
+
+5
+00:00:15,820 --> 00:00:18,910
+The second starts at one
+thousand four hundred dollars.
+
+6
+00:00:19,360 --> 00:00:24,100
+Add ten square metres in each comparison
+while keeping every other detail fixed.
+
+7
+00:00:24,550 --> 00:00:28,110
+Now the first prediction is one
+thousand one hundred dollars.
+
+8
+00:00:28,560 --> 00:00:32,020
+The second is one thousand five
+hundred and forty dollars.
+
+9
+00:00:32,470 --> 00:00:34,360
+The first rose by one hundred dollars.
+
+10
+00:00:34,810 --> 00:00:37,620
+The second rose by one
+hundred and forty dollars.
+
+11
+00:00:38,070 --> 00:00:40,950
+Each rise is one tenth of
+its own starting rent.
+
+12
+00:00:41,400 --> 00:00:45,280
+One tenth is ten percent, or
+ten parts out of a hundred.
+
+13
+00:00:45,730 --> 00:00:49,400
+Both rents follow the same
+rule: multiply by one point one.
+
+14
+00:00:49,850 --> 00:00:52,970
+The number you multiply by
+is called a multiplier.
+
+15
+00:00:53,420 --> 00:00:57,140
+Think of a ruler where equal
+gaps mean equal multipliers.
+
+16
+00:00:57,590 --> 00:00:59,820
+Mark the pair of dollar
+amounts on each row.
+
+17
+00:01:00,270 --> 00:01:05,150
+On that ruler, each pair has the same
+gap because both use the same multiplier.
+
+18
+00:01:05,600 --> 00:01:10,210
+The natural logarithm, or natural log,
+puts positive numbers on such a ruler.
+
+19
+00:01:10,660 --> 00:01:13,980
+The natural log of the multiplier
+gives the change on that ruler.
+
+20
+00:01:14,430 --> 00:01:20,440
+For one point one, the natural log is
+about zero point zero nine five three one.
+
+21
+00:01:20,890 --> 00:01:25,100
+Changing the rent numbers to this
+scale is called a log transformation.
+
+22
+00:01:25,550 --> 00:01:30,490
+For ten more square metres, the model
+adds the same small amount to log rent.
+
+23
+00:01:30,940 --> 00:01:33,910
+This fixed amount for one
+step is called a coefficient.
+
+24
+00:01:34,360 --> 00:01:39,110
+To read the coefficient in dollars or
+percent, first recover the multiplier.
+
+25
+00:01:39,560 --> 00:01:43,970
+The calculator function that undoes the
+natural log is called the exponential.
+
+26
+00:01:44,420 --> 00:01:47,490
+The exponential button often says exp.
+
+27
+00:01:47,940 --> 00:01:50,060
+Use the coefficient before rounding.
+
+28
+00:01:50,510 --> 00:01:53,770
+The exponential of that
+coefficient gives one point one.
+
+29
+00:01:54,220 --> 00:01:57,020
+Multiplying by one would give
+the starting rent again.
+
+30
+00:01:57,470 --> 00:02:02,620
+Subtract one to leave zero point one, the
+increase as a share of the starting rent.
+
+31
+00:02:03,070 --> 00:02:06,550
+Multiply that share by one
+hundred to get ten percent.
+
+32
+00:02:07,000 --> 00:02:09,590
+Now apply the multiplier
+to each starting rent.
+
+33
+00:02:10,040 --> 00:02:14,490
+One thousand dollars times one point one
+gives one thousand one hundred dollars.
+
+34
+00:02:14,940 --> 00:02:19,007
+One thousand four hundred dollars times
+one point one gives one thousand five
+
+35
+00:02:19,007 --> 00:02:20,380
+hundred and forty dollars.
+
+36
+00:02:20,830 --> 00:02:22,870
+The model predicts log rent first.
+
+37
+00:02:23,320 --> 00:02:27,320
+The exponential puts each of those
+predictions back into dollars.
+
+38
+00:02:27,770 --> 00:02:32,450
+The formula says to subtract one from
+the exponential of the coefficient.
+
+39
+00:02:32,900 --> 00:02:36,350
+Then multiply the result by one
+hundred for the percent change.
+
+40
+00:02:36,800 --> 00:02:41,940
+Use a log rent rule when you want the same
+percent change for each extra area step.
+
+41
+00:02:42,390 --> 00:02:46,250
+The trap is to read the small log
+coefficient directly as a percent.
+
+42
+00:02:46,700 --> 00:02:51,498
+Multiplying the rounded coefficient by
+one hundred gives about nine and a half
+
+43
+00:02:51,498 --> 00:02:51,990
+percent.
+
+44
+00:02:52,440 --> 00:02:55,170
+The model's exact multiplier
+gives ten percent.
+
+45
+00:02:55,620 --> 00:02:59,741
+A fixed step on the log rent scale means
+a fixed percent change in the resulting
+
+46
+00:02:59,741 --> 00:03:00,720
+dollar predictions.

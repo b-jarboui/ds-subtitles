@@ -1,0 +1,288 @@
+1
+00:00:00,800 --> 00:00:05,490
+Imagine teaching a computer to read
+handwritten digits on parcel labels.
+
+2
+00:00:05,940 --> 00:00:09,790
+Each training card shows a digit from
+a label, with the answer on the back.
+
+3
+00:00:10,240 --> 00:00:13,010
+How can we keep two cards from
+changing the network too much?
+
+4
+00:00:13,460 --> 00:00:16,710
+Look at the cards for zero
+and one beside the network.
+
+5
+00:00:17,160 --> 00:00:20,160
+This small network has just
+two weights we can change.
+
+6
+00:00:20,610 --> 00:00:23,790
+Each weight controls how much of
+a number passes along a line.
+
+7
+00:00:24,240 --> 00:00:26,810
+Training changes these two weights.
+
+8
+00:00:27,260 --> 00:00:31,110
+The network predicts seven on
+both cards, so the loss is high.
+
+9
+00:00:31,560 --> 00:00:35,630
+Watch the gradients travel back
+from the loss along both lines.
+
+10
+00:00:36,080 --> 00:00:37,261
+For each weight,
+
+11
+00:00:37,261 --> 00:00:42,500
+the gradient tells us how fast the
+loss rises as that weight increases.
+
+12
+00:00:42,950 --> 00:00:46,920
+A positive gradient means that
+raising the weight raises the loss.
+
+13
+00:00:47,370 --> 00:00:49,200
+The gradients are six and eight.
+
+14
+00:00:49,650 --> 00:00:53,890
+Draw them as one arrow, six
+squares right and eight squares up.
+
+15
+00:00:54,340 --> 00:00:56,650
+One grid square is one unit wide.
+
+16
+00:00:57,100 --> 00:01:01,910
+A longer arrow can make the network
+change its weights too much in one step.
+
+17
+00:01:02,360 --> 00:01:04,420
+See the circle five units from the start?
+
+18
+00:01:04,870 --> 00:01:08,440
+Slide the arrow's tip straight
+back until it touches the circle.
+
+19
+00:01:08,890 --> 00:01:11,740
+The arrow is shorter and
+still points the same way.
+
+20
+00:01:12,190 --> 00:01:15,710
+Together, the two gradients
+form one gradient arrow.
+
+21
+00:01:16,160 --> 00:01:18,750
+The arrow's length is
+called the gradient norm.
+
+22
+00:01:19,200 --> 00:01:23,330
+Shortening the whole arrow to fit
+a cap is gradient clipping by norm.
+
+23
+00:01:23,780 --> 00:01:26,020
+The two sides meet at a square corner.
+
+24
+00:01:26,470 --> 00:01:30,770
+The squares on those sides have
+areas of thirty-six and sixty-four.
+
+25
+00:01:31,220 --> 00:01:35,430
+Together they equal the area of the
+square on the arrow, one hundred.
+
+26
+00:01:35,880 --> 00:01:37,870
+What length times itself
+gives one hundred?
+
+27
+00:01:38,320 --> 00:01:41,250
+Ten does, so the arrow is ten units long.
+
+28
+00:01:41,700 --> 00:01:44,210
+We want five units, which is half of ten.
+
+29
+00:01:44,660 --> 00:01:48,580
+In the formula box, five
+divided by ten gives one half.
+
+30
+00:01:49,030 --> 00:01:50,780
+Take half of each gradient.
+
+31
+00:01:51,230 --> 00:01:53,990
+Six becomes three, and eight becomes four.
+
+32
+00:01:54,440 --> 00:01:59,570
+Nine plus sixteen is twenty-five, so
+the five-unit arrow touches the circle.
+
+33
+00:02:00,020 --> 00:02:03,890
+For an arrow above the cap, divide
+the cap by the arrow's length.
+
+34
+00:02:04,340 --> 00:02:07,580
+Multiply both gradients
+by that same fraction.
+
+35
+00:02:08,030 --> 00:02:10,440
+Leave arrows at or below
+the cap as they are.
+
+36
+00:02:10,890 --> 00:02:12,850
+The arrow points uphill for the loss.
+
+37
+00:02:13,300 --> 00:02:16,390
+The network steps the opposite
+way to lower the loss.
+
+38
+00:02:16,840 --> 00:02:18,890
+Here is where the gradients come from:
+
+39
+00:02:18,890 --> 00:02:22,289
+the first weight gives the digit
+seven six points on card zero,
+
+40
+00:02:22,289 --> 00:02:25,310
+and the second weight gives
+it eight points on card one.
+
+41
+00:02:25,760 --> 00:02:30,757
+The correct digit gets five points, so
+seven wins on both cards, and the loss,
+
+42
+00:02:30,757 --> 00:02:33,640
+half of thirty-six plus
+sixty-four, is fifty.
+
+43
+00:02:34,090 --> 00:02:38,430
+We use a learning rate of one half, so
+we step back by half the clipped arrow.
+
+44
+00:02:38,880 --> 00:02:42,710
+The first weight drops by one and a
+half, and the second drops by two.
+
+45
+00:02:43,160 --> 00:02:46,366
+Now seven gets only four and
+a half points on card zero,
+
+46
+00:02:46,366 --> 00:02:50,260
+so that prediction becomes zero,
+and the loss is about twenty-eight.
+
+47
+00:02:50,710 --> 00:02:55,520
+The next clipped arrow is the same, so
+the weights drop to three and four,
+
+48
+00:02:55,520 --> 00:02:58,120
+and the predictions become zero and one.
+
+49
+00:02:58,570 --> 00:03:02,186
+Both predictions are now correct,
+but seven still gets some points,
+
+50
+00:03:02,186 --> 00:03:06,180
+so the loss is twelve and a half, and
+the next steps bring it toward zero.
+
+51
+00:03:06,630 --> 00:03:09,358
+If you cap each gradient
+at five on its own,
+
+52
+00:03:09,358 --> 00:03:11,900
+the tip lands at five across and five up.
+
+53
+00:03:12,350 --> 00:03:15,920
+That arrow points a different way
+and still goes past the circle.
+
+54
+00:03:16,370 --> 00:03:21,140
+In Try it, drag the arrow or move the
+cap and watch the formula box update.
+
+55
+00:03:21,590 --> 00:03:26,941
+Start with the ten-unit arrow and move only
+the cap until the shorter arrow measures
+
+56
+00:03:26,941 --> 00:03:27,260
+five.
+
+57
+00:03:27,710 --> 00:03:32,394
+Keep the same starting arrow and raise
+the cap until the arrow keeps its full
+
+58
+00:03:32,394 --> 00:03:32,820
+length.
+
+59
+00:03:33,270 --> 00:03:38,720
+Reset to a cap of five and predict the two
+digits the network picks after two steps.
+
+60
+00:03:39,170 --> 00:03:43,790
+Press Step twice to check, then
+use New data to test a fresh arrow.
+
+61
+00:03:44,240 --> 00:03:49,110
+Gradient clipping by norm shortens an arrow
+above the cap and keeps its direction.

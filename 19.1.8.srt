@@ -1,0 +1,354 @@
+1
+00:00:00,800 --> 00:00:05,360
+In our last lesson, we placed words on
+a map using two numbers for each word.
+
+2
+00:00:05,810 --> 00:00:08,220
+But how does a computer learn
+these numbers from text?
+
+3
+00:00:08,670 --> 00:00:12,920
+Let's return to our second review
+and highlight the phrase a slow book.
+
+4
+00:00:13,370 --> 00:00:15,900
+The word book appears
+directly beside slow.
+
+5
+00:00:16,350 --> 00:00:20,160
+Now we choose another word at
+random from our vocabulary: loved.
+
+6
+00:00:20,610 --> 00:00:23,700
+In this example, loved is not beside slow.
+
+7
+00:00:24,150 --> 00:00:27,240
+We want the computer to learn
+which word is the real neighbour.
+
+8
+00:00:27,690 --> 00:00:31,872
+Imagine a game where the computer
+makes a prediction, checks the answer,
+
+9
+00:00:31,872 --> 00:00:33,150
+and fixes its mistake.
+
+10
+00:00:33,600 --> 00:00:37,930
+Learning about words from the other words
+around them is called distributional
+
+11
+00:00:37,930 --> 00:00:38,430
+learning.
+
+12
+00:00:38,880 --> 00:00:41,940
+Let's draw a fresh, smaller
+map, just for this game,
+
+13
+00:00:41,940 --> 00:00:44,470
+and give book the
+coordinates one and zero.
+
+14
+00:00:44,920 --> 00:00:47,510
+We give loved the
+coordinates zero and one.
+
+15
+00:00:47,960 --> 00:00:52,170
+We keep these two positions fixed
+while slow learns its own position.
+
+16
+00:00:52,620 --> 00:00:54,820
+We start slow at zero and zero.
+
+17
+00:00:55,270 --> 00:00:58,250
+Let's draw two circles containing
+the coordinates of book.
+
+18
+00:00:58,700 --> 00:01:02,940
+Two lines connect these circles to another
+circle that collects their numbers.
+
+19
+00:01:03,390 --> 00:01:06,770
+Each line carries one coordinate
+of slow as its weight.
+
+20
+00:01:07,220 --> 00:01:11,770
+We multiply each incoming number by
+its weight and add the two results.
+
+21
+00:01:12,220 --> 00:01:15,020
+This total is the output
+of our small network.
+
+22
+00:01:15,470 --> 00:01:20,340
+For book, zero times one plus zero
+times zero gives an output of zero.
+
+23
+00:01:20,790 --> 00:01:23,876
+We repeat this calculation
+with the coordinates of loved,
+
+24
+00:01:23,876 --> 00:01:25,500
+giving another output of zero.
+
+25
+00:01:25,950 --> 00:01:30,310
+We need to turn each output into a
+probability between zero and one.
+
+26
+00:01:30,760 --> 00:01:35,720
+Let's draw a smooth curve that turns an
+output of zero into a probability of one
+
+27
+00:01:35,720 --> 00:01:36,030
+half.
+
+28
+00:01:36,480 --> 00:01:39,169
+Higher outputs give higher probabilities,
+
+29
+00:01:39,169 --> 00:01:41,990
+and lower outputs give
+lower probabilities.
+
+30
+00:01:42,440 --> 00:01:44,090
+This curve is called the sigmoid.
+
+31
+00:01:44,540 --> 00:01:49,242
+Our computer gives both book and loved a
+probability of one half of being a real
+
+32
+00:01:49,242 --> 00:01:49,830
+neighbour.
+
+33
+00:01:50,280 --> 00:01:53,395
+We know book is the real
+neighbour in this example,
+
+34
+00:01:53,395 --> 00:01:55,410
+so its target probability is one.
+
+35
+00:01:55,860 --> 00:01:58,690
+The target probability for loved is zero.
+
+36
+00:01:59,140 --> 00:02:01,958
+One number called loss
+measures both mistakes,
+
+37
+00:02:01,958 --> 00:02:05,510
+and it grows when correct
+answers get lower probabilities.
+
+38
+00:02:05,960 --> 00:02:08,580
+Our starting loss is about
+one point three nine.
+
+39
+00:02:09,030 --> 00:02:13,591
+Let's make our first training step by finding
+the difference between each target and
+
+40
+00:02:13,591 --> 00:02:14,460
+its probability.
+
+41
+00:02:14,910 --> 00:02:19,370
+For book, one minus zero point five
+gives positive zero point five.
+
+42
+00:02:19,820 --> 00:02:24,740
+For loved, zero minus zero point
+five gives negative zero point five.
+
+43
+00:02:25,190 --> 00:02:28,220
+We multiply each difference by
+the coordinates of its word.
+
+44
+00:02:28,670 --> 00:02:32,550
+Book adds zero point five to
+the first coordinate of slow.
+
+45
+00:02:33,000 --> 00:02:37,020
+Loved subtracts zero point five
+from the second coordinate of slow.
+
+46
+00:02:37,470 --> 00:02:41,380
+Slow moves to zero point five
+and negative zero point five.
+
+47
+00:02:41,830 --> 00:02:43,560
+In our second training step,
+
+48
+00:02:43,560 --> 00:02:48,690
+the outputs for book and loved become zero
+point five and negative zero point five.
+
+49
+00:02:49,140 --> 00:02:53,280
+The sigmoid gives book a probability
+of about zero point six two.
+
+50
+00:02:53,730 --> 00:02:57,410
+Loved receives a probability of
+about zero point three eight.
+
+51
+00:02:57,860 --> 00:03:00,570
+Our loss falls to about
+zero point nine five.
+
+52
+00:03:01,020 --> 00:03:04,890
+Both weight updates now have a size
+of about zero point three eight.
+
+53
+00:03:05,340 --> 00:03:09,510
+Slow moves to about zero point eight
+eight and negative zero point eight eight.
+
+54
+00:03:09,960 --> 00:03:11,428
+In our third training step,
+
+55
+00:03:11,428 --> 00:03:15,670
+the outputs become zero point eight eight
+and negative zero point eight eight.
+
+56
+00:03:16,120 --> 00:03:18,898
+Book now receives about
+zero point seven one,
+
+57
+00:03:18,898 --> 00:03:21,430
+while loved receives zero point two nine.
+
+58
+00:03:21,880 --> 00:03:24,900
+Our loss falls again to
+about zero point seven zero.
+
+59
+00:03:25,350 --> 00:03:28,630
+We make two smaller weight updates
+of about zero point two nine.
+
+60
+00:03:29,080 --> 00:03:33,520
+Slow moves to about one point one
+seven and negative one point one seven.
+
+61
+00:03:33,970 --> 00:03:38,732
+Let's repeat these steps faster and watch
+the loss fall to zero point five four,
+
+62
+00:03:38,732 --> 00:03:40,280
+then zero point four four.
+
+63
+00:03:40,730 --> 00:03:45,581
+Each weight update becomes smaller as the
+computer becomes more certain about its
+
+64
+00:03:45,581 --> 00:03:46,060
+answers.
+
+65
+00:03:46,510 --> 00:03:48,990
+We can write our update
+rule as a short formula.
+
+66
+00:03:49,440 --> 00:03:52,954
+Each weight change equals the
+target minus the probability,
+
+67
+00:03:52,954 --> 00:03:56,290
+multiplied by the incoming
+number and the learning rate.
+
+68
+00:03:56,740 --> 00:03:59,818
+The learning rate controls
+the size of each change,
+
+69
+00:03:59,818 --> 00:04:01,870
+and we use a learning rate of one.
+
+70
+00:04:02,320 --> 00:04:05,080
+By repeating this game
+with many word pairs,
+
+71
+00:04:05,080 --> 00:04:08,530
+a method called word2vec
+learns useful word embeddings.
+
+72
+00:04:08,980 --> 00:04:13,894
+But learning from just one real neighbour
+and one randomly chosen word cannot
+
+73
+00:04:13,894 --> 00:04:15,490
+capture all uses of slow.
+
+74
+00:04:15,940 --> 00:04:20,588
+Distributional learning builds word
+embeddings by repeatedly fixing predictions
+
+75
+00:04:20,588 --> 00:04:23,000
+about which words appear near each other.

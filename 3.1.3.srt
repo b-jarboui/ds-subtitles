@@ -1,0 +1,237 @@
+1
+00:00:00,800 --> 00:00:05,100
+Our bookstore website keeps all its
+orders. We want every January order.
+
+2
+00:00:05,550 --> 00:00:09,050
+We ask the website for them
+through a door made for computers.
+
+3
+00:00:09,500 --> 00:00:11,307
+This door is called an API.
+
+4
+00:00:11,307 --> 00:00:15,590
+An API is a way for one program
+to ask another program for data.
+
+5
+00:00:16,040 --> 00:00:19,210
+Our question to the API
+is: please send the orders.
+
+6
+00:00:19,660 --> 00:00:20,870
+Let's look at the first answer.
+
+7
+00:00:21,320 --> 00:00:24,890
+It holds two orders: one
+oh one, and one oh two.
+
+8
+00:00:25,340 --> 00:00:28,710
+At the bottom, there is a
+small note: next page, two.
+
+9
+00:00:29,160 --> 00:00:34,040
+The API does not send everything at
+once. It sends a few orders at a time.
+
+10
+00:00:34,490 --> 00:00:38,630
+Each answer is called a page.
+Here, each page holds two orders.
+
+11
+00:00:39,080 --> 00:00:42,620
+It is like a waiter bringing plates
+from the kitchen, two plates per trip.
+
+12
+00:00:43,070 --> 00:00:46,270
+Sending data page by page
+is called pagination.
+
+13
+00:00:46,720 --> 00:00:50,290
+So our job is to keep asking
+until the last page arrives.
+
+14
+00:00:50,740 --> 00:00:53,100
+Let's ask again, this time for page two.
+
+15
+00:00:53,550 --> 00:00:57,870
+Page two holds two orders:
+one oh three, and one oh four.
+
+16
+00:00:58,320 --> 00:01:00,980
+Now look at the bottom.
+There is no "next page" note.
+
+17
+00:01:01,430 --> 00:01:05,730
+That missing note is the signal:
+there are no more pages. We stop.
+
+18
+00:01:06,180 --> 00:01:10,664
+Some APIs give a page number, others
+give a code for the next page.
+
+19
+00:01:10,664 --> 00:01:12,070
+The idea is the same.
+
+20
+00:01:12,520 --> 00:01:14,320
+Now let's put the pages together.
+
+21
+00:01:14,770 --> 00:01:18,770
+Page one gave two orders.
+Page two gave two orders.
+
+22
+00:01:19,220 --> 00:01:23,620
+Two plus two makes four orders.
+That is all four January orders.
+
+23
+00:01:24,070 --> 00:01:25,499
+Let's check the money too.
+
+24
+00:01:25,499 --> 00:01:28,850
+We already know what each order
+is worth from its book lines.
+
+25
+00:01:29,300 --> 00:01:34,230
+Order one oh one is worth forty dollars.
+Order one oh two is worth fifteen.
+
+26
+00:01:34,680 --> 00:01:39,840
+Order one oh three is worth fifty.
+Order one oh four is worth twenty-five.
+
+27
+00:01:40,290 --> 00:01:42,750
+Forty plus fifteen is fifty-five.
+
+28
+00:01:43,200 --> 00:01:45,990
+Fifty-five plus fifty is
+one hundred and five.
+
+29
+00:01:46,440 --> 00:01:49,600
+One hundred and five plus twenty-five
+is one hundred and thirty.
+
+30
+00:01:50,050 --> 00:01:53,010
+So January sales are one
+hundred and thirty dollars.
+
+31
+00:01:53,460 --> 00:01:55,660
+Here is the rule, as a short recipe.
+
+32
+00:01:56,110 --> 00:02:01,262
+Ask for a page. Keep its orders. If it
+has a next-page note, ask for that page.
+
+33
+00:02:01,262 --> 00:02:02,110
+If not, stop.
+
+34
+00:02:02,560 --> 00:02:05,570
+A step repeated again and again
+like this is called a loop.
+
+35
+00:02:06,020 --> 00:02:10,450
+In everyday words: keep turning
+pages until there is no next page.
+
+36
+00:02:10,900 --> 00:02:16,452
+Pagination is used almost everywhere
+data come from a website: shops, maps,
+
+37
+00:02:16,452 --> 00:02:18,080
+social media, weather.
+
+38
+00:02:18,530 --> 00:02:22,390
+It protects the website from sending
+millions of records in one go.
+
+39
+00:02:22,840 --> 00:02:26,230
+Now the common trap. Many
+people ask once, and stop.
+
+40
+00:02:26,680 --> 00:02:30,860
+If we stop after page one, we have
+only orders one oh one and one oh two.
+
+41
+00:02:31,310 --> 00:02:34,580
+That is forty plus fifteen:
+fifty-five dollars.
+
+42
+00:02:35,030 --> 00:02:38,867
+We would report fifty-five dollars
+instead of one hundred and thirty,
+
+43
+00:02:38,867 --> 00:02:40,480
+with no error message at all.
+
+44
+00:02:40,930 --> 00:02:43,390
+The data look fine. They
+are just incomplete.
+
+45
+00:02:43,840 --> 00:02:47,460
+So always check: did the last
+page say there is no next page?
+
+46
+00:02:47,910 --> 00:02:50,456
+And if the API tells you
+the total number of orders,
+
+47
+00:02:50,456 --> 00:02:52,170
+compare it with what you collected.
+
+48
+00:02:52,620 --> 00:02:56,750
+Next, we will ask what exactly
+one row of our table stands for.
+
+49
+00:02:57,200 --> 00:03:00,546
+In one sentence: an API
+sends data page by page,
+
+50
+00:03:00,546 --> 00:03:04,520
+so keep following the next-page
+note until there is none.

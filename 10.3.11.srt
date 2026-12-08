@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:04,160
+Do clinic patients who get a phone call
+tend to get their follow-up sooner?
+
+2
+00:00:04,610 --> 00:00:07,340
+Draw one row of dots for
+patients who get a call.
+
+3
+00:00:07,790 --> 00:00:10,290
+Draw another row for
+patients who get no call.
+
+4
+00:00:10,740 --> 00:00:14,810
+For week one, mark only the people
+still waiting when the week starts.
+
+5
+00:00:15,260 --> 00:00:19,130
+In the no-call row, ten percent of
+those people get a follow-up that week.
+
+6
+00:00:19,580 --> 00:00:22,300
+In the call row, twenty
+percent get a follow-up.
+
+7
+00:00:22,750 --> 00:00:25,470
+Start week two with the
+patients who are still waiting.
+
+8
+00:00:25,920 --> 00:00:30,460
+The shares are again ten percent without
+a call and twenty percent with a call.
+
+9
+00:00:30,910 --> 00:00:34,330
+In week three, the no-call
+share falls to five percent.
+
+10
+00:00:34,780 --> 00:00:36,670
+The call share falls to ten percent.
+
+11
+00:00:37,120 --> 00:00:39,380
+Compare the rows within each week.
+
+12
+00:00:39,830 --> 00:00:42,670
+In week one, twenty divided by ten is two.
+
+13
+00:00:43,120 --> 00:00:45,340
+The same division gives two in week two.
+
+14
+00:00:45,790 --> 00:00:49,460
+In week three, ten divided
+by five is still two.
+
+15
+00:00:49,910 --> 00:00:54,030
+Both weekly shares fall, but the
+multiplier between them stays the same.
+
+16
+00:00:54,480 --> 00:00:58,480
+Now picture a very short moment on that
+timeline, instead of a whole week.
+
+17
+00:00:58,930 --> 00:01:03,790
+The hazard is the rate of follow-up right
+then among people who are still waiting.
+
+18
+00:01:04,240 --> 00:01:07,580
+Picture the hazard as the speed
+at which dots leave each row.
+
+19
+00:01:08,030 --> 00:01:12,144
+Divide the call group's hazard by the
+no-call group's hazard to get the hazard
+
+20
+00:01:12,144 --> 00:01:12,460
+ratio.
+
+21
+00:01:12,910 --> 00:01:16,256
+When one group keeps the
+same hazard ratio over time,
+
+22
+00:01:16,256 --> 00:01:18,340
+we call the hazards proportional.
+
+23
+00:01:18,790 --> 00:01:23,450
+These weekly shares show how a multiplier
+can stay fixed while the shares change.
+
+24
+00:01:23,900 --> 00:01:27,410
+A Cox model uses the multiplier
+for the rate at a moment.
+
+25
+00:01:27,860 --> 00:01:31,270
+To estimate it, the model
+looks at each visit in order.
+
+26
+00:01:31,720 --> 00:01:35,844
+It compares the person who gets the visit
+with the people still waiting and watched
+
+27
+00:01:35,844 --> 00:01:36,490
+at that time.
+
+28
+00:01:36,940 --> 00:01:41,486
+The no-call group's rate can change over
+time without the model needing to specify
+
+29
+00:01:41,486 --> 00:01:42,040
+its shape.
+
+30
+00:01:42,490 --> 00:01:47,880
+In the Cox model, a number called a score
+tells us how fast a group gets follow-ups.
+
+31
+00:01:48,330 --> 00:01:52,300
+Suppose the call raises that score
+by about zero point six nine.
+
+32
+00:01:52,750 --> 00:01:58,010
+Use the calculator button for e to a power,
+with the score difference as the power.
+
+33
+00:01:58,460 --> 00:02:02,290
+Hazard ratio equals e to the
+power of the score difference.
+
+34
+00:02:02,740 --> 00:02:05,000
+That gives a hazard ratio of about two.
+
+35
+00:02:05,450 --> 00:02:10,010
+Use Cox regression to compare follow-up
+rates among patients who are still waiting.
+
+36
+00:02:10,460 --> 00:02:14,590
+Let's return to the weekly picture and
+ask how many have a visit by week two.
+
+37
+00:02:15,040 --> 00:02:19,780
+In the no-call row, ninety percent stay
+waiting during each of the first two weeks.
+
+38
+00:02:20,230 --> 00:02:24,605
+Keep ninety percent twice and eighty-one
+percent of the starting row is still
+
+39
+00:02:24,605 --> 00:02:25,060
+waiting.
+
+40
+00:02:25,510 --> 00:02:27,690
+So nineteen percent have a visit by then.
+
+41
+00:02:28,140 --> 00:02:31,710
+In the call row, eighty percent
+stay waiting during each week.
+
+42
+00:02:32,160 --> 00:02:36,807
+Keep eighty percent twice and sixty-four
+percent of the starting row is still
+
+43
+00:02:36,807 --> 00:02:37,290
+waiting.
+
+44
+00:02:37,740 --> 00:02:40,260
+So thirty-six percent
+have a visit by then.
+
+45
+00:02:40,710 --> 00:02:44,280
+Thirty-six divided by nineteen
+is about one point nine.
+
+46
+00:02:44,730 --> 00:02:49,090
+The model assumes the rate multiplier
+stays the same as time passes.
+
+47
+00:02:49,540 --> 00:02:53,750
+If it changes a lot, one number can
+hide what happens at different times.
+
+48
+00:02:54,200 --> 00:02:58,862
+One trap is reading the hazard ratio as
+a comparison of how many had a visit by a
+
+49
+00:02:58,862 --> 00:02:59,150
+date.
+
+50
+00:02:59,600 --> 00:03:04,442
+A Cox hazard ratio compares how fast the
+visit happens at a given moment among
+
+51
+00:03:04,442 --> 00:03:05,870
+patients still waiting.

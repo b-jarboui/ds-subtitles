@@ -1,0 +1,171 @@
+1
+00:00:00,800 --> 00:00:05,130
+Our line says the mean rent is four
+hundred plus ten times the area.
+
+2
+00:00:05,580 --> 00:00:08,670
+But real apartments rarely
+sit exactly on the line.
+
+3
+00:00:09,120 --> 00:00:12,740
+Let's look at one apartment:
+building X, eighty square metres.
+
+4
+00:00:13,190 --> 00:00:16,960
+Its actual rent is one thousand
+two hundred and fifty dollars.
+
+5
+00:00:17,410 --> 00:00:21,730
+The line, at eighty square metres,
+says one thousand two hundred.
+
+6
+00:00:22,180 --> 00:00:25,915
+The value the line gives for an
+apartment is called its fitted value.
+
+7
+00:00:25,915 --> 00:00:27,160
+It is the line's guess.
+
+8
+00:00:27,610 --> 00:00:30,170
+On the plot, the dot sits
+a little above the line.
+
+9
+00:00:30,620 --> 00:00:33,950
+Draw a thin vertical stick
+from the dot down to the line.
+
+10
+00:00:34,400 --> 00:00:36,470
+The stick measures the gap in dollars.
+
+11
+00:00:36,920 --> 00:00:41,230
+One thousand two hundred and fifty
+minus one thousand two hundred is fifty.
+
+12
+00:00:41,680 --> 00:00:45,670
+This gap is called the residual.
+Residual means what is left over.
+
+13
+00:00:46,120 --> 00:00:49,710
+So the residual equals the actual
+rent minus the fitted rent.
+
+14
+00:00:50,160 --> 00:00:55,770
+Here it is plus fifty: the apartment costs
+fifty dollars more than the line says.
+
+15
+00:00:56,220 --> 00:01:00,300
+Now a second apartment: building
+Z, sixty square metres.
+
+16
+00:01:00,750 --> 00:01:03,520
+Its actual rent is nine
+hundred and forty dollars.
+
+17
+00:01:03,970 --> 00:01:05,900
+The line says one thousand.
+
+18
+00:01:06,350 --> 00:01:09,790
+Nine hundred and forty minus
+one thousand is minus sixty.
+
+19
+00:01:10,240 --> 00:01:13,400
+A minus residual means the
+dot sits below the line:
+
+20
+00:01:13,400 --> 00:01:15,940
+sixty dollars cheaper than the line says.
+
+21
+00:01:16,390 --> 00:01:18,610
+Why is the stick
+vertical, and not slanted?
+
+22
+00:01:19,060 --> 00:01:22,500
+We know the area exactly. We
+are using it to guess the rent.
+
+23
+00:01:22,950 --> 00:01:26,270
+So the error is in the rent, which
+runs up and down on the plot.
+
+24
+00:01:26,720 --> 00:01:30,910
+Now every apartment gets its own
+stick. That makes twelve residuals.
+
+25
+00:01:31,360 --> 00:01:32,950
+Some sticks point up, some point down.
+
+26
+00:01:33,400 --> 00:01:37,049
+For this line, the ups
+and downs balance exactly.
+
+27
+00:01:37,049 --> 00:01:39,730
+The twelve residuals add up to zero.
+
+28
+00:01:40,180 --> 00:01:41,910
+We will see why in lesson five.
+
+29
+00:01:42,360 --> 00:01:45,780
+In symbols: residual equals
+actual minus fitted.
+
+30
+00:01:46,230 --> 00:01:51,480
+What is it for? A residual shows how
+far the line misses for each apartment.
+
+31
+00:01:51,930 --> 00:01:56,460
+It can also flag a bargain: a big minus
+residual means cheap for its size.
+
+32
+00:01:56,910 --> 00:01:59,858
+Here is the trap. Do not
+measure the shortest,
+
+33
+00:01:59,858 --> 00:02:02,550
+slanted distance from the dot to the line.
+
+34
+00:02:03,000 --> 00:02:07,320
+That distance mixes area and rent
+together, and it is not in dollars.
+
+35
+00:02:07,770 --> 00:02:11,000
+The residual is always the
+straight up-and-down gap.
+
+36
+00:02:11,450 --> 00:02:16,660
+In one sentence: a residual is the actual
+rent minus what the line predicts.

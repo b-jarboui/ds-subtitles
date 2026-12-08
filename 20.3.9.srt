@@ -1,0 +1,318 @@
+1
+00:00:00,800 --> 00:00:04,490
+The campus wants to run its
+assistant on a small, cheap computer.
+
+2
+00:00:04,940 --> 00:00:07,860
+But the model is too big
+to fit in its memory.
+
+3
+00:00:08,310 --> 00:00:11,150
+Can we make the model smaller
+without training it again?
+
+4
+00:00:11,600 --> 00:00:15,570
+A model is mostly made of weights:
+numbers it learned during training.
+
+5
+00:00:16,020 --> 00:00:18,110
+Let's look at a group
+of just four weights.
+
+6
+00:00:18,560 --> 00:00:22,979
+Zero point nine. Negative zero
+point four. Zero point two.
+
+7
+00:00:22,979 --> 00:00:24,960
+Negative zero point seven.
+
+8
+00:00:25,410 --> 00:00:28,810
+Let's place them as dots on a number
+line, with zero in the middle.
+
+9
+00:00:29,260 --> 00:00:33,800
+A computer stores each number in
+bits. A bit is a single zero or one.
+
+10
+00:00:34,250 --> 00:00:39,300
+One bit gives two patterns. Two bits give
+four patterns. Three bits give eight.
+
+11
+00:00:39,750 --> 00:00:44,580
+Our weights are stored with sixteen bits
+each, which allows very precise values.
+
+12
+00:00:45,030 --> 00:00:48,120
+Four weights times sixteen
+bits makes sixty-four bits.
+
+13
+00:00:48,570 --> 00:00:53,780
+Here is the idea: round each weight to
+a coarse ruler with only a few marks.
+
+14
+00:00:54,230 --> 00:00:57,290
+Then we only need to store
+which mark each weight sits on.
+
+15
+00:00:57,740 --> 00:00:59,650
+Let's build the ruler with three bits.
+
+16
+00:01:00,100 --> 00:01:04,087
+We use seven whole-number marks,
+from negative three to three.
+
+17
+00:01:04,087 --> 00:01:06,530
+Seven marks fit in the eight patterns.
+
+18
+00:01:06,980 --> 00:01:11,380
+We also choose one shared step size,
+called the scale, for the whole group.
+
+19
+00:01:11,830 --> 00:01:17,330
+The largest weight is zero point nine. We
+want mark three to land exactly on it.
+
+20
+00:01:17,780 --> 00:01:21,250
+Three steps of zero point
+three make zero point nine.
+
+21
+00:01:21,250 --> 00:01:23,410
+So the scale is zero point three.
+
+22
+00:01:23,860 --> 00:01:28,444
+The marks now stand for negative zero
+point nine, negative zero point six,
+
+23
+00:01:28,444 --> 00:01:32,470
+negative zero point three, zero,
+and so on up to zero point nine.
+
+24
+00:01:32,920 --> 00:01:35,720
+Now round each weight to its nearest mark.
+
+25
+00:01:36,170 --> 00:01:40,450
+Zero point nine sits exactly
+on mark three. Error: zero.
+
+26
+00:01:40,900 --> 00:01:44,534
+Negative zero point four
+goes to mark negative one,
+
+27
+00:01:44,534 --> 00:01:48,880
+which means negative zero point
+three. Error: zero point one.
+
+28
+00:01:49,330 --> 00:01:54,029
+Zero point two goes to mark one,
+which means zero point three. Error:
+
+29
+00:01:54,029 --> 00:01:55,050
+zero point one.
+
+30
+00:01:55,500 --> 00:01:59,285
+Negative zero point seven
+goes to mark negative two,
+
+31
+00:01:59,285 --> 00:02:03,580
+which means negative zero point
+six. Error: zero point one.
+
+32
+00:02:04,030 --> 00:02:07,480
+The rounding error is the distance
+between a weight and its rounded value.
+
+33
+00:02:07,930 --> 00:02:11,930
+Adding the four errors, the
+total error is zero point three.
+
+34
+00:02:12,380 --> 00:02:17,552
+Storage: four marks of three bits make
+twelve bits, plus sixteen for the scale.
+
+35
+00:02:17,552 --> 00:02:20,170
+Twenty-eight bits instead of sixty-four.
+
+36
+00:02:20,620 --> 00:02:23,600
+Now try an even coarser
+ruler, with two bits.
+
+37
+00:02:24,050 --> 00:02:27,803
+Keep only three marks:
+negative one, zero and one.
+
+38
+00:02:27,803 --> 00:02:30,580
+Three marks fit in the four patterns.
+
+39
+00:02:31,030 --> 00:02:35,610
+To land mark one on zero point nine,
+the scale becomes zero point nine.
+
+40
+00:02:36,060 --> 00:02:39,300
+Zero point nine stays exact. Error: zero.
+
+41
+00:02:39,750 --> 00:02:44,790
+Negative zero point four rounds
+to zero. Error: zero point four.
+
+42
+00:02:45,240 --> 00:02:49,570
+Zero point two rounds to
+zero. Error: zero point two.
+
+43
+00:02:50,020 --> 00:02:56,740
+Negative zero point seven rounds to negative
+zero point nine. Error: zero point two.
+
+44
+00:02:57,190 --> 00:03:02,811
+The total error is now zero point eight.
+Storage: eight bits plus sixteen,
+
+45
+00:03:02,811 --> 00:03:03,950
+so twenty-four.
+
+46
+00:03:04,400 --> 00:03:09,788
+Four fewer bits, but the total error grew
+from zero point three to zero point eight:
+
+47
+00:03:09,788 --> 00:03:11,520
+almost three times as much.
+
+48
+00:03:11,970 --> 00:03:15,560
+This rounding to a few allowed
+values is called quantization.
+
+49
+00:03:16,010 --> 00:03:19,506
+In words: stored mark equals
+weight divided by scale,
+
+50
+00:03:19,506 --> 00:03:21,880
+rounded to the nearest whole number.
+
+51
+00:03:22,330 --> 00:03:26,410
+And to use it: approximate weight
+equals stored mark times scale.
+
+52
+00:03:26,860 --> 00:03:27,590
+What is it for?
+
+53
+00:03:28,040 --> 00:03:33,120
+It shrinks a model so it fits on smaller
+machines, and it often runs faster too.
+
+54
+00:03:33,570 --> 00:03:37,360
+The price is rounding error, and
+we can measure it, as we just did.
+
+55
+00:03:37,810 --> 00:03:40,544
+Builders test the model
+after quantization,
+
+56
+00:03:40,544 --> 00:03:43,150
+to check that its answers barely changed.
+
+57
+00:03:43,600 --> 00:03:47,390
+Now the trap: one unusual
+weight can ruin the ruler.
+
+58
+00:03:47,840 --> 00:03:51,300
+Imagine the first weight were
+three instead of zero point nine.
+
+59
+00:03:51,750 --> 00:03:55,240
+To land mark three on three,
+the scale becomes one.
+
+60
+00:03:55,690 --> 00:04:00,090
+Then negative zero point four and
+zero point two both round to zero,
+
+61
+00:04:00,090 --> 00:04:03,520
+and negative zero point
+seven rounds to negative one.
+
+62
+00:04:03,970 --> 00:04:07,834
+The errors on these three small
+weights add up to zero point nine,
+
+63
+00:04:07,834 --> 00:04:09,590
+three times as much as before.
+
+64
+00:04:10,040 --> 00:04:14,580
+That is one reason weights are quantized
+in small groups, each with its own scale.
+
+65
+00:04:15,030 --> 00:04:15,419
+Recap:
+
+66
+00:04:15,419 --> 00:04:20,479
+quantization rounds a group of weights
+to a few allowed values with one shared
+
+67
+00:04:20,479 --> 00:04:24,630
+scale, saving memory at the cost
+of a measurable rounding error.

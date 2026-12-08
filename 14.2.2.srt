@@ -1,0 +1,333 @@
+1
+00:00:00,800 --> 00:00:04,180
+Imagine you are back in the
+workshop, watching the machine run.
+
+2
+00:00:04,630 --> 00:00:08,970
+Sometimes the machine runs slowly,
+and sometimes it runs fast.
+
+3
+00:00:09,420 --> 00:00:11,670
+Each way of running is
+called an operating mode.
+
+4
+00:00:12,120 --> 00:00:16,090
+You want one picture that describes
+the vibration readings from both modes.
+
+5
+00:00:16,540 --> 00:00:19,080
+Let's place our six normal
+readings on a line again.
+
+6
+00:00:19,530 --> 00:00:19,880
+Two.
+
+7
+00:00:20,330 --> 00:00:20,780
+Three.
+
+8
+00:00:21,230 --> 00:00:21,630
+Four.
+
+9
+00:00:22,080 --> 00:00:22,640
+Six.
+
+10
+00:00:23,090 --> 00:00:23,580
+Seven.
+
+11
+00:00:24,030 --> 00:00:24,580
+And eight.
+
+12
+00:00:25,030 --> 00:00:28,660
+We can see two gatherings of dots,
+with a small gap between them.
+
+13
+00:00:29,110 --> 00:00:33,520
+But even when the machine runs in the same
+mode, its vibration can change a little.
+
+14
+00:00:33,970 --> 00:00:37,210
+So the readings from the two
+modes could sometimes overlap.
+
+15
+00:00:37,660 --> 00:00:40,754
+Imagine drawing one
+rounded hill for each mode,
+
+16
+00:00:40,754 --> 00:00:43,650
+instead of one little
+hill for each reading.
+
+17
+00:00:44,100 --> 00:00:46,500
+Let's draw a blue hill
+with its center at two.
+
+18
+00:00:46,950 --> 00:00:49,560
+Then let's draw an orange hill
+with its center at eight.
+
+19
+00:00:50,010 --> 00:00:51,907
+These centers are our starting guesses,
+
+20
+00:00:51,907 --> 00:00:54,340
+not numbers we have learned
+from the readings yet.
+
+21
+00:00:54,790 --> 00:00:59,750
+Each hill is tallest at its center and
+gradually becomes lower on both sides.
+
+22
+00:01:00,200 --> 00:01:01,650
+Its shape looks a little like a bell.
+
+23
+00:01:02,100 --> 00:01:05,700
+This particular bell-shaped
+curve is called a Gaussian curve.
+
+24
+00:01:06,150 --> 00:01:10,120
+The height of the curve is called density,
+as we saw in the previous lesson.
+
+25
+00:01:10,570 --> 00:01:14,040
+Each curve has a number that
+controls how widely it spreads.
+
+26
+00:01:14,490 --> 00:01:16,720
+This number is called
+the standard deviation.
+
+27
+00:01:17,170 --> 00:01:19,940
+Let's give both curves a
+standard deviation of two.
+
+28
+00:01:20,390 --> 00:01:23,330
+Notice how the tails of
+the two curves overlap.
+
+29
+00:01:23,780 --> 00:01:28,060
+Now imagine the machine spends half
+its readings in each operating mode.
+
+30
+00:01:28,510 --> 00:01:33,130
+We want each curve to contribute only
+its own share to our combined picture.
+
+31
+00:01:33,580 --> 00:01:37,850
+So we reduce the height of each curve
+by half, without changing its width.
+
+32
+00:01:38,300 --> 00:01:42,720
+Each curve now contributes half of the
+total area under the combined picture.
+
+33
+00:01:43,170 --> 00:01:46,060
+The share given to each curve
+is called its mixture weight.
+
+34
+00:01:46,510 --> 00:01:49,450
+Here, both mixture
+weights are fifty percent.
+
+35
+00:01:49,900 --> 00:01:54,527
+Now let's add the heights of the two
+reduced curves at every position along the
+
+36
+00:01:54,527 --> 00:01:54,820
+line.
+
+37
+00:01:55,270 --> 00:01:59,710
+Together, they form one curve describing
+readings from both operating modes.
+
+38
+00:02:00,160 --> 00:02:03,620
+This combination of Gaussian curves
+is called a Gaussian mixture.
+
+39
+00:02:04,070 --> 00:02:07,910
+Let's look closely at how we build
+this mixture at vibration four.
+
+40
+00:02:08,360 --> 00:02:10,183
+Before reducing their heights,
+
+41
+00:02:10,183 --> 00:02:13,830
+the blue curve has a height of
+about zero point one two one.
+
+42
+00:02:14,280 --> 00:02:18,350
+The orange curve has a height of
+about zero point zero two seven.
+
+43
+00:02:18,800 --> 00:02:22,600
+Since the blue curve gets half the
+share, we take half of its height.
+
+44
+00:02:23,050 --> 00:02:26,740
+That gives approximately zero
+point zero six zero five.
+
+45
+00:02:27,190 --> 00:02:32,386
+Taking half of the orange curve's height
+gives approximately zero point zero one
+
+46
+00:02:32,386 --> 00:02:33,100
+three five.
+
+47
+00:02:33,550 --> 00:02:38,568
+We add these two contributions to get a
+combined density of about zero point zero
+
+48
+00:02:38,568 --> 00:02:39,250
+seven four.
+
+49
+00:02:39,700 --> 00:02:42,690
+That is the height of our
+mixture at vibration four.
+
+50
+00:02:43,140 --> 00:02:47,560
+We repeat this calculation along the
+line to build the entire combined curve.
+
+51
+00:02:48,010 --> 00:02:50,460
+Now we can describe what we
+did with a short formula.
+
+52
+00:02:50,910 --> 00:02:54,850
+Mixture density equals the first
+curve's height times its weight,
+
+53
+00:02:54,850 --> 00:02:57,760
+plus the second curve's
+height times its weight.
+
+54
+00:02:58,210 --> 00:03:03,213
+A Gaussian mixture is useful when readings
+may come from several groups whose ranges
+
+55
+00:03:03,213 --> 00:03:03,690
+overlap.
+
+56
+00:03:04,140 --> 00:03:07,600
+It gives us one picture that
+describes all those groups together.
+
+57
+00:03:08,050 --> 00:03:08,775
+Be careful:
+
+58
+00:03:08,775 --> 00:03:13,590
+drawing two bell-shaped curves does
+not prove that two real groups exist.
+
+59
+00:03:14,040 --> 00:03:15,833
+In Try it, move the centers,
+
+60
+00:03:15,833 --> 00:03:20,060
+change the widths and adjust the
+shares to see the mixture change.
+
+61
+00:03:20,510 --> 00:03:26,000
+First, make the two curves identical and
+watch them produce one bell-shaped mixture.
+
+62
+00:03:26,450 --> 00:03:26,756
+Next,
+
+63
+00:03:26,756 --> 00:03:31,890
+give the blue curve eighty percent of the
+share and the orange curve twenty percent.
+
+64
+00:03:32,340 --> 00:03:32,856
+Finally,
+
+65
+00:03:32,856 --> 00:03:38,210
+press New data and explore how you might
+position two curves over the new readings.
+
+66
+00:03:38,660 --> 00:03:39,846
+In the next lesson,
+
+67
+00:03:39,846 --> 00:03:44,903
+we will use these overlapping curves to
+explore which mode a reading might belong
+
+68
+00:03:44,903 --> 00:03:45,090
+to.
+
+69
+00:03:45,540 --> 00:03:46,115
+Remember:
+
+70
+00:03:46,115 --> 00:03:51,355
+a Gaussian mixture describes several possible
+groups by adding bell-shaped curves,
+
+71
+00:03:51,355 --> 00:03:53,400
+each contributing its own share.

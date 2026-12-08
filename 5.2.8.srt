@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:06,020
+The packaging line moves bags on a conveyor
+belt. A belt is a long rubber loop.
+
+2
+00:00:06,470 --> 00:00:10,690
+Belts wear out, and the factory wants
+to plan how many to keep in stock.
+
+3
+00:00:11,140 --> 00:00:16,260
+The manager asks: how long does a belt
+last, and why do a few belts last so long?
+
+4
+00:00:16,710 --> 00:00:18,240
+Let's build a small picture first.
+
+5
+00:00:18,690 --> 00:00:21,350
+A typical belt would
+last one hundred days.
+
+6
+00:00:21,800 --> 00:00:27,760
+But life brings shocks: a heavy load, a
+hot week. Each shock multiplies the life.
+
+7
+00:00:28,210 --> 00:00:32,975
+A good shock doubles it: times two. A
+bad shock halves it: divided by two.
+
+8
+00:00:32,975 --> 00:00:34,520
+Both are equally likely.
+
+9
+00:00:34,970 --> 00:00:36,500
+Let's give one belt two shocks.
+
+10
+00:00:36,950 --> 00:00:42,470
+Good then good: one hundred times two
+times two is four hundred days. Chance:
+
+11
+00:00:42,470 --> 00:00:43,330
+one in four.
+
+12
+00:00:43,780 --> 00:00:49,301
+Good then bad, or bad then good: back to
+one hundred days. Chance: two in four,
+
+13
+00:00:49,301 --> 00:00:49,930
+one half.
+
+14
+00:00:50,380 --> 00:00:55,729
+Bad then bad: one hundred divided by two,
+divided by two, is twenty-five days.
+
+15
+00:00:55,729 --> 00:00:57,100
+Chance: one in four.
+
+16
+00:00:57,550 --> 00:01:00,950
+Now place the three outcomes
+on an ordinary line of days.
+
+17
+00:01:01,400 --> 00:01:04,240
+Twenty-five is seventy-five
+days below one hundred.
+
+18
+00:01:04,690 --> 00:01:07,950
+Four hundred is three hundred
+days above one hundred.
+
+19
+00:01:08,400 --> 00:01:12,280
+The picture is lopsided. A long
+tail stretches to the right.
+
+20
+00:01:12,730 --> 00:01:18,515
+Now use a different ruler, where each mark
+is double the one before: twenty-five,
+
+21
+00:01:18,515 --> 00:01:21,800
+fifty, one hundred, two
+hundred, four hundred.
+
+22
+00:01:22,250 --> 00:01:27,007
+This is called a log scale. The log
+of a value counts its doubling steps:
+
+23
+00:01:27,007 --> 00:01:30,460
+equal steps mean equal
+multiplying, not equal adding.
+
+24
+00:01:30,910 --> 00:01:35,472
+On this ruler, twenty-five and four hundred
+are each two steps from one hundred.
+
+25
+00:01:35,472 --> 00:01:36,840
+The picture is balanced.
+
+26
+00:01:37,290 --> 00:01:42,180
+With many small shocks, the log-scale
+picture becomes a bell: a normal curve.
+
+27
+00:01:42,630 --> 00:01:47,480
+A measurement whose log-scale picture is
+a normal bell follows the lognormal law.
+
+28
+00:01:47,930 --> 00:01:52,959
+On the ordinary day scale, the
+lognormal curve rises fast, peaks early,
+
+29
+00:01:52,959 --> 00:01:54,800
+and has a long right tail.
+
+30
+00:01:55,250 --> 00:01:57,950
+Now the smooth model for
+our belts, step by step.
+
+31
+00:01:58,400 --> 00:02:03,755
+The middle life, the median, is one
+hundred days. Half the belts fail before,
+
+32
+00:02:03,755 --> 00:02:04,520
+half after.
+
+33
+00:02:04,970 --> 00:02:09,980
+The spread is a factor of two: one step
+means times two, or divided by two.
+
+34
+00:02:10,430 --> 00:02:14,740
+One step on each side works like one
+standard deviation in the bell lesson.
+
+35
+00:02:15,190 --> 00:02:19,550
+So about sixty-eight percent of belts
+last between fifty and two hundred days.
+
+36
+00:02:20,000 --> 00:02:24,350
+And about ninety-five percent last
+between twenty-five and four hundred days.
+
+37
+00:02:24,800 --> 00:02:28,980
+Notice: these ranges are balanced
+by multiplying, not by adding.
+
+38
+00:02:29,430 --> 00:02:33,160
+What about the mean life? It is
+about one hundred twenty-seven days.
+
+39
+00:02:33,610 --> 00:02:37,400
+The mean is above the median, because
+the few long-lived belts pull it up.
+
+40
+00:02:37,850 --> 00:02:39,900
+Now the short version, in one line.
+
+41
+00:02:40,350 --> 00:02:44,262
+Let the letter X stand for the
+life of one belt. On screen:
+
+42
+00:02:44,262 --> 00:02:48,970
+if the log of X follows a normal law,
+then X follows the lognormal law.
+
+43
+00:02:49,420 --> 00:02:53,044
+In everyday words: if the
+multiplying steps make a bell,
+
+44
+00:02:53,044 --> 00:02:54,920
+the measurement is lognormal.
+
+45
+00:02:55,370 --> 00:03:00,120
+What is it for? Use it for positive
+measurements built by multiplying effects.
+
+46
+00:03:00,570 --> 00:03:06,190
+Lifetimes, incomes, house prices, and the
+size of particles often look like this.
+
+47
+00:03:06,640 --> 00:03:10,960
+Here is a common trap. Do not read
+the mean as the typical life.
+
+48
+00:03:11,410 --> 00:03:16,443
+About sixty-four percent of belts fail
+before the mean of one hundred twenty-seven
+
+49
+00:03:16,443 --> 00:03:16,750
+days.
+
+50
+00:03:17,200 --> 00:03:22,045
+For a lopsided measurement, report the
+median and the times-or-divided-by spread,
+
+51
+00:03:22,045 --> 00:03:23,540
+or look on the log scale.
+
+52
+00:03:23,990 --> 00:03:25,136
+In the next lesson,
+
+53
+00:03:25,136 --> 00:03:29,360
+we learn a picture that tests whether
+data really follow a chosen law.
+
+54
+00:03:29,810 --> 00:03:35,525
+In one sentence: when many effects
+multiply, a measurement becomes lognormal:
+
+55
+00:03:35,525 --> 00:03:40,350
+a bell on the log scale, a long
+right tail on the ordinary scale.

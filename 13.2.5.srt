@@ -1,0 +1,339 @@
+1
+00:00:00,800 --> 00:00:05,197
+Imagine our small lender wants to answer
+a slightly different question about a new
+
+2
+00:00:05,197 --> 00:00:05,680
+borrower.
+
+3
+00:00:06,130 --> 00:00:09,621
+Instead of asking whether the
+borrower will repay everything,
+
+4
+00:00:09,621 --> 00:00:11,510
+we ask how much they might repay.
+
+5
+00:00:11,960 --> 00:00:14,600
+Let's bring back our eight
+past loan applications.
+
+6
+00:00:15,050 --> 00:00:17,480
+Each borrower received ten units of money.
+
+7
+00:00:17,930 --> 00:00:23,100
+Applications one, two, three
+and four each repaid ten.
+
+8
+00:00:23,550 --> 00:00:28,290
+Applications five, six, seven
+and eight each repaid two.
+
+9
+00:00:28,740 --> 00:00:31,494
+Let's draw each repayment
+as a stack of blocks,
+
+10
+00:00:31,494 --> 00:00:33,720
+with one block for each unit of money.
+
+11
+00:00:34,170 --> 00:00:38,050
+Before asking any questions, we need
+one prediction for the whole group.
+
+12
+00:00:38,500 --> 00:00:43,130
+Imagine sharing all the repayment
+blocks equally among the eight stacks.
+
+13
+00:00:43,580 --> 00:00:46,820
+We have forty-eight blocks,
+so each stack receives six.
+
+14
+00:00:47,270 --> 00:00:52,520
+This fair share is the mean, which becomes
+our first prediction for every borrower.
+
+15
+00:00:52,970 --> 00:00:56,680
+But look at how far this prediction
+is from the amounts actually repaid.
+
+16
+00:00:57,130 --> 00:01:01,220
+For the first four borrowers, our
+prediction is four units too low.
+
+17
+00:01:01,670 --> 00:01:05,210
+For the other four, our prediction
+is four units too high.
+
+18
+00:01:05,660 --> 00:01:09,639
+Each difference between an actual amount
+and its prediction is called a prediction
+
+19
+00:01:09,639 --> 00:01:09,930
+error.
+
+20
+00:01:10,380 --> 00:01:16,450
+Multiply each error by itself, turning both
+positive and negative four into sixteen.
+
+21
+00:01:16,900 --> 00:01:20,550
+Find the mean of these eight
+squared errors, which is sixteen.
+
+22
+00:01:21,000 --> 00:01:23,613
+This measure is called mean squared error,
+
+23
+00:01:23,613 --> 00:01:26,350
+and smaller numbers mean
+closer predictions.
+
+24
+00:01:26,800 --> 00:01:30,970
+Can we improve our predictions by dividing
+the borrowers into smaller groups?
+
+25
+00:01:31,420 --> 00:01:34,750
+Let's ask our first question: does
+the borrower have a steady income?
+
+26
+00:01:35,200 --> 00:01:39,320
+The yes group contains applications
+two, three, four and five.
+
+27
+00:01:39,770 --> 00:01:44,620
+Their repayment stacks contain
+ten, ten, ten and two blocks.
+
+28
+00:01:45,070 --> 00:01:50,080
+Share these thirty-two blocks equally
+among four stacks, giving eight to each.
+
+29
+00:01:50,530 --> 00:01:53,810
+Our prediction for anyone
+reaching this group is now eight.
+
+30
+00:01:54,260 --> 00:01:58,420
+The no group contains applications
+one, six, seven and eight.
+
+31
+00:01:58,870 --> 00:02:03,510
+Their repayment stacks contain
+ten, two, two and two blocks.
+
+32
+00:02:03,960 --> 00:02:08,930
+Share these sixteen blocks equally
+among four stacks, giving four to each.
+
+33
+00:02:09,380 --> 00:02:12,840
+Our prediction for anyone
+reaching this group is now four.
+
+34
+00:02:13,290 --> 00:02:17,960
+In each group, three predictions are
+two units away from the actual amounts.
+
+35
+00:02:18,410 --> 00:02:21,910
+The remaining prediction in
+each group is six units away.
+
+36
+00:02:22,360 --> 00:02:28,060
+Multiply two by itself to get four,
+and six by itself to get thirty-six.
+
+37
+00:02:28,510 --> 00:02:33,400
+Across both groups, we have six squared
+errors of four and two of thirty-six.
+
+38
+00:02:33,850 --> 00:02:37,980
+Their total is ninety-six, which
+divided by eight gives twelve.
+
+39
+00:02:38,430 --> 00:02:43,070
+Our mean squared error has fallen from
+sixteen to twelve after just one question.
+
+40
+00:02:43,520 --> 00:02:46,630
+Next, ask about savings within
+the steady-income group.
+
+41
+00:02:47,080 --> 00:02:52,630
+Applications three and four both repaid
+ten, so their new prediction is ten.
+
+42
+00:02:53,080 --> 00:02:59,660
+Applications two and five repaid ten and
+two, giving a mean prediction of six.
+
+43
+00:03:00,110 --> 00:03:04,202
+Recalculate the squared errors
+across all eight applications,
+
+44
+00:03:04,202 --> 00:03:06,080
+and their mean falls to ten.
+
+45
+00:03:06,530 --> 00:03:12,163
+Now separate applications two and five
+by asking whether they repaid a previous
+
+46
+00:03:12,163 --> 00:03:12,520
+loan.
+
+47
+00:03:12,970 --> 00:03:17,140
+Their new predictions are ten and
+two, so neither prediction is wrong.
+
+48
+00:03:17,590 --> 00:03:22,210
+Our mean squared error across all
+eight applications falls to six.
+
+49
+00:03:22,660 --> 00:03:27,353
+Complete the other branch in the same
+way, and watch the error fall to four,
+
+50
+00:03:27,353 --> 00:03:27,970
+then zero.
+
+51
+00:03:28,420 --> 00:03:31,980
+This tree that predicts a numerical
+amount is called a regression tree.
+
+52
+00:03:32,430 --> 00:03:34,399
+Each final group, called a leaf,
+
+53
+00:03:34,399 --> 00:03:38,090
+holds the mean repayment amount
+of its historical borrowers.
+
+54
+00:03:38,540 --> 00:03:41,470
+We can now write the prediction
+rule as a short formula.
+
+55
+00:03:41,920 --> 00:03:45,785
+Predicted amount equals the total
+amount repaid within the leaf,
+
+56
+00:03:45,785 --> 00:03:48,080
+divided by its number of applications.
+
+57
+00:03:48,530 --> 00:03:53,840
+Imagine a new borrower with steady income,
+no savings, and a previous loan repaid.
+
+58
+00:03:54,290 --> 00:03:58,390
+Follow these three answers through our
+tree until you reach the final group.
+
+59
+00:03:58,840 --> 00:04:01,720
+The prediction at this leaf
+is ten units of money.
+
+60
+00:04:02,170 --> 00:04:06,256
+Regression trees are useful when
+you want to predict amounts, prices,
+
+61
+00:04:06,256 --> 00:04:08,980
+waiting times or other
+numerical measurements.
+
+62
+00:04:09,430 --> 00:04:12,286
+Notice that our first
+split predicted eight,
+
+63
+00:04:12,286 --> 00:04:16,310
+even though nobody in our original
+group repaid exactly eight.
+
+64
+00:04:16,760 --> 00:04:21,020
+A prediction does not have to match an
+amount that someone previously repaid.
+
+65
+00:04:21,470 --> 00:04:26,326
+But splitting until every historical
+prediction is correct can make a tree too
+
+66
+00:04:26,326 --> 00:04:28,380
+closely matched to past examples.
+
+67
+00:04:28,830 --> 00:04:30,054
+In the next lesson,
+
+68
+00:04:30,054 --> 00:04:35,270
+we will discover why removing some branches
+can help a tree predict new outcomes.
+
+69
+00:04:35,720 --> 00:04:36,251
+Remember:
+
+70
+00:04:36,251 --> 00:04:41,152
+a regression tree divides examples into
+smaller groups and predicts the mean amount
+
+71
+00:04:41,152 --> 00:04:42,510
+within the final group.

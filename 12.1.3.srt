@@ -1,0 +1,280 @@
+1
+00:00:00,800 --> 00:00:03,163
+Imagine you run a small music app.
+
+2
+00:00:03,163 --> 00:00:07,610
+Customers pay for a plan that
+renews on the first of each month.
+
+3
+00:00:08,060 --> 00:00:11,580
+On renewal day, you can send a
+discount to someone who might leave.
+
+4
+00:00:12,030 --> 00:00:16,330
+Your model must guess: will this
+customer cancel in the next thirty days?
+
+5
+00:00:16,780 --> 00:00:21,020
+A model, remember, is a rule
+learned from many past examples.
+
+6
+00:00:21,470 --> 00:00:25,860
+But here is the question for today: at
+what moment does the model make its guess?
+
+7
+00:00:26,310 --> 00:00:30,520
+Let's look at one customer, Bea, and
+her renewal on the first of March.
+
+8
+00:00:30,970 --> 00:00:35,030
+Here is a timeline, from January
+on the left to April on the right.
+
+9
+00:00:35,480 --> 00:00:39,960
+Each dot is something Bea did:
+some music played, a help request.
+
+10
+00:00:40,410 --> 00:00:44,400
+Now we draw a bright line on the
+first of March. That is renewal day.
+
+11
+00:00:44,850 --> 00:00:49,100
+On that morning, the app must
+decide: send Bea a discount, or not.
+
+12
+00:00:49,550 --> 00:00:52,410
+So the guess must be made on
+that day. Not a week later.
+
+13
+00:00:52,860 --> 00:00:56,180
+Everything left of the line has
+already happened. We can know it.
+
+14
+00:00:56,630 --> 00:01:00,690
+Everything right of the line is still
+the future. Nobody knows it yet.
+
+15
+00:01:01,140 --> 00:01:03,800
+So the model may only look
+to the left of the line.
+
+16
+00:01:04,250 --> 00:01:07,232
+This moment, the line, is
+called the prediction time.
+
+17
+00:01:07,232 --> 00:01:09,370
+It is when the model is used for real.
+
+18
+00:01:09,820 --> 00:01:12,690
+Now let's fill in Bea's
+card, one number at a time.
+
+19
+00:01:13,140 --> 00:01:17,860
+Her card has clues, called features,
+and one answer, called the label.
+
+20
+00:01:18,310 --> 00:01:22,680
+First clue: hours of music played in
+the thirty days before renewal day.
+
+21
+00:01:23,130 --> 00:01:26,570
+We count from the thirtieth of January
+to the twenty-eighth of February.
+
+22
+00:01:27,020 --> 00:01:29,470
+We stop at the end of the
+day before renewal day.
+
+23
+00:01:29,920 --> 00:01:32,520
+In those days, Bea played two hours.
+
+24
+00:01:32,970 --> 00:01:37,080
+Second clue: help requests in
+those same days. She made one.
+
+25
+00:01:37,530 --> 00:01:40,400
+Third clue: she has been
+a member for three months.
+
+26
+00:01:40,850 --> 00:01:45,099
+We freeze these numbers. Frozen means
+we keep them as they were that day,
+
+27
+00:01:45,099 --> 00:01:46,380
+and never update them.
+
+28
+00:01:46,830 --> 00:01:48,290
+Now look to the right of the line.
+
+29
+00:01:48,740 --> 00:01:52,660
+On the eleventh of March, Bea asked for
+help again. She asked how to cancel.
+
+30
+00:01:53,110 --> 00:01:55,980
+Should we add it, and write
+two help requests on her card?
+
+31
+00:01:56,430 --> 00:02:00,190
+No. On the first of March, that
+request had not happened yet.
+
+32
+00:02:00,640 --> 00:02:05,260
+If we count it, the model learns from
+a clue it will never have in real use.
+
+33
+00:02:05,710 --> 00:02:11,040
+Here is another tempting clue: hours
+played in the thirty days after renewal.
+
+34
+00:02:11,490 --> 00:02:15,370
+It sounds useful. Someone who stops
+listening may be about to leave.
+
+35
+00:02:15,820 --> 00:02:19,043
+But on renewal day, those
+thirty days have not happened.
+
+36
+00:02:19,043 --> 00:02:20,770
+The number does not exist yet.
+
+37
+00:02:21,220 --> 00:02:22,390
+So it cannot go on the card.
+
+38
+00:02:22,840 --> 00:02:26,840
+What is right of the line is used
+for one thing only: the label.
+
+39
+00:02:27,290 --> 00:02:31,748
+Bea cancelled on the twelfth of
+March, eleven days after renewal.
+
+40
+00:02:31,748 --> 00:02:33,120
+So her label is yes.
+
+41
+00:02:33,570 --> 00:02:36,240
+Here is the short version,
+in the box on screen.
+
+42
+00:02:36,690 --> 00:02:39,930
+Features: only what was known
+before the prediction time.
+
+43
+00:02:40,380 --> 00:02:42,160
+Label: what happened after it.
+
+44
+00:02:42,610 --> 00:02:44,780
+Now we do the same for every card.
+
+45
+00:02:45,230 --> 00:02:49,110
+Each of our twenty renewals gets its
+own line, on its own renewal day.
+
+46
+00:02:49,560 --> 00:02:54,960
+Ali's January card uses only December.
+Eli's June card uses only May.
+
+47
+00:02:55,410 --> 00:02:58,910
+Each card is like a photo of what
+was known at that one moment.
+
+48
+00:02:59,360 --> 00:03:00,200
+Why does this matter?
+
+49
+00:03:00,650 --> 00:03:05,720
+Prediction time makes old data look exactly
+like the day you really use the model.
+
+50
+00:03:06,170 --> 00:03:10,830
+Without it, a model can learn from future
+clues and look excellent on old data.
+
+51
+00:03:11,280 --> 00:03:16,270
+Then, on a real renewal day, those clues
+are missing, and its guesses fall apart.
+
+52
+00:03:16,720 --> 00:03:20,528
+Here is a common trap. Many data
+tables keep only the latest number,
+
+53
+00:03:20,528 --> 00:03:22,040
+not the number on that day.
+
+54
+00:03:22,490 --> 00:03:25,692
+Such a table may show Bea
+with two help requests,
+
+55
+00:03:25,692 --> 00:03:27,980
+because it was updated after March.
+
+56
+00:03:28,430 --> 00:03:33,230
+So ask of every clue: on renewal
+day, could I have known this number?
+
+57
+00:03:33,680 --> 00:03:36,620
+Next, we will need a simple
+score for the model to beat.
+
+58
+00:03:37,070 --> 00:03:38,074
+In one sentence:
+
+59
+00:03:38,074 --> 00:03:42,720
+fill every card only with what was
+known at the moment the model must act.

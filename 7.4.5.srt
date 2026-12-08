@@ -1,0 +1,296 @@
+1
+00:00:00,800 --> 00:00:05,710
+Imagine a cookie bakery with three
+shifts: morning, afternoon, and night.
+
+2
+00:00:06,160 --> 00:00:10,860
+The quality team tests five cookie
+features to see if the shifts differ.
+
+3
+00:00:11,310 --> 00:00:14,540
+For each feature, a test
+compares the shift averages.
+
+4
+00:00:14,990 --> 00:00:17,850
+An average is the total divided
+by the number of cookies.
+
+5
+00:00:18,300 --> 00:00:21,190
+Suppose the shifts are really
+the same for this feature.
+
+6
+00:00:21,640 --> 00:00:24,830
+How likely is a gap at least
+as large as the one we see?
+
+7
+00:00:25,280 --> 00:00:29,240
+That chance is called the p-value,
+where p stands for probability.
+
+8
+00:00:29,690 --> 00:00:32,470
+A small p-value suggests
+a real difference.
+
+9
+00:00:32,920 --> 00:00:37,060
+We draw the five p-values as
+bars, from smallest to largest.
+
+10
+00:00:37,510 --> 00:00:40,080
+Thickness: zero point four percent.
+
+11
+00:00:40,530 --> 00:00:42,220
+Weight: one point one percent.
+
+12
+00:00:42,670 --> 00:00:43,970
+Width: two percent.
+
+13
+00:00:44,420 --> 00:00:46,020
+Colour: three percent.
+
+14
+00:00:46,470 --> 00:00:48,040
+Salt: forty percent.
+
+15
+00:00:48,490 --> 00:00:52,860
+For one test, we usually compare
+the p-value to five percent.
+
+16
+00:00:53,310 --> 00:00:54,800
+This line is called a threshold.
+
+17
+00:00:55,250 --> 00:00:58,620
+Four p-values sit below
+the five percent threshold.
+
+18
+00:00:59,070 --> 00:01:03,260
+But a test can give a false alarm: it
+says the shifts differ when they do not.
+
+19
+00:01:03,710 --> 00:01:07,590
+Now suppose the shifts are really
+the same for all five features.
+
+20
+00:01:08,040 --> 00:01:12,120
+Then each test has a ninety-five
+percent chance of no false alarm.
+
+21
+00:01:12,570 --> 00:01:17,810
+If the tests do not affect each other, we
+multiply ninety-five percent five times.
+
+22
+00:01:18,260 --> 00:01:22,980
+That gives about seventy-seven
+percent: no false alarm in any test.
+
+23
+00:01:23,430 --> 00:01:27,200
+So the chance of at least one false
+alarm is about twenty-three percent.
+
+24
+00:01:27,650 --> 00:01:31,780
+We want to keep that chance at five percent:
+one risk budget for the whole group.
+
+25
+00:01:32,230 --> 00:01:34,760
+A family means all the
+tests you run together.
+
+26
+00:01:35,210 --> 00:01:39,820
+The chance of any false alarm in a family
+is called the family-wise error rate.
+
+27
+00:01:40,270 --> 00:01:44,160
+First idea: share the budget
+equally across the five tests.
+
+28
+00:01:44,610 --> 00:01:49,690
+Five percent divided by five gives
+one flat threshold of one percent.
+
+29
+00:01:50,140 --> 00:01:53,099
+This flat threshold is
+called the Bonferroni rule,
+
+30
+00:01:53,099 --> 00:01:55,170
+after the mathematician Bonferroni.
+
+31
+00:01:55,620 --> 00:02:01,010
+When a p-value is at or below its
+threshold, we flag it: we treat it as real.
+
+32
+00:02:01,460 --> 00:02:05,810
+Only thickness, at zero point four
+percent, is below one percent.
+
+33
+00:02:06,260 --> 00:02:09,620
+Weight, at one point one percent,
+is just above one percent.
+
+34
+00:02:10,070 --> 00:02:12,370
+Can we flag more, with
+the same risk budget?
+
+35
+00:02:12,820 --> 00:02:16,590
+Think of the budget as a jar of cookies,
+shared by the tests still waiting.
+
+36
+00:02:17,040 --> 00:02:19,745
+Start with thickness: five tests wait,
+
+37
+00:02:19,745 --> 00:02:23,090
+so five percent divided
+by five is one percent.
+
+38
+00:02:23,540 --> 00:02:27,720
+Thickness, at zero point four percent,
+passes, so we flag thickness.
+
+39
+00:02:28,170 --> 00:02:30,550
+Thickness now leaves the waiting tests.
+
+40
+00:02:31,000 --> 00:02:33,820
+We only free a test's share
+after the test has passed.
+
+41
+00:02:34,270 --> 00:02:38,220
+Now four tests share the same jar,
+so each test gets a bigger share.
+
+42
+00:02:38,670 --> 00:02:42,400
+With each flag, the threshold
+rises, like a staircase.
+
+43
+00:02:42,850 --> 00:02:47,470
+This rising staircase is called Holm's
+method, after the scientist Sture Holm.
+
+44
+00:02:47,920 --> 00:02:53,200
+Four tests wait: five percent divided
+by four is one and a quarter percent.
+
+45
+00:02:53,650 --> 00:02:56,990
+Weight, at one point one percent,
+passes, so we flag weight.
+
+46
+00:02:57,440 --> 00:03:03,019
+Three tests wait: five percent divided by
+three is about one point seven percent,
+
+47
+00:03:03,019 --> 00:03:03,570
+rounded.
+
+48
+00:03:04,020 --> 00:03:07,660
+Width, at two percent, is above
+that threshold, so we stop.
+
+49
+00:03:08,110 --> 00:03:12,200
+Why stop? Width has not passed, so
+width might still be a false alarm.
+
+50
+00:03:12,650 --> 00:03:16,830
+The budget must still cover width,
+so the threshold cannot rise.
+
+51
+00:03:17,280 --> 00:03:18,940
+We do not check colour or salt.
+
+52
+00:03:19,390 --> 00:03:25,130
+Same risk budget: the Bonferroni rule
+flags one feature, Holm's method flags two.
+
+53
+00:03:25,580 --> 00:03:28,334
+As a formula: threshold
+equals the risk budget,
+
+54
+00:03:28,334 --> 00:03:30,970
+divided by the number
+of tests still waiting.
+
+55
+00:03:31,420 --> 00:03:35,170
+Holm's method never flags fewer
+tests than the Bonferroni rule.
+
+56
+00:03:35,620 --> 00:03:39,950
+Use it for a short list of tests,
+when even one false alarm is costly.
+
+57
+00:03:40,400 --> 00:03:42,309
+One trap: with a hundred tests,
+
+58
+00:03:42,309 --> 00:03:45,820
+the first threshold is five
+percent divided by a hundred.
+
+59
+00:03:46,270 --> 00:03:50,089
+That threshold is tiny, so
+false alarms become rare,
+
+60
+00:03:50,089 --> 00:03:52,660
+but you miss many real differences.
+
+61
+00:03:53,110 --> 00:03:58,830
+Next, a looser rule accepts a few false
+alarms, to flag more real differences.
+
+62
+00:03:59,280 --> 00:04:04,730
+To recap: climb Holm's staircase to keep
+any false alarm within one risk budget.

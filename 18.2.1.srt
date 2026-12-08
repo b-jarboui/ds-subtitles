@@ -1,0 +1,295 @@
+1
+00:00:00,800 --> 00:00:04,890
+Imagine a small pottery studio that
+wants to create new pottery shapes.
+
+2
+00:00:05,340 --> 00:00:09,770
+The studio already has four
+shapes: two bowls and two vases.
+
+3
+00:00:10,220 --> 00:00:14,350
+The bowls have wide openings, while
+the vases have narrow openings.
+
+4
+00:00:14,800 --> 00:00:18,830
+Can a computer create new shapes using
+what these shapes have in common?
+
+5
+00:00:19,280 --> 00:00:22,880
+First, we need a way to describe
+each shape with numbers.
+
+6
+00:00:23,330 --> 00:00:26,470
+Look at this bowl, with a
+vertical line through its centre.
+
+7
+00:00:26,920 --> 00:00:29,890
+We measure the distance from the
+centre line to the right edge.
+
+8
+00:00:30,340 --> 00:00:34,180
+We take three measurements: at the
+bottom, the middle and the top.
+
+9
+00:00:34,630 --> 00:00:36,650
+The top edge of the
+pottery is called the rim.
+
+10
+00:00:37,100 --> 00:00:40,250
+This bowl has measurements
+of one, three and four.
+
+11
+00:00:40,700 --> 00:00:43,310
+Now we connect the three
+points with straight lines.
+
+12
+00:00:43,760 --> 00:00:46,620
+We draw the same lines on the
+left to complete the shape.
+
+13
+00:00:47,070 --> 00:00:49,030
+Look at this vase from
+the same collection.
+
+14
+00:00:49,480 --> 00:00:51,850
+Its measurements are one, three and two.
+
+15
+00:00:52,300 --> 00:00:54,760
+The bottom and middle
+are the same as the bowl.
+
+16
+00:00:55,210 --> 00:00:57,160
+Only the rim measurement is different.
+
+17
+00:00:57,610 --> 00:01:02,290
+Imagine a small slider that sets one number
+and makes the rim wider or narrower.
+
+18
+00:01:02,740 --> 00:01:06,130
+When this number is zero,
+the rim measurement is three.
+
+19
+00:01:06,580 --> 00:01:09,710
+Change the number to one,
+and the rim becomes four.
+
+20
+00:01:10,160 --> 00:01:13,850
+Change the number to negative
+one, and the rim becomes two.
+
+21
+00:01:14,300 --> 00:01:17,080
+The bottom and middle never
+change in this example.
+
+22
+00:01:17,530 --> 00:01:20,720
+One number now controls
+the shape of the pottery.
+
+23
+00:01:21,170 --> 00:01:24,790
+This number is not a measurement
+we take directly from the pottery.
+
+24
+00:01:25,240 --> 00:01:29,310
+Instead, this number describes a hidden
+feature that controls the shape.
+
+25
+00:01:29,760 --> 00:01:32,030
+We call this hidden
+number a latent variable.
+
+26
+00:01:32,480 --> 00:01:33,930
+The word latent means hidden.
+
+27
+00:01:34,380 --> 00:01:39,103
+Now we build a small network that turns
+this latent variable into three pottery
+
+28
+00:01:39,103 --> 00:01:39,880
+measurements.
+
+29
+00:01:40,330 --> 00:01:42,572
+Each circle in the network is a neuron,
+
+30
+00:01:42,572 --> 00:01:45,620
+which holds a number or
+performs a small calculation.
+
+31
+00:01:46,070 --> 00:01:49,000
+The first neuron receives
+our latent variable.
+
+32
+00:01:49,450 --> 00:01:52,890
+The neuron in the middle passes the
+number along without changing it.
+
+33
+00:01:53,340 --> 00:01:57,100
+The three neurons on the right produce
+the three pottery measurements.
+
+34
+00:01:57,550 --> 00:01:59,570
+The bottom measurement is always one.
+
+35
+00:02:00,020 --> 00:02:01,920
+The middle measurement is always three.
+
+36
+00:02:02,370 --> 00:02:06,020
+The rim measurement starts at
+three and adds the latent variable.
+
+37
+00:02:06,470 --> 00:02:10,970
+A network that produces new shapes from
+latent variables is called a generator.
+
+38
+00:02:11,420 --> 00:02:15,371
+Now imagine choosing a value for
+the latent variable at random,
+
+39
+00:02:15,371 --> 00:02:17,190
+between negative one and one.
+
+40
+00:02:17,640 --> 00:02:21,913
+Equal parts of this number line have equal
+probabilities of containing the chosen
+
+41
+00:02:21,913 --> 00:02:22,230
+value.
+
+42
+00:02:22,680 --> 00:02:25,380
+Choosing a number in this
+way is called sampling.
+
+43
+00:02:25,830 --> 00:02:28,150
+Our first chosen value is negative one.
+
+44
+00:02:28,600 --> 00:02:33,350
+The generator adds negative one to
+three, giving a rim measurement of two.
+
+45
+00:02:33,810 --> 00:02:37,700
+Our next chosen value is one,
+giving a rim measurement of four.
+
+46
+00:02:38,150 --> 00:02:41,390
+Now imagine that the chosen
+value is zero point five.
+
+47
+00:02:41,840 --> 00:02:45,080
+Three plus zero point five
+makes three point five.
+
+48
+00:02:45,530 --> 00:02:49,940
+The new pottery has measurements of
+one, three and three point five.
+
+49
+00:02:50,390 --> 00:02:54,370
+None of the four original shapes
+has these three measurements.
+
+50
+00:02:54,820 --> 00:02:59,100
+We can describe our generator with one
+short calculation, called a formula.
+
+51
+00:02:59,550 --> 00:03:02,580
+We use the letter z to
+represent the latent variable.
+
+52
+00:03:03,030 --> 00:03:05,150
+Rim equals three plus z.
+
+53
+00:03:05,600 --> 00:03:10,300
+By choosing different values of z, we
+can generate many different rim widths.
+
+54
+00:03:10,750 --> 00:03:15,968
+Larger generators learn how several latent
+variables can control many features
+
+55
+00:03:15,968 --> 00:03:16,570
+together.
+
+56
+00:03:17,020 --> 00:03:22,216
+Generators are useful when we want to create
+new examples resembling a collection we
+
+57
+00:03:22,216 --> 00:03:23,020
+already have.
+
+58
+00:03:23,470 --> 00:03:26,040
+But our small generator
+can only change the rim.
+
+59
+00:03:26,490 --> 00:03:31,030
+No matter which values of z we choose,
+the bottom and middle stay the same.
+
+60
+00:03:31,480 --> 00:03:35,170
+A generator can only create
+variations that its network allows.
+
+61
+00:03:35,620 --> 00:03:36,274
+Remember:
+
+62
+00:03:36,274 --> 00:03:41,870
+a latent-variable generator turns sampled
+latent variables into new examples.

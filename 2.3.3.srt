@@ -1,0 +1,248 @@
+1
+00:00:00,800 --> 00:00:03,900
+Imagine the city opens a new
+bus route, called route D.
+
+2
+00:00:04,350 --> 00:00:08,650
+You want to know: did route D
+grow steadily, year after year?
+
+3
+00:00:09,100 --> 00:00:12,510
+Let's look at its riders per
+month, for its first four years.
+
+4
+00:00:12,960 --> 00:00:15,970
+In year one, route D had
+one hundred riders a month.
+
+5
+00:00:16,420 --> 00:00:17,930
+In year two, one thousand.
+
+6
+00:00:18,380 --> 00:00:20,660
+In year three, ten thousand.
+
+7
+00:00:21,110 --> 00:00:22,730
+In year four, one hundred thousand.
+
+8
+00:00:23,180 --> 00:00:27,660
+Let's place these as dots on an ordinary
+chart. Years go from left to right.
+
+9
+00:00:28,110 --> 00:00:31,510
+The ruler on the side goes up.
+We call it the vertical axis.
+
+10
+00:00:31,960 --> 00:00:35,220
+On this ruler, each step
+up adds the same amount.
+
+11
+00:00:35,670 --> 00:00:39,030
+The year-four dot sits near the
+top, at one hundred thousand.
+
+12
+00:00:39,480 --> 00:00:43,470
+The other three dots hug the floor.
+They almost touch the bottom.
+
+13
+00:00:43,920 --> 00:00:47,340
+From this picture, the first three
+years look like nothing happened.
+
+14
+00:00:47,790 --> 00:00:52,190
+But look at the numbers again. Each
+year, riders became ten times more.
+
+15
+00:00:52,640 --> 00:00:58,270
+One hundred times ten is one thousand.
+One thousand times ten is ten thousand.
+
+16
+00:00:58,720 --> 00:01:01,760
+And ten thousand times ten
+is one hundred thousand.
+
+17
+00:01:02,210 --> 00:01:06,700
+Notice a shortcut: times ten just
+adds one more zero to the end.
+
+18
+00:01:07,150 --> 00:01:10,790
+So the growth was the same
+kind every year: times ten.
+
+19
+00:01:11,240 --> 00:01:16,040
+Growing steadily can mean adding the same
+amount, or multiplying by the same number.
+
+20
+00:01:16,490 --> 00:01:20,580
+Route D multiplied by the same
+number. The ordinary ruler hides that.
+
+21
+00:01:21,030 --> 00:01:22,220
+So let's change the ruler.
+
+22
+00:01:22,670 --> 00:01:27,570
+On our new ruler, each step up does not
+add. Each step up multiplies by ten.
+
+23
+00:01:28,020 --> 00:01:29,670
+The first mark is one hundred.
+
+24
+00:01:30,120 --> 00:01:32,080
+One step up is one thousand.
+
+25
+00:01:32,530 --> 00:01:34,510
+The next step is ten thousand.
+
+26
+00:01:34,960 --> 00:01:36,770
+The next step is one hundred thousand.
+
+27
+00:01:37,220 --> 00:01:38,890
+Now let's place the four dots again.
+
+28
+00:01:39,340 --> 00:01:42,530
+Each dot sits exactly one
+step above the one before.
+
+29
+00:01:42,980 --> 00:01:46,460
+The dots form a straight
+line, climbing in equal steps.
+
+30
+00:01:46,910 --> 00:01:51,520
+Think of it as counting zeros. Each
+step up on this ruler is one more zero.
+
+31
+00:01:51,970 --> 00:01:56,610
+A ruler like this is called a
+logarithmic axis, or log axis for short.
+
+32
+00:01:57,060 --> 00:02:02,257
+Logarithm is a maths word for counting how
+many times you multiply by ten to reach a
+
+33
+00:02:02,257 --> 00:02:02,690
+number.
+
+34
+00:02:03,140 --> 00:02:04,170
+That is all you need here.
+
+35
+00:02:04,620 --> 00:02:09,620
+On a log axis, equal steps up mean
+equal multiplying, not equal adding.
+
+36
+00:02:10,070 --> 00:02:12,100
+Let's say the rule in one short line.
+
+37
+00:02:12,550 --> 00:02:15,890
+On this log axis, one
+step up equals times ten.
+
+38
+00:02:16,340 --> 00:02:19,440
+In words: each mark is ten
+times the mark below it.
+
+39
+00:02:19,890 --> 00:02:25,440
+On the screen, the steps read: one
+hundred, times ten, times ten, times ten.
+
+40
+00:02:25,890 --> 00:02:30,830
+Some log axes use another number,
+like times two. The idea is the same.
+
+41
+00:02:31,280 --> 00:02:33,020
+This is what a log axis is for.
+
+42
+00:02:33,470 --> 00:02:37,950
+It shows small and huge numbers on one
+chart, so none of them hug the floor.
+
+43
+00:02:38,400 --> 00:02:43,720
+The number we multiply by each time is
+called the factor. Here, the factor is ten.
+
+44
+00:02:44,170 --> 00:02:48,310
+A log axis answers: is something
+growing by the same factor each time?
+
+45
+00:02:48,760 --> 00:02:52,430
+A straight line on a log axis
+means steady multiplying growth.
+
+46
+00:02:52,880 --> 00:02:58,570
+Here is a common trap. On a log axis, gaps
+that look equal are not equal amounts.
+
+47
+00:02:59,020 --> 00:03:03,360
+The step from one hundred to one
+thousand adds nine hundred riders.
+
+48
+00:03:03,810 --> 00:03:08,489
+The same-looking step from ten thousand
+to one hundred thousand adds ninety
+
+49
+00:03:08,489 --> 00:03:09,050
+thousand.
+
+50
+00:03:09,500 --> 00:03:13,387
+So always check the axis labels.
+If they jump by times ten,
+
+51
+00:03:13,387 --> 00:03:15,100
+read steps as multiplying.
+
+52
+00:03:15,550 --> 00:03:17,576
+In one sentence: on a log axis,
+
+53
+00:03:17,576 --> 00:03:22,150
+each equal step up means the number
+was multiplied by the same factor.

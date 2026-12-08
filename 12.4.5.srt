@@ -1,0 +1,304 @@
+1
+00:00:00,800 --> 00:00:05,845
+Imagine your repair team is choosing how
+easily its prediction tool should raise an
+
+2
+00:00:05,845 --> 00:00:06,210
+alert.
+
+3
+00:00:06,660 --> 00:00:08,604
+You want alerts that you can trust,
+
+4
+00:00:08,604 --> 00:00:11,380
+but you also want to catch
+every possible failure.
+
+5
+00:00:11,830 --> 00:00:16,730
+Can we describe how well the tool
+does both jobs using one number?
+
+6
+00:00:17,180 --> 00:00:18,880
+Let's bring back our twelve pump cards.
+
+7
+00:00:19,330 --> 00:00:24,420
+At our sixty percent alert threshold,
+pumps one, two, and three receive bells.
+
+8
+00:00:24,870 --> 00:00:28,780
+During the next ten hours, pumps
+two and four actually fail.
+
+9
+00:00:29,230 --> 00:00:31,610
+We mark those two pumps with red diamonds.
+
+10
+00:00:32,060 --> 00:00:33,750
+Let's make two rows of cards.
+
+11
+00:00:34,200 --> 00:00:37,730
+The first row contains the three
+pumps that received alerts.
+
+12
+00:00:38,180 --> 00:00:42,170
+Only pump two actually failed, so
+one of the three alerts was correct.
+
+13
+00:00:42,620 --> 00:00:47,220
+Our precision, the share of alerts that
+are correct, is about thirty-three percent.
+
+14
+00:00:47,670 --> 00:00:50,800
+The second row contains the
+two pumps that actually failed.
+
+15
+00:00:51,250 --> 00:00:55,380
+Only pump two received an alert, so
+we caught one of the two failures.
+
+16
+00:00:55,830 --> 00:01:00,180
+Our recall, the share of real
+failures we caught, is fifty percent.
+
+17
+00:01:00,630 --> 00:01:04,100
+Now imagine trying to give our
+tool one score for both jobs.
+
+18
+00:01:04,550 --> 00:01:08,910
+We could add these two percentages and
+divide by two, as we learned with the mean.
+
+19
+00:01:09,360 --> 00:01:11,630
+That would give us
+about forty-two percent.
+
+20
+00:01:12,080 --> 00:01:16,940
+But we want a score that pays particular
+attention to the weaker of the two results.
+
+21
+00:01:17,390 --> 00:01:20,080
+Let's look again at our
+two rows of pump cards.
+
+22
+00:01:20,530 --> 00:01:23,490
+The first row has three cards,
+and the second has two.
+
+23
+00:01:23,940 --> 00:01:26,498
+Each row contains one successful decision,
+
+24
+00:01:26,498 --> 00:01:29,360
+shown by a card with both
+a bell and a diamond.
+
+25
+00:01:29,810 --> 00:01:34,550
+Notice that pump two appears in both rows
+because it contributes to both measures.
+
+26
+00:01:35,000 --> 00:01:38,660
+Let's bring the rows together,
+keeping both copies of pump two.
+
+27
+00:01:39,110 --> 00:01:43,450
+We now have five cards, with two
+representing successful decisions.
+
+28
+00:01:43,900 --> 00:01:46,110
+Two out of five is forty percent.
+
+29
+00:01:46,560 --> 00:01:49,230
+This combined score is
+called the F one score.
+
+30
+00:01:49,680 --> 00:01:52,740
+It uses a special kind of
+average called the harmonic mean.
+
+31
+00:01:53,190 --> 00:01:54,717
+Unlike the ordinary mean,
+
+32
+00:01:54,717 --> 00:01:59,360
+the harmonic mean pulls the result closer
+to the smaller of the two numbers.
+
+33
+00:01:59,810 --> 00:02:03,555
+Here, our ordinary mean was
+about forty-two percent,
+
+34
+00:02:03,555 --> 00:02:06,220
+but our F one score is forty percent.
+
+35
+00:02:06,670 --> 00:02:10,640
+Now let's see whether lowering our
+alert threshold improves this score.
+
+36
+00:02:11,090 --> 00:02:14,500
+We move the threshold from sixty
+percent down to thirty percent.
+
+37
+00:02:14,950 --> 00:02:17,910
+Pumps four, five, and
+six receive bells too.
+
+38
+00:02:18,360 --> 00:02:23,110
+Our first row now contains six
+alerts, of which two are correct.
+
+39
+00:02:23,560 --> 00:02:28,210
+Precision remains about thirty-three percent
+because two out of six equals one out
+
+40
+00:02:28,210 --> 00:02:28,720
+of three.
+
+41
+00:02:29,170 --> 00:02:33,040
+Our second row still contains the
+two pumps that actually failed.
+
+42
+00:02:33,490 --> 00:02:37,400
+Both now have bells, so recall
+rises to one hundred percent.
+
+43
+00:02:37,850 --> 00:02:40,350
+Let's bring these two rows together again.
+
+44
+00:02:40,800 --> 00:02:44,140
+We have six cards from the alert
+row and two from the failure row.
+
+45
+00:02:44,590 --> 00:02:48,030
+Four of these eight cards
+represent successful decisions.
+
+46
+00:02:48,480 --> 00:02:50,520
+Four out of eight is fifty percent.
+
+47
+00:02:50,970 --> 00:02:54,910
+Our F one score has risen from
+forty percent to fifty percent.
+
+48
+00:02:55,360 --> 00:02:58,540
+Now let's write the method we
+just used as a short formula.
+
+49
+00:02:58,990 --> 00:03:02,240
+The top of the fraction is twice
+the number of caught failures.
+
+50
+00:03:02,690 --> 00:03:07,070
+The bottom is the total number of alerts
+plus the total number of real failures.
+
+51
+00:03:07,520 --> 00:03:10,680
+Dividing the top by the
+bottom gives the F one score.
+
+52
+00:03:11,130 --> 00:03:14,690
+We can also calculate it directly
+from precision and recall.
+
+53
+00:03:15,140 --> 00:03:19,460
+Multiply precision by recall, and
+then multiply the result by two.
+
+54
+00:03:19,910 --> 00:03:23,010
+Divide that result by the
+sum of precision and recall.
+
+55
+00:03:23,460 --> 00:03:28,495
+Both formulas give exactly the same score
+when precision and recall are defined and
+
+56
+00:03:28,495 --> 00:03:29,830
+their sum is positive.
+
+57
+00:03:30,280 --> 00:03:34,630
+Use the F one score when you want one
+number that combines precision and recall.
+
+58
+00:03:35,080 --> 00:03:38,680
+A higher score means better combined
+performance on these two jobs.
+
+59
+00:03:39,130 --> 00:03:42,950
+But the score does not count pumps that
+were correctly left without alerts.
+
+60
+00:03:43,400 --> 00:03:47,270
+It also does not tell you how much a
+missed failure or a false alarm costs.
+
+61
+00:03:47,720 --> 00:03:51,150
+So use it alongside the other measures
+when choosing your alert threshold.
+
+62
+00:03:51,600 --> 00:03:52,190
+Remember:
+
+63
+00:03:52,190 --> 00:03:57,569
+the F one score combines precision and
+recall while giving particular attention to
+
+64
+00:03:57,569 --> 00:03:58,750
+the weaker result.

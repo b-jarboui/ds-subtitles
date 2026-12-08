@@ -1,0 +1,255 @@
+1
+00:00:00,800 --> 00:00:04,800
+Sami has one real sample: sixteen
+delivery times on the route.
+
+2
+00:00:05,250 --> 00:00:09,130
+Here they are on a line, from
+twenty-three minutes up to thirty-seven.
+
+3
+00:00:09,580 --> 00:00:11,080
+Their mean is thirty minutes.
+
+4
+00:00:11,530 --> 00:00:16,641
+Sami wants a net around thirty that catches
+the true mean about ninety-five times in
+
+5
+00:00:16,641 --> 00:00:17,250
+a hundred.
+
+6
+00:00:17,700 --> 00:00:18,890
+How wide should the net be?
+
+7
+00:00:19,340 --> 00:00:22,380
+Picture the many samples Sami
+could have drawn instead.
+
+8
+00:00:22,830 --> 00:00:24,540
+Each one would give a
+slightly different mean.
+
+9
+00:00:24,990 --> 00:00:29,089
+In unit five, we saw that these
+means pile up into a bell shape.
+
+10
+00:00:29,089 --> 00:00:31,010
+That bell is the normal curve.
+
+11
+00:00:31,460 --> 00:00:35,077
+And we measured how wide the
+pile is with the standard error:
+
+12
+00:00:35,077 --> 00:00:38,220
+the typical distance of a
+sample mean from the truth.
+
+13
+00:00:38,670 --> 00:00:41,400
+So first, let's find
+Sami's standard error.
+
+14
+00:00:41,850 --> 00:00:44,718
+Step one: the spread of single deliveries.
+
+15
+00:00:44,718 --> 00:00:47,860
+The sample standard
+deviation is four minutes.
+
+16
+00:00:48,310 --> 00:00:52,171
+Step two: divide by the square
+root of the sample size.
+
+17
+00:00:52,171 --> 00:00:55,190
+The sample size is how
+many values we have.
+
+18
+00:00:55,640 --> 00:00:59,465
+The sample size is sixteen.
+Its square root is four,
+
+19
+00:00:59,465 --> 00:01:02,040
+because four times four is sixteen.
+
+20
+00:01:02,490 --> 00:01:06,360
+Four divided by four is one. The
+standard error is one minute.
+
+21
+00:01:06,810 --> 00:01:08,660
+Now the bell curve helps us.
+
+22
+00:01:09,110 --> 00:01:10,428
+In a bell-shaped pile,
+
+23
+00:01:10,428 --> 00:01:15,341
+ninety-five percent of sample means land
+within one point nine six standard errors
+
+24
+00:01:15,341 --> 00:01:16,360
+of the true mean.
+
+25
+00:01:16,810 --> 00:01:17,943
+Turn that around:
+
+26
+00:01:17,943 --> 00:01:23,277
+picture a net reaching one point nine six
+standard errors each way from a sample
+
+27
+00:01:23,277 --> 00:01:23,610
+mean.
+
+28
+00:01:24,060 --> 00:01:28,330
+Such a net catches the true mean
+ninety-five times in a hundred.
+
+29
+00:01:28,780 --> 00:01:33,100
+One point nine six is just under two.
+You can think of it as about two.
+
+30
+00:01:33,550 --> 00:01:37,930
+This cut-off number is called the critical
+value. It is read from the normal curve.
+
+31
+00:01:38,380 --> 00:01:43,920
+So, multiply: one point nine six times
+one minute is one point nine six minutes.
+
+32
+00:01:44,370 --> 00:01:46,620
+This distance is called
+the margin of error.
+
+33
+00:01:47,070 --> 00:01:48,120
+Now throw the net.
+
+34
+00:01:48,570 --> 00:01:52,700
+Thirty minus one point nine six
+is twenty-eight point zero four.
+
+35
+00:01:53,150 --> 00:01:57,540
+Thirty plus one point nine six
+is thirty-one point nine six.
+
+36
+00:01:57,990 --> 00:02:01,480
+So the interval runs from about
+twenty-eight to about thirty-two minutes.
+
+37
+00:02:01,930 --> 00:02:04,230
+Here is the recipe in one line.
+
+38
+00:02:04,680 --> 00:02:08,800
+Estimate, plus or minus critical
+value times standard error.
+
+39
+00:02:09,250 --> 00:02:11,343
+Read it: start at your best guess,
+
+40
+00:02:11,343 --> 00:02:14,420
+then reach out about two
+standard errors each way.
+
+41
+00:02:14,870 --> 00:02:18,990
+It is called a normal approximation
+interval, because it leans on the bell curve.
+
+42
+00:02:19,440 --> 00:02:24,590
+What is it for? It turns one estimate into
+a range that shows how sure you can be.
+
+43
+00:02:25,040 --> 00:02:26,099
+It works for means,
+
+44
+00:02:26,099 --> 00:02:30,390
+and for many other estimates whose pile
+of possible values looks like a bell.
+
+45
+00:02:30,840 --> 00:02:35,490
+A small net means a precise estimate.
+A wide net means: collect more data.
+
+46
+00:02:35,940 --> 00:02:37,450
+Here is the common trap.
+
+47
+00:02:37,900 --> 00:02:41,236
+The standard error used Sami's
+own spread, four minutes.
+
+48
+00:02:41,236 --> 00:02:44,870
+But that four is itself a guess
+from only sixteen deliveries.
+
+49
+00:02:45,320 --> 00:02:48,110
+That extra guessing makes
+the net a little too small.
+
+50
+00:02:48,560 --> 00:02:49,587
+In a simulation,
+
+51
+00:02:49,587 --> 00:02:54,656
+this recipe catches the truth only about
+ninety-three or ninety-four times in a
+
+52
+00:02:54,656 --> 00:02:56,260
+hundred, not ninety-five.
+
+53
+00:02:56,710 --> 00:03:00,920
+With small samples, this matters.
+The next lesson shows the fix.
+
+54
+00:03:01,370 --> 00:03:02,515
+In one sentence:
+
+55
+00:03:02,515 --> 00:03:07,810
+a normal interval is the estimate plus
+or minus about two standard errors.

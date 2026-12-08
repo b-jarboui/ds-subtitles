@@ -1,0 +1,294 @@
+1
+00:00:00,800 --> 00:00:04,540
+Last lesson, we counted the one hundred
+and twenty trial tickets by queue.
+
+2
+00:00:04,990 --> 00:00:08,141
+Now we also ask a second
+question about each ticket:
+
+3
+00:00:08,141 --> 00:00:10,140
+was it resolved at first contact?
+
+4
+00:00:10,590 --> 00:00:15,190
+So each ticket answers two questions:
+which queue, and resolved or not.
+
+5
+00:00:15,640 --> 00:00:19,130
+Your question: does the chance of
+being resolved depend on the queue?
+
+6
+00:00:19,580 --> 00:00:24,139
+Let's sort the tickets into a grid.
+Three rows for the queues. Two columns:
+
+7
+00:00:24,139 --> 00:00:25,720
+resolved and not resolved.
+
+8
+00:00:26,170 --> 00:00:30,580
+Billing: thirty-three resolved,
+twelve not. Forty-five in total.
+
+9
+00:00:31,030 --> 00:00:35,120
+Technical: eighteen resolved,
+twenty-two not. Forty in total.
+
+10
+00:00:35,570 --> 00:00:40,040
+Account: twenty-one resolved,
+fourteen not. Thirty-five in total.
+
+11
+00:00:40,490 --> 00:00:45,870
+A grid of counts like this is called a
+contingency table. Each box is called a cell.
+
+12
+00:00:46,320 --> 00:00:50,497
+The totals at the ends of the rows and
+the bottom of the columns are called the
+
+13
+00:00:50,497 --> 00:00:50,920
+margins.
+
+14
+00:00:51,370 --> 00:00:54,906
+Column totals: seventy-two
+resolved and forty-eight not,
+
+15
+00:00:54,906 --> 00:00:56,800
+out of one hundred and twenty.
+
+16
+00:00:57,250 --> 00:01:00,900
+Seventy-two out of one hundred
+and twenty is sixty percent.
+
+17
+00:01:01,350 --> 00:01:05,360
+The null hypothesis says: queue
+and resolution are independent.
+
+18
+00:01:05,810 --> 00:01:09,805
+Independent means knowing the queue tells
+you nothing about the chance of being
+
+19
+00:01:09,805 --> 00:01:10,260
+resolved.
+
+20
+00:01:10,710 --> 00:01:14,610
+If that is true, every queue should
+resolve the same sixty percent.
+
+21
+00:01:15,060 --> 00:01:17,570
+So let's build the expected
+table from the margins.
+
+22
+00:01:18,020 --> 00:01:20,333
+Billing has forty-five tickets.
+
+23
+00:01:20,333 --> 00:01:25,630
+Sixty percent of forty-five is
+twenty-seven resolved, and eighteen not.
+
+24
+00:01:26,080 --> 00:01:31,470
+Technical has forty. Sixty percent is
+twenty-four resolved, and sixteen not.
+
+25
+00:01:31,920 --> 00:01:37,210
+Account has thirty-five. Sixty percent is
+twenty-one resolved, and fourteen not.
+
+26
+00:01:37,660 --> 00:01:41,838
+A quick rule gives the same numbers:
+row total, times column total,
+
+27
+00:01:41,838 --> 00:01:45,766
+divided by the grand total. The
+grand total is all the tickets,
+
+28
+00:01:45,766 --> 00:01:47,200
+one hundred and twenty.
+
+29
+00:01:47,650 --> 00:01:50,778
+For Billing resolved:
+forty-five times seventy-two,
+
+30
+00:01:50,778 --> 00:01:54,580
+divided by one hundred and twenty.
+That is twenty-seven again.
+
+31
+00:01:55,030 --> 00:01:58,180
+Now place the observed and
+expected tables side by side.
+
+32
+00:01:58,630 --> 00:02:03,110
+Billing resolved more than expected:
+thirty-three against twenty-seven.
+
+33
+00:02:03,560 --> 00:02:07,240
+Technical resolved fewer:
+eighteen against twenty-four.
+
+34
+00:02:07,690 --> 00:02:11,010
+Account matches exactly:
+twenty-one against twenty-one.
+
+35
+00:02:11,460 --> 00:02:16,547
+Now we use the same recipe as last
+lesson, cell by cell: gap, squared,
+
+36
+00:02:16,547 --> 00:02:18,000
+divided by expected.
+
+37
+00:02:18,450 --> 00:02:20,674
+Billing resolved: a gap of six.
+
+38
+00:02:20,674 --> 00:02:25,410
+Thirty-six divided by twenty-seven
+is about one point three three.
+
+39
+00:02:25,860 --> 00:02:30,310
+Billing not resolved: thirty-six
+divided by eighteen is two.
+
+40
+00:02:30,760 --> 00:02:35,510
+Technical resolved: thirty-six divided
+by twenty-four is one point five.
+
+41
+00:02:35,960 --> 00:02:41,340
+Technical not resolved: thirty-six
+divided by sixteen is two point two five.
+
+42
+00:02:41,790 --> 00:02:46,300
+Account: both cells have a gap of
+zero, so both pieces are zero.
+
+43
+00:02:46,750 --> 00:02:51,940
+Add the pieces: about seven point zero
+eight. This is the chi-square statistic.
+
+44
+00:02:52,390 --> 00:02:58,490
+Degrees of freedom: rows minus one, times
+columns minus one. Two times one is two.
+
+45
+00:02:58,940 --> 00:03:03,977
+With two degrees of freedom, the five
+percent line is five point nine nine again.
+
+46
+00:03:03,977 --> 00:03:06,340
+Our seven point zero eight is past it.
+
+47
+00:03:06,790 --> 00:03:11,440
+The p-value is about three in a
+hundred. So we reject independence.
+
+48
+00:03:11,890 --> 00:03:14,641
+Resolution does seem to
+depend on the queue.
+
+49
+00:03:14,641 --> 00:03:18,330
+Technical tickets are resolved
+at first contact less often.
+
+50
+00:03:18,780 --> 00:03:23,490
+The formula is the same sum as before.
+Only the expected count is new.
+
+51
+00:03:23,940 --> 00:03:29,340
+Expected count equals row total times
+column total, divided by grand total.
+
+52
+00:03:29,790 --> 00:03:34,070
+Read it: the share this row would get,
+if the column made no difference.
+
+53
+00:03:34,520 --> 00:03:39,609
+What is it for? Checking whether two
+questions with category answers are linked.
+
+54
+00:03:39,609 --> 00:03:42,090
+For example, region and product choice.
+
+55
+00:03:42,540 --> 00:03:45,480
+Here is a common trap:
+a link is not a cause.
+
+56
+00:03:45,930 --> 00:03:51,372
+Technical tickets may simply be harder
+problems. The test says the queues differ,
+
+57
+00:03:51,372 --> 00:03:51,910
+not why.
+
+58
+00:03:52,360 --> 00:03:57,560
+And again: every expected count should
+be about five or more. With tiny tables,
+
+59
+00:03:57,560 --> 00:03:59,140
+we need the next lesson.
+
+60
+00:03:59,590 --> 00:04:00,564
+In one sentence:
+
+61
+00:04:00,564 --> 00:04:05,555
+the independence test compares a table of
+counts with the table we would expect if
+
+62
+00:04:05,555 --> 00:04:07,320
+two questions were unrelated.

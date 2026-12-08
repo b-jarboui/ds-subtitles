@@ -1,0 +1,216 @@
+1
+00:00:00,800 --> 00:00:04,950
+The owner now sends you a small report
+for the first three months of the year.
+
+2
+00:00:05,400 --> 00:00:08,790
+Let's look at it. It has
+two rows, one for each shop.
+
+3
+00:00:09,240 --> 00:00:14,290
+And it has a column for each month:
+January, February, and March.
+
+4
+00:00:14,740 --> 00:00:19,880
+North: ninety in January, one hundred and
+ten in February, one hundred in March.
+
+5
+00:00:20,330 --> 00:00:25,310
+South: forty in January, sixty
+in February, fifty in March.
+
+6
+00:00:25,760 --> 00:00:27,360
+All numbers are sales in dollars.
+
+7
+00:00:27,810 --> 00:00:32,480
+January matches what we found earlier:
+ninety for North and forty for South.
+
+8
+00:00:32,930 --> 00:00:37,900
+This shape is easy for people to read.
+One shop per line, and the months across.
+
+9
+00:00:38,350 --> 00:00:40,898
+A table where one kind
+of thing, here months,
+
+10
+00:00:40,898 --> 00:00:43,730
+is spread across many
+columns is called wide form.
+
+11
+00:00:44,180 --> 00:00:48,020
+Now the owner wants a chart of sales
+over time, with one line per shop.
+
+12
+00:00:48,470 --> 00:00:51,480
+Most charting and analysis
+tools want a different shape.
+
+13
+00:00:51,930 --> 00:00:55,980
+They want one column that says the month,
+and one column that says the sales.
+
+14
+00:00:56,430 --> 00:00:59,420
+Let's rebuild the table that
+way, one cell at a time.
+
+15
+00:00:59,870 --> 00:01:06,680
+We take North, January, ninety. It
+becomes one row: North, January, ninety.
+
+16
+00:01:07,130 --> 00:01:10,710
+North, February, one hundred
+and ten: a second row.
+
+17
+00:01:11,160 --> 00:01:14,120
+North, March, one hundred: a third row.
+
+18
+00:01:14,570 --> 00:01:20,470
+Then South, January, forty. South,
+February, sixty. South, March, fifty.
+
+19
+00:01:20,920 --> 00:01:25,370
+Now we have six rows and three
+columns: store, month, and sales.
+
+20
+00:01:25,820 --> 00:01:29,708
+This shape is called long
+form. Each row holds one value,
+
+21
+00:01:29,708 --> 00:01:31,550
+with its labels next to it.
+
+22
+00:01:32,000 --> 00:01:35,230
+Changing from one shape to
+the other is called reshaping.
+
+23
+00:01:35,680 --> 00:01:40,450
+Wide to long is often called melting.
+Long to wide is called pivoting.
+
+24
+00:01:40,900 --> 00:01:44,320
+Picture a tray of eggs. Wide
+form keeps them in a grid.
+
+25
+00:01:44,770 --> 00:01:49,720
+Long form lines them up in one single
+queue, and each egg carries its own label.
+
+26
+00:01:50,170 --> 00:01:51,720
+Let's check that nothing was lost.
+
+27
+00:01:52,170 --> 00:01:56,100
+Wide form had two rows times
+three months: six numbers.
+
+28
+00:01:56,550 --> 00:01:59,860
+Long form has six rows:
+the same six numbers.
+
+29
+00:02:00,310 --> 00:02:05,720
+North still adds to ninety plus one hundred
+and ten plus one hundred: three hundred.
+
+30
+00:02:06,170 --> 00:02:10,450
+South still adds to forty plus sixty
+plus fifty: one hundred and fifty.
+
+31
+00:02:10,900 --> 00:02:14,787
+In everyday words: wide
+spreads a label across columns,
+
+32
+00:02:14,787 --> 00:02:17,190
+long writes the label in each row.
+
+33
+00:02:17,640 --> 00:02:22,300
+What is each shape for? Wide is good for
+people to read and compare at a glance.
+
+34
+00:02:22,750 --> 00:02:25,261
+Long is good for computers. Grouping,
+
+35
+00:02:25,261 --> 00:02:28,790
+filtering and charting all
+work on one sales column.
+
+36
+00:02:29,240 --> 00:02:33,660
+For example, total sales per
+month is now one GROUP BY month.
+
+37
+00:02:34,110 --> 00:02:37,680
+January: ninety plus forty,
+one hundred and thirty.
+
+38
+00:02:38,130 --> 00:02:42,330
+February: one hundred and ten plus
+sixty, one hundred and seventy.
+
+39
+00:02:42,780 --> 00:02:45,880
+March: one hundred plus
+fifty, one hundred and fifty.
+
+40
+00:02:46,330 --> 00:02:50,930
+Here is a common trap: storing data
+in wide form for the long term.
+
+41
+00:02:51,380 --> 00:02:56,600
+Every new month needs a new column. Every
+query must be rewritten to include it.
+
+42
+00:02:57,050 --> 00:02:59,950
+In long form, April is just two more rows.
+
+43
+00:03:00,400 --> 00:03:05,710
+That ends this chapter. We went from raw
+files to a clean table, ready for analysis.
+
+44
+00:03:06,160 --> 00:03:11,410
+In one sentence: long and wide forms hold
+the same numbers in different shapes,
+
+45
+00:03:11,410 --> 00:03:13,470
+and you reshape to fit the job.

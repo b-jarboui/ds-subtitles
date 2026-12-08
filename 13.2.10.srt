@@ -1,0 +1,417 @@
+1
+00:00:00,800 --> 00:00:05,594
+Imagine our small lender wants to improve
+its predictions by learning from earlier
+
+2
+00:00:05,594 --> 00:00:06,120
+mistakes.
+
+3
+00:00:06,570 --> 00:00:09,220
+Let's bring back our eight
+past loan applications.
+
+4
+00:00:09,670 --> 00:00:14,530
+Four borrowers repaid everything, and
+four repaid only part of their loan.
+
+5
+00:00:14,980 --> 00:00:19,100
+Imagine building a small decision
+tree that can ask just one question.
+
+6
+00:00:19,550 --> 00:00:22,590
+Some predictions will be correct,
+while others will be wrong.
+
+7
+00:00:23,040 --> 00:00:27,375
+What if our next tree paid more attention
+to the applications that our first tree
+
+8
+00:00:27,375 --> 00:00:27,910
+got wrong?
+
+9
+00:00:28,360 --> 00:00:33,329
+Imagine placing a small marker beside
+each application to represent how much
+
+10
+00:00:33,329 --> 00:00:35,160
+attention it should receive.
+
+11
+00:00:35,610 --> 00:00:39,950
+A larger marker means the application
+has more influence on the next tree.
+
+12
+00:00:40,400 --> 00:00:42,520
+This amount of influence
+is called a weight.
+
+13
+00:00:42,970 --> 00:00:44,808
+We will build several trees,
+
+14
+00:00:44,808 --> 00:00:49,600
+increasing the weights of the applications
+that each new tree gets wrong.
+
+15
+00:00:50,050 --> 00:00:53,190
+This method is called adaptive
+boosting, or AdaBoost.
+
+16
+00:00:53,640 --> 00:00:56,747
+Adaptive means changing in
+response to what happens,
+
+17
+00:00:56,747 --> 00:01:00,750
+while boosting means combining
+small models to improve predictions.
+
+18
+00:01:01,200 --> 00:01:05,660
+Let's begin by giving all eight
+applications equal weights of one eighth.
+
+19
+00:01:06,110 --> 00:01:09,150
+Together, these eight
+weights add up to one.
+
+20
+00:01:09,600 --> 00:01:13,839
+Our first tree looks for the question
+that gives the smallest total weight of
+
+21
+00:01:13,839 --> 00:01:15,050
+incorrect predictions.
+
+22
+00:01:15,500 --> 00:01:19,730
+Following our agreed question order,
+it chooses to ask about steady income.
+
+23
+00:01:20,180 --> 00:01:24,210
+It incorrectly predicts the repayments
+of applications one and five.
+
+24
+00:01:24,660 --> 00:01:28,450
+Add their weights: one eighth plus
+one eighth gives one quarter.
+
+25
+00:01:28,900 --> 00:01:30,366
+This is called weighted error,
+
+26
+00:01:30,366 --> 00:01:33,250
+because mistakes are counted
+according to their importance.
+
+27
+00:01:33,700 --> 00:01:38,330
+A weighted error of one quarter gives
+our first tree a voting strength of
+
+28
+00:01:38,330 --> 00:01:40,550
+approximately zero point five five.
+
+29
+00:01:41,000 --> 00:01:45,080
+Now enlarge the weight markers
+beside applications one and five.
+
+30
+00:01:45,530 --> 00:01:49,660
+Each of these two missed applications
+receives a new weight of one quarter.
+
+31
+00:01:50,110 --> 00:01:54,300
+The other six applications each
+receive a new weight of one twelfth.
+
+32
+00:01:54,750 --> 00:01:56,927
+All the weights still add up to one,
+
+33
+00:01:56,927 --> 00:02:00,980
+but half the importance now belongs
+to the two missed applications.
+
+34
+00:02:01,430 --> 00:02:06,070
+Our second tree uses these changed
+weights when comparing possible questions.
+
+35
+00:02:06,520 --> 00:02:11,710
+It chooses to ask about savings, correctly
+predicting applications one and five.
+
+36
+00:02:12,160 --> 00:02:15,780
+However, it makes mistakes
+on applications two and six.
+
+37
+00:02:16,230 --> 00:02:20,770
+Their combined weight is one twelfth
+plus one twelfth, giving one sixth.
+
+38
+00:02:21,220 --> 00:02:26,291
+This smaller weighted error gives our second
+tree a stronger vote of approximately
+
+39
+00:02:26,291 --> 00:02:27,590
+zero point eight one.
+
+40
+00:02:28,040 --> 00:02:33,200
+Applications two and six now
+receive weights of one quarter each.
+
+41
+00:02:33,650 --> 00:02:38,189
+Applications one and five receive
+weights of three twentieths each,
+
+42
+00:02:38,189 --> 00:02:41,440
+while the other four
+receive one twentieth each.
+
+43
+00:02:41,890 --> 00:02:46,490
+Our third tree uses these updated
+weights to compare the questions again.
+
+44
+00:02:46,940 --> 00:02:49,529
+It chooses to ask about
+previous repayment,
+
+45
+00:02:49,529 --> 00:02:52,420
+making mistakes on
+applications three and seven.
+
+46
+00:02:52,870 --> 00:02:57,660
+Their combined weight is one twentieth
+plus one twentieth, giving one tenth.
+
+47
+00:02:58,110 --> 00:03:03,530
+This gives our third tree an even stronger
+vote of approximately one point one zero.
+
+48
+00:03:03,980 --> 00:03:09,142
+Increase the weights of applications
+three and seven to one quarter each before
+
+49
+00:03:09,142 --> 00:03:10,580
+another tree is built.
+
+50
+00:03:11,030 --> 00:03:16,300
+Let's now combine our three trees to
+predict the repayment outcome of application
+
+51
+00:03:16,300 --> 00:03:16,560
+one.
+
+52
+00:03:17,010 --> 00:03:20,163
+Represent a vote for full
+repayment with positive one,
+
+53
+00:03:20,163 --> 00:03:23,140
+and a vote for partial
+repayment with negative one.
+
+54
+00:03:23,590 --> 00:03:26,415
+Our first tree votes
+for partial repayment,
+
+55
+00:03:26,415 --> 00:03:30,160
+contributing approximately
+negative zero point five five.
+
+56
+00:03:30,610 --> 00:03:33,162
+Our second tree votes for full repayment,
+
+57
+00:03:33,162 --> 00:03:36,710
+contributing approximately
+positive zero point eight one.
+
+58
+00:03:37,160 --> 00:03:40,288
+Our third tree also
+votes for full repayment,
+
+59
+00:03:40,288 --> 00:03:44,110
+contributing approximately
+positive one point one zero.
+
+60
+00:03:44,560 --> 00:03:47,113
+Add the three unrounded contributions,
+
+61
+00:03:47,113 --> 00:03:50,540
+giving approximately positive
+one point three five.
+
+62
+00:03:50,990 --> 00:03:56,310
+A positive total supports full repayment,
+so our combined prediction is correct.
+
+63
+00:03:56,760 --> 00:04:02,661
+Across all eight applications, our combined
+mistake count changes from two, to two,
+
+64
+00:04:02,661 --> 00:04:03,870
+and finally zero.
+
+65
+00:04:04,320 --> 00:04:05,756
+We also track a loss,
+
+66
+00:04:05,756 --> 00:04:11,225
+a number that penalizes wrong predictions
+more heavily when the combined vote is
+
+67
+00:04:11,225 --> 00:04:11,840
+stronger.
+
+68
+00:04:12,290 --> 00:04:17,097
+AdaBoost uses a measure called exponential
+loss, which here falls from one,
+
+69
+00:04:17,097 --> 00:04:20,301
+to zero point eight seven,
+to zero point six five,
+
+70
+00:04:20,301 --> 00:04:22,480
+and finally zero point three nine.
+
+71
+00:04:22,930 --> 00:04:26,950
+We can now write the rules behind
+these calculations as short formulas.
+
+72
+00:04:27,400 --> 00:04:28,798
+For a missed application,
+
+73
+00:04:28,798 --> 00:04:32,880
+its new weight equals its old weight
+divided by twice the weighted error.
+
+74
+00:04:33,330 --> 00:04:35,512
+For a correctly predicted application,
+
+75
+00:04:35,512 --> 00:04:39,590
+divide its old weight by twice the
+share of weight predicted correctly.
+
+76
+00:04:40,040 --> 00:04:42,703
+Voting strength uses
+the natural logarithm,
+
+77
+00:04:42,703 --> 00:04:46,420
+a mathematical tool that turns
+multiplication into addition.
+
+78
+00:04:46,870 --> 00:04:51,817
+Voting strength equals half the natural
+logarithm of the correctly predicted weight
+
+79
+00:04:51,817 --> 00:04:54,440
+divided by the incorrectly
+predicted weight.
+
+80
+00:04:54,890 --> 00:04:59,462
+Our combined score equals the sum of each
+tree's vote multiplied by its voting
+
+81
+00:04:59,462 --> 00:04:59,990
+strength.
+
+82
+00:05:00,440 --> 00:05:03,231
+AdaBoost is useful when combining small,
+
+83
+00:05:03,231 --> 00:05:06,580
+imperfect models to build
+a stronger prediction.
+
+84
+00:05:07,030 --> 00:05:09,910
+But if a recorded
+repayment outcome is wrong,
+
+85
+00:05:09,910 --> 00:05:14,070
+AdaBoost may give that incorrect
+example more and more attention.
+
+86
+00:05:14,520 --> 00:05:17,691
+Remember: AdaBoost builds
+models in sequence,
+
+87
+00:05:17,691 --> 00:05:20,791
+increases the importance
+of missed examples,
+
+88
+00:05:20,791 --> 00:05:23,680
+and gives stronger models more influence.

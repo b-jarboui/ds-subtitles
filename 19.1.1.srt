@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:05,070
+Imagine a small library website where
+readers share what they think of books.
+
+2
+00:00:05,520 --> 00:00:07,730
+Each message about a
+book is called a review.
+
+3
+00:00:08,180 --> 00:00:10,390
+Our library has six short reviews.
+
+4
+00:00:10,840 --> 00:00:14,380
+Imagine you want to find every
+review that contains the word great.
+
+5
+00:00:14,830 --> 00:00:18,120
+How can we help the computer find
+one word inside a whole review?
+
+6
+00:00:18,570 --> 00:00:19,850
+Let's look at the sixth review.
+
+7
+00:00:20,300 --> 00:00:21,010
+I loved this book.
+
+8
+00:00:21,460 --> 00:00:23,470
+A great plot, a great idea.
+
+9
+00:00:23,920 --> 00:00:28,250
+We can read these words because we
+see where each word starts and ends.
+
+10
+00:00:28,700 --> 00:00:32,180
+Let's imagine this review is
+written on a long strip of paper.
+
+11
+00:00:32,630 --> 00:00:36,340
+Between the words, we see small
+empty places called spaces.
+
+12
+00:00:36,790 --> 00:00:38,310
+Look at the first three words.
+
+13
+00:00:38,760 --> 00:00:41,410
+Let's cut the paper at the
+spaces between these words.
+
+14
+00:00:41,860 --> 00:00:45,720
+Now we have three separate
+pieces: I, loved, and this.
+
+15
+00:00:46,170 --> 00:00:48,850
+Each small piece of text
+we keep is called a token.
+
+16
+00:00:49,300 --> 00:00:53,130
+Turning text into these small
+pieces is called tokenization.
+
+17
+00:00:53,580 --> 00:00:56,570
+In our example, each
+token will be one word.
+
+18
+00:00:57,020 --> 00:00:59,700
+But before we cut the whole
+review, we need a rule.
+
+19
+00:01:00,150 --> 00:01:02,320
+Look at the two letters A in the review.
+
+20
+00:01:02,770 --> 00:01:06,510
+The first is a large letter, and
+the second is a small letter.
+
+21
+00:01:06,960 --> 00:01:10,140
+We want the computer to
+treat both as the same word.
+
+22
+00:01:10,590 --> 00:01:14,060
+We also see dots and a
+comma next to some words.
+
+23
+00:01:14,510 --> 00:01:18,790
+Dots, commas, and exclamation
+marks are called punctuation marks.
+
+24
+00:01:19,240 --> 00:01:21,110
+We want the words without these marks.
+
+25
+00:01:21,560 --> 00:01:24,720
+Let's return to the original
+review and follow three steps.
+
+26
+00:01:25,170 --> 00:01:29,340
+Step one: change every large
+letter into a small letter.
+
+27
+00:01:29,790 --> 00:01:32,290
+The large letter I
+becomes a small letter i.
+
+28
+00:01:32,740 --> 00:01:35,320
+The large letter A
+becomes a small letter a.
+
+29
+00:01:35,770 --> 00:01:40,490
+Step two: remove every dot,
+comma, and exclamation mark.
+
+30
+00:01:40,940 --> 00:01:42,640
+We remove the dot after book.
+
+31
+00:01:43,090 --> 00:01:44,960
+We remove the comma after plot.
+
+32
+00:01:45,410 --> 00:01:47,290
+We remove the dot after idea.
+
+33
+00:01:47,740 --> 00:01:50,820
+Step three: cut the text at every space.
+
+34
+00:01:51,270 --> 00:01:55,300
+Let's place each token in its own
+small box, in the original order.
+
+35
+00:01:55,750 --> 00:01:56,080
+I.
+
+36
+00:01:56,530 --> 00:01:57,000
+Loved.
+
+37
+00:01:57,450 --> 00:01:57,900
+This.
+
+38
+00:01:58,350 --> 00:01:58,620
+Book.
+
+39
+00:01:59,070 --> 00:01:59,420
+A.
+
+40
+00:01:59,870 --> 00:02:00,330
+Great.
+
+41
+00:02:00,780 --> 00:02:01,160
+Plot.
+
+42
+00:02:01,610 --> 00:02:02,160
+A again.
+
+43
+00:02:02,610 --> 00:02:03,180
+Great again.
+
+44
+00:02:03,630 --> 00:02:05,150
+And finally, idea.
+
+45
+00:02:05,600 --> 00:02:07,160
+We now have ten tokens.
+
+46
+00:02:07,610 --> 00:02:10,690
+The words a and great each appear twice.
+
+47
+00:02:11,140 --> 00:02:14,280
+So our ten tokens contain
+eight different words.
+
+48
+00:02:14,730 --> 00:02:17,090
+We can write our rule in one short line.
+
+49
+00:02:17,540 --> 00:02:22,316
+Make every letter small, remove the
+three kinds of punctuation marks,
+
+50
+00:02:22,316 --> 00:02:23,700
+and split at spaces.
+
+51
+00:02:24,150 --> 00:02:26,660
+We use this same rule for all six reviews.
+
+52
+00:02:27,110 --> 00:02:31,090
+Now the computer can find the word great
+by looking through the separate tokens.
+
+53
+00:02:31,540 --> 00:02:33,260
+But look at the places
+where the dots were.
+
+54
+00:02:33,710 --> 00:02:38,320
+Our tokens no longer show where one
+sentence ends and another starts.
+
+55
+00:02:38,770 --> 00:02:42,210
+Different tasks may need
+different rules for making tokens.
+
+56
+00:02:42,660 --> 00:02:47,871
+Tokenization turns text into small pieces
+that a computer can search, count,
+
+57
+00:02:47,871 --> 00:02:48,420
+and use.

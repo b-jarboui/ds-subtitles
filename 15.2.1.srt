@@ -1,0 +1,278 @@
+1
+00:00:00,800 --> 00:00:03,860
+Imagine a small delivery
+cart inside a warehouse.
+
+2
+00:00:04,310 --> 00:00:08,710
+The cart moves across a floor with four
+square spaces, which we call cells.
+
+3
+00:00:09,160 --> 00:00:13,770
+We give the cells four
+names: A, B, C and D.
+
+4
+00:00:14,220 --> 00:00:16,890
+The cart starts in cell
+A, at the top left.
+
+5
+00:00:17,340 --> 00:00:20,580
+The delivery dock is in cell
+D, at the bottom right.
+
+6
+00:00:21,030 --> 00:00:23,550
+The cart earns ten points
+when it reaches the dock.
+
+7
+00:00:24,000 --> 00:00:26,720
+Every other move earns zero points.
+
+8
+00:00:27,170 --> 00:00:29,530
+The delivery ends when
+the cart reaches the dock.
+
+9
+00:00:29,980 --> 00:00:31,260
+Now imagine you are the cart.
+
+10
+00:00:31,710 --> 00:00:33,230
+How do you decide which way to move?
+
+11
+00:00:33,680 --> 00:00:35,580
+First, you need to know where you are.
+
+12
+00:00:36,030 --> 00:00:37,000
+You are in cell A.
+
+13
+00:00:37,450 --> 00:00:42,010
+Your current situation, which here is
+your current cell, is called your state.
+
+14
+00:00:42,460 --> 00:00:45,040
+From cell A, you can move right or down.
+
+15
+00:00:45,490 --> 00:00:47,910
+You cannot move outside the four cells.
+
+16
+00:00:48,360 --> 00:00:50,770
+Each move you can choose
+is called an action.
+
+17
+00:00:51,220 --> 00:00:51,990
+Let's choose right.
+
+18
+00:00:52,440 --> 00:00:54,450
+The cart moves from cell A to cell B.
+
+19
+00:00:54,900 --> 00:00:56,730
+Cell B is now your new state.
+
+20
+00:00:57,180 --> 00:00:59,430
+The cart earns zero points for this move.
+
+21
+00:00:59,880 --> 00:01:02,850
+The points you receive after
+a move are called your reward.
+
+22
+00:01:03,300 --> 00:01:06,540
+Now, from cell B, you
+can move left or down.
+
+23
+00:01:06,990 --> 00:01:07,840
+Let's choose down.
+
+24
+00:01:08,290 --> 00:01:10,260
+The cart moves from cell B to cell D.
+
+25
+00:01:10,710 --> 00:01:14,210
+You receive a reward of ten
+points, and the delivery ends.
+
+26
+00:01:14,660 --> 00:01:19,370
+Notice that choosing a move and seeing
+where you arrive are two different things.
+
+27
+00:01:19,820 --> 00:01:24,850
+Imagine a cart on a wet floor that
+sometimes slides in an unexpected direction.
+
+28
+00:01:25,300 --> 00:01:28,560
+Choosing right might not always take
+that cart where it wants to go.
+
+29
+00:01:29,010 --> 00:01:33,080
+But our warehouse cart always arrives
+where its chosen move should take it.
+
+30
+00:01:33,530 --> 00:01:36,900
+From cell A, choosing right
+takes you to cell B every time.
+
+31
+00:01:37,350 --> 00:01:41,130
+We can say there is a one hundred
+percent chance of arriving in cell B.
+
+32
+00:01:41,580 --> 00:01:45,709
+The chance of each possible next
+state, given your state and action,
+
+33
+00:01:45,709 --> 00:01:47,470
+is called the transition law.
+
+34
+00:01:47,920 --> 00:01:51,240
+Let's return our cart to cell
+A, ready for another delivery.
+
+35
+00:01:51,690 --> 00:01:56,280
+This time, the cart arrives in cell B
+after several moves around the warehouse.
+
+36
+00:01:56,730 --> 00:02:01,130
+Does the cart need to remember all those
+earlier moves to know what happens next?
+
+37
+00:02:01,580 --> 00:02:05,050
+No, the current cell and
+the chosen move are enough.
+
+38
+00:02:05,500 --> 00:02:09,250
+From cell B, choosing down still
+takes the cart to the dock.
+
+39
+00:02:09,700 --> 00:02:11,530
+The reward is still ten points.
+
+40
+00:02:11,980 --> 00:02:16,365
+When the current state and action are
+enough to describe what may happen next,
+
+41
+00:02:16,365 --> 00:02:18,220
+we call this the Markov property.
+
+42
+00:02:18,670 --> 00:02:21,340
+We now have four things that
+describe our cart's world.
+
+43
+00:02:21,790 --> 00:02:23,640
+The states tell us where the cart can be.
+
+44
+00:02:24,090 --> 00:02:26,040
+The actions tell us what
+the cart can choose.
+
+45
+00:02:26,490 --> 00:02:31,440
+The transition law tells us the chances
+of arriving in each possible next state.
+
+46
+00:02:31,890 --> 00:02:35,440
+The rewards tell us how many points
+the cart receives for each move.
+
+47
+00:02:35,890 --> 00:02:40,900
+Together, with the Markov property,
+these describe a Markov decision process.
+
+48
+00:02:41,350 --> 00:02:46,261
+We use this process to describe problems
+where choices lead to new situations and
+
+49
+00:02:46,261 --> 00:02:47,170
+future rewards.
+
+50
+00:02:47,620 --> 00:02:50,142
+We can then study which
+choices help a cart,
+
+51
+00:02:50,142 --> 00:02:52,550
+a robot or another machine reach its goal.
+
+52
+00:02:53,000 --> 00:02:53,877
+But be careful:
+
+53
+00:02:53,877 --> 00:02:58,610
+your state must contain all the information
+needed to describe what happens next.
+
+54
+00:02:59,060 --> 00:03:04,170
+If a cart has a battery that can become
+empty, its location alone may not be enough.
+
+55
+00:03:04,620 --> 00:03:08,480
+You may also need to include how
+much energy remains in the battery.
+
+56
+00:03:08,930 --> 00:03:13,174
+In our warehouse, there is one more
+problem: the first move earns nothing,
+
+57
+00:03:13,174 --> 00:03:14,780
+but it helps reach the dock.
+
+58
+00:03:15,230 --> 00:03:19,560
+In the next lesson, we will learn how to
+give a number to rewards that arrive later.
+
+59
+00:03:20,010 --> 00:03:23,747
+Remember: a Markov decision
+process describes where you are,
+
+60
+00:03:23,747 --> 00:03:26,550
+what you can choose and
+what may happen next.

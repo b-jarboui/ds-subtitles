@@ -1,0 +1,338 @@
+1
+00:00:00,800 --> 00:00:05,150
+Imagine our language model needs to learn
+from thousands of campus newsletters.
+
+2
+00:00:05,600 --> 00:00:08,330
+Training on one computer
+chip takes a long time.
+
+3
+00:00:08,780 --> 00:00:12,350
+What if two chips could share the work
+and train the same model together?
+
+4
+00:00:12,800 --> 00:00:15,670
+Let's place two groups of
+newsletter tokens on the screen.
+
+5
+00:00:16,120 --> 00:00:20,280
+Each group contains twelve tokens
+and forms one training block.
+
+6
+00:00:20,730 --> 00:00:24,050
+We want both blocks to help
+improve the same language model.
+
+7
+00:00:24,500 --> 00:00:28,688
+Draw our language model as a
+neural network: neurons in layers,
+
+8
+00:00:28,688 --> 00:00:30,350
+joined by weighted lines.
+
+9
+00:00:30,800 --> 00:00:34,810
+Remember: each line between neurons
+carries a number called a weight.
+
+10
+00:00:35,260 --> 00:00:38,440
+Training changes the weights
+so the predictions improve.
+
+11
+00:00:38,890 --> 00:00:41,650
+Now make an exact copy
+of the entire network.
+
+12
+00:00:42,100 --> 00:00:46,710
+Place one network on each of our two
+computer chips, which we call devices.
+
+13
+00:00:47,160 --> 00:00:49,890
+Each complete copy of the
+model is called a replica.
+
+14
+00:00:50,340 --> 00:00:54,910
+Give the first device one training block
+and the second device the other block.
+
+15
+00:00:55,360 --> 00:00:58,380
+Both networks process their
+own text at the same time.
+
+16
+00:00:58,830 --> 00:01:03,310
+Imagine two students reading different
+newsletters and then sharing what they learn.
+
+17
+00:01:03,760 --> 00:01:06,190
+Our two networks work
+together in a similar way.
+
+18
+00:01:06,640 --> 00:01:11,597
+Copying the model across devices and
+sharing the training data is called data
+
+19
+00:01:11,597 --> 00:01:12,370
+parallelism.
+
+20
+00:01:12,820 --> 00:01:16,340
+Let's follow one weight inside
+both networks as they learn.
+
+21
+00:01:16,790 --> 00:01:20,300
+This weight starts at zero
+point five on both devices.
+
+22
+00:01:20,750 --> 00:01:25,030
+Watch the numbers travel forward through
+both networks as they predict tokens.
+
+23
+00:01:25,480 --> 00:01:30,090
+The average prediction loss across our
+two training blocks starts at three bits.
+
+24
+00:01:30,540 --> 00:01:34,570
+Each device calculates how changing
+the weight affects its own loss.
+
+25
+00:01:35,020 --> 00:01:37,590
+Remember: this number
+is called a gradient.
+
+26
+00:01:38,040 --> 00:01:41,218
+A positive gradient suggests
+decreasing the weight,
+
+27
+00:01:41,218 --> 00:01:44,770
+while a negative gradient
+suggests increasing the weight.
+
+28
+00:01:45,220 --> 00:01:50,030
+Watch the gradients travel backward
+through both networks in a different color.
+
+29
+00:01:50,480 --> 00:01:54,710
+The first device calculates a
+gradient of positive zero point four.
+
+30
+00:01:55,160 --> 00:01:59,660
+The second device calculates a
+gradient of negative zero point two.
+
+31
+00:02:00,110 --> 00:02:03,370
+The two devices suggest
+changes in opposite directions.
+
+32
+00:02:03,820 --> 00:02:08,560
+Instead of changing their weights separately,
+the devices share their gradients.
+
+33
+00:02:09,010 --> 00:02:14,066
+Add positive zero point four and negative
+zero point two to get positive zero point
+
+34
+00:02:14,066 --> 00:02:14,310
+two.
+
+35
+00:02:14,760 --> 00:02:19,040
+Divide by two to find the average
+gradient of positive zero point one.
+
+36
+00:02:19,490 --> 00:02:24,160
+Our learning rate, which controls the
+size of each update, is zero point five.
+
+37
+00:02:24,610 --> 00:02:29,490
+Multiply the average gradient by the
+learning rate to get zero point zero five.
+
+38
+00:02:29,940 --> 00:02:34,320
+Both devices subtract zero point zero
+five from their original weight.
+
+39
+00:02:34,770 --> 00:02:37,674
+Both weights now equal
+zero point four five,
+
+40
+00:02:37,674 --> 00:02:41,040
+and the average loss falls
+to two point eight bits.
+
+41
+00:02:41,490 --> 00:02:45,690
+For the second training step, give each
+device another twelve-token block.
+
+42
+00:02:46,140 --> 00:02:50,510
+The first device calculates a gradient
+of positive zero point three.
+
+43
+00:02:50,960 --> 00:02:55,490
+The second device calculates a
+gradient of positive zero point one.
+
+44
+00:02:55,940 --> 00:03:00,330
+Add the two gradients and divide by
+two to get positive zero point two.
+
+45
+00:03:00,780 --> 00:03:04,460
+Multiply this average by our
+learning rate to get zero point one.
+
+46
+00:03:04,910 --> 00:03:08,330
+Both devices subtract zero point
+one from their current weight.
+
+47
+00:03:08,780 --> 00:03:11,750
+Both weights now equal
+zero point three five,
+
+48
+00:03:11,750 --> 00:03:15,050
+and the average loss reaches
+two point seven bits.
+
+49
+00:03:15,500 --> 00:03:16,934
+Continue training faster,
+
+50
+00:03:16,934 --> 00:03:21,410
+watching the loss curve descend while
+the two networks keep identical weights.
+
+51
+00:03:21,860 --> 00:03:24,460
+We can write each update
+in one short formula.
+
+52
+00:03:24,910 --> 00:03:29,778
+New weight equals old weight minus the
+learning rate multiplied by the average
+
+53
+00:03:29,778 --> 00:03:30,340
+gradient.
+
+54
+00:03:30,790 --> 00:03:34,640
+We apply this same rule to
+every weight in both networks.
+
+55
+00:03:35,090 --> 00:03:37,937
+With equally sized groups
+of prediction targets,
+
+56
+00:03:37,937 --> 00:03:42,386
+averaging their gradients gives the
+same gradient as processing both groups
+
+57
+00:03:42,386 --> 00:03:42,920
+together.
+
+58
+00:03:43,370 --> 00:03:48,177
+Use data parallelism to process more
+training text at the same time and reduce
+
+59
+00:03:48,177 --> 00:03:49,040
+training time.
+
+60
+00:03:49,490 --> 00:03:52,510
+But imagine our devices
+never share their gradients.
+
+61
+00:03:52,960 --> 00:03:56,820
+Return both weights to their
+starting number of zero point five.
+
+62
+00:03:57,270 --> 00:03:59,155
+Using only its own gradient,
+
+63
+00:03:59,155 --> 00:04:03,060
+the first device decreases its
+weight to zero point three.
+
+64
+00:04:03,510 --> 00:04:07,180
+The second device increases
+its weight to zero point six.
+
+65
+00:04:07,630 --> 00:04:12,270
+We now have two different models instead
+of two identical copies of one model.
+
+66
+00:04:12,720 --> 00:04:14,656
+Sharing gradients takes time,
+
+67
+00:04:14,656 --> 00:04:18,460
+so two devices do not always
+make training twice as fast.
+
+68
+00:04:18,910 --> 00:04:19,502
+Remember:
+
+69
+00:04:19,502 --> 00:04:24,898
+data parallelism shares training text across
+identical networks and averages their
+
+70
+00:04:24,898 --> 00:04:27,070
+gradients so they learn together.

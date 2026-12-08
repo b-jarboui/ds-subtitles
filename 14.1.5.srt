@@ -1,0 +1,294 @@
+1
+00:00:00,800 --> 00:00:05,521
+Imagine you manage our six bicycle stations
+and want to give similar stations the
+
+2
+00:00:05,521 --> 00:00:06,570
+same service plan.
+
+3
+00:00:07,020 --> 00:00:10,740
+Too few groups might put stations
+with very different needs together.
+
+4
+00:00:11,190 --> 00:00:15,080
+Too many groups might leave you
+managing every station separately.
+
+5
+00:00:15,530 --> 00:00:18,280
+So how many groups should
+you ask k-means to find?
+
+6
+00:00:18,730 --> 00:00:23,500
+Let's bring back our six station dots,
+showing departures across and returns up.
+
+7
+00:00:23,950 --> 00:00:28,890
+This time, we will try different numbers
+of groups without moving any station dots.
+
+8
+00:00:29,340 --> 00:00:33,400
+Remember, we use the letter k for
+the number of groups we ask for.
+
+9
+00:00:33,850 --> 00:00:38,230
+Imagine putting all six stations
+into one group with a single centre.
+
+10
+00:00:38,680 --> 00:00:42,640
+Some stations would be close to that
+centre, while others would be far away.
+
+11
+00:00:43,090 --> 00:00:47,530
+Adding another centre gives stations
+a chance to belong to a closer group.
+
+12
+00:00:47,980 --> 00:00:50,790
+But how much does each
+additional centre actually help?
+
+13
+00:00:51,240 --> 00:00:53,187
+We can answer this using inertia,
+
+14
+00:00:53,187 --> 00:00:57,140
+our total squared distance from
+stations to their assigned centres.
+
+15
+00:00:57,590 --> 00:01:02,830
+Smaller inertia means the stations are
+gathered more closely around their centres.
+
+16
+00:01:03,280 --> 00:01:05,870
+Let's start with one
+group, so k equals one.
+
+17
+00:01:06,320 --> 00:01:10,410
+All six stations share thirty
+departures and fifteen returns.
+
+18
+00:01:10,860 --> 00:01:13,630
+Divide each total by six to
+find the group's centre.
+
+19
+00:01:14,080 --> 00:01:17,860
+The centre sits at five departures
+and two point five returns.
+
+20
+00:01:18,310 --> 00:01:21,880
+Draw the lines from all six
+stations to this single centre.
+
+21
+00:01:22,330 --> 00:01:27,000
+Add their squared distances to get an
+inertia of seventy-five point five.
+
+22
+00:01:27,450 --> 00:01:30,800
+Now try two groups, using the
+best grouping we can find.
+
+23
+00:01:31,250 --> 00:01:37,270
+Stations A, B and C form one group,
+while D, E and F form another.
+
+24
+00:01:37,720 --> 00:01:41,183
+Their centres sit at two
+departures and two returns,
+
+25
+00:01:41,183 --> 00:01:43,780
+and eight departures and three returns.
+
+26
+00:01:44,230 --> 00:01:47,220
+Look at how much shorter most of
+our connecting lines have become.
+
+27
+00:01:47,670 --> 00:01:50,930
+The blue group's squared
+distances add up to four.
+
+28
+00:01:51,380 --> 00:01:54,890
+The orange group's squared
+distances add up to sixteen.
+
+29
+00:01:55,340 --> 00:01:57,700
+Together, they give an inertia of twenty.
+
+30
+00:01:58,150 --> 00:02:02,600
+Adding that second group reduced our
+inertia by fifty-five point five.
+
+31
+00:02:03,050 --> 00:02:04,560
+Now try three groups.
+
+32
+00:02:05,010 --> 00:02:09,850
+A, B and C stay together, while
+D and E form a separate group.
+
+33
+00:02:10,300 --> 00:02:13,400
+Station F gets its own
+group and its own centre.
+
+34
+00:02:13,850 --> 00:02:18,380
+The first group's inertia is four,
+and the second group's inertia is one.
+
+35
+00:02:18,830 --> 00:02:23,070
+F sits directly on its centre,
+so its inertia is zero.
+
+36
+00:02:23,520 --> 00:02:27,020
+Together, our three groups
+give an inertia of five.
+
+37
+00:02:27,470 --> 00:02:31,040
+Adding the third group reduced
+our inertia by another fifteen.
+
+38
+00:02:31,490 --> 00:02:38,460
+Now try four groups: A and B together,
+C alone, D and E together, and F alone.
+
+39
+00:02:38,910 --> 00:02:43,090
+Our inertia falls from five to
+two, an improvement of only three.
+
+40
+00:02:43,540 --> 00:02:46,750
+With five groups, our inertia
+falls from two to one.
+
+41
+00:02:47,200 --> 00:02:53,000
+With six groups, every station has its
+own centre, and our inertia becomes zero.
+
+42
+00:02:53,450 --> 00:02:56,530
+Let's draw a graph showing the
+results of these six choices.
+
+43
+00:02:56,980 --> 00:03:00,400
+Along the bottom, show the number
+of groups, from one to six.
+
+44
+00:03:00,850 --> 00:03:04,810
+Up the side, show the smallest
+inertia we found for each choice.
+
+45
+00:03:05,260 --> 00:03:09,070
+Connect the six points to see how
+our error changes as we add groups.
+
+46
+00:03:09,520 --> 00:03:13,150
+The line falls sharply at first,
+then becomes much flatter.
+
+47
+00:03:13,600 --> 00:03:18,150
+To measure each improvement, subtract the
+new inertia from the previous inertia.
+
+48
+00:03:18,600 --> 00:03:24,380
+Our improvements were fifty-five point
+five, fifteen, three, one, and one.
+
+49
+00:03:24,830 --> 00:03:27,990
+Notice how little we gain from
+adding more groups after the third.
+
+50
+00:03:28,440 --> 00:03:31,210
+The bend in this line looks
+a little like a bent arm.
+
+51
+00:03:31,660 --> 00:03:35,910
+We call this bend the elbow, and looking
+for it is called the elbow method.
+
+52
+00:03:36,360 --> 00:03:41,850
+The elbow helps us choose a useful number
+of groups without adding unnecessary ones.
+
+53
+00:03:42,300 --> 00:03:46,190
+For our bicycle stations, three
+groups would be a reasonable choice.
+
+54
+00:03:46,640 --> 00:03:47,320
+Be careful:
+
+55
+00:03:47,320 --> 00:03:52,141
+choosing six groups gives zero error but
+tells us nothing about which stations
+
+56
+00:03:52,141 --> 00:03:53,130
+belong together.
+
+57
+00:03:53,580 --> 00:03:55,969
+Also, some graphs have no clear elbow,
+
+58
+00:03:55,969 --> 00:03:59,740
+so we must consider what makes
+sense for our real situation.
+
+59
+00:04:00,190 --> 00:04:00,750
+Remember:
+
+60
+00:04:00,750 --> 00:04:05,913
+choose a number of groups that gives a
+useful reduction in error without making the
+
+61
+00:04:05,913 --> 00:04:08,090
+grouping unnecessarily complicated.

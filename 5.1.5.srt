@@ -1,0 +1,261 @@
+1
+00:00:00,800 --> 00:00:04,310
+At the end of the day, a batch
+of ten tickets is closed.
+
+2
+00:00:04,760 --> 00:00:08,180
+Exactly three of them were
+urgent. The other seven were not.
+
+3
+00:00:08,630 --> 00:00:13,800
+An auditor checks the work. She picks two
+tickets at random, two different ones.
+
+4
+00:00:14,250 --> 00:00:17,710
+She asks: what is the chance that
+both of my tickets are urgent?
+
+5
+00:00:18,160 --> 00:00:21,880
+Let's lay out the ten cards:
+three orange, seven blue.
+
+6
+00:00:22,330 --> 00:00:26,840
+She picks one card. It is not put back.
+Then she picks a second card from the rest.
+
+7
+00:00:27,290 --> 00:00:30,920
+Picking without putting back is
+called sampling without replacement.
+
+8
+00:00:31,370 --> 00:00:34,998
+First, count all the possible
+pairs. That is ten choose two,
+
+9
+00:00:34,998 --> 00:00:36,570
+from the counting lessons.
+
+10
+00:00:37,020 --> 00:00:42,430
+Ten choose two is forty-five pairs. That
+is every way to pick two different cards.
+
+11
+00:00:42,880 --> 00:00:45,190
+Now count the pairs where
+both cards are orange.
+
+12
+00:00:45,640 --> 00:00:50,300
+There are three orange cards, so
+three choose two: three pairs.
+
+13
+00:00:50,750 --> 00:00:54,470
+So the chance is three out of
+forty-five, which is one in fifteen.
+
+14
+00:00:54,920 --> 00:00:57,250
+Let's check it step by
+step, one draw at a time.
+
+15
+00:00:57,700 --> 00:01:02,030
+First draw: three orange cards
+out of ten. Chance three tenths.
+
+16
+00:01:02,480 --> 00:01:07,520
+Second draw: one orange card is gone.
+Two orange are left, out of nine cards.
+
+17
+00:01:07,970 --> 00:01:09,050
+Chance two ninths.
+
+18
+00:01:09,500 --> 00:01:14,366
+Three tenths times two ninths makes six
+ninetieths, which is one in fifteen.
+
+19
+00:01:14,366 --> 00:01:15,390
+The same answer.
+
+20
+00:01:15,840 --> 00:01:19,272
+Now exactly one orange card.
+Pick one of the three orange,
+
+21
+00:01:19,272 --> 00:01:20,810
+and one of the seven blue.
+
+22
+00:01:21,260 --> 00:01:25,658
+Three times seven is twenty-one
+pairs. Twenty-one out of forty-five,
+
+23
+00:01:25,658 --> 00:01:27,340
+which is seven in fifteen.
+
+24
+00:01:27,790 --> 00:01:31,910
+And no orange card: seven choose
+two is also twenty-one pairs.
+
+25
+00:01:32,360 --> 00:01:36,707
+Check: three plus twenty-one plus
+twenty-one makes forty-five.
+
+26
+00:01:36,707 --> 00:01:38,600
+Every pair is counted once.
+
+27
+00:01:39,050 --> 00:01:45,220
+On average, the audit finds two times three
+tenths: zero point six urgent tickets.
+
+28
+00:01:45,670 --> 00:01:49,190
+These chances are called the
+hypergeometric distribution.
+
+29
+00:01:49,640 --> 00:01:54,190
+It counts yeses when you draw from a small
+fixed batch, without putting cards back.
+
+30
+00:01:54,640 --> 00:01:59,910
+It needs three numbers: the batch size,
+here ten; the number of yeses in it,
+
+31
+00:01:59,910 --> 00:02:03,100
+here three; and the number
+you draw, here two.
+
+32
+00:02:03,550 --> 00:02:06,984
+The short version, in words:
+the number of good pairs,
+
+33
+00:02:06,984 --> 00:02:09,210
+divided by the number of all pairs.
+
+34
+00:02:09,660 --> 00:02:12,867
+On screen, four letters
+appear: the three numbers,
+
+35
+00:02:12,867 --> 00:02:15,240
+plus the count of yeses we ask about.
+
+36
+00:02:15,690 --> 00:02:21,230
+Big N is the batch size, ten. Big
+K is the yeses in the batch, three.
+
+37
+00:02:21,680 --> 00:02:27,650
+Small n is the number drawn, two.
+Small k is the yeses we want, here two.
+
+38
+00:02:28,100 --> 00:02:31,182
+The chance is: big K choose small k,
+
+39
+00:02:31,182 --> 00:02:35,720
+times big N minus big K
+choose small n minus small k.
+
+40
+00:02:36,170 --> 00:02:39,180
+Then divide by big N choose small n.
+
+41
+00:02:39,630 --> 00:02:43,223
+Read it: ways to pick the yeses,
+times ways to pick the nos,
+
+42
+00:02:43,223 --> 00:02:44,780
+over all the ways to pick.
+
+43
+00:02:45,230 --> 00:02:48,670
+What is it for? Audits,
+quality checks, and lotteries.
+
+44
+00:02:49,120 --> 00:02:53,250
+Whenever you inspect a few items from a
+small batch, and do not put them back.
+
+45
+00:02:53,700 --> 00:02:57,900
+Here is the common trap. It is tempting
+to use the binomial from lesson two.
+
+46
+00:02:58,350 --> 00:03:01,520
+Three tenths times three tenths
+gives nine in a hundred.
+
+47
+00:03:01,970 --> 00:03:04,390
+But that pretends the first
+orange card was put back.
+
+48
+00:03:04,840 --> 00:03:09,280
+It was not. After one orange card
+is taken, only two of nine remain.
+
+49
+00:03:09,730 --> 00:03:14,580
+So the true chance, one in fifteen,
+about seven in a hundred, is lower.
+
+50
+00:03:15,030 --> 00:03:18,258
+With a huge batch, one card
+hardly changes the mix,
+
+51
+00:03:18,258 --> 00:03:20,980
+and the two answers
+become almost the same.
+
+52
+00:03:21,430 --> 00:03:24,989
+In the next lesson, we count
+tickets that arrive during one hour,
+
+53
+00:03:24,989 --> 00:03:27,070
+with no fixed number of trials at all.
+
+54
+00:03:27,520 --> 00:03:28,571
+In one sentence:
+
+55
+00:03:28,571 --> 00:03:34,020
+the hypergeometric counts yeses drawn
+without replacement from a small fixed batch.

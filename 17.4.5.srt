@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:05,170
+Imagine you work for a railway team that
+wants to predict platform temperatures.
+
+2
+00:00:05,620 --> 00:00:09,730
+You want to know how warm Central station
+will be during the next twenty minutes.
+
+3
+00:00:10,180 --> 00:00:13,410
+A sensor at Central measures the
+temperature every ten minutes.
+
+4
+00:00:13,860 --> 00:00:16,990
+At nine o'clock, the temperature
+is twenty-one degrees.
+
+5
+00:00:17,440 --> 00:00:20,980
+At nine ten, the temperature
+is twenty-two degrees.
+
+6
+00:00:21,430 --> 00:00:24,950
+At nine twenty, the temperature
+is twenty-one degrees again.
+
+7
+00:00:25,400 --> 00:00:29,100
+Let's place these three readings on
+a line, in the order they arrive.
+
+8
+00:00:29,550 --> 00:00:32,910
+A group of numbers in a particular
+order is called a sequence.
+
+9
+00:00:33,360 --> 00:00:36,760
+We want to use this sequence to
+predict the next two temperatures.
+
+10
+00:00:37,200 --> 00:00:41,110
+To work with smaller numbers, we
+subtract twenty from each reading.
+
+11
+00:00:41,560 --> 00:00:45,430
+Our sequence now contains
+one, two and one.
+
+12
+00:00:45,880 --> 00:00:51,110
+Imagine someone reads a short story and
+remembers its most important information.
+
+13
+00:00:51,560 --> 00:00:54,840
+They can then use that information
+to say what happens next.
+
+14
+00:00:55,290 --> 00:00:57,280
+Our network works in a similar way.
+
+15
+00:00:57,730 --> 00:01:03,200
+Let's draw two groups of connected circles,
+one for reading and one for predicting.
+
+16
+00:01:03,650 --> 00:01:08,558
+The first group reads the three numbers
+and carries information from one reading to
+
+17
+00:01:08,558 --> 00:01:09,090
+the next.
+
+18
+00:01:09,540 --> 00:01:11,750
+This part of the network
+is called the encoder.
+
+19
+00:01:12,200 --> 00:01:16,160
+The number it carries from one reading
+to the next is called the hidden state.
+
+20
+00:01:16,610 --> 00:01:19,590
+Our encoder starts with
+a hidden state of zero.
+
+21
+00:01:20,040 --> 00:01:25,310
+For each reading, the encoder keeps half
+of the old state and adds the new number.
+
+22
+00:01:25,760 --> 00:01:27,850
+The first reading brings the number one.
+
+23
+00:01:28,300 --> 00:01:30,120
+Half of zero is zero.
+
+24
+00:01:30,580 --> 00:01:33,260
+Zero plus one gives us a new state of one.
+
+25
+00:01:33,710 --> 00:01:35,940
+The second reading brings the number two.
+
+26
+00:01:36,390 --> 00:01:39,780
+Half of the old state, one,
+gives us zero point five.
+
+27
+00:01:40,230 --> 00:01:44,750
+Zero point five plus two gives us
+a new state of two point five.
+
+28
+00:01:45,200 --> 00:01:47,140
+The third reading brings the number one.
+
+29
+00:01:47,590 --> 00:01:50,540
+Half of two point five
+gives us one point two five.
+
+30
+00:01:50,990 --> 00:01:54,240
+One point two five plus one
+gives us two point two five.
+
+31
+00:01:54,690 --> 00:01:59,500
+The encoder now holds two point two five
+as its summary of the earlier readings.
+
+32
+00:01:59,950 --> 00:02:04,050
+We pass this number along a line to
+the second group of connected circles.
+
+33
+00:02:04,500 --> 00:02:07,860
+This group uses the summary
+to produce a new sequence.
+
+34
+00:02:08,310 --> 00:02:10,440
+This part of the network
+is called the decoder.
+
+35
+00:02:10,890 --> 00:02:16,190
+In our small example, the decoder has
+its own fixed rule: add one at each step.
+
+36
+00:02:16,640 --> 00:02:20,680
+The decoder starts with the encoder's
+final state, two point two five.
+
+37
+00:02:21,130 --> 00:02:23,600
+Adding one gives us three point two five.
+
+38
+00:02:24,050 --> 00:02:26,180
+This is our first prediction
+about the future.
+
+39
+00:02:26,630 --> 00:02:29,940
+We add twenty again to return to
+the original temperature scale.
+
+40
+00:02:30,390 --> 00:02:34,860
+Our prediction for nine thirty is
+twenty-three point two five degrees.
+
+41
+00:02:35,310 --> 00:02:39,237
+Now the decoder uses its own
+prediction, three point two five,
+
+42
+00:02:39,237 --> 00:02:41,010
+as its next starting number.
+
+43
+00:02:41,460 --> 00:02:44,170
+Adding one again gives
+us four point two five.
+
+44
+00:02:44,620 --> 00:02:45,902
+After adding twenty,
+
+45
+00:02:45,902 --> 00:02:50,260
+our prediction for nine forty is
+twenty-four point two five degrees.
+
+46
+00:02:50,710 --> 00:02:54,270
+We now have two future predictions
+from three earlier readings.
+
+47
+00:02:54,720 --> 00:02:56,239
+When the later readings arrive,
+
+48
+00:02:56,239 --> 00:02:59,080
+we can compare our predictions
+with the real temperatures.
+
+49
+00:02:59,530 --> 00:03:03,500
+At nine thirty, the real
+temperature is twenty-three degrees.
+
+50
+00:03:03,950 --> 00:03:07,550
+At nine forty, the real
+temperature is twenty-four degrees.
+
+51
+00:03:08,000 --> 00:03:11,470
+Both predictions are slightly
+higher than the real temperatures.
+
+52
+00:03:11,920 --> 00:03:14,430
+Let's write our two
+rules in short formulas.
+
+53
+00:03:14,880 --> 00:03:18,860
+Encoder state equals half the
+old state, plus the new reading.
+
+54
+00:03:19,310 --> 00:03:23,140
+Next prediction equals the
+previous decoder number, plus one.
+
+55
+00:03:23,590 --> 00:03:27,770
+A network that reads one sequence
+and produces another is called a
+
+56
+00:03:27,770 --> 00:03:29,480
+sequence-to-sequence model.
+
+57
+00:03:29,930 --> 00:03:34,368
+These models help us predict several
+future readings from a history of earlier
+
+58
+00:03:34,368 --> 00:03:34,880
+readings.
+
+59
+00:03:35,330 --> 00:03:40,492
+But an error in one prediction can affect
+the next one when the decoder uses its own
+
+60
+00:03:40,492 --> 00:03:41,230
+predictions.
+
+61
+00:03:41,680 --> 00:03:46,410
+Real models learn more complex rules during
+training instead of always adding one.
+
+62
+00:03:46,860 --> 00:03:49,355
+Remember: the encoder reads the past,
+
+63
+00:03:49,355 --> 00:03:53,400
+and the decoder uses that
+information to predict the future.

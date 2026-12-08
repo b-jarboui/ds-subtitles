@@ -1,0 +1,264 @@
+1
+00:00:00,800 --> 00:00:05,320
+Imagine you want one typical rent
+for five apartments of the same size.
+
+2
+00:00:05,770 --> 00:00:09,440
+Can one unusually high listing
+pull your estimate too far?
+
+3
+00:00:09,890 --> 00:00:12,970
+Put the five asking rents on
+a line marked in dollars.
+
+4
+00:00:13,420 --> 00:00:16,130
+The four regular rents sit
+close together on the line.
+
+5
+00:00:16,580 --> 00:00:19,880
+Read their labels: one thousand
+three hundred and twenty,
+
+6
+00:00:19,880 --> 00:00:22,080
+then two at one thousand four hundred.
+
+7
+00:00:22,530 --> 00:00:26,190
+The fourth regular rent is one thousand
+four hundred and eighty dollars.
+
+8
+00:00:26,640 --> 00:00:29,760
+The fifth rent is one thousand
+eight hundred dollars.
+
+9
+00:00:30,210 --> 00:00:33,561
+Put a marker at one thousand
+four hundred and eighty dollars,
+
+10
+00:00:33,561 --> 00:00:34,880
+the average of all five.
+
+11
+00:00:35,330 --> 00:00:39,300
+The average is the guess that makes
+the total of the squared gaps smallest.
+
+12
+00:00:39,750 --> 00:00:42,730
+A squared gap is a gap
+multiplied by itself.
+
+13
+00:00:43,180 --> 00:00:45,990
+Each listing pulls the
+marker toward its own rent.
+
+14
+00:00:46,440 --> 00:00:50,260
+Picture a handle that limits
+how hard any listing can pull.
+
+15
+00:00:50,710 --> 00:00:53,700
+Set that limit at one hundred
+and twenty dollars of gap.
+
+16
+00:00:54,150 --> 00:00:57,170
+Up to that limit, a listing
+pulls by its full gap.
+
+17
+00:00:57,620 --> 00:01:00,450
+Beyond the limit, its pull
+stays at one hundred and twenty.
+
+18
+00:01:00,900 --> 00:01:02,980
+The score we want to make
+small is called a loss.
+
+19
+00:01:03,430 --> 00:01:06,830
+Add the loss for each listing
+to get the total loss.
+
+20
+00:01:07,280 --> 00:01:11,910
+For a gap within the limit, multiply
+the gap by itself and take half.
+
+21
+00:01:12,360 --> 00:01:16,690
+Beyond the limit, the loss grows by a
+fixed amount per extra dollar of gap.
+
+22
+00:01:17,140 --> 00:01:18,980
+This score is called Huber loss.
+
+23
+00:01:19,430 --> 00:01:22,510
+Let's move the marker in
+rounds, using the capped pulls.
+
+24
+00:01:22,960 --> 00:01:25,855
+At one thousand four
+hundred and eighty dollars,
+
+25
+00:01:25,855 --> 00:01:28,870
+the total loss is forty-nine
+thousand six hundred.
+
+26
+00:01:29,320 --> 00:01:33,410
+At this guess, the high listing is three
+hundred and twenty dollars to the right.
+
+27
+00:01:33,860 --> 00:01:36,430
+The cap cuts its pull to one
+hundred and twenty dollars.
+
+28
+00:01:36,880 --> 00:01:40,310
+The four other pulls add to two
+hundred and eighty dollars to the left.
+
+29
+00:01:40,760 --> 00:01:45,166
+Subtract the pull to the right to get a
+combined pull of one hundred and sixty
+
+30
+00:01:45,166 --> 00:01:45,900
+dollars left.
+
+31
+00:01:46,350 --> 00:01:49,710
+For this example, move by one
+quarter of that combined pull.
+
+32
+00:01:50,160 --> 00:01:52,494
+That moves the marker forty dollars left,
+
+33
+00:01:52,494 --> 00:01:55,170
+to one thousand four
+hundred and forty dollars.
+
+34
+00:01:55,620 --> 00:01:58,840
+The loss drops to forty-five
+thousand six hundred.
+
+35
+00:01:59,290 --> 00:02:00,214
+At the new guess,
+
+36
+00:02:00,214 --> 00:02:04,290
+the four regular listings together pull
+one hundred and sixty dollars left.
+
+37
+00:02:04,740 --> 00:02:07,690
+The high listing still pulls one
+hundred and twenty dollars right.
+
+38
+00:02:08,140 --> 00:02:10,640
+The combined pull is forty dollars left.
+
+39
+00:02:11,090 --> 00:02:14,950
+Take one quarter again, so the
+marker moves ten dollars left.
+
+40
+00:02:15,400 --> 00:02:18,690
+The next guess is one thousand
+four hundred and thirty dollars.
+
+41
+00:02:19,140 --> 00:02:22,460
+The loss drops again, to
+forty-five thousand four hundred.
+
+42
+00:02:22,910 --> 00:02:23,632
+At this guess,
+
+43
+00:02:23,632 --> 00:02:27,550
+the four regular listings together pull
+one hundred and twenty dollars left.
+
+44
+00:02:28,000 --> 00:02:30,700
+The high listing pulls one
+hundred and twenty dollars right.
+
+45
+00:02:31,150 --> 00:02:33,520
+The pulls balance, so
+the marker stays there.
+
+46
+00:02:33,970 --> 00:02:37,360
+On the loss chart, the points
+step down and then stay level.
+
+47
+00:02:37,810 --> 00:02:39,470
+Now read the loss rule in short.
+
+48
+00:02:39,920 --> 00:02:43,440
+Inside the limit, Huber loss
+equals half the squared gap.
+
+49
+00:02:43,890 --> 00:02:48,370
+Outside the limit, multiply one hundred
+and twenty by the gap minus sixty.
+
+50
+00:02:48,820 --> 00:02:52,060
+Here gap means distance in
+dollars in either direction.
+
+51
+00:02:52,510 --> 00:02:56,650
+Fitting with a rule that limits extreme
+pulls is called robust regression.
+
+52
+00:02:57,100 --> 00:03:01,320
+Use it when an extreme rent could pull
+the fitted value away from the main group.
+
+53
+00:03:01,770 --> 00:03:05,350
+The high price could be real even
+if we give the listing less pull.
+
+54
+00:03:05,800 --> 00:03:11,126
+Huber loss limits the pull of large gaps so
+one extreme rent has less power over the
+
+55
+00:03:11,126 --> 00:03:11,380
+fit.

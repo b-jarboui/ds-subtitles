@@ -1,0 +1,268 @@
+1
+00:00:00,800 --> 00:00:04,213
+The library adds its help
+archive to the assistant:
+
+2
+00:00:04,213 --> 00:00:06,890
+one thousand two hundred short passages.
+
+3
+00:00:07,340 --> 00:00:09,770
+A passage is one short piece of text.
+
+4
+00:00:10,220 --> 00:00:14,760
+Each passage already has its meaning
+arrow, like the pages in the last lesson.
+
+5
+00:00:15,210 --> 00:00:16,636
+When a question arrives,
+
+6
+00:00:16,636 --> 00:00:20,320
+dense retrieval compares its
+arrow with every passage's arrow.
+
+7
+00:00:20,770 --> 00:00:25,470
+A comparison is one multiply-and-add
+score, like the ones we just computed.
+
+8
+00:00:25,920 --> 00:00:30,300
+That is one thousand two hundred
+comparisons for every single question.
+
+9
+00:00:30,750 --> 00:00:35,060
+For a big library with millions of
+passages, this would be far too slow.
+
+10
+00:00:35,510 --> 00:00:39,448
+Think of a bookshop. To find a
+cookbook, you do not check every book.
+
+11
+00:00:39,448 --> 00:00:41,160
+You walk to the cooking shelf.
+
+12
+00:00:41,610 --> 00:00:43,270
+Let's do the same with our arrows.
+
+13
+00:00:43,720 --> 00:00:47,820
+Before any question arrives, we sort
+the passages into twelve groups.
+
+14
+00:00:48,270 --> 00:00:53,147
+A clustering method does this. Clustering
+means putting similar points together,
+
+15
+00:00:53,147 --> 00:00:55,890
+here arrows that point
+in similar directions.
+
+16
+00:00:56,340 --> 00:00:59,590
+Each group holds one hundred
+passages with similar meanings.
+
+17
+00:01:00,040 --> 00:01:04,770
+Each group gets a centre: the average of
+its arrows, like a sign above a shelf.
+
+18
+00:01:05,220 --> 00:01:09,450
+The groups and centres are built
+once, and reused for every question.
+
+19
+00:01:09,900 --> 00:01:11,160
+Now a question arrives.
+
+20
+00:01:11,610 --> 00:01:15,155
+Step one: compare the question
+with the twelve centres only.
+
+21
+00:01:15,155 --> 00:01:16,750
+That is twelve comparisons.
+
+22
+00:01:17,200 --> 00:01:20,050
+Step two: pick the two closest groups.
+
+23
+00:01:20,500 --> 00:01:24,643
+Step three: compare the question with
+the passages in those two groups.
+
+24
+00:01:24,643 --> 00:01:26,510
+That is two hundred comparisons.
+
+25
+00:01:26,960 --> 00:01:31,470
+In total, twelve plus two hundred:
+two hundred and twelve comparisons.
+
+26
+00:01:31,920 --> 00:01:35,710
+Instead of one thousand two hundred.
+That is fewer than one in five.
+
+27
+00:01:36,160 --> 00:01:37,350
+But is the answer still right?
+
+28
+00:01:37,800 --> 00:01:42,670
+Sometimes the truly closest passage sits
+in a third group, just across the border.
+
+29
+00:01:43,120 --> 00:01:44,950
+Then we never look at it, and we miss it.
+
+30
+00:01:45,400 --> 00:01:50,452
+Let's test it on one hundred questions
+where we already know the truly closest
+
+31
+00:01:50,452 --> 00:01:50,970
+passage.
+
+32
+00:01:51,420 --> 00:01:54,930
+With two groups searched, we find
+it ninety times out of one hundred.
+
+33
+00:01:55,380 --> 00:02:00,090
+The share of times we find it is called
+recall. Here, recall is ninety percent.
+
+34
+00:02:00,540 --> 00:02:02,630
+Now search three groups instead of two.
+
+35
+00:02:03,080 --> 00:02:06,868
+Twelve plus three hundred: three
+hundred and twelve comparisons,
+
+36
+00:02:06,868 --> 00:02:08,940
+about a quarter of the full search.
+
+37
+00:02:09,390 --> 00:02:12,050
+Recall rises to ninety-seven percent.
+
+38
+00:02:12,500 --> 00:02:16,700
+And if we search all twelve groups?
+Twelve plus one thousand two hundred.
+
+39
+00:02:17,150 --> 00:02:19,331
+That is more work than the plain search,
+
+40
+00:02:19,331 --> 00:02:21,840
+just to reach a recall
+of one hundred percent.
+
+41
+00:02:22,290 --> 00:02:24,580
+So the number of groups
+you open works like a dial.
+
+42
+00:02:25,030 --> 00:02:31,790
+Open more groups: slower, but fewer misses.
+Open fewer: faster, but more misses.
+
+43
+00:02:32,240 --> 00:02:36,427
+Finding the closest arrows exactly
+is called nearest neighbor search.
+
+44
+00:02:36,427 --> 00:02:38,430
+Neighbors are the closest points.
+
+45
+00:02:38,880 --> 00:02:41,837
+Finding them almost always,
+with much less work,
+
+46
+00:02:41,837 --> 00:02:44,670
+is called approximate
+nearest neighbor search.
+
+47
+00:02:45,120 --> 00:02:48,660
+Approximate means close,
+but not guaranteed exact.
+
+48
+00:02:49,110 --> 00:02:54,380
+In words: work is the number of centres,
+plus the passages in the groups you open.
+
+49
+00:02:54,830 --> 00:02:59,390
+And recall is the number of questions
+where the true best passage was found,
+
+50
+00:02:59,390 --> 00:03:00,890
+divided by all questions.
+
+51
+00:03:01,340 --> 00:03:02,727
+This is what it is for:
+
+52
+00:03:02,727 --> 00:03:07,130
+searching huge collections fast enough
+to answer while the visitor waits.
+
+53
+00:03:07,580 --> 00:03:12,830
+Here is a common trap. Speed is easy
+to see. Missed passages are not.
+
+54
+00:03:13,280 --> 00:03:15,618
+A missed passage does not show an error.
+
+55
+00:03:15,618 --> 00:03:18,890
+The assistant just answers
+from the second-best passage.
+
+56
+00:03:19,340 --> 00:03:23,420
+So always measure recall on test
+questions before you turn the dial down.
+
+57
+00:03:23,870 --> 00:03:29,154
+In one sentence: approximate nearest neighbor
+search checks only the closest groups,
+
+58
+00:03:29,154 --> 00:03:31,670
+trading a few misses for much less work.

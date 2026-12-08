@@ -1,0 +1,298 @@
+1
+00:00:00,800 --> 00:00:03,470
+The desk has two staff
+members for urgent tickets.
+
+2
+00:00:03,920 --> 00:00:06,581
+The manager asks: in
+the next five tickets,
+
+3
+00:00:06,581 --> 00:00:09,490
+what is the chance that
+exactly two are urgent?
+
+4
+00:00:09,940 --> 00:00:13,880
+Each ticket is urgent with a chance
+of one in five, like before.
+
+5
+00:00:14,330 --> 00:00:16,505
+And the tickets do not affect each other.
+
+6
+00:00:16,505 --> 00:00:19,210
+One urgent ticket tells
+you nothing about the next.
+
+7
+00:00:19,660 --> 00:00:23,717
+So the five tickets are five Bernoulli
+trials, from the last lesson,
+
+8
+00:00:23,717 --> 00:00:24,910
+all with the same p.
+
+9
+00:00:25,360 --> 00:00:28,800
+Let's lay out five empty card
+slots, for the five tickets.
+
+10
+00:00:29,250 --> 00:00:33,603
+Here is one way to get exactly two
+urgent: the first two are urgent,
+
+11
+00:00:33,603 --> 00:00:35,140
+the other three are not.
+
+12
+00:00:35,590 --> 00:00:38,490
+Its chance is a product, because
+the tickets are independent.
+
+13
+00:00:38,940 --> 00:00:44,700
+One fifth, times one fifth, times four
+fifths, times four fifths, times four fifths.
+
+14
+00:00:45,150 --> 00:00:50,090
+On top, one times one times four times
+four times four makes sixty-four.
+
+15
+00:00:50,540 --> 00:00:51,187
+Underneath,
+
+16
+00:00:51,187 --> 00:00:55,949
+five times five times five times five
+times five makes three thousand one hundred
+
+17
+00:00:55,949 --> 00:00:56,890
+and twenty-five.
+
+18
+00:00:57,340 --> 00:01:01,781
+So this one order has a chance of sixty-four
+out of three thousand one hundred and
+
+19
+00:01:01,781 --> 00:01:03,730
+twenty-five, about two in a hundred.
+
+20
+00:01:04,180 --> 00:01:07,060
+But the two urgent tickets
+could sit in other slots.
+
+21
+00:01:07,510 --> 00:01:12,050
+Urgent in slots one and three. Or
+one and four. Or four and five.
+
+22
+00:01:12,500 --> 00:01:16,650
+How many orders are there? We must choose
+which two of the five slots are urgent.
+
+23
+00:01:17,100 --> 00:01:20,350
+In the counting lessons, this
+was called five choose two.
+
+24
+00:01:20,800 --> 00:01:25,270
+Five choose two is ten. Here are
+all ten orders, one row each.
+
+25
+00:01:25,720 --> 00:01:30,920
+Every order has the same chance, because
+it has two urgent and three calm tickets.
+
+26
+00:01:31,370 --> 00:01:35,500
+So we add ten equal pieces: ten
+times about two in a hundred.
+
+27
+00:01:35,950 --> 00:01:41,030
+The answer is about twenty in a hundred.
+Exactly, zero point two zero four eight.
+
+28
+00:01:41,480 --> 00:01:45,430
+So exactly two urgent tickets
+happen about one time in five.
+
+29
+00:01:45,880 --> 00:01:49,650
+We can do the same for every
+count, from zero to five.
+
+30
+00:01:50,100 --> 00:01:53,030
+Zero urgent: about
+thirty-three in a hundred.
+
+31
+00:01:53,480 --> 00:01:57,710
+One urgent: about forty-one in a
+hundred. This is the most likely count.
+
+32
+00:01:58,160 --> 00:02:00,500
+Two urgent: about twenty in a hundred.
+
+33
+00:02:00,950 --> 00:02:03,100
+Three urgent: about five in a hundred.
+
+34
+00:02:03,550 --> 00:02:07,620
+Four or five urgent: less than
+one in a hundred together.
+
+35
+00:02:08,070 --> 00:02:11,380
+Here are the six bars. Together
+they add up to one whole.
+
+36
+00:02:11,830 --> 00:02:15,400
+This pattern of chances is called
+the binomial distribution.
+
+37
+00:02:15,850 --> 00:02:21,910
+Binomial comes from words meaning two names:
+each trial has two outcomes, yes or no.
+
+38
+00:02:22,360 --> 00:02:27,933
+It needs two numbers. n is the number of
+trials, here five. p is the chance of yes,
+
+39
+00:02:27,933 --> 00:02:28,940
+here one fifth.
+
+40
+00:02:29,390 --> 00:02:33,480
+Where do the bars balance? This
+balance point is the expected value.
+
+41
+00:02:33,930 --> 00:02:39,100
+It is n times p: five times one
+fifth, which is one urgent ticket.
+
+42
+00:02:39,550 --> 00:02:42,170
+Now the short version of
+what we did, in one line.
+
+43
+00:02:42,620 --> 00:02:45,210
+Let k be the number of
+yeses we want, here two.
+
+44
+00:02:45,660 --> 00:02:50,170
+p to the power k means p
+multiplied by itself k times.
+
+45
+00:02:50,620 --> 00:02:56,114
+The chance of k yeses equals: n
+choose k, times p to the power k,
+
+46
+00:02:56,114 --> 00:02:59,580
+times one minus p to the power n minus k.
+
+47
+00:03:00,030 --> 00:03:03,759
+Read it: the number of orders,
+times the chance of the yeses,
+
+48
+00:03:03,759 --> 00:03:05,470
+times the chance of the nos.
+
+49
+00:03:05,920 --> 00:03:10,590
+Here: ten, times one fifth twice,
+times four fifths three times.
+
+50
+00:03:11,040 --> 00:03:13,730
+That gives zero point two
+zero four eight again.
+
+51
+00:03:14,180 --> 00:03:18,590
+What is it for? It counts successes
+in a fixed number of yes-or-no tries.
+
+52
+00:03:19,040 --> 00:03:24,140
+Buyers among visitors, faulty parts in
+a box, patients who recover in a trial.
+
+53
+00:03:24,590 --> 00:03:29,460
+The manager learns that two urgent tickets
+in five happen often enough to plan for.
+
+54
+00:03:29,910 --> 00:03:33,380
+Here is a common trap. The
+binomial needs three things.
+
+55
+00:03:33,830 --> 00:03:36,916
+A fixed number of trials,
+the same chance each time,
+
+56
+00:03:36,916 --> 00:03:39,350
+and trials that do not affect each other.
+
+57
+00:03:39,800 --> 00:03:43,026
+If urgent tickets come in
+bursts, say during a power cut,
+
+58
+00:03:43,026 --> 00:03:44,780
+the trials are not independent.
+
+59
+00:03:45,230 --> 00:03:47,540
+Then the binomial gives the wrong chances.
+
+60
+00:03:47,990 --> 00:03:52,544
+In the next lesson, we stop fixing
+the number of tickets and ask instead:
+
+61
+00:03:52,544 --> 00:03:54,790
+how long until the first urgent one?
+
+62
+00:03:55,240 --> 00:04:00,390
+In one sentence: the binomial counts
+yeses in n independent trials,
+
+63
+00:04:00,390 --> 00:04:01,850
+each with chance p.

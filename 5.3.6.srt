@@ -1,0 +1,251 @@
+1
+00:00:00,800 --> 00:00:01,356
+Last time,
+
+2
+00:00:01,356 --> 00:00:05,530
+the pile of batch means for four parcels
+had a width of about five minutes.
+
+3
+00:00:05,980 --> 00:00:09,363
+The depot wonders: if we check
+more parcels each morning,
+
+4
+00:00:09,363 --> 00:00:11,500
+how much narrower does the pile get?
+
+5
+00:00:11,950 --> 00:00:13,788
+Let's start with single parcels.
+
+6
+00:00:13,788 --> 00:00:16,890
+Their delays have a standard
+deviation of ten minutes.
+
+7
+00:00:17,340 --> 00:00:21,549
+Remember, standard deviation is
+the typical distance from the mean.
+
+8
+00:00:21,549 --> 00:00:23,560
+For single parcels, that is ten.
+
+9
+00:00:24,010 --> 00:00:28,370
+Now batches of four parcels. The pile
+of batch means has a width of five.
+
+10
+00:00:28,820 --> 00:00:33,271
+Now batches of twenty-five parcels.
+We simulate a thousand batches,
+
+11
+00:00:33,271 --> 00:00:36,260
+and the pile shrinks to
+a width of about two.
+
+12
+00:00:36,710 --> 00:00:41,710
+Now batches of one hundred parcels. The
+pile shrinks again, to a width of one.
+
+13
+00:00:42,160 --> 00:00:48,399
+Let's line them up. Batch size one: ten.
+Four: five. Twenty-five: two. One hundred:
+
+14
+00:00:48,399 --> 00:00:48,700
+one.
+
+15
+00:00:49,150 --> 00:00:52,170
+The width of this pile has
+a name: the standard error.
+
+16
+00:00:52,620 --> 00:00:55,297
+It is the standard deviation
+of the batch means.
+
+17
+00:00:55,297 --> 00:00:58,030
+It tells you the typical
+error of one batch mean.
+
+18
+00:00:58,480 --> 00:00:59,320
+Let's find the pattern.
+
+19
+00:00:59,770 --> 00:01:04,030
+Going from one parcel to four, the
+error halves, from ten to five.
+
+20
+00:01:04,480 --> 00:01:05,670
+Four is two times two.
+
+21
+00:01:06,120 --> 00:01:11,210
+Going from one to twenty-five, the error
+is divided by five, from ten to two.
+
+22
+00:01:11,660 --> 00:01:13,950
+Twenty-five is five times five.
+
+23
+00:01:14,400 --> 00:01:19,330
+Going from one to one hundred, the error
+is divided by ten, from ten to one.
+
+24
+00:01:19,780 --> 00:01:21,450
+One hundred is ten times ten.
+
+25
+00:01:21,900 --> 00:01:26,176
+The number that gives the batch size when
+you multiply it by itself is called its
+
+26
+00:01:26,176 --> 00:01:26,810
+square root.
+
+27
+00:01:27,260 --> 00:01:32,100
+The square root of four is two. Of
+twenty-five, five. Of one hundred, ten.
+
+28
+00:01:32,550 --> 00:01:35,235
+So the error is the
+spread of single parcels,
+
+29
+00:01:35,235 --> 00:01:37,920
+divided by the square
+root of the batch size.
+
+30
+00:01:38,370 --> 00:01:44,630
+Ten divided by two is five. Ten divided by
+five is two. Ten divided by ten is one.
+
+31
+00:01:44,630 --> 00:01:46,310
+It matches every pile.
+
+32
+00:01:46,760 --> 00:01:50,510
+This works when the parcels in a batch
+are independent, as in our model.
+
+33
+00:01:50,960 --> 00:01:55,590
+Why does a bigger batch help? Inside a
+batch, high and low delays partly cancel.
+
+34
+00:01:56,040 --> 00:01:59,030
+The more parcels you average,
+the more cancelling happens.
+
+35
+00:01:59,480 --> 00:02:03,465
+But the cancelling is partial, so
+the error shrinks by the square root,
+
+36
+00:02:03,465 --> 00:02:04,980
+not by the full batch size.
+
+37
+00:02:05,430 --> 00:02:07,270
+The short version, in one line.
+
+38
+00:02:07,720 --> 00:02:12,100
+S E equals S D, divided
+by the square root of n.
+
+39
+00:02:12,550 --> 00:02:18,607
+S E is short for standard error. S D is
+the standard deviation of single parcels,
+
+40
+00:02:18,607 --> 00:02:21,150
+here ten. And n is the batch size.
+
+41
+00:02:21,600 --> 00:02:26,164
+Read it: the typical error of a batch
+mean is the spread of single values,
+
+42
+00:02:26,164 --> 00:02:28,940
+divided by the square
+root of the batch size.
+
+43
+00:02:29,390 --> 00:02:32,468
+What is it for? It tells
+you how precise a mean is,
+
+44
+00:02:32,468 --> 00:02:34,460
+before you even collect the data.
+
+45
+00:02:34,910 --> 00:02:36,454
+With batches of one hundred,
+
+46
+00:02:36,454 --> 00:02:40,150
+a morning's mean is typically within
+about one minute of the truth.
+
+47
+00:02:40,600 --> 00:02:41,890
+Here is a common trap:
+
+48
+00:02:41,890 --> 00:02:45,760
+thinking that four times more
+parcels gives four times less error.
+
+49
+00:02:46,210 --> 00:02:50,142
+Going from twenty-five to one
+hundred parcels, four times the work,
+
+50
+00:02:50,142 --> 00:02:52,430
+only halves the error, from two to one.
+
+51
+00:02:52,880 --> 00:02:56,490
+To halve it again, to one half,
+you need four hundred parcels.
+
+52
+00:02:56,940 --> 00:03:00,070
+Each halving costs four
+times as many parcels.
+
+53
+00:03:00,520 --> 00:03:04,325
+In one sentence: the standard
+error is the single-parcel spread,
+
+54
+00:03:04,325 --> 00:03:07,000
+divided by the square
+root of the batch size.

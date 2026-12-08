@@ -1,0 +1,260 @@
+1
+00:00:00,800 --> 00:00:03,388
+Battery life depends on
+more than the batch.
+
+2
+00:00:03,388 --> 00:00:05,800
+It also depends on how the phone is used.
+
+3
+00:00:06,250 --> 00:00:10,350
+Light use means calls and messages.
+Heavy use means watching video.
+
+4
+00:00:10,800 --> 00:00:14,086
+So the lab runs a new test
+with eight fresh batteries:
+
+5
+00:00:14,086 --> 00:00:16,520
+four from batch A and four from batch B.
+
+6
+00:00:16,970 --> 00:00:21,520
+In each batch, two batteries run in
+light use, and two in heavy use.
+
+7
+00:00:21,970 --> 00:00:26,351
+That makes a small table with four
+cells: two batches times two modes,
+
+8
+00:00:26,351 --> 00:00:27,790
+two batteries per cell.
+
+9
+00:00:28,240 --> 00:00:33,000
+Batch A, light use: nineteen and
+twenty-one hours. Mean twenty.
+
+10
+00:00:33,450 --> 00:00:38,020
+Batch A, heavy use: eleven
+and thirteen. Mean twelve.
+
+11
+00:00:38,470 --> 00:00:43,540
+Batch B, light use: twenty-two and
+twenty-four. Mean twenty-three.
+
+12
+00:00:43,990 --> 00:00:48,780
+Batch B, heavy use: fourteen
+and sixteen. Mean fifteen.
+
+13
+00:00:49,230 --> 00:00:54,360
+Let's draw it: the two modes along the
+bottom, hours going up, one line per batch.
+
+14
+00:00:54,810 --> 00:00:59,590
+The batch B line sits above the batch
+A line, by three hours, in both modes.
+
+15
+00:01:00,040 --> 00:01:04,290
+Both lines drop steeply from light
+to heavy use, by eight hours.
+
+16
+00:01:04,740 --> 00:01:09,820
+Two things are going on at once. Each
+grouping, batch and mode, is called a factor.
+
+17
+00:01:10,270 --> 00:01:14,940
+We want to ask two questions in one test:
+does batch matter? Does mode matter?
+
+18
+00:01:15,390 --> 00:01:20,429
+The idea: take all the variation in
+battery life, and split it into pieces,
+
+19
+00:01:20,429 --> 00:01:21,370
+one per cause.
+
+20
+00:01:21,820 --> 00:01:26,380
+Step one: the grand mean of all eight
+batteries is seventeen and a half.
+
+21
+00:01:26,830 --> 00:01:31,179
+Step two, the batch piece. Batch A
+averages sixteen, batch B nineteen.
+
+22
+00:01:31,179 --> 00:01:33,850
+Each is one and a half
+from the grand mean.
+
+23
+00:01:34,300 --> 00:01:37,091
+One and a half squared
+is two and a quarter.
+
+24
+00:01:37,091 --> 00:01:40,580
+Counted once for each of the
+eight batteries: eighteen.
+
+25
+00:01:41,030 --> 00:01:44,840
+This sum of squared distances is
+called the batch sum of squares.
+
+26
+00:01:45,290 --> 00:01:49,720
+Step three, the mode piece. Light
+averages twenty-one and a half,
+
+27
+00:01:49,720 --> 00:01:53,810
+heavy thirteen and a half. Each
+is four from the grand mean.
+
+28
+00:01:54,260 --> 00:01:57,790
+Four squared is sixteen.
+Counted for all eight batteries:
+
+29
+00:01:57,790 --> 00:02:01,630
+one hundred and twenty-eight.
+That is the mode sum of squares.
+
+30
+00:02:02,080 --> 00:02:06,580
+Step four, the leftover piece: each
+battery's distance from its own cell mean.
+
+31
+00:02:07,030 --> 00:02:11,153
+Every battery is one hour from
+its cell mean. One squared is one,
+
+32
+00:02:11,153 --> 00:02:13,120
+and eight of them add to eight.
+
+33
+00:02:13,570 --> 00:02:17,949
+Eight batteries minus four cell
+means leaves four degrees of freedom.
+
+34
+00:02:17,949 --> 00:02:21,440
+Eight divided by four is two:
+the leftover mean square.
+
+35
+00:02:21,890 --> 00:02:27,710
+Step five: each factor gets its own F
+ratio, against that same leftover of two.
+
+36
+00:02:28,160 --> 00:02:33,670
+Batch: eighteen divided by two is nine.
+The p-value is about four percent.
+
+37
+00:02:34,120 --> 00:02:38,184
+Mode: one hundred and twenty-eight
+divided by two is sixty-four.
+
+38
+00:02:38,184 --> 00:02:40,660
+The p-value is about one in a thousand.
+
+39
+00:02:41,110 --> 00:02:44,560
+Both factors show a real effect.
+Mode has the much bigger one.
+
+40
+00:02:45,010 --> 00:02:49,950
+This is called two-way analysis of variance:
+two factors, studied in one design.
+
+41
+00:02:50,400 --> 00:02:55,796
+The formula: total variation equals
+the batch piece, plus the mode piece,
+
+42
+00:02:55,796 --> 00:03:00,600
+plus the leftover. Here a fourth
+piece, the interaction, is zero.
+
+43
+00:03:01,050 --> 00:03:05,550
+Each F equals that factor's mean square
+divided by the leftover mean square.
+
+44
+00:03:06,000 --> 00:03:10,820
+In words: share out the variation, then
+test each share against the noise.
+
+45
+00:03:11,270 --> 00:03:14,094
+What is it for? Studying
+two causes at once,
+
+46
+00:03:14,094 --> 00:03:17,110
+with fewer batteries than
+two separate studies.
+
+47
+00:03:17,560 --> 00:03:22,180
+It also removes the mode effect from the
+noise, so the batch test becomes sharper.
+
+48
+00:03:22,630 --> 00:03:27,270
+Here is the trap. This split works
+cleanly because the lines are parallel.
+
+49
+00:03:27,720 --> 00:03:30,619
+If the batch gap were different
+in light and heavy use,
+
+50
+00:03:30,619 --> 00:03:32,200
+there would be a fourth piece.
+
+51
+00:03:32,650 --> 00:03:35,730
+That piece is called an
+interaction. It is our next lesson.
+
+52
+00:03:36,180 --> 00:03:37,280
+In one sentence:
+
+53
+00:03:37,280 --> 00:03:42,436
+two-way ANOVA splits the variation into
+a piece for each factor plus noise,
+
+54
+00:03:42,436 --> 00:03:44,980
+and tests each piece with an F ratio.

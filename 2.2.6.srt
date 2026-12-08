@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:04,500
+You run the bike station and look
+at its six dry afternoon hours.
+
+2
+00:00:04,950 --> 00:00:08,500
+Do warmer hours tend to
+have more rentals or fewer?
+
+3
+00:00:08,950 --> 00:00:12,820
+Each dot shows one hour, with
+temperature across and rentals up.
+
+4
+00:00:13,270 --> 00:00:16,420
+The dots rise from the bottom
+left to the top right.
+
+5
+00:00:16,870 --> 00:00:20,950
+Draw an upright line at twenty
+degrees Celsius, the mean temperature.
+
+6
+00:00:21,400 --> 00:00:24,800
+Draw a line across at forty
+bikes, the mean rental count.
+
+7
+00:00:25,250 --> 00:00:28,570
+A mean is the amount each hour would
+get if the total were shared equally.
+
+8
+00:00:29,020 --> 00:00:31,430
+The lines split the
+picture into four parts.
+
+9
+00:00:31,880 --> 00:00:35,460
+The dots in the top right are
+warmer and busier than the mean.
+
+10
+00:00:35,910 --> 00:00:39,370
+The dots in the bottom left are
+cooler and quieter than the mean.
+
+11
+00:00:39,820 --> 00:00:42,710
+We want one number that keeps
+track of how those gaps line up.
+
+12
+00:00:43,160 --> 00:00:47,500
+Start with the warmest hour, at
+thirty degrees and sixty rentals.
+
+13
+00:00:47,950 --> 00:00:50,640
+Its temperature is ten
+degrees above the mean.
+
+14
+00:00:51,090 --> 00:00:53,450
+Its rental count is twenty above the mean.
+
+15
+00:00:53,900 --> 00:00:56,140
+A gap from the mean is called a deviation.
+
+16
+00:00:56,590 --> 00:00:58,880
+Write a plus sign for
+a gap above the mean.
+
+17
+00:00:59,330 --> 00:01:01,570
+Write a minus sign for
+a gap below the mean.
+
+18
+00:01:02,020 --> 00:01:04,550
+Multiply the two gaps
+for the warmest hour.
+
+19
+00:01:05,000 --> 00:01:07,730
+Plus ten times plus twenty
+gives plus two hundred.
+
+20
+00:01:08,180 --> 00:01:12,450
+The coolest hour has gaps of minus
+ten degrees and minus twenty rentals.
+
+21
+00:01:12,900 --> 00:01:16,490
+Minus ten times minus twenty
+also gives plus two hundred.
+
+22
+00:01:16,940 --> 00:01:20,580
+So a dot in either of those two
+corners gives a plus result.
+
+23
+00:01:21,030 --> 00:01:24,930
+An hour with one gap above and one
+below would give a minus result.
+
+24
+00:01:25,380 --> 00:01:28,890
+A dot on either line gives
+zero because one gap is zero.
+
+25
+00:01:29,340 --> 00:01:34,620
+For fourteen degrees and thirty rentals,
+minus six times minus ten gives sixty.
+
+26
+00:01:35,070 --> 00:01:40,710
+For eighteen degrees and thirty-five rentals,
+minus two times minus five gives ten.
+
+27
+00:01:41,160 --> 00:01:46,860
+For twenty-two degrees and forty-five
+rentals, plus two times plus five gives ten.
+
+28
+00:01:47,310 --> 00:01:52,480
+For twenty-six degrees and fifty rentals,
+plus six times plus ten gives sixty.
+
+29
+00:01:52,930 --> 00:01:54,300
+Now add the six results.
+
+30
+00:01:54,750 --> 00:01:56,720
+The two two-hundreds make four hundred.
+
+31
+00:01:57,170 --> 00:01:59,170
+The two sixties make
+one hundred and twenty.
+
+32
+00:01:59,620 --> 00:02:01,130
+The two tens make twenty.
+
+33
+00:02:01,580 --> 00:02:03,740
+Together they make five hundred and forty.
+
+34
+00:02:04,190 --> 00:02:09,430
+We treat these hours as a sample, a
+small set taken from more possible hours.
+
+35
+00:02:09,880 --> 00:02:13,230
+With six hours, one less than
+the number of hours is five.
+
+36
+00:02:13,680 --> 00:02:17,430
+Five hundred and forty divided by
+five gives one hundred and eight.
+
+37
+00:02:17,880 --> 00:02:20,470
+That number is the sample covariance.
+
+38
+00:02:20,920 --> 00:02:23,840
+It is a way to measure how
+two numbers vary together.
+
+39
+00:02:24,290 --> 00:02:25,840
+Here is the rule in words.
+
+40
+00:02:26,290 --> 00:02:29,310
+Add the results of
+multiplying each pair of gaps.
+
+41
+00:02:29,760 --> 00:02:32,730
+Divide the total by the
+number of hours minus one.
+
+42
+00:02:33,180 --> 00:02:37,090
+A plus covariance tells you the
+two numbers tend to rise together.
+
+43
+00:02:37,540 --> 00:02:42,200
+A minus covariance tells you one
+tends to fall as the other rises.
+
+44
+00:02:42,650 --> 00:02:47,140
+Plus and minus results can cancel
+even when the dots have a pattern.
+
+45
+00:02:47,590 --> 00:02:51,710
+We read the units of our answer
+as degrees Celsius times bikes.
+
+46
+00:02:52,160 --> 00:02:56,550
+A common trap is to compare covariance
+sizes after changing the units.
+
+47
+00:02:57,000 --> 00:03:01,630
+Counting wheels instead of bikes doubles
+the rental gaps while the same hours keep
+
+48
+00:03:01,630 --> 00:03:02,590
+the same pattern.
+
+49
+00:03:03,040 --> 00:03:06,089
+Covariance combines the
+two gaps for each dot,
+
+50
+00:03:06,089 --> 00:03:09,270
+and its sign shows the
+direction of the pattern.

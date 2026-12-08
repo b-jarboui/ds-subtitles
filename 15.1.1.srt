@@ -1,0 +1,240 @@
+1
+00:00:00,800 --> 00:00:03,220
+Imagine you run an app
+that helps people study.
+
+2
+00:00:03,670 --> 00:00:06,420
+You want more learners to
+return to the app the next day.
+
+3
+00:00:06,870 --> 00:00:08,460
+You have two messages that might help.
+
+4
+00:00:08,910 --> 00:00:11,700
+Message A invites the
+learner to try a quick quiz.
+
+5
+00:00:12,150 --> 00:00:14,490
+Message B reminds the learner to practise.
+
+6
+00:00:14,940 --> 00:00:16,760
+We call each of these messages a prompt.
+
+7
+00:00:17,210 --> 00:00:19,280
+But which prompt helps
+more learners return?
+
+8
+00:00:19,730 --> 00:00:21,280
+Here comes our first learner.
+
+9
+00:00:21,730 --> 00:00:24,940
+The app chooses prompt A
+and shows the quiz message.
+
+10
+00:00:25,390 --> 00:00:27,440
+The next day, the learner returns.
+
+11
+00:00:27,890 --> 00:00:30,960
+We place a green circle with
+a check mark under prompt A.
+
+12
+00:00:31,410 --> 00:00:34,530
+But would this learner also
+return after seeing prompt B?
+
+13
+00:00:34,980 --> 00:00:38,330
+We do not know, because the
+learner never sees prompt B.
+
+14
+00:00:38,780 --> 00:00:40,780
+We place a question mark under prompt B.
+
+15
+00:00:41,230 --> 00:00:43,730
+Imagine choosing between
+two roads to work.
+
+16
+00:00:44,180 --> 00:00:46,140
+You know how long your chosen road takes.
+
+17
+00:00:46,590 --> 00:00:49,970
+But you do not know how long the
+other road would take that morning.
+
+18
+00:00:50,420 --> 00:00:52,350
+Our study app has the same problem.
+
+19
+00:00:52,800 --> 00:00:56,080
+The result we receive after making
+a choice is called feedback.
+
+20
+00:00:56,530 --> 00:01:01,350
+When we receive feedback only for our chosen
+action, we call this bandit feedback.
+
+21
+00:01:01,800 --> 00:01:04,800
+Now we need a way to record
+each result as a number.
+
+22
+00:01:05,250 --> 00:01:07,570
+We record one when a learner returns.
+
+23
+00:01:08,020 --> 00:01:11,020
+We record zero when a
+learner does not return.
+
+24
+00:01:11,470 --> 00:01:13,100
+This number is called the reward.
+
+25
+00:01:13,550 --> 00:01:16,830
+Our first learner gives
+prompt A a reward of one.
+
+26
+00:01:17,280 --> 00:01:18,860
+Now a second learner arrives.
+
+27
+00:01:19,310 --> 00:01:21,720
+This time, the app chooses prompt B.
+
+28
+00:01:22,170 --> 00:01:24,840
+The next day, this
+learner does not return.
+
+29
+00:01:25,290 --> 00:01:28,040
+We record a reward of zero under prompt B.
+
+30
+00:01:28,490 --> 00:01:32,310
+We place a question mark under prompt
+A because we do not know its result.
+
+31
+00:01:32,760 --> 00:01:34,390
+Now a third learner arrives.
+
+32
+00:01:34,840 --> 00:01:36,600
+The app chooses prompt A again.
+
+33
+00:01:37,050 --> 00:01:38,790
+This learner does not return.
+
+34
+00:01:39,240 --> 00:01:43,150
+We record another reward, this
+time zero, under prompt A.
+
+35
+00:01:43,600 --> 00:01:46,620
+Look at our three learners
+and the results we collected.
+
+36
+00:01:47,070 --> 00:01:50,040
+Prompt A has one return from two learners.
+
+37
+00:01:50,490 --> 00:01:53,330
+Half of the learners who
+receive prompt A return.
+
+38
+00:01:53,780 --> 00:01:58,640
+We can also write this as fifty percent,
+meaning fifty out of every hundred.
+
+39
+00:01:59,090 --> 00:02:03,490
+Prompt B has zero returns from one
+learner, which gives us zero percent.
+
+40
+00:02:03,940 --> 00:02:06,690
+We call the share of learners
+who return the return rate.
+
+41
+00:02:07,140 --> 00:02:10,650
+Here is a short way to calculate
+the return rate for each prompt.
+
+42
+00:02:11,100 --> 00:02:15,454
+Return rate equals the number of returns
+divided by the number of learners who
+
+43
+00:02:15,454 --> 00:02:16,570
+receive that prompt.
+
+44
+00:02:17,020 --> 00:02:19,960
+These numbers are estimates,
+our best answers so far.
+
+45
+00:02:20,410 --> 00:02:24,170
+We use these estimates to help the
+app choose which prompt to show next.
+
+46
+00:02:24,620 --> 00:02:28,590
+But be careful: a question mark
+is not the same as a zero.
+
+47
+00:02:29,040 --> 00:02:32,770
+A zero tells us that the learner
+receives the prompt but does not return.
+
+48
+00:02:33,220 --> 00:02:37,110
+A question mark tells us that we never
+observe the result for that prompt.
+
+49
+00:02:37,560 --> 00:02:42,320
+Also, one or two choices are not enough
+to know which prompt works better.
+
+50
+00:02:42,770 --> 00:02:47,080
+In the next lesson, we will see why the
+app needs to keep trying both prompts.
+
+51
+00:02:47,530 --> 00:02:51,653
+Remember: bandit feedback tells
+us what happens after our choice,
+
+52
+00:02:51,653 --> 00:02:54,190
+but not after the choices we never make.

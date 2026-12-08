@@ -1,0 +1,314 @@
+1
+00:00:00,800 --> 00:00:04,380
+Imagine your repair team has two
+predictions about water pumps.
+
+2
+00:00:04,830 --> 00:00:08,710
+One pump has a sixty percent chance
+of failure within the next ten hours.
+
+3
+00:00:09,160 --> 00:00:11,660
+Another has a ninety
+percent chance of failure.
+
+4
+00:00:12,110 --> 00:00:14,550
+Neither pump fails during those ten hours.
+
+5
+00:00:15,000 --> 00:00:18,530
+Should we treat both
+predictions as equally poor?
+
+6
+00:00:18,980 --> 00:00:21,360
+Let's bring back three of
+our twelve pump cards.
+
+7
+00:00:21,810 --> 00:00:25,430
+Pump one has a predicted failure
+chance of ninety percent.
+
+8
+00:00:25,880 --> 00:00:29,430
+Pumps two and three each
+have a sixty percent chance.
+
+9
+00:00:29,880 --> 00:00:34,660
+During the next ten hours, pump two
+fails, but pumps one and three do not.
+
+10
+00:00:35,110 --> 00:00:39,600
+We mark pump two with a red diamond
+and the other two with green circles.
+
+11
+00:00:40,050 --> 00:00:44,160
+We want to measure how far each predicted
+chance is from what actually happened.
+
+12
+00:00:44,610 --> 00:00:48,090
+Let's draw a line running from zero
+percent to one hundred percent.
+
+13
+00:00:48,540 --> 00:00:53,690
+The left end means no chance of failure,
+and the right end means certain failure.
+
+14
+00:00:54,140 --> 00:00:57,780
+We can also write these chances
+as numbers between zero and one.
+
+15
+00:00:58,230 --> 00:01:02,990
+Zero represents zero percent, and
+one represents one hundred percent.
+
+16
+00:01:03,440 --> 00:01:08,970
+Sixty percent becomes zero point six, and
+ninety percent becomes zero point nine.
+
+17
+00:01:09,420 --> 00:01:13,230
+Now we use the two ends of this line
+to record what actually happened.
+
+18
+00:01:13,680 --> 00:01:16,200
+If a pump failed, we
+place its outcome at one.
+
+19
+00:01:16,650 --> 00:01:19,490
+If it did not fail, we
+place its outcome at zero.
+
+20
+00:01:19,940 --> 00:01:23,380
+These numbers record what happened,
+not what we knew before it happened.
+
+21
+00:01:23,830 --> 00:01:28,010
+Let's start with pump two, which had
+a predicted chance of zero point six.
+
+22
+00:01:28,460 --> 00:01:31,190
+It actually failed, so we
+place its outcome at one.
+
+23
+00:01:31,640 --> 00:01:36,040
+The distance between zero point
+six and one is zero point four.
+
+24
+00:01:36,490 --> 00:01:38,330
+We draw a small bar across that gap.
+
+25
+00:01:38,780 --> 00:01:44,220
+Remember how we gave larger mistakes more
+weight by turning error bars into squares?
+
+26
+00:01:44,670 --> 00:01:48,600
+Let's do the same thing here,
+multiplying each gap by itself.
+
+27
+00:01:49,050 --> 00:01:54,340
+For pump two, zero point four times zero
+point four gives zero point one six.
+
+28
+00:01:54,790 --> 00:01:59,600
+Now look at pump three, which had the
+same predicted chance of zero point six.
+
+29
+00:02:00,050 --> 00:02:03,160
+It did not fail, so its
+actual outcome is zero.
+
+30
+00:02:03,610 --> 00:02:05,590
+The gap is zero point six.
+
+31
+00:02:06,040 --> 00:02:11,100
+Multiplying zero point six by
+itself gives zero point three six.
+
+32
+00:02:11,550 --> 00:02:16,140
+Finally, look at pump one, with its
+predicted chance of zero point nine.
+
+33
+00:02:16,590 --> 00:02:19,850
+It did not fail either, so
+its actual outcome is zero.
+
+34
+00:02:20,300 --> 00:02:22,030
+The gap is zero point nine.
+
+35
+00:02:22,480 --> 00:02:26,650
+Multiplying zero point nine by
+itself gives zero point eight one.
+
+36
+00:02:27,100 --> 00:02:28,702
+Look at our three squares,
+
+37
+00:02:28,702 --> 00:02:32,460
+each showing the size of a
+prediction mistake after squaring.
+
+38
+00:02:32,910 --> 00:02:36,998
+Pump one receives the largest penalty
+because the tool was very confident about
+
+39
+00:02:36,998 --> 00:02:38,550
+something that did not happen.
+
+40
+00:02:39,000 --> 00:02:41,210
+Now let's bring back
+all twelve pump cards.
+
+41
+00:02:41,660 --> 00:02:45,500
+We repeat the same calculation for
+each of the remaining nine pumps.
+
+42
+00:02:45,950 --> 00:02:50,490
+Adding all twelve squared differences
+gives a total of two point zero six.
+
+43
+00:02:50,940 --> 00:02:55,880
+Dividing this total by twelve gives
+approximately zero point one seven two.
+
+44
+00:02:56,330 --> 00:03:01,110
+This mean squared difference between predicted
+chances and actual outcomes is called
+
+45
+00:03:01,110 --> 00:03:02,020
+the Brier score.
+
+46
+00:03:02,470 --> 00:03:04,680
+Now we can write what we
+did as a short formula.
+
+47
+00:03:05,130 --> 00:03:09,840
+For each prediction, subtract the recorded
+outcome from the predicted probability.
+
+48
+00:03:10,290 --> 00:03:14,070
+Multiply that difference by
+itself to find its squared error.
+
+49
+00:03:14,520 --> 00:03:17,713
+Brier score equals the sum
+of these squared errors,
+
+50
+00:03:17,713 --> 00:03:20,030
+divided by the number of predictions.
+
+51
+00:03:20,480 --> 00:03:22,900
+The smallest possible score is zero,
+
+52
+00:03:22,900 --> 00:03:26,260
+when every prediction
+matches its outcome exactly.
+
+53
+00:03:26,710 --> 00:03:28,937
+The largest possible score is one,
+
+54
+00:03:28,937 --> 00:03:33,390
+when every prediction gives complete
+certainty to the wrong outcome.
+
+55
+00:03:33,840 --> 00:03:38,670
+Use the Brier score to compare how well
+different tools predict probabilities.
+
+56
+00:03:39,120 --> 00:03:40,102
+For comparison,
+
+57
+00:03:40,102 --> 00:03:44,750
+imagine a tool that gives every pump
+a fifty percent chance of failure.
+
+58
+00:03:45,200 --> 00:03:49,760
+Every prediction then has a gap of
+zero point five, whatever happens.
+
+59
+00:03:50,210 --> 00:03:54,860
+Squaring that gap gives zero point two
+five, which is also its Brier score.
+
+60
+00:03:55,310 --> 00:03:57,316
+Our tool scores lower on these pumps,
+
+61
+00:03:57,316 --> 00:04:00,840
+but there may be better reference
+predictions to compare against.
+
+62
+00:04:01,290 --> 00:04:02,030
+Be careful:
+
+63
+00:04:02,030 --> 00:04:07,140
+even a trustworthy probability can
+receive a large penalty on a single pump.
+
+64
+00:04:07,590 --> 00:04:08,183
+Remember:
+
+65
+00:04:08,183 --> 00:04:13,387
+the Brier score measures probability
+predictions using their mean squared error
+
+66
+00:04:13,387 --> 00:04:14,770
+across many outcomes.

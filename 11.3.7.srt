@@ -1,0 +1,177 @@
+1
+00:00:00,800 --> 00:00:05,380
+At North, the grocer uses the till to
+see how many cases customers wanted.
+
+2
+00:00:05,830 --> 00:00:09,110
+The till sometimes misses
+a case or scans one twice.
+
+3
+00:00:09,560 --> 00:00:12,940
+Did demand change this week,
+or did the till count wobble?
+
+4
+00:00:13,390 --> 00:00:16,660
+Put five till readings on
+the screen as cyan dots.
+
+5
+00:00:17,110 --> 00:00:18,380
+First comes forty-eight.
+
+6
+00:00:18,830 --> 00:00:19,990
+Then fifty-three.
+
+7
+00:00:20,440 --> 00:00:21,420
+Then forty-nine.
+
+8
+00:00:21,870 --> 00:00:22,960
+Then fifty-one.
+
+9
+00:00:23,410 --> 00:00:24,690
+And finally forty-nine.
+
+10
+00:00:25,140 --> 00:00:28,640
+For this example, let's lift
+a flap the grocer can't lift.
+
+11
+00:00:29,090 --> 00:00:31,453
+Under it is a flat line at fifty cases,
+
+12
+00:00:31,453 --> 00:00:34,180
+the demand customers
+actually had every week.
+
+13
+00:00:34,630 --> 00:00:38,410
+The grocer can see the dots, while
+we can see the hidden line as well.
+
+14
+00:00:38,860 --> 00:00:41,430
+Latent means real but
+hidden from direct view.
+
+15
+00:00:41,880 --> 00:00:46,990
+Here, the hidden demand is the state,
+the thing the model keeps track of.
+
+16
+00:00:47,440 --> 00:00:51,160
+Look at the dot at fifty-three,
+sitting above the line at fifty.
+
+17
+00:00:51,610 --> 00:00:53,540
+The gap is three cases.
+
+18
+00:00:53,990 --> 00:00:57,450
+A gap caused by the way the till
+counts is called reading noise.
+
+19
+00:00:57,900 --> 00:00:59,620
+Some gaps go up and some go down.
+
+20
+00:01:00,070 --> 00:01:02,620
+Add the five readings to
+get two hundred and fifty.
+
+21
+00:01:03,070 --> 00:01:05,760
+Divide by five to get
+fifty cases per week.
+
+22
+00:01:06,210 --> 00:01:10,110
+In this set the gaps cancel, so the
+average lands on the hidden line.
+
+23
+00:01:10,560 --> 00:01:12,660
+Let's give the hidden
+line a rule of its own.
+
+24
+00:01:13,110 --> 00:01:18,200
+The line can stay flat, as it does here, or
+move a little from one week to the next.
+
+25
+00:01:18,650 --> 00:01:23,130
+Give the dots a separate rule that allows
+them to land above or below the line.
+
+26
+00:01:23,580 --> 00:01:26,280
+These two rules together
+make a state-space model.
+
+27
+00:01:26,730 --> 00:01:28,606
+Say the first rule in words:
+
+28
+00:01:28,606 --> 00:01:33,630
+this week's true demand equals last
+week's true demand plus a small change.
+
+29
+00:01:34,080 --> 00:01:35,989
+Say the second rule in words:
+
+30
+00:01:35,989 --> 00:01:40,070
+the reading equals this week's
+true demand plus reading noise.
+
+31
+00:01:40,520 --> 00:01:43,330
+The first rule follows the
+line from week to week.
+
+32
+00:01:43,780 --> 00:01:46,810
+The second connects the line
+to a dot in the same week.
+
+33
+00:01:47,260 --> 00:01:51,020
+Use this model to estimate the hidden
+demand you need for the next order.
+
+34
+00:01:51,470 --> 00:01:54,840
+A trap is to change the order
+every time a till dot moves.
+
+35
+00:01:55,290 --> 00:01:59,870
+Here the dot rose to fifty-three even
+though the hidden line stayed at fifty.
+
+36
+00:02:00,320 --> 00:02:00,733
+Recap:
+
+37
+00:02:00,733 --> 00:02:06,176
+a state-space model gives hidden demand
+and the readings we see a separate rule
+
+38
+00:02:06,176 --> 00:02:06,520
+each.

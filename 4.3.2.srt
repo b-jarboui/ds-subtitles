@@ -1,0 +1,220 @@
+1
+00:00:00,800 --> 00:00:02,530
+Let's go back to the
+booth with the spinner.
+
+2
+00:00:02,980 --> 00:00:06,280
+Four equal slices: grey,
+blue, blue and gold.
+
+3
+00:00:06,730 --> 00:00:10,520
+Grey pays zero tokens, blue
+pays two, gold pays four.
+
+4
+00:00:10,970 --> 00:00:15,250
+In the last lesson, the payout got
+a name: X, the round one payout.
+
+5
+00:00:15,700 --> 00:00:18,880
+Now a new question: how
+likely is each payout?
+
+6
+00:00:19,330 --> 00:00:22,920
+Let's start with the slices. Each
+slice has a chance of one in four.
+
+7
+00:00:23,370 --> 00:00:26,490
+Let's place each slice above
+its payout on a number line.
+
+8
+00:00:26,940 --> 00:00:29,310
+Above zero, one grey slice.
+
+9
+00:00:29,760 --> 00:00:32,050
+Above two, two blue slices.
+
+10
+00:00:32,500 --> 00:00:34,730
+Above four, one gold slice.
+
+11
+00:00:35,180 --> 00:00:38,420
+Now let's pour the chances
+together, payout by payout.
+
+12
+00:00:38,420 --> 00:00:41,000
+Slices with the same
+payout share one pile.
+
+13
+00:00:41,450 --> 00:00:44,570
+Zero tokens: one slice, so one in four.
+
+14
+00:00:45,020 --> 00:00:50,133
+Two tokens: two slices, so one in four
+plus one in four. That is two in four,
+
+15
+00:00:50,133 --> 00:00:50,930
+or one half.
+
+16
+00:00:51,380 --> 00:00:54,260
+Four tokens: one slice, so one in four.
+
+17
+00:00:54,710 --> 00:00:56,980
+Let's draw each chance as a glowing bar.
+
+18
+00:00:57,430 --> 00:01:02,040
+A short bar at zero, a bar twice as
+tall at two, and a short bar at four.
+
+19
+00:01:02,490 --> 00:01:08,460
+Add the three chances: one quarter, plus
+one half, plus one quarter. That makes one.
+
+20
+00:01:08,910 --> 00:01:12,970
+One means certain. The spin is sure
+to pay one of these three amounts.
+
+21
+00:01:13,420 --> 00:01:17,850
+This list of payouts with their chances
+is called a probability mass function.
+
+22
+00:01:18,300 --> 00:01:21,590
+Probability means chance.
+Mass is like weight.
+
+23
+00:01:22,040 --> 00:01:27,120
+Picture one whole unit of chance,
+shared out as weight on each payout.
+
+24
+00:01:27,570 --> 00:01:31,290
+Zero gets a quarter of the weight,
+two gets half, four gets a quarter.
+
+25
+00:01:31,740 --> 00:01:35,300
+You have seen bars like these
+before, with relative frequencies.
+
+26
+00:01:35,750 --> 00:01:39,718
+Relative frequency is the share
+of times something did happen,
+
+27
+00:01:39,718 --> 00:01:41,190
+counted after the fact.
+
+28
+00:01:41,640 --> 00:01:45,720
+These new bars are different. They show
+the share we expect, before any spin.
+
+29
+00:01:46,170 --> 00:01:47,540
+Imagine one hundred spins.
+
+30
+00:01:47,990 --> 00:01:52,450
+You would see about twenty-five zeros,
+fifty twos and twenty-five fours.
+
+31
+00:01:52,900 --> 00:01:57,420
+Not exactly. But the more you spin, the
+closer the shares get to these bars.
+
+32
+00:01:57,870 --> 00:01:59,920
+Now the short version, in one line.
+
+33
+00:02:00,370 --> 00:02:06,440
+On screen, we write P, then in brackets,
+X equals two. P stands for probability.
+
+34
+00:02:06,890 --> 00:02:11,320
+Read it: the chance that the payout
+X is two. Here, it is one half.
+
+35
+00:02:11,770 --> 00:02:15,620
+In the same way, P of X
+equals zero is one quarter.
+
+36
+00:02:16,070 --> 00:02:18,490
+And P of X equals four is one quarter.
+
+37
+00:02:18,940 --> 00:02:23,010
+Two rules always hold. Every
+chance is between zero and one.
+
+38
+00:02:23,460 --> 00:02:26,070
+And all the chances add up to exactly one.
+
+39
+00:02:26,520 --> 00:02:31,610
+What is it for? It is the full picture of
+a random variable, in one small table.
+
+40
+00:02:32,060 --> 00:02:35,607
+From it you can answer any
+question about the payout, like:
+
+41
+00:02:35,607 --> 00:02:37,170
+how likely is two or more?
+
+42
+00:02:37,620 --> 00:02:42,760
+Here, two or more is one half plus
+one quarter, which is three quarters.
+
+43
+00:02:43,210 --> 00:02:49,650
+Here is a common trap. Three payouts does
+not mean three equal chances of one third.
+
+44
+00:02:50,100 --> 00:02:54,680
+Two tokens is twice as likely as
+zero, because two slices pay it.
+
+45
+00:02:55,130 --> 00:02:58,960
+In the next lesson, we add these
+chances up as we walk along the line.
+
+46
+00:02:59,410 --> 00:03:00,424
+In one sentence:
+
+47
+00:03:00,424 --> 00:03:05,750
+a probability mass function tells you how
+likely each value of a random variable is.

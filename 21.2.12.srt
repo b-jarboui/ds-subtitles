@@ -1,0 +1,355 @@
+1
+00:00:00,800 --> 00:00:06,680
+The library now has two assistants: A,
+the one in use, and B, a newer one.
+
+2
+00:00:07,130 --> 00:00:08,820
+Each is a language model:
+
+3
+00:00:08,820 --> 00:00:12,810
+a program that writes text by
+predicting likely next words.
+
+4
+00:00:13,260 --> 00:00:17,041
+Earlier, readers compared answers
+without knowing whose they were,
+
+5
+00:00:17,041 --> 00:00:19,390
+and preferred B's answers in six of nine.
+
+6
+00:00:19,840 --> 00:00:25,070
+But preferred is not the same as correct,
+and nine comparisons is a small test.
+
+7
+00:00:25,520 --> 00:00:31,030
+So the team faces a real decision: should
+the library switch everyone from A to B?
+
+8
+00:00:31,480 --> 00:00:34,650
+Switching a new assistant on for
+everyone is called deploying it.
+
+9
+00:00:35,100 --> 00:00:40,180
+Before any test, the team writes its rule
+for deciding, and seals it in an envelope.
+
+10
+00:00:40,630 --> 00:00:43,283
+Ten cards is too few for a big decision,
+
+11
+00:00:43,283 --> 00:00:46,400
+so the test set grows to
+one hundred questions.
+
+12
+00:00:46,850 --> 00:00:50,760
+They are held out: nobody used them
+while building either assistant.
+
+13
+00:00:51,210 --> 00:00:55,909
+They keep the mix people really ask:
+fifty about hours, thirty about loans,
+
+14
+00:00:55,909 --> 00:00:57,100
+twenty about rooms.
+
+15
+00:00:57,550 --> 00:01:03,230
+Both assistants answer all one hundred,
+and each answer is graded right or wrong.
+
+16
+00:01:03,680 --> 00:01:08,345
+A is right on eighty, so eighty
+percent. B is right on eighty-six,
+
+17
+00:01:08,345 --> 00:01:09,900
+so eighty-six percent.
+
+18
+00:01:10,350 --> 00:01:12,449
+Both answered the very same questions,
+
+19
+00:01:12,449 --> 00:01:15,100
+so let's sort the hundred
+cards into four boxes.
+
+20
+00:01:15,550 --> 00:01:17,840
+Both right: seventy-six cards.
+
+21
+00:01:18,290 --> 00:01:20,260
+Only B right: ten cards.
+
+22
+00:01:20,710 --> 00:01:22,520
+Only A right: four cards.
+
+23
+00:01:22,970 --> 00:01:24,790
+Both wrong: ten cards.
+
+24
+00:01:25,240 --> 00:01:29,900
+Check: seventy-six plus ten plus
+four plus ten is one hundred.
+
+25
+00:01:30,350 --> 00:01:32,670
+Now picture a tug of war between A and B.
+
+26
+00:01:33,120 --> 00:01:36,880
+Cards where both are right, or
+both wrong, don't pull either way.
+
+27
+00:01:37,330 --> 00:01:41,640
+Only the cards where they differ
+pull: ten toward B, four toward A.
+
+28
+00:01:42,090 --> 00:01:45,590
+B wins by ten minus four, which
+is six cards out of one hundred.
+
+29
+00:01:46,040 --> 00:01:47,869
+That's six percentage points,
+
+30
+00:01:47,869 --> 00:01:51,590
+the plain difference between
+eighty-six and eighty percent.
+
+31
+00:01:52,040 --> 00:01:56,490
+Comparing two assistants on the same cards
+like this is called a paired comparison.
+
+32
+00:01:56,940 --> 00:02:01,527
+As a short rule: difference equals
+only-B cards minus only-A cards,
+
+33
+00:02:01,527 --> 00:02:03,650
+divided by the number of cards.
+
+34
+00:02:04,100 --> 00:02:07,500
+So B looks six points better.
+Is that enough to switch?
+
+35
+00:02:07,950 --> 00:02:10,492
+These hundred questions are only a sample:
+
+36
+00:02:10,492 --> 00:02:13,820
+a small part of all the
+questions people will ever ask.
+
+37
+00:02:14,270 --> 00:02:18,700
+A different hundred could have given a
+bigger lead, a smaller one, or none at all.
+
+38
+00:02:19,150 --> 00:02:21,153
+What we want is the true difference:
+
+39
+00:02:21,153 --> 00:02:23,990
+B's score minus A's score
+over all those questions.
+
+40
+00:02:24,440 --> 00:02:28,540
+We can't measure that directly. But we can
+give a range of believable values for it.
+
+41
+00:02:28,990 --> 00:02:33,190
+Such a range is called an interval, as
+in the earlier lessons on intervals.
+
+42
+00:02:33,640 --> 00:02:37,578
+Its width depends on how much the difference
+would wobble from one set of questions
+
+43
+00:02:37,578 --> 00:02:38,100
+to another.
+
+44
+00:02:38,550 --> 00:02:41,211
+That typical wobble is
+called the standard error.
+
+45
+00:02:41,211 --> 00:02:44,090
+Here it is about three point
+seven percentage points.
+
+46
+00:02:44,540 --> 00:02:48,440
+Pairing helps: easy and hard
+cards hit both assistants alike,
+
+47
+00:02:48,440 --> 00:02:50,230
+so the wobble stays smaller.
+
+48
+00:02:50,680 --> 00:02:53,580
+Now we step out about two
+wobbles on each side of six.
+
+49
+00:02:54,030 --> 00:02:56,977
+Why two? Repeat the whole test many times,
+
+50
+00:02:56,977 --> 00:03:02,100
+and about nineteen such ranges in
+twenty would catch the true difference.
+
+51
+00:03:02,550 --> 00:03:05,050
+That is why it's called a
+ninety-five percent interval.
+
+52
+00:03:05,500 --> 00:03:10,959
+In short: interval equals six, plus
+or minus two times three point seven,
+
+53
+00:03:10,959 --> 00:03:12,530
+which is about seven.
+
+54
+00:03:12,980 --> 00:03:17,490
+Six minus seven is about minus
+one. Six plus seven is thirteen.
+
+55
+00:03:17,940 --> 00:03:22,700
+So the interval runs from about minus
+one point to about plus thirteen points.
+
+56
+00:03:23,150 --> 00:03:27,600
+Picture the interval as a bar on a
+number line, with a bold mark at zero.
+
+57
+00:03:28,050 --> 00:03:32,210
+Most of the bar is above zero,
+but its left end pokes just below.
+
+58
+00:03:32,660 --> 00:03:37,540
+So a true difference of zero, no real
+gain at all, is still believable.
+
+59
+00:03:37,990 --> 00:03:40,359
+Now open the envelope. The rule says:
+
+60
+00:03:40,359 --> 00:03:43,560
+switch only if the whole
+interval lies above zero.
+
+61
+00:03:44,010 --> 00:03:48,776
+A line fixed in advance like this
+is called a prespecified threshold.
+
+62
+00:03:48,776 --> 00:03:49,950
+Pre means before.
+
+63
+00:03:50,400 --> 00:03:54,190
+Here the interval crosses zero,
+so the team does not switch yet.
+
+64
+00:03:54,640 --> 00:03:59,510
+This doesn't say B is worse. It says
+the evidence is not strong enough yet.
+
+65
+00:03:59,960 --> 00:04:05,010
+So the team gathers more held-out questions.
+More cards make the interval narrower.
+
+66
+00:04:05,460 --> 00:04:10,440
+What is this for? It turns a test into
+a clear yes or no, decided fairly.
+
+67
+00:04:10,890 --> 00:04:14,770
+Here is the trap: moving the
+rule after you see the results.
+
+68
+00:04:15,220 --> 00:04:19,090
+Someone might say: let's switch if
+the interval is above minus two.
+
+69
+00:04:19,540 --> 00:04:20,626
+Then B would pass.
+
+70
+00:04:20,626 --> 00:04:24,610
+But a rule bent to fit the result
+no longer protects the decision.
+
+71
+00:04:25,060 --> 00:04:28,909
+Recap: compare on the same cards,
+build an interval for the difference,
+
+72
+00:04:28,909 --> 00:04:30,860
+and follow the rule you wrote first.
+
+73
+00:04:31,310 --> 00:04:37,096
+That closes this chapter. You built a fair
+test, then checked retrieval, evidence,
+
+74
+00:04:37,096 --> 00:04:40,200
+correctness, attacks,
+privacy and languages.
+
+75
+00:04:40,650 --> 00:04:43,286
+Now you can decide, calmly and fairly,
+
+76
+00:04:43,286 --> 00:04:47,380
+when a new assistant has truly
+earned its place. Well done.

@@ -1,0 +1,304 @@
+1
+00:00:00,800 --> 00:00:03,790
+Imagine our city wants to
+complete its temperature map.
+
+2
+00:00:04,240 --> 00:00:06,700
+Let's return to our four
+sensors along the street.
+
+3
+00:00:07,150 --> 00:00:10,280
+Sensor A reads eighteen degrees Celsius.
+
+4
+00:00:10,730 --> 00:00:13,780
+Sensor B reads eighteen degrees Celsius.
+
+5
+00:00:14,230 --> 00:00:17,290
+Sensor C reads twenty-two degrees Celsius.
+
+6
+00:00:17,740 --> 00:00:21,070
+Sensor D reads twenty-two degrees Celsius.
+
+7
+00:00:21,520 --> 00:00:26,029
+Now let's mark a new spot at one hundred
+and sixty meters east and one hundred
+
+8
+00:00:26,029 --> 00:00:26,780
+meters north.
+
+9
+00:00:27,230 --> 00:00:28,710
+There is no sensor at this spot.
+
+10
+00:00:29,160 --> 00:00:32,190
+How can we estimate its temperature
+using the readings around it?
+
+11
+00:00:32,640 --> 00:00:35,120
+The two nearest sensors are B and C.
+
+12
+00:00:35,570 --> 00:00:38,130
+Sensor B is sixty meters from our spot.
+
+13
+00:00:38,580 --> 00:00:41,690
+Sensor C is one hundred and
+forty meters from our spot.
+
+14
+00:00:42,140 --> 00:00:44,520
+The two sensors are two
+hundred meters apart.
+
+15
+00:00:44,970 --> 00:00:48,990
+Instead of choosing just one reading,
+let's combine both readings.
+
+16
+00:00:49,440 --> 00:00:52,220
+Imagine a bar that
+represents one whole share.
+
+17
+00:00:52,670 --> 00:00:55,970
+We divide this bar into two
+parts, one for each sensor.
+
+18
+00:00:56,420 --> 00:00:59,400
+Each part tells us how much
+of a sensor's reading we use.
+
+19
+00:00:59,850 --> 00:01:01,470
+This share is called a weight.
+
+20
+00:01:01,920 --> 00:01:04,690
+The two weights must add
+up to one whole share.
+
+21
+00:01:05,140 --> 00:01:06,990
+But how large should each weight be?
+
+22
+00:01:07,440 --> 00:01:10,030
+Remember our variogram
+from the previous lesson.
+
+23
+00:01:10,480 --> 00:01:13,270
+It shows how temperature
+differences change with distance.
+
+24
+00:01:13,720 --> 00:01:16,530
+The height of each dot
+is called semivariance.
+
+25
+00:01:16,980 --> 00:01:21,764
+Semivariance is half the mean squared
+difference between readings at a given
+
+26
+00:01:21,764 --> 00:01:22,330
+distance.
+
+27
+00:01:22,780 --> 00:01:27,320
+Let's draw a straight line starting at
+zero to represent the general pattern.
+
+28
+00:01:27,770 --> 00:01:32,040
+This line is a model, a simplified
+description of the pattern in our data.
+
+29
+00:01:32,490 --> 00:01:37,350
+Our model rises by one squared degree
+Celsius for every fifty meters.
+
+30
+00:01:37,800 --> 00:01:42,198
+The method that uses this kind of model
+to choose weights and estimate missing
+
+31
+00:01:42,198 --> 00:01:43,720
+readings is called kriging.
+
+32
+00:01:44,170 --> 00:01:48,230
+Let's use a version called ordinary
+kriging with our two nearest sensors.
+
+33
+00:01:48,680 --> 00:01:51,710
+First, we find the model
+value for each distance.
+
+34
+00:01:52,160 --> 00:01:57,160
+For sensor B to our spot, sixty
+divided by fifty gives one point two.
+
+35
+00:01:57,610 --> 00:01:59,223
+For sensor C to our spot,
+
+36
+00:01:59,223 --> 00:02:03,160
+one hundred and forty divided
+by fifty gives two point eight.
+
+37
+00:02:03,610 --> 00:02:09,120
+For the distance between B and C, two
+hundred divided by fifty gives four.
+
+38
+00:02:09,570 --> 00:02:13,330
+These three model values are
+measured in squared degrees Celsius.
+
+39
+00:02:13,780 --> 00:02:16,700
+Let's draw a bar of length
+four between the two sensors.
+
+40
+00:02:17,150 --> 00:02:21,370
+Our spot divides this bar into lengths
+of one point two and two point eight.
+
+41
+00:02:21,820 --> 00:02:25,359
+With this straight-line model
+and our spot between the sensors,
+
+42
+00:02:25,359 --> 00:02:28,000
+kriging uses these lengths
+to find the weights.
+
+43
+00:02:28,450 --> 00:02:32,650
+Sensor B receives the larger share
+because our spot is closer to B.
+
+44
+00:02:33,100 --> 00:02:36,940
+For B, we divide the opposite
+length, two point eight, by four.
+
+45
+00:02:37,390 --> 00:02:39,540
+This gives a weight of zero point seven.
+
+46
+00:02:39,990 --> 00:02:44,080
+For C, we divide the opposite
+length, one point two, by four.
+
+47
+00:02:44,530 --> 00:02:46,610
+This gives a weight of zero point three.
+
+48
+00:02:47,060 --> 00:02:49,620
+The two weights add up
+to one, as required.
+
+49
+00:02:50,070 --> 00:02:54,460
+We multiply B's reading of eighteen
+by its weight of zero point seven.
+
+50
+00:02:54,910 --> 00:02:58,930
+Sensor B contributes twelve point
+six degrees to our estimate.
+
+51
+00:02:59,380 --> 00:03:03,780
+We multiply C's reading of twenty-two
+by its weight of zero point three.
+
+52
+00:03:04,230 --> 00:03:08,170
+Sensor C contributes six point
+six degrees to our estimate.
+
+53
+00:03:08,620 --> 00:03:14,190
+We add twelve point six and six point six
+to get nineteen point two degrees Celsius.
+
+54
+00:03:14,640 --> 00:03:18,090
+We can now write our calculation
+in one short formula.
+
+55
+00:03:18,540 --> 00:03:22,676
+Estimated temperature equals
+B's reading times B's weight,
+
+56
+00:03:22,676 --> 00:03:25,100
+plus C's reading times C's weight.
+
+57
+00:03:25,550 --> 00:03:30,690
+Move our spot halfway between the sensors,
+and both weights become zero point five.
+
+58
+00:03:31,140 --> 00:03:34,450
+Our estimated temperature
+becomes twenty degrees Celsius.
+
+59
+00:03:34,900 --> 00:03:39,560
+Kriging helps us estimate missing readings
+and create maps from a limited number of
+
+60
+00:03:39,560 --> 00:03:40,290
+measurements.
+
+61
+00:03:40,740 --> 00:03:46,015
+But our estimate may be poor if our model
+does not describe how temperatures really
+
+62
+00:03:46,015 --> 00:03:47,350
+change with distance.
+
+63
+00:03:47,800 --> 00:03:48,375
+Remember:
+
+64
+00:03:48,375 --> 00:03:53,485
+kriging combines measured readings using
+weights based on how readings vary with
+
+65
+00:03:53,485 --> 00:03:54,060
+distance.

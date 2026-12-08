@@ -1,0 +1,212 @@
+1
+00:00:00,800 --> 00:00:04,032
+Remember the firmware
+update? The lab now asks:
+
+2
+00:00:04,032 --> 00:00:07,540
+does it help equally in
+light use and in heavy use?
+
+3
+00:00:07,990 --> 00:00:11,640
+Eight fresh batteries: four on
+the old firmware, four on the new.
+
+4
+00:00:12,090 --> 00:00:16,010
+In each group, two run in
+light use and two in heavy use.
+
+5
+00:00:16,460 --> 00:00:21,680
+Old firmware, light use: nineteen
+and twenty-one hours. Mean twenty.
+
+6
+00:00:22,130 --> 00:00:26,860
+Old firmware, heavy use: eleven
+and thirteen. Mean twelve.
+
+7
+00:00:27,310 --> 00:00:31,860
+New firmware, light use: twenty
+and twenty-two. Mean twenty-one.
+
+8
+00:00:32,310 --> 00:00:36,980
+New firmware, heavy use: eighteen
+and twenty. Mean nineteen.
+
+9
+00:00:37,430 --> 00:00:42,210
+Let's draw it like last lesson: modes
+along the bottom, one line per firmware.
+
+10
+00:00:42,660 --> 00:00:47,340
+In light use, the two lines almost
+touch: twenty against twenty-one.
+
+11
+00:00:47,790 --> 00:00:51,620
+In heavy use, they are far
+apart: twelve against nineteen.
+
+12
+00:00:52,070 --> 00:00:56,230
+The lines are not parallel. They
+spread apart as we move to heavy use.
+
+13
+00:00:56,680 --> 00:00:59,990
+So what is the effect of the new
+firmware? It depends on the mode.
+
+14
+00:01:00,440 --> 00:01:04,930
+In light use, the update adds one
+hour. Twenty-one minus twenty.
+
+15
+00:01:05,380 --> 00:01:09,830
+In heavy use, it adds seven
+hours. Nineteen minus twelve.
+
+16
+00:01:10,280 --> 00:01:14,750
+When one factor's effect changes with the
+other factor, we call it an interaction.
+
+17
+00:01:15,200 --> 00:01:18,630
+To measure it, we take the
+difference of the two differences.
+
+18
+00:01:19,080 --> 00:01:24,360
+Seven minus one is six hours. If the
+lines were parallel, this would be zero.
+
+19
+00:01:24,810 --> 00:01:28,972
+Is six more than chance? Two-way
+ANOVA adds a fourth piece for it,
+
+20
+00:01:28,972 --> 00:01:30,360
+the interaction piece.
+
+21
+00:01:30,810 --> 00:01:33,305
+Worked out like the pieces of last lesson,
+
+22
+00:01:33,305 --> 00:01:35,860
+the interaction sum of
+squares is eighteen.
+
+23
+00:01:36,310 --> 00:01:40,570
+It has one degree of freedom, so
+its mean square is also eighteen.
+
+24
+00:01:41,020 --> 00:01:44,125
+The leftover noise is
+the same as last lesson:
+
+25
+00:01:44,125 --> 00:01:48,040
+each battery one hour from its
+cell mean, mean square two.
+
+26
+00:01:48,490 --> 00:01:54,300
+F equals eighteen divided by two, which is
+nine. The p-value is about four percent.
+
+27
+00:01:54,750 --> 00:01:57,446
+So we reject the null of parallel lines:
+
+28
+00:01:57,446 --> 00:02:00,950
+the update very likely helps
+much more during video.
+
+29
+00:02:01,400 --> 00:02:05,981
+The formula: the interaction equals
+the firmware effect in heavy use,
+
+30
+00:02:05,981 --> 00:02:08,570
+minus the firmware effect in light use.
+
+31
+00:02:09,020 --> 00:02:09,567
+In words:
+
+32
+00:02:09,567 --> 00:02:14,670
+how much one factor's effect changes from
+one level of the other factor to the next.
+
+33
+00:02:15,120 --> 00:02:18,930
+On the chart, an interaction
+means lines that are not parallel.
+
+34
+00:02:19,380 --> 00:02:23,500
+What is it for? Finding out when an
+effect depends on the situation.
+
+35
+00:02:23,950 --> 00:02:27,650
+Think of a medicine that works
+for adults but not for children,
+
+36
+00:02:27,650 --> 00:02:30,410
+or fertiliser that helps
+only with enough rain.
+
+37
+00:02:30,860 --> 00:02:35,840
+Here is the trap. When there is an
+interaction, an average effect can mislead.
+
+38
+00:02:36,290 --> 00:02:42,350
+Averaged over both modes, the update
+adds four hours: one plus seven, halved.
+
+39
+00:02:42,800 --> 00:02:46,740
+Light users get about one hour.
+Video watchers get about seven.
+
+40
+00:02:47,190 --> 00:02:49,551
+So when lines cross or spread apart,
+
+41
+00:02:49,551 --> 00:02:52,700
+report the effect for each
+situation separately.
+
+42
+00:02:53,150 --> 00:02:54,105
+In one sentence:
+
+43
+00:02:54,105 --> 00:02:58,225
+an interaction means one factor's
+effect changes with another factor,
+
+44
+00:02:58,225 --> 00:03:01,210
+and we test it with the
+difference of differences.

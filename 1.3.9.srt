@@ -1,0 +1,317 @@
+1
+00:00:00,800 --> 00:00:05,180
+Imagine the café's latest coffee
+parcel took seven days to arrive.
+
+2
+00:00:05,630 --> 00:00:08,920
+Was that parcel unusually
+late, or still fairly normal?
+
+3
+00:00:09,370 --> 00:00:12,681
+Here are the seven delivery
+times from a normal week,
+
+4
+00:00:12,681 --> 00:00:14,930
+glowing as cyan dots on a days line.
+
+5
+00:00:15,380 --> 00:00:22,300
+They run from three to seven days: three,
+four, four, five, six, six, and seven.
+
+6
+00:00:22,750 --> 00:00:26,850
+The average delivery time, called the
+mean, sits in the middle at five days.
+
+7
+00:00:27,300 --> 00:00:29,660
+Focus on the seven-day
+parcel at the right end.
+
+8
+00:00:30,110 --> 00:00:34,190
+An arrow from five to seven shows it
+took two days longer than the mean.
+
+9
+00:00:34,640 --> 00:00:37,620
+On its own, a two-day
+delay is hard to judge.
+
+10
+00:00:38,070 --> 00:00:42,940
+If parcels usually land within one day
+of the mean, two days late is a lot.
+
+11
+00:00:43,390 --> 00:00:48,450
+If they usually swing by several days,
+two days late is nothing special.
+
+12
+00:00:48,900 --> 00:00:52,810
+So we measure the gap using the
+group's typical spread as one step.
+
+13
+00:00:53,260 --> 00:00:57,670
+Counting how many equal steps fit
+inside a gap is what dividing does.
+
+14
+00:00:58,120 --> 00:01:03,830
+If one step is one day, two steps fit
+in two days. Two divided by one is two.
+
+15
+00:01:04,280 --> 00:01:09,830
+If one step is two days, only one
+step fits. Two divided by two is one.
+
+16
+00:01:10,280 --> 00:01:14,441
+In our normal week, that typical
+spread is the standard deviation:
+
+17
+00:01:14,441 --> 00:01:16,080
+about one and a half days.
+
+18
+00:01:16,530 --> 00:01:19,500
+More precisely, it is
+one point four one days.
+
+19
+00:01:19,950 --> 00:01:24,650
+Measuring a parcel's distance from the
+mean in standard-deviation steps gives its
+
+20
+00:01:24,650 --> 00:01:25,520
+standard score.
+
+21
+00:01:25,970 --> 00:01:29,070
+Many books call it a z-score.
+It is the same thing.
+
+22
+00:01:29,520 --> 00:01:32,120
+Let's find the standard score
+for our seven-day parcel.
+
+23
+00:01:32,570 --> 00:01:36,700
+First, seven minus five leaves
+a two-day gap above the mean.
+
+24
+00:01:37,150 --> 00:01:40,700
+Picture stepping by about one and
+a half days, starting from five.
+
+25
+00:01:41,150 --> 00:01:44,630
+One step lands near six and a
+half days, still short of seven.
+
+26
+00:01:45,080 --> 00:01:47,860
+Two steps pass seven,
+landing near eight days.
+
+27
+00:01:48,310 --> 00:01:52,090
+So seven days sits between one
+and two steps above the mean.
+
+28
+00:01:52,540 --> 00:01:56,650
+For the exact count, divide two
+days by one point four one days.
+
+29
+00:01:57,100 --> 00:02:00,520
+Two divided by one point four
+one is about one point four.
+
+30
+00:02:00,970 --> 00:02:04,600
+So the seven-day parcel's standard
+score is about one point four.
+
+31
+00:02:05,050 --> 00:02:09,900
+By pure coincidence, one point four one
+and one point four look almost alike.
+
+32
+00:02:10,350 --> 00:02:15,150
+Remember: one point four one is
+days, while one point four is steps.
+
+33
+00:02:15,600 --> 00:02:17,460
+Now check two other parcels on our line.
+
+34
+00:02:17,910 --> 00:02:22,830
+For the five-day parcel, five minus
+five is zero, so its score is zero.
+
+35
+00:02:23,280 --> 00:02:27,380
+For the three-day parcel, three
+minus five is minus two days.
+
+36
+00:02:27,830 --> 00:02:32,650
+Dividing minus two by one point four
+one gives about minus one point four.
+
+37
+00:02:33,100 --> 00:02:36,640
+Positive scores mean above the
+mean, and zero means right on it.
+
+38
+00:02:37,090 --> 00:02:40,940
+Negative scores, with a minus
+sign, mean below the mean.
+
+39
+00:02:41,390 --> 00:02:44,650
+Everything you just did fits
+into one short line on screen.
+
+40
+00:02:45,100 --> 00:02:48,320
+On top, the gap: the delivery
+time minus the mean.
+
+41
+00:02:48,770 --> 00:02:52,940
+Below it, the standard deviation.
+The bar between them means divide.
+
+42
+00:02:53,390 --> 00:02:57,618
+In words: standard score equals
+the delivery time minus the mean,
+
+43
+00:02:57,618 --> 00:02:59,830
+divided by the standard deviation.
+
+44
+00:03:00,280 --> 00:03:03,920
+Subtract first to get the gap,
+then divide to count the steps.
+
+45
+00:03:04,370 --> 00:03:09,060
+Now back to the café's question: was
+that seven-day parcel unusually late?
+
+46
+00:03:09,510 --> 00:03:13,560
+In many groups, most results land
+within two steps of the mean.
+
+47
+00:03:14,010 --> 00:03:19,030
+At one point four steps, our parcel
+is a bit slow, not truly unusual.
+
+48
+00:03:19,480 --> 00:03:23,130
+Scores past two or three steps are
+the ones that really stand out.
+
+49
+00:03:23,580 --> 00:03:26,780
+Standard scores also let you
+compare different groups fairly.
+
+50
+00:03:27,230 --> 00:03:30,445
+Imagine an express courier
+averaging two days,
+
+51
+00:03:30,445 --> 00:03:33,240
+with a standard deviation of half a day.
+
+52
+00:03:33,690 --> 00:03:38,890
+A three-day express parcel is only one day
+late, less than our café's two-day delay.
+
+53
+00:03:39,340 --> 00:03:43,940
+Yet two half-day steps fit into one
+day, giving a standard score of two.
+
+54
+00:03:44,390 --> 00:03:49,878
+Comparing two with one point four shows
+the express parcel is more unusual for its
+
+55
+00:03:49,878 --> 00:03:50,280
+group.
+
+56
+00:03:50,730 --> 00:03:55,654
+So this is what a standard score is
+for: judging how unusual a result is,
+
+57
+00:03:55,654 --> 00:03:57,610
+even across different groups.
+
+58
+00:03:58,060 --> 00:04:02,930
+Watch out for one common trap: a standard
+score is never measured in days.
+
+59
+00:04:03,380 --> 00:04:07,070
+A score of one point four means
+steps of spread, not days late.
+
+60
+00:04:07,520 --> 00:04:11,004
+Also, because it uses the
+mean and standard deviation,
+
+61
+00:04:11,004 --> 00:04:13,650
+one extreme parcel can stretch the steps.
+
+62
+00:04:14,100 --> 00:04:15,348
+When the steps stretch,
+
+63
+00:04:15,348 --> 00:04:18,930
+other late parcels can look closer
+to normal than they really are.
+
+64
+00:04:19,380 --> 00:04:19,949
+In short,
+
+65
+00:04:19,949 --> 00:04:25,011
+a standard score counts how many
+standard-deviation steps a result sits above or
+
+66
+00:04:25,011 --> 00:04:25,960
+below its mean.

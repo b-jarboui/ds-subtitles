@@ -1,0 +1,364 @@
+1
+00:00:00,800 --> 00:00:05,000
+Imagine you are checking the machine
+in the workshop for unusual behavior.
+
+2
+00:00:05,450 --> 00:00:09,320
+This time, you want to consider both
+vibration and temperature together.
+
+3
+00:00:09,770 --> 00:00:14,600
+Let's draw vibration along the bottom of
+our picture and temperature up the side.
+
+4
+00:00:15,050 --> 00:00:18,540
+Each dot now represents two
+measurements from the same moment.
+
+5
+00:00:18,990 --> 00:00:23,030
+Here are our six normal readings,
+forming two small gatherings.
+
+6
+00:00:23,480 --> 00:00:25,340
+Now let's add our three new readings.
+
+7
+00:00:25,790 --> 00:00:29,090
+One has a vibration of five and
+a temperature of twenty-two.
+
+8
+00:00:29,540 --> 00:00:32,980
+Another has a vibration of ten
+and a temperature of twenty-five.
+
+9
+00:00:33,430 --> 00:00:36,800
+The last has a vibration of twelve
+and a temperature of thirty.
+
+10
+00:00:37,250 --> 00:00:41,170
+Which of these readings should attract
+the technician's attention first?
+
+11
+00:00:41,620 --> 00:00:46,400
+Imagine separating people in a room by
+placing dividing walls between them.
+
+12
+00:00:46,850 --> 00:00:52,078
+Someone standing alone near a corner might
+need only one wall to separate them from
+
+13
+00:00:52,078 --> 00:00:52,960
+everyone else.
+
+14
+00:00:53,410 --> 00:00:57,910
+Someone standing inside a crowd might
+need several walls before they are alone.
+
+15
+00:00:58,360 --> 00:01:01,006
+Let's try the same idea with our readings,
+
+16
+00:01:01,006 --> 00:01:03,840
+using horizontal and
+vertical dividing lines.
+
+17
+00:01:04,290 --> 00:01:06,341
+We choose a measurement at random,
+
+18
+00:01:06,341 --> 00:01:09,720
+then choose a dividing point
+within its remaining range.
+
+19
+00:01:10,170 --> 00:01:13,060
+Each cut separates a group
+into two smaller groups.
+
+20
+00:01:13,510 --> 00:01:17,450
+We keep cutting each group until
+every reading stands alone.
+
+21
+00:01:17,900 --> 00:01:21,940
+Separating a reading from all
+the others is called isolation.
+
+22
+00:01:22,390 --> 00:01:24,905
+If we draw the successive
+cuts as branches,
+
+23
+00:01:24,905 --> 00:01:27,420
+the picture looks like
+an upside-down tree.
+
+24
+00:01:27,870 --> 00:01:29,710
+We call this an isolation tree.
+
+25
+00:01:30,160 --> 00:01:31,603
+Let's build our first tree,
+
+26
+00:01:31,603 --> 00:01:34,810
+beginning with a horizontal cut
+at temperature twenty-seven.
+
+27
+00:01:35,260 --> 00:01:39,920
+Our reading at vibration twelve
+stands alone after just one cut.
+
+28
+00:01:40,370 --> 00:01:44,300
+Next, cut the remaining group
+vertically at vibration nine.
+
+29
+00:01:44,750 --> 00:01:49,430
+Our reading at vibration ten
+now stands alone after two cuts.
+
+30
+00:01:49,880 --> 00:01:54,287
+To reach the reading at five, we need
+three more cuts, at five point five,
+
+31
+00:01:54,287 --> 00:01:56,490
+three point five and four point five.
+
+32
+00:01:56,940 --> 00:01:59,060
+That reading needs five cuts altogether.
+
+33
+00:01:59,510 --> 00:02:03,180
+The number of cuts needed to reach
+a reading is called its path length.
+
+34
+00:02:03,630 --> 00:02:07,170
+But another set of random cuts might
+give us different path lengths.
+
+35
+00:02:07,620 --> 00:02:11,810
+So let's build a second tree, starting
+again with all nine readings.
+
+36
+00:02:12,260 --> 00:02:15,820
+This time, our first cut is
+vertical, at vibration nine.
+
+37
+00:02:16,270 --> 00:02:20,792
+A horizontal cut at temperature twenty-seven
+separates the two readings on the
+
+38
+00:02:20,792 --> 00:02:21,140
+right.
+
+39
+00:02:21,590 --> 00:02:25,960
+Both readings, at ten and twelve,
+now have path lengths of two.
+
+40
+00:02:26,410 --> 00:02:30,820
+Following the remaining branches, the
+reading at five again needs five cuts.
+
+41
+00:02:31,270 --> 00:02:32,827
+Let's build a third tree,
+
+42
+00:02:32,827 --> 00:02:36,500
+starting with a vertical cut
+at vibration seven point five.
+
+43
+00:02:36,950 --> 00:02:42,395
+A horizontal cut at temperature twenty-seven
+isolates the reading at twelve after
+
+44
+00:02:42,395 --> 00:02:43,000
+two cuts.
+
+45
+00:02:43,450 --> 00:02:49,760
+Another vertical cut at vibration nine
+isolates the reading at ten after three cuts.
+
+46
+00:02:50,210 --> 00:02:54,530
+Following the left branches, the reading
+at five needs four cuts this time.
+
+47
+00:02:54,980 --> 00:03:00,000
+Together, these randomly built trees
+form what we call an isolation forest.
+
+48
+00:03:00,450 --> 00:03:05,150
+Let's find the mean path length of
+each reading across our three trees.
+
+49
+00:03:05,600 --> 00:03:10,680
+For the reading at twelve, add one,
+two and two, then divide by three.
+
+50
+00:03:11,130 --> 00:03:14,700
+Its mean path length is
+approximately one point six seven.
+
+51
+00:03:15,150 --> 00:03:19,620
+The reading at ten has a mean path length
+of approximately two point three three.
+
+52
+00:03:20,070 --> 00:03:24,604
+The reading at five has a longer mean path
+length of approximately four point six
+
+53
+00:03:24,604 --> 00:03:24,940
+seven.
+
+54
+00:03:25,390 --> 00:03:30,450
+We can turn these lengths into numbers
+between zero and one, called anomaly scores.
+
+55
+00:03:30,900 --> 00:03:35,278
+The calculation compares each mean path
+length with a reference length based on the
+
+56
+00:03:35,278 --> 00:03:36,280
+number of readings.
+
+57
+00:03:36,730 --> 00:03:41,890
+For our nine readings, this reference length
+is approximately three point six six.
+
+58
+00:03:42,340 --> 00:03:43,269
+The formula is:
+
+59
+00:03:43,269 --> 00:03:48,344
+anomaly score equals two raised to the
+power of minus the mean path length divided
+
+60
+00:03:48,344 --> 00:03:49,830
+by the reference length.
+
+61
+00:03:50,280 --> 00:03:54,595
+This gives scores of approximately
+zero point seven three for twelve,
+
+62
+00:03:54,595 --> 00:03:58,410
+zero point six four for ten and
+zero point four one for five.
+
+63
+00:03:58,860 --> 00:04:03,595
+Isolation forests help you find unusual
+readings using several measurements,
+
+64
+00:04:03,595 --> 00:04:06,150
+without needing examples of known faults.
+
+65
+00:04:06,600 --> 00:04:10,955
+Be careful: a high anomaly score
+means a reading is easy to isolate,
+
+66
+00:04:10,955 --> 00:04:12,940
+not that the machine is faulty.
+
+67
+00:04:13,390 --> 00:04:15,363
+Real forests use many more trees,
+
+68
+00:04:15,363 --> 00:04:18,950
+so the scores usually become
+more stable as trees are added.
+
+69
+00:04:19,400 --> 00:04:22,903
+In Try it, press Step to
+build one tree, or use Play,
+
+70
+00:04:22,903 --> 00:04:26,010
+Pause and the speed slider
+to build many trees.
+
+71
+00:04:26,460 --> 00:04:29,539
+Watch the tree counter,
+individual path lengths,
+
+72
+00:04:29,539 --> 00:04:33,260
+running mean path lengths and
+anomaly score curves update.
+
+73
+00:04:33,710 --> 00:04:37,022
+Predict which reading will
+be easiest to isolate,
+
+74
+00:04:37,022 --> 00:04:42,160
+compare three trees with one hundred
+trees, then reset and explore New data.
+
+75
+00:04:42,610 --> 00:04:43,236
+Remember:
+
+76
+00:04:43,236 --> 00:04:49,083
+an isolation forest finds unusual readings
+by looking for those that repeatedly need
+
+77
+00:04:49,083 --> 00:04:51,380
+fewer random cuts to stand alone.

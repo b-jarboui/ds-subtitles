@@ -1,0 +1,243 @@
+1
+00:00:00,800 --> 00:00:03,570
+Imagine you run a small
+shop that sells used bikes.
+
+2
+00:00:04,020 --> 00:00:06,830
+You have a rule that guesses
+a bike's price from its age.
+
+3
+00:00:07,280 --> 00:00:10,450
+Before you trust it, you want
+one number for how good it is.
+
+4
+00:00:10,900 --> 00:00:14,472
+Here are six bikes you already
+sold. The rule was built from them,
+
+5
+00:00:14,472 --> 00:00:16,150
+so we call them training bikes.
+
+6
+00:00:16,600 --> 00:00:21,440
+Prices are counted in hundreds of dollars,
+so ten means one thousand dollars.
+
+7
+00:00:21,890 --> 00:00:27,650
+Along the bottom is the age, from one year
+to six years. Up the side is the price.
+
+8
+00:00:28,100 --> 00:00:29,880
+Each bike is one glowing dot.
+
+9
+00:00:30,330 --> 00:00:34,930
+The six bikes sold for ten, six,
+eight, seven, three and five.
+
+10
+00:00:35,380 --> 00:00:40,010
+Our rule is a straight line: the
+guess equals ten minus the age.
+
+11
+00:00:40,460 --> 00:00:44,094
+From each dot, draw a short stick
+straight up or down to the line.
+
+12
+00:00:44,094 --> 00:00:45,360
+That stick is the miss.
+
+13
+00:00:45,810 --> 00:00:50,220
+Some dots sit above the line, some
+below. This rule is not perfect.
+
+14
+00:00:50,670 --> 00:00:55,319
+Here is the idea: give each miss a
+score. Then share the total equally,
+
+15
+00:00:55,319 --> 00:00:56,760
+like splitting a bill.
+
+16
+00:00:57,210 --> 00:00:59,990
+That tells you how wrong the
+rule is on a typical bike.
+
+17
+00:01:00,440 --> 00:01:04,790
+A dot above the line has a plus
+miss. A dot below has a minus miss.
+
+18
+00:01:05,240 --> 00:01:08,630
+Let's do it. Bike one sold for
+ten, and the guess is nine.
+
+19
+00:01:09,080 --> 00:01:11,310
+It sits one above the line: plus one.
+
+20
+00:01:11,760 --> 00:01:16,480
+Bike two sold for six, and the guess
+is eight. It sits below: minus two.
+
+21
+00:01:16,930 --> 00:01:21,200
+Bike five sold for three, and the
+guess is five. Also minus two.
+
+22
+00:01:21,650 --> 00:01:25,850
+Bikes three, four and six
+each sit one above: plus one.
+
+23
+00:01:26,300 --> 00:01:31,660
+Add up the misses, and the pluses and
+minuses cancel. Here they make exactly zero.
+
+24
+00:01:32,110 --> 00:01:36,480
+A total of zero would make the rule
+look perfect. It clearly is not.
+
+25
+00:01:36,930 --> 00:01:40,890
+So we square each miss, which
+means multiplying it by itself.
+
+26
+00:01:41,340 --> 00:01:42,760
+One times one is one.
+
+27
+00:01:43,210 --> 00:01:48,140
+Minus two times minus two is four, because
+a minus times a minus makes a plus.
+
+28
+00:01:48,590 --> 00:01:51,170
+So a squared miss is never negative.
+
+29
+00:01:51,620 --> 00:01:53,936
+Squaring also punishes big misses.
+
+30
+00:01:53,936 --> 00:01:57,410
+A miss twice as big gets
+a score four times as big.
+
+31
+00:01:57,860 --> 00:02:01,780
+The six scores are one,
+four, one, one, four and one.
+
+32
+00:02:02,230 --> 00:02:06,840
+The score for one miss is called the
+loss. This kind is the squared loss.
+
+33
+00:02:07,290 --> 00:02:11,220
+Add the six losses: four ones
+and two fours make twelve.
+
+34
+00:02:11,670 --> 00:02:16,350
+Share twelve equally among six
+bikes: twelve divided by six is two.
+
+35
+00:02:16,800 --> 00:02:20,600
+This average loss over the training
+bikes is called the empirical risk.
+
+36
+00:02:21,050 --> 00:02:24,310
+"Empirical" means measured
+on data you actually have.
+
+37
+00:02:24,760 --> 00:02:29,750
+As a formula: empirical risk equals
+the sum of the losses, divided by n.
+
+38
+00:02:30,200 --> 00:02:33,110
+Here n is the number of bikes, six.
+
+39
+00:02:33,560 --> 00:02:38,110
+Other kinds of loss give other numbers.
+So always say which loss you used.
+
+40
+00:02:38,560 --> 00:02:43,460
+What is empirical risk for? It turns
+"how good is my rule?" into one number.
+
+41
+00:02:43,910 --> 00:02:48,230
+On the same bikes, the rule with the
+lower empirical risk fits them better.
+
+42
+00:02:48,680 --> 00:02:50,702
+A rule like ours is called a model.
+
+43
+00:02:50,702 --> 00:02:54,400
+Training it often means searching
+for the lowest empirical risk.
+
+44
+00:02:54,850 --> 00:02:58,550
+No other straight line scores
+below two on these six bikes.
+
+45
+00:02:59,000 --> 00:03:03,710
+Now the trap: empirical risk only
+uses bikes the rule has already seen.
+
+46
+00:03:04,160 --> 00:03:08,910
+A very wiggly curve could pass
+through all six dots and score zero.
+
+47
+00:03:09,360 --> 00:03:12,020
+But a new bike tomorrow could
+land far from that curve.
+
+48
+00:03:12,470 --> 00:03:16,046
+A low training score does not
+promise low scores on new bikes.
+
+49
+00:03:16,046 --> 00:03:17,430
+That is the next lesson.
+
+50
+00:03:17,880 --> 00:03:23,500
+In Try it, drag the dots or tilt the line.
+Watch every loss and the average update.
+
+51
+00:03:23,950 --> 00:03:28,650
+Recap: empirical risk is a rule's
+average loss over the training bikes.

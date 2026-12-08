@@ -1,0 +1,320 @@
+1
+00:00:00,800 --> 00:00:03,070
+Imagine you are checking
+the machine in the workshop.
+
+2
+00:00:03,520 --> 00:00:05,636
+You receive a vibration reading of four,
+
+3
+00:00:05,636 --> 00:00:08,440
+but you do not know how fast
+the machine was running.
+
+4
+00:00:08,890 --> 00:00:11,810
+Was the machine running in its
+slow mode or its fast mode?
+
+5
+00:00:12,260 --> 00:00:15,670
+Let's place our six normal
+vibration readings on a line again.
+
+6
+00:00:16,120 --> 00:00:16,470
+Two.
+
+7
+00:00:16,920 --> 00:00:17,370
+Three.
+
+8
+00:00:17,820 --> 00:00:18,220
+Four.
+
+9
+00:00:18,670 --> 00:00:19,230
+Six.
+
+10
+00:00:19,680 --> 00:00:20,170
+Seven.
+
+11
+00:00:20,620 --> 00:00:21,170
+And eight.
+
+12
+00:00:21,620 --> 00:00:25,540
+Now let's bring back the two bell-shaped
+curves from our previous lesson.
+
+13
+00:00:25,990 --> 00:00:30,470
+The blue curve has its center at two, and
+the orange curve has its center at eight.
+
+14
+00:00:30,920 --> 00:00:34,670
+Both curves have the same spread
+and contribute half of the mixture.
+
+15
+00:00:35,120 --> 00:00:39,530
+Let's highlight the reading at four and
+draw a vertical line through both curves.
+
+16
+00:00:39,980 --> 00:00:42,630
+The blue curve is higher
+here than the orange curve.
+
+17
+00:00:43,080 --> 00:00:47,560
+So our picture suggests that this reading
+is more likely to come from the slow mode.
+
+18
+00:00:48,010 --> 00:00:50,420
+But the orange curve also
+has some height here.
+
+19
+00:00:50,870 --> 00:00:53,400
+That means the fast mode
+is still a possibility.
+
+20
+00:00:53,850 --> 00:00:59,620
+Imagine two people sharing a cake, with
+one person receiving a much larger piece.
+
+21
+00:01:00,070 --> 00:01:04,790
+Instead of giving the whole cake to one
+person, we give each person their own share.
+
+22
+00:01:05,240 --> 00:01:08,610
+We can do something similar with
+our two possible operating modes.
+
+23
+00:01:09,060 --> 00:01:10,856
+Instead of choosing just one mode,
+
+24
+00:01:10,856 --> 00:01:13,920
+we give each mode a share of
+our belief about the reading.
+
+25
+00:01:14,370 --> 00:01:18,340
+This way of keeping both possibilities
+is called soft assignment.
+
+26
+00:01:18,790 --> 00:01:20,990
+Let's find those shares
+for our reading of four.
+
+27
+00:01:21,440 --> 00:01:24,980
+First, look at the blue curve
+after applying its mixture weight.
+
+28
+00:01:25,430 --> 00:01:30,270
+Its contribution at four is approximately
+zero point zero six zero five.
+
+29
+00:01:30,720 --> 00:01:36,650
+The weighted orange curve contributes
+approximately zero point zero one three five.
+
+30
+00:01:37,100 --> 00:01:41,150
+Let's draw these two contributions
+as blocks and stack them together.
+
+31
+00:01:41,600 --> 00:01:45,420
+Their combined height is approximately
+zero point zero seven four.
+
+32
+00:01:45,870 --> 00:01:49,320
+Now we want to know what share of this
+combined height belongs to each mode.
+
+33
+00:01:49,770 --> 00:01:53,890
+For the slow mode, divide the blue
+contribution by the combined height.
+
+34
+00:01:54,340 --> 00:01:56,700
+This gives approximately
+eighty-two percent.
+
+35
+00:01:57,150 --> 00:02:01,690
+For the fast mode, divide the orange
+contribution by that same combined height.
+
+36
+00:02:02,140 --> 00:02:04,240
+This gives approximately eighteen percent.
+
+37
+00:02:04,690 --> 00:02:08,320
+Let's show these two shares as
+colored pieces of one whole bar.
+
+38
+00:02:08,770 --> 00:02:12,470
+Eighty-two percent plus eighteen
+percent makes one hundred percent.
+
+39
+00:02:12,920 --> 00:02:15,470
+Each share is called a
+membership probability.
+
+40
+00:02:15,920 --> 00:02:19,334
+It describes how likely the
+reading is to come from that mode,
+
+41
+00:02:19,334 --> 00:02:20,600
+according to our model.
+
+42
+00:02:21,050 --> 00:02:24,204
+Because we calculate these
+shares after seeing the reading,
+
+43
+00:02:24,204 --> 00:02:26,610
+they are also called
+posterior probabilities.
+
+44
+00:02:27,060 --> 00:02:30,780
+Now let's move our marker to the
+new vibration reading of five.
+
+45
+00:02:31,230 --> 00:02:34,660
+Here, the two weighted curves
+have exactly the same height.
+
+46
+00:02:35,110 --> 00:02:37,900
+Each contributes the same
+amount to the combined height.
+
+47
+00:02:38,350 --> 00:02:40,760
+So each mode receives fifty percent.
+
+48
+00:02:41,210 --> 00:02:44,910
+Our model cannot favor one mode
+over the other for this reading.
+
+49
+00:02:45,360 --> 00:02:48,130
+Now we can write our
+calculation as a short formula.
+
+50
+00:02:48,580 --> 00:02:52,383
+Membership probability equals
+the weighted density of one mode,
+
+51
+00:02:52,383 --> 00:02:55,100
+divided by the combined
+density of all modes.
+
+52
+00:02:55,550 --> 00:02:59,998
+Soft assignment is useful when groups
+overlap and you want to keep track of
+
+53
+00:02:59,998 --> 00:03:00,710
+uncertainty.
+
+54
+00:03:01,160 --> 00:03:01,872
+Be careful:
+
+55
+00:03:01,872 --> 00:03:07,248
+even a large membership probability does
+not guarantee that you have identified the
+
+56
+00:03:07,248 --> 00:03:08,090
+correct mode.
+
+57
+00:03:08,540 --> 00:03:13,059
+These probabilities depend on how well
+your curves describe the machine's real
+
+58
+00:03:13,059 --> 00:03:13,580
+behavior.
+
+59
+00:03:14,030 --> 00:03:14,606
+In Try it,
+
+60
+00:03:14,606 --> 00:03:18,930
+drag the reading along the line and
+watch the two membership shares change.
+
+61
+00:03:19,380 --> 00:03:23,830
+First, find a reading that gives
+both modes exactly fifty percent.
+
+62
+00:03:24,280 --> 00:03:28,510
+Next, find a reading that gives the
+slow mode more than ninety percent.
+
+63
+00:03:28,960 --> 00:03:33,488
+Finally, predict which share will grow if
+you move the reading from four to six,
+
+64
+00:03:33,488 --> 00:03:34,960
+then test your prediction.
+
+65
+00:03:35,410 --> 00:03:40,438
+Press New data to explore membership shares
+with a fresh collection of readings and
+
+66
+00:03:40,438 --> 00:03:41,710
+a new pair of curves.
+
+67
+00:03:42,160 --> 00:03:47,448
+Remember: soft assignment describes how
+likely a reading is to belong to each group,
+
+68
+00:03:47,448 --> 00:03:49,400
+without hiding the uncertainty.

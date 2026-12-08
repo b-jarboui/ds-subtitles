@@ -1,0 +1,250 @@
+1
+00:00:00,800 --> 00:00:05,400
+So far, each page of the guide was
+one piece of text we could search.
+
+2
+00:00:05,850 --> 00:00:07,405
+But real guides are long.
+
+3
+00:00:07,405 --> 00:00:12,070
+A whole handbook is too big to search
+well or to hand to the model at once.
+
+4
+00:00:12,520 --> 00:00:16,170
+So before any search, the text
+is cut into smaller pieces.
+
+5
+00:00:16,620 --> 00:00:21,480
+Cutting a text into pieces for search is
+called chunking. Each piece is a chunk.
+
+6
+00:00:21,930 --> 00:00:25,944
+Each chunk then gets its own word
+counts and its own meaning arrow.
+
+7
+00:00:25,944 --> 00:00:28,160
+Search finds chunks, not whole books.
+
+8
+00:00:28,610 --> 00:00:31,421
+Let's watch a simple chunker
+at work on page four.
+
+9
+00:00:31,421 --> 00:00:34,400
+A chunker is the small
+program that does the cutting.
+
+10
+00:00:34,850 --> 00:00:36,820
+Page four has three sentences.
+
+11
+00:00:37,270 --> 00:00:41,490
+Sentence one: a late book costs
+twenty cents a day. Eight words.
+
+12
+00:00:41,940 --> 00:00:46,680
+Sentence two: this late fee stops
+at five euros per book. Nine words.
+
+13
+00:00:47,130 --> 00:00:51,210
+Sentence three: children's books
+have no late fee. Six words.
+
+14
+00:00:51,660 --> 00:00:55,189
+Our chunker has one rule: at
+most twenty words per chunk,
+
+15
+00:00:55,189 --> 00:00:57,790
+and it only cuts at the end of a sentence.
+
+16
+00:00:58,240 --> 00:01:00,400
+It takes sentence one. Eight words.
+
+17
+00:01:00,850 --> 00:01:05,470
+It adds sentence two. Eight plus nine
+is seventeen. Still under twenty.
+
+18
+00:01:05,920 --> 00:01:11,070
+It tries sentence three. Seventeen
+plus six is twenty-three. Too many.
+
+19
+00:01:11,520 --> 00:01:15,210
+So it cuts. Sentence
+three starts a new chunk.
+
+20
+00:01:15,660 --> 00:01:20,270
+Chunk A holds the rule: twenty
+cents a day, up to five euros.
+
+21
+00:01:20,720 --> 00:01:24,360
+Chunk B holds the exception:
+children's books have no late fee.
+
+22
+00:01:24,810 --> 00:01:27,920
+An exception is a case where
+the rule does not apply.
+
+23
+00:01:28,370 --> 00:01:33,460
+Now a visitor asks: my child's picture
+book is three days late. What do I pay?
+
+24
+00:01:33,910 --> 00:01:38,357
+Retrieval looks for the best chunk.
+Chunk A talks about late books and days,
+
+25
+00:01:38,357 --> 00:01:39,410
+so it comes first.
+
+26
+00:01:39,860 --> 00:01:42,460
+The assistant reads chunk A only.
+
+27
+00:01:42,910 --> 00:01:46,080
+Three days times twenty
+cents: sixty cents.
+
+28
+00:01:46,530 --> 00:01:48,440
+It answers: sixty cents.
+
+29
+00:01:48,890 --> 00:01:53,190
+But the right answer is: nothing.
+Children's books have no late fee.
+
+30
+00:01:53,640 --> 00:01:56,980
+The exception was there in the guide. It
+was just on the other side of the cut.
+
+31
+00:01:57,430 --> 00:02:01,120
+The search did its job well.
+The cut itself lost the meaning.
+
+32
+00:02:01,570 --> 00:02:06,053
+Think of tearing a recipe card in
+half, right before the line that says:
+
+33
+00:02:06,053 --> 00:02:07,360
+but not for children.
+
+34
+00:02:07,810 --> 00:02:08,520
+How do we fix it?
+
+35
+00:02:08,970 --> 00:02:12,550
+Cut where the topic changes,
+not where a word count runs out.
+
+36
+00:02:13,000 --> 00:02:18,350
+Here, keep page four whole. It is only
+twenty-three words, and it is one topic.
+
+37
+00:02:18,800 --> 00:02:22,260
+Now the rule and its exception
+always travel together.
+
+38
+00:02:22,710 --> 00:02:24,359
+A second help is overlap:
+
+39
+00:02:24,359 --> 00:02:28,250
+two chunks side by side share
+the sentence at their border.
+
+40
+00:02:28,700 --> 00:02:33,000
+Overlap lowers the risk of a lonely
+half, but it does not remove it.
+
+41
+00:02:33,450 --> 00:02:38,157
+In words: a good chunk is one
+whole idea, small enough to find,
+
+42
+00:02:38,157 --> 00:02:40,100
+big enough to stand alone.
+
+43
+00:02:40,550 --> 00:02:44,310
+This is what chunking is for:
+making long texts searchable,
+
+44
+00:02:44,310 --> 00:02:46,030
+one useful piece at a time.
+
+45
+00:02:46,480 --> 00:02:50,660
+Here is a common trap: making
+chunks huge, just to be safe.
+
+46
+00:02:51,110 --> 00:02:53,242
+A huge chunk mixes many topics,
+
+47
+00:02:53,242 --> 00:02:57,230
+so its meaning arrow becomes
+blurry and it matches poorly.
+
+48
+00:02:57,680 --> 00:03:00,750
+It also uses up more of
+the model's context window,
+
+49
+00:03:00,750 --> 00:03:03,580
+the limited space for
+text it can read at once.
+
+50
+00:03:04,030 --> 00:03:07,859
+So chunk size is a balance:
+small enough to be precise,
+
+51
+00:03:07,859 --> 00:03:11,410
+large enough to keep rules
+and exceptions together.
+
+52
+00:03:11,860 --> 00:03:15,542
+In one sentence: chunking cuts
+text into searchable pieces,
+
+53
+00:03:15,542 --> 00:03:18,850
+and a bad cut can separate
+a rule from its exception.

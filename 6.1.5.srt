@@ -1,0 +1,283 @@
+1
+00:00:00,800 --> 00:00:04,920
+So far, the inspector has measured
+only four bottles each day.
+
+2
+00:00:05,370 --> 00:00:08,820
+Today the plant asks: what if
+she measured more bottles?
+
+3
+00:00:09,270 --> 00:00:13,100
+Would her guess of the average fill get
+better? And would both recipes improve?
+
+4
+00:00:13,550 --> 00:00:16,490
+Let's go back to recipe
+A, the plain average.
+
+5
+00:00:16,940 --> 00:00:21,210
+With four bottles, its guesses scatter
+with a standard error of one millilitre.
+
+6
+00:00:21,660 --> 00:00:26,267
+Recall the rule from the unit on
+simulation. Take the spread of one bottle,
+
+7
+00:00:26,267 --> 00:00:27,250
+two millilitres.
+
+8
+00:00:27,700 --> 00:00:30,580
+Divide it by the square root
+of the number of bottles.
+
+9
+00:00:30,580 --> 00:00:32,180
+That gives the standard error.
+
+10
+00:00:32,630 --> 00:00:37,206
+The square root of sixteen is four,
+because four times four is sixteen.
+
+11
+00:00:37,206 --> 00:00:39,720
+The square root of sixty-four is eight.
+
+12
+00:00:40,170 --> 00:00:44,430
+Sixteen bottles: two divided
+by four is half a millilitre.
+
+13
+00:00:44,880 --> 00:00:49,460
+Sixty-four bottles: two divided by
+eight is a quarter of a millilitre.
+
+14
+00:00:49,910 --> 00:00:54,530
+Let's watch it on screen. A thousand
+days, each with four bottles:
+
+15
+00:00:54,530 --> 00:00:56,070
+the cyan hill is wide.
+
+16
+00:00:56,520 --> 00:01:01,050
+Now each day uses sixteen bottles.
+The hill gets narrower and taller.
+
+17
+00:01:01,500 --> 00:01:05,730
+Sixty-four bottles: the hill becomes
+a thin spike on the gold line.
+
+18
+00:01:06,180 --> 00:01:10,490
+Let's count how often a guess lands
+within one millilitre of the truth.
+
+19
+00:01:10,940 --> 00:01:14,410
+With four bottles: about
+sixty-eight days in a hundred.
+
+20
+00:01:14,860 --> 00:01:18,450
+With sixteen bottles: about
+ninety-five days in a hundred.
+
+21
+00:01:18,900 --> 00:01:22,160
+With sixty-four bottles:
+almost every single day.
+
+22
+00:01:22,610 --> 00:01:26,199
+The guesses crowd closer and
+closer around the true value,
+
+23
+00:01:26,199 --> 00:01:28,860
+and they keep doing so
+as the samples grow.
+
+24
+00:01:29,310 --> 00:01:31,880
+A recipe that does this
+is called consistent.
+
+25
+00:01:32,330 --> 00:01:34,528
+Consistent means: with enough data,
+
+26
+00:01:34,528 --> 00:01:38,860
+its guesses get as close to the
+truth as you want, almost every time.
+
+27
+00:01:39,310 --> 00:01:41,070
+Recipe A is consistent.
+
+28
+00:01:41,520 --> 00:01:44,360
+Now recipe B, the halfway recipe.
+
+29
+00:01:44,810 --> 00:01:48,680
+It goes halfway from the sample
+average to the dial, five hundred.
+
+30
+00:01:49,130 --> 00:01:53,200
+With more bottles, the sample average
+gets very close to five hundred and one.
+
+31
+00:01:53,650 --> 00:01:58,590
+But B still goes halfway to five hundred.
+So it lands near five hundred and a half.
+
+32
+00:01:59,040 --> 00:02:01,681
+Watch the pink hill. It also gets thinner:
+
+33
+00:02:01,681 --> 00:02:06,650
+its standard deviation goes from half a
+millilitre, to a quarter, to an eighth.
+
+34
+00:02:07,100 --> 00:02:11,400
+But it gets thin in the wrong place,
+half a millilitre below the gold line.
+
+35
+00:02:11,850 --> 00:02:15,070
+More bottles shrink B's
+scatter, but never its lean.
+
+36
+00:02:15,520 --> 00:02:17,860
+So recipe B is not consistent.
+
+37
+00:02:18,310 --> 00:02:21,938
+In the last lesson, B won with
+four bottles. With more data,
+
+38
+00:02:21,938 --> 00:02:24,780
+its lean becomes the
+biggest part of its error.
+
+39
+00:02:25,230 --> 00:02:29,690
+With sixteen bottles, A's mean
+squared error is already a quarter.
+
+40
+00:02:29,690 --> 00:02:32,460
+B's is about three tenths, so A now wins.
+
+41
+00:02:32,910 --> 00:02:38,530
+In words, the definition: pick any small
+margin, say a tenth of a millilitre.
+
+42
+00:02:38,980 --> 00:02:44,260
+A recipe is consistent when the chance of
+missing by more than that margin shrinks
+
+43
+00:02:44,260 --> 00:02:46,320
+toward zero as the sample grows.
+
+44
+00:02:46,770 --> 00:02:52,232
+A handy check: if both the bias and
+the variance shrink toward zero,
+
+45
+00:02:52,232 --> 00:02:56,329
+the recipe is consistent.
+Recipe A passes: no bias,
+
+46
+00:02:56,329 --> 00:02:58,980
+and its variance keeps shrinking.
+
+47
+00:02:59,430 --> 00:03:01,966
+Think of zooming a camera on a target.
+
+48
+00:03:01,966 --> 00:03:07,170
+A consistent recipe stays centred as you
+zoom in. B's view drifts to the side.
+
+49
+00:03:07,620 --> 00:03:11,518
+What is it for? Consistency is the
+minimum promise of a good recipe:
+
+50
+00:03:11,518 --> 00:03:15,530
+collect more data, and you can get
+as close to the answer as you need.
+
+51
+00:03:15,980 --> 00:03:19,110
+It tells you that spending on
+more measurements will pay off.
+
+52
+00:03:19,560 --> 00:03:20,930
+Here is a common trap.
+
+53
+00:03:20,930 --> 00:03:25,540
+More data does not fix a lean that is
+built into the recipe or the method.
+
+54
+00:03:25,990 --> 00:03:29,400
+A biased recipe only becomes
+more confidently wrong.
+
+55
+00:03:29,850 --> 00:03:34,720
+The same is true for a biased sample,
+like asking only the people who reply.
+
+56
+00:03:35,170 --> 00:03:38,677
+In the next lesson, we look at
+estimation from a new angle:
+
+57
+00:03:38,677 --> 00:03:41,470
+which true value best
+explains the data we saw?
+
+58
+00:03:41,920 --> 00:03:43,029
+In one sentence:
+
+59
+00:03:43,029 --> 00:03:48,573
+a consistent recipe gets closer and closer
+to the true value as you collect more
+
+60
+00:03:48,573 --> 00:03:48,920
+data.

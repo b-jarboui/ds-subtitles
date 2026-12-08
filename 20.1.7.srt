@@ -1,0 +1,309 @@
+1
+00:00:00,800 --> 00:00:04,410
+Imagine two language models learn
+from our campus newsletters.
+
+2
+00:00:04,860 --> 00:00:08,890
+You want to know which model is better at
+predicting the words in a new newsletter.
+
+3
+00:00:09,340 --> 00:00:12,020
+How can we compare their
+predictions using one number?
+
+4
+00:00:12,470 --> 00:00:15,770
+Let's return to our short
+newsletter: Library opens at nine.
+
+5
+00:00:16,220 --> 00:00:20,760
+Place each word on a glowing card,
+followed by our orange end token.
+
+6
+00:00:21,210 --> 00:00:24,330
+Remember that each small piece
+of text is called a token.
+
+7
+00:00:24,780 --> 00:00:28,550
+We have five tokens and four
+next-token prediction tasks.
+
+8
+00:00:29,000 --> 00:00:33,195
+Draw our language model as a
+neural network: neurons in layers,
+
+9
+00:00:33,195 --> 00:00:34,860
+joined by weighted lines.
+
+10
+00:00:35,310 --> 00:00:39,680
+Send the first token, Library,
+into the network as numbers.
+
+11
+00:00:40,130 --> 00:00:42,590
+Watch the numbers travel
+through the layers.
+
+12
+00:00:43,040 --> 00:00:46,178
+The network gives the
+correct next token, opens,
+
+13
+00:00:46,178 --> 00:00:48,990
+a probability of twelve
+point five percent.
+
+14
+00:00:49,440 --> 00:00:49,919
+Remember:
+
+15
+00:00:49,919 --> 00:00:54,128
+the cross-entropy loss counts the halvings
+from one hundred percent down to the
+
+16
+00:00:54,128 --> 00:00:55,620
+correct token's probability.
+
+17
+00:00:56,070 --> 00:01:00,180
+Three halvings take us from one hundred
+percent to twelve point five percent.
+
+18
+00:01:00,630 --> 00:01:02,920
+The loss for opens is three bits.
+
+19
+00:01:03,370 --> 00:01:08,180
+Now the model reads Library opens
+and predicts the next token, at.
+
+20
+00:01:08,630 --> 00:01:11,650
+The model gives at a
+probability of fifty percent.
+
+21
+00:01:12,100 --> 00:01:13,400
+That gives a loss of one bit.
+
+22
+00:01:13,850 --> 00:01:17,830
+Next, the model reads Library
+opens at and predicts nine.
+
+23
+00:01:18,280 --> 00:01:23,140
+The probability of nine is also fifty
+percent, giving a loss of one bit.
+
+24
+00:01:23,590 --> 00:01:28,520
+Finally, the model reads Library opens
+at nine and predicts the end token.
+
+25
+00:01:28,970 --> 00:01:33,820
+The end token receives twelve point five
+percent, giving a loss of three bits.
+
+26
+00:01:34,270 --> 00:01:38,490
+Draw four stacks of glowing blocks
+to represent these four losses.
+
+27
+00:01:38,940 --> 00:01:42,950
+The stacks contain three,
+one, one and three blocks.
+
+28
+00:01:43,400 --> 00:01:46,620
+Three plus one plus one
+plus three makes eight.
+
+29
+00:01:47,070 --> 00:01:49,050
+Our total loss is eight bits.
+
+30
+00:01:49,500 --> 00:01:53,290
+Share these eight blocks equally
+among the four prediction tasks.
+
+31
+00:01:53,740 --> 00:01:56,730
+Eight divided by four
+gives two bits per token.
+
+32
+00:01:57,180 --> 00:01:59,350
+This is our average loss per token.
+
+33
+00:01:59,800 --> 00:02:03,100
+But what does an average loss
+of two bits actually tell us?
+
+34
+00:02:03,550 --> 00:02:08,500
+Imagine a table with four cards, each
+containing a different possible next word.
+
+35
+00:02:08,950 --> 00:02:12,160
+All four words have an equal
+probability of being correct.
+
+36
+00:02:12,610 --> 00:02:17,250
+Each word receives one quarter of the
+total probability, or twenty-five percent.
+
+37
+00:02:17,700 --> 00:02:22,120
+Reaching twenty-five percent from one
+hundred percent takes two halvings.
+
+38
+00:02:22,570 --> 00:02:27,270
+Choosing among these four equally likely
+words also gives a loss of two bits.
+
+39
+00:02:27,720 --> 00:02:33,040
+Our model has the same average loss as this
+choice among four equally likely words.
+
+40
+00:02:33,490 --> 00:02:36,310
+We call this effective number
+of choices perplexity.
+
+41
+00:02:36,760 --> 00:02:38,900
+Our model has a perplexity of four.
+
+42
+00:02:39,350 --> 00:02:43,580
+This does not mean the model actually
+considers only four possible words.
+
+43
+00:02:44,030 --> 00:02:49,075
+Four describes the model's uncertainty as
+an equivalent number of equally likely
+
+44
+00:02:49,075 --> 00:02:49,580
+choices.
+
+45
+00:02:50,030 --> 00:02:53,060
+Now imagine a model that has
+not learned anything yet.
+
+46
+00:02:53,510 --> 00:02:58,760
+Our model knows one thousand possible
+tokens, which form its vocabulary.
+
+47
+00:02:59,210 --> 00:03:05,190
+Suppose the untrained model gives every
+token the same probability of zero point one
+
+48
+00:03:05,190 --> 00:03:05,760
+percent.
+
+49
+00:03:06,210 --> 00:03:11,610
+Its average loss is nearly ten bits,
+and its perplexity is one thousand.
+
+50
+00:03:12,060 --> 00:03:16,260
+A perfect model always gives the
+correct token one hundred percent.
+
+51
+00:03:16,710 --> 00:03:20,730
+Its loss is zero bits,
+and its perplexity is one.
+
+52
+00:03:21,180 --> 00:03:25,914
+We can write the relationship between
+average loss and perplexity in one short
+
+53
+00:03:25,914 --> 00:03:26,400
+formula.
+
+54
+00:03:26,850 --> 00:03:28,616
+When we measure loss in bits,
+
+55
+00:03:28,616 --> 00:03:33,000
+perplexity equals two raised to the
+power of the average loss per token.
+
+56
+00:03:33,450 --> 00:03:38,040
+For our average loss of two bits,
+multiply two by two to get four.
+
+57
+00:03:38,490 --> 00:03:43,640
+Use perplexity to compare how well
+different language models predict text.
+
+58
+00:03:44,090 --> 00:03:49,190
+A lower perplexity means the model gives
+the correct tokens higher probabilities.
+
+59
+00:03:49,640 --> 00:03:54,592
+But always compare models using the same
+test text and the same way of dividing text
+
+60
+00:03:54,592 --> 00:03:55,300
+into tokens.
+
+61
+00:03:55,750 --> 00:03:59,670
+Also keep this test text separate from
+the text the models use for learning.
+
+62
+00:04:00,120 --> 00:04:05,530
+Otherwise, a model may receive a low
+perplexity because it remembers the test text.
+
+63
+00:04:05,980 --> 00:04:06,602
+Remember:
+
+64
+00:04:06,602 --> 00:04:11,991
+perplexity expresses average prediction
+uncertainty as an equivalent number of
+
+65
+00:04:11,991 --> 00:04:13,580
+equally likely choices.

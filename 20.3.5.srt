@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:03,230
+Drawing tokens at random gives variety.
+
+2
+00:00:03,680 --> 00:00:08,770
+But the last lesson showed a problem: silly
+tokens like "purple" can still be drawn.
+
+3
+00:00:09,220 --> 00:00:12,100
+How can we keep the variety
+and remove the nonsense?
+
+4
+00:00:12,550 --> 00:00:16,190
+Let's look at the first step again,
+after: The library will open.
+
+5
+00:00:16,640 --> 00:00:23,250
+At, forty-five percent. On, thirty.
+Soon, fifteen. Late, six. Purple, four.
+
+6
+00:00:23,700 --> 00:00:28,460
+Here is the idea: before drawing,
+keep only the few tallest bars.
+
+7
+00:00:28,910 --> 00:00:32,740
+Let's keep two. We call this
+number k, so here k is two.
+
+8
+00:00:33,190 --> 00:00:36,990
+"At" and "on" stay. Soon,
+late and purple are removed.
+
+9
+00:00:37,440 --> 00:00:42,420
+The two kept bars add up to forty-five
+plus thirty: seventy-five percent.
+
+10
+00:00:42,870 --> 00:00:47,210
+But probabilities must add up to one
+hundred percent. So we share them out again.
+
+11
+00:00:47,660 --> 00:00:50,300
+Each kept token gets its
+part of the seventy-five.
+
+12
+00:00:50,750 --> 00:00:53,925
+"At" had forty-five out of seventy-five.
+
+13
+00:00:53,925 --> 00:00:59,560
+Forty-five divided by seventy-five
+is zero point six, so sixty percent.
+
+14
+00:01:00,010 --> 00:01:05,440
+"On" had thirty out of seventy-five. That
+is zero point four, so forty percent.
+
+15
+00:01:05,890 --> 00:01:07,940
+Sixty plus forty makes one hundred.
+
+16
+00:01:08,390 --> 00:01:13,140
+"At" still has one and a half times the
+probability of "on", just as before.
+
+17
+00:01:13,590 --> 00:01:16,750
+Now we draw from these two
+only, like in the first lesson.
+
+18
+00:01:17,200 --> 00:01:19,880
+"Purple" can no longer
+be drawn at this step.
+
+19
+00:01:20,330 --> 00:01:22,040
+This is called top-k sampling.
+
+20
+00:01:22,490 --> 00:01:26,595
+Remember: sampling means
+drawing at random. Top-k means:
+
+21
+00:01:26,595 --> 00:01:29,160
+from the k most likely tokens only.
+
+22
+00:01:29,610 --> 00:01:32,520
+In words: sort the tokens, keep the top k,
+
+23
+00:01:32,520 --> 00:01:36,330
+divide each kept probability
+by their total, then draw.
+
+24
+00:01:36,780 --> 00:01:41,333
+Dividing by their total is what makes the
+kept probabilities add up to one hundred
+
+25
+00:01:41,333 --> 00:01:42,110
+percent again.
+
+26
+00:01:42,560 --> 00:01:47,838
+Notice a special case: with k equal to
+one, you always draw the top token.
+
+27
+00:01:47,838 --> 00:01:49,550
+That is greedy decoding.
+
+28
+00:01:50,000 --> 00:01:51,880
+Top-k can work together with temperature.
+
+29
+00:01:52,330 --> 00:01:56,340
+The tail means the many unlikely
+tokens at the end of the sorted list.
+
+30
+00:01:56,790 --> 00:02:01,380
+Temperature reshapes the probabilities,
+and top-k cuts off the tail.
+
+31
+00:02:01,830 --> 00:02:03,440
+What is top-k sampling for?
+
+32
+00:02:03,890 --> 00:02:09,240
+It keeps answers varied but blocks
+very unlikely, often silly, tokens.
+
+33
+00:02:09,690 --> 00:02:14,195
+Real models have tens of thousands
+of possible tokens. At any step,
+
+34
+00:02:14,195 --> 00:02:16,010
+most of them make no sense.
+
+35
+00:02:16,460 --> 00:02:19,650
+Top-k throws away all of
+those in one simple cut.
+
+36
+00:02:20,100 --> 00:02:20,720
+Now the trap.
+
+37
+00:02:21,170 --> 00:02:24,730
+Let's move one step on, after:
+The library will open at.
+
+38
+00:02:25,180 --> 00:02:31,160
+The probabilities are: nine, forty
+percent; ten, thirty; noon, thirty.
+
+39
+00:02:31,610 --> 00:02:34,030
+With k still two, we keep nine and ten.
+
+40
+00:02:34,480 --> 00:02:38,280
+Noon is removed, even though it
+is exactly as likely as ten.
+
+41
+00:02:38,730 --> 00:02:42,580
+Here, three good choices were
+possible, but k allowed only two.
+
+42
+00:02:43,030 --> 00:02:44,970
+Could we just choose
+a bigger k, like five?
+
+43
+00:02:45,420 --> 00:02:46,840
+Then noon would survive here.
+
+44
+00:02:47,290 --> 00:02:52,700
+But back at the first step, k equal to five
+keeps everything, and "purple" is back.
+
+45
+00:02:53,150 --> 00:02:56,563
+Some steps need only a few
+tokens, others need more.
+
+46
+00:02:56,563 --> 00:02:58,860
+But k stays the same at every step.
+
+47
+00:02:59,310 --> 00:03:03,970
+A fixed k does not look at the shape of
+the probabilities: spread out or peaked.
+
+48
+00:03:04,420 --> 00:03:05,487
+In the next lesson,
+
+49
+00:03:05,487 --> 00:03:09,700
+we choose how many tokens to keep by
+adding up their probabilities instead.
+
+50
+00:03:10,150 --> 00:03:14,377
+Recap: top-k sampling draws only
+from the k most likely tokens,
+
+51
+00:03:14,377 --> 00:03:17,330
+after sharing their
+probabilities out again.

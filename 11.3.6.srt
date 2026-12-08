@@ -1,0 +1,223 @@
+1
+00:00:00,800 --> 00:00:04,479
+The grocer wants to know whether North's
+forecasts keep missing in the same
+
+2
+00:00:04,479 --> 00:00:04,970
+direction.
+
+3
+00:00:05,420 --> 00:00:09,870
+Show a hollow dot for the forecast
+and a filled dot for the actual count.
+
+4
+00:00:10,320 --> 00:00:13,230
+Draw the gap upward when
+the actual count is higher.
+
+5
+00:00:13,680 --> 00:00:16,320
+Draw it downward when the
+actual count is lower.
+
+6
+00:00:16,770 --> 00:00:21,170
+That signed gap is called a residual,
+the actual count minus the forecast.
+
+7
+00:00:21,620 --> 00:00:24,670
+A plus means the grocer
+expected too few cases.
+
+8
+00:00:25,120 --> 00:00:27,730
+A minus means the grocer
+expected too many.
+
+9
+00:00:28,180 --> 00:00:30,810
+Move the gaps onto a
+line centered at zero.
+
+10
+00:00:31,260 --> 00:00:32,910
+Here are eight weeks from the record.
+
+11
+00:00:33,360 --> 00:00:38,120
+The first gaps are plus three,
+plus two, plus two and plus one.
+
+12
+00:00:38,570 --> 00:00:42,740
+Then come minus one, minus two,
+minus three and minus two.
+
+13
+00:00:43,190 --> 00:00:46,220
+Notice the pluses together
+and the minuses together.
+
+14
+00:00:46,670 --> 00:00:50,460
+Would that one-week link still show
+up across all fifty-two weeks?
+
+15
+00:00:50,910 --> 00:00:54,020
+Pair each week's gap with the
+gap from the week just before it.
+
+16
+00:00:54,470 --> 00:00:56,900
+That one-week step backward
+is called lag one.
+
+17
+00:00:57,350 --> 00:01:01,420
+Correlation measures how strongly the
+paired numbers tend to move together.
+
+18
+00:01:01,870 --> 00:01:06,710
+Autocorrelation is correlation between a
+set of numbers and its own earlier values.
+
+19
+00:01:07,160 --> 00:01:11,470
+Here we use the gaps, so the name
+is residual autocorrelation.
+
+20
+00:01:11,920 --> 00:01:15,850
+The lag-one correlation across the
+full record is zero point four.
+
+21
+00:01:16,300 --> 00:01:20,250
+A short run can happen by chance, so
+let's check the strength of the link.
+
+22
+00:01:20,700 --> 00:01:24,190
+The Ljung–Box test uses a
+score to make that check.
+
+23
+00:01:24,640 --> 00:01:26,290
+We use its one-week version here.
+
+24
+00:01:26,740 --> 00:01:30,450
+First square the correlation
+by multiplying it by itself.
+
+25
+00:01:30,900 --> 00:01:35,260
+Zero point four times zero point
+four is zero point one six.
+
+26
+00:01:35,710 --> 00:01:39,500
+Squaring makes a strong link count
+even when the signs tend to flip.
+
+27
+00:01:39,950 --> 00:01:42,240
+Multiply by the week count, fifty-two.
+
+28
+00:01:42,690 --> 00:01:46,540
+Multiply again by the week count
+plus two, which is fifty-four.
+
+29
+00:01:46,990 --> 00:01:50,000
+Divide by the number of
+neighboring pairs, fifty-one.
+
+30
+00:01:50,450 --> 00:01:52,830
+That gives about eight
+point eight, our test score.
+
+31
+00:01:53,280 --> 00:01:53,816
+In words,
+
+32
+00:01:53,816 --> 00:01:58,520
+multiply the squared correlation by the
+week count and the week count plus two.
+
+33
+00:01:58,970 --> 00:02:01,400
+Then divide by the week count minus one.
+
+34
+00:02:01,850 --> 00:02:05,910
+For this example, the five percent
+cutoff is about three point eight four.
+
+35
+00:02:06,360 --> 00:02:11,020
+With no one-week link, a score this high
+or higher than the cutoff is uncommon.
+
+36
+00:02:11,470 --> 00:02:16,170
+Eight point eight clears the cutoff,
+giving evidence of a one-week link.
+
+37
+00:02:16,620 --> 00:02:19,530
+Now the grocer tries an
+improved forecast rule.
+
+38
+00:02:19,980 --> 00:02:25,750
+Its lag-one correlation is zero point
+one, whose square is zero point zero one.
+
+39
+00:02:26,200 --> 00:02:31,680
+Use the same fifty-two, fifty-four and
+fifty-one to get about zero point five five.
+
+40
+00:02:32,130 --> 00:02:36,740
+That is below the cutoff, so this check
+gives little evidence of a one-week link.
+
+41
+00:02:37,190 --> 00:02:41,430
+In a fuller check the test can combine
+links at several distances back.
+
+42
+00:02:41,880 --> 00:02:46,160
+Use it to decide whether to look for a
+timing pattern the forecast rule could use.
+
+43
+00:02:46,610 --> 00:02:50,130
+A trap is to take a low score
+as proof of good forecasts.
+
+44
+00:02:50,580 --> 00:02:53,330
+Big misses can have very
+little one-week link.
+
+45
+00:02:53,780 --> 00:02:57,243
+Recap: check whether the signed
+gaps are linked over time,
+
+46
+00:02:57,243 --> 00:02:59,810
+even after your forecast
+has done its work.

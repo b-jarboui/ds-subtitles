@@ -1,0 +1,197 @@
+1
+00:00:00,800 --> 00:00:05,420
+Lina and Omar each have one long-term
+condition and make two clinic visits.
+
+2
+00:00:05,870 --> 00:00:07,470
+Do they visit at the same pace?
+
+3
+00:00:07,920 --> 00:00:11,980
+Draw a full-year bar for Lina
+and mark her two visits as dots.
+
+4
+00:00:12,430 --> 00:00:16,190
+Omar joins in July, so draw his
+two visits on a half-year bar.
+
+5
+00:00:16,640 --> 00:00:20,110
+Both bars have two dots, but
+Omar's bar is half as long.
+
+6
+00:00:20,560 --> 00:00:23,530
+Place a copy of Omar's
+bar beside the first half.
+
+7
+00:00:23,980 --> 00:00:27,700
+At the same pace, two half years
+would give four visits in a year.
+
+8
+00:00:28,150 --> 00:00:31,240
+A rate tells us how many visits
+there are per stretch of time.
+
+9
+00:00:31,690 --> 00:00:34,420
+Lina's observed rate is
+two visits per year.
+
+10
+00:00:34,870 --> 00:00:37,640
+Omar's observed rate is
+four visits per year.
+
+11
+00:00:38,090 --> 00:00:40,810
+The time we watch each person
+is called their exposure.
+
+12
+00:00:41,260 --> 00:00:43,970
+Now let's see what the clinic's
+model predicts for each patient.
+
+13
+00:00:44,420 --> 00:00:48,630
+For one long-term condition, the
+model expects two visits per year.
+
+14
+00:00:49,080 --> 00:00:50,990
+Lina has a full year of exposure.
+
+15
+00:00:51,440 --> 00:00:55,650
+One year times two visits per
+year gives two expected visits.
+
+16
+00:00:56,100 --> 00:00:58,050
+Omar has half a year of exposure.
+
+17
+00:00:58,500 --> 00:01:02,510
+Half a year times two visits per
+year gives one expected visit.
+
+18
+00:01:02,960 --> 00:01:07,890
+Omar makes two visits, twice the one
+visit the clinic expects in half a year.
+
+19
+00:01:08,340 --> 00:01:11,930
+Can the score from our count model
+give the same expected counts?
+
+20
+00:01:12,380 --> 00:01:16,660
+Bring back the growth curve from Poisson
+regression, with scores along the bottom.
+
+21
+00:01:17,110 --> 00:01:21,180
+On that curve, adding to the score
+multiplies the expected count.
+
+22
+00:01:21,630 --> 00:01:24,380
+Moving to the left on the
+curve makes the answer smaller.
+
+23
+00:01:24,830 --> 00:01:28,120
+To halve the answer, move left
+by about zero point six nine.
+
+24
+00:01:28,570 --> 00:01:31,750
+That change lowers Omar's
+expected count from two to one.
+
+25
+00:01:32,200 --> 00:01:35,190
+Lina has a full year, so
+her score stays where it is.
+
+26
+00:01:35,640 --> 00:01:39,390
+The log of a multiplier tells us
+how far to move on the score scale.
+
+27
+00:01:39,840 --> 00:01:45,410
+The log of one is zero, since a multiplier
+of one leaves the expected count alone.
+
+28
+00:01:45,860 --> 00:01:50,740
+The log of one half is about minus zero
+point six nine, so Omar's score falls.
+
+29
+00:01:51,190 --> 00:01:56,160
+This log of the time watched is an exposure
+offset, a fixed adjustment to the score.
+
+30
+00:01:56,610 --> 00:01:58,760
+Here is the count rule in words.
+
+31
+00:01:59,210 --> 00:02:03,250
+Expected count equals time
+watched times the expected rate.
+
+32
+00:02:03,700 --> 00:02:07,860
+The expected rate is e to the power of
+the score before we adjust for time.
+
+33
+00:02:08,310 --> 00:02:09,584
+On the score scale,
+
+34
+00:02:09,584 --> 00:02:14,280
+log of expected count equals log of
+time watched plus the usual score.
+
+35
+00:02:14,730 --> 00:02:20,120
+We add the offset once, with a
+coefficient, or multiplier, fixed at one.
+
+36
+00:02:20,570 --> 00:02:24,586
+Use an exposure offset when you want to
+compare rates over different lengths of
+
+37
+00:02:24,586 --> 00:02:24,840
+time.
+
+38
+00:02:25,290 --> 00:02:29,440
+One trap is letting the model choose
+how much of the log of time to add.
+
+39
+00:02:29,890 --> 00:02:30,892
+With that freedom,
+
+40
+00:02:30,892 --> 00:02:34,900
+the model could predict less than
+double the visits for double the time.
+
+41
+00:02:35,350 --> 00:02:39,690
+An exposure offset makes the expected
+count grow in step with the time watched.

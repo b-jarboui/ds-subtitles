@@ -1,0 +1,313 @@
+1
+00:00:00,800 --> 00:00:05,900
+Imagine our recycling facility has five
+new photographs that nobody has labelled.
+
+2
+00:00:06,350 --> 00:00:09,400
+A worker has enough time to
+check only three of them.
+
+3
+00:00:09,850 --> 00:00:13,300
+Which three photographs should
+we ask the worker to check?
+
+4
+00:00:13,750 --> 00:00:17,060
+Let's bring back our twelve
+photographs that already have labels.
+
+5
+00:00:17,510 --> 00:00:22,030
+Seven show matte items, meaning their
+surfaces look dull rather than shiny.
+
+6
+00:00:22,480 --> 00:00:23,620
+All seven are plastic.
+
+7
+00:00:24,070 --> 00:00:27,580
+Three show shiny items,
+of which two are metal.
+
+8
+00:00:28,030 --> 00:00:32,310
+Two show mixed surfaces, with one
+plastic item and one metal item.
+
+9
+00:00:32,760 --> 00:00:35,030
+Now look at our five new photographs.
+
+10
+00:00:35,480 --> 00:00:38,730
+One looks matte, two look
+mixed, and two look shiny.
+
+11
+00:00:39,180 --> 00:00:43,010
+Imagine a student who must choose
+which questions to ask a teacher.
+
+12
+00:00:43,460 --> 00:00:47,220
+The student could spend time asking about
+things they already understand well.
+
+13
+00:00:47,670 --> 00:00:50,690
+But asking about things they are
+unsure of might teach them more.
+
+14
+00:00:51,140 --> 00:00:55,300
+Our computer can use the same approach
+when asking a worker for labels.
+
+15
+00:00:55,750 --> 00:00:59,980
+Choosing examples to ask a human to
+label is called active learning.
+
+16
+00:01:00,430 --> 00:01:04,720
+Let's see how our computer chooses
+which photograph to ask about first.
+
+17
+00:01:05,170 --> 00:01:09,500
+It estimates the chance of an item being
+metal using the labels of similar items.
+
+18
+00:01:09,950 --> 00:01:14,150
+For the new matte item, its predicted
+chance of metal is zero percent.
+
+19
+00:01:14,600 --> 00:01:19,790
+For both new shiny items, the predicted
+chance is about sixty-seven percent.
+
+20
+00:01:20,240 --> 00:01:24,540
+For both new mixed items, the
+predicted chance is fifty percent.
+
+21
+00:01:24,990 --> 00:01:29,760
+At fifty percent, the computer considers
+plastic and metal equally likely.
+
+22
+00:01:30,210 --> 00:01:33,700
+This is where our computer is
+most unsure about its answer.
+
+23
+00:01:34,150 --> 00:01:39,000
+We will always choose the photograph whose
+prediction is closest to fifty percent.
+
+24
+00:01:39,450 --> 00:01:43,680
+When photographs are tied, we choose
+whichever comes first in our list.
+
+25
+00:01:44,130 --> 00:01:47,460
+In the first round, we choose
+the first mixed photograph.
+
+26
+00:01:47,910 --> 00:01:50,930
+The worker checks the item
+and confirms that it is metal.
+
+27
+00:01:51,380 --> 00:01:54,360
+We add this confirmed answer
+to our learning collection.
+
+28
+00:01:54,810 --> 00:01:59,560
+The mixed group now contains three
+photographs, with two labelled metal.
+
+29
+00:02:00,010 --> 00:02:05,440
+Its predicted chance of metal rises from
+fifty percent to about sixty-seven percent.
+
+30
+00:02:05,890 --> 00:02:07,140
+In the second round,
+
+31
+00:02:07,140 --> 00:02:12,140
+the remaining mixed photograph and both
+shiny photographs are equally uncertain.
+
+32
+00:02:12,590 --> 00:02:16,610
+The remaining mixed photograph comes
+first in our list, so we choose it.
+
+33
+00:02:17,060 --> 00:02:20,250
+The worker checks the item and
+confirms that it is plastic.
+
+34
+00:02:20,700 --> 00:02:25,190
+The mixed group now contains four
+photographs, with two labelled metal.
+
+35
+00:02:25,640 --> 00:02:29,270
+Its predicted chance of metal
+returns to fifty percent.
+
+36
+00:02:29,720 --> 00:02:33,870
+In the third round, the two shiny
+photographs are equally uncertain.
+
+37
+00:02:34,320 --> 00:02:37,610
+We choose the first one, and the
+worker confirms that it is metal.
+
+38
+00:02:38,060 --> 00:02:43,550
+The shiny group now contains four
+photographs, with three labelled metal.
+
+39
+00:02:44,000 --> 00:02:49,000
+Its predicted chance of metal rises from
+about sixty-seven to seventy-five percent.
+
+40
+00:02:49,450 --> 00:02:53,290
+Our worker has checked three items,
+so we have reached our limit.
+
+41
+00:02:53,740 --> 00:02:57,558
+We now have fifteen photographs
+with human-confirmed labels,
+
+42
+00:02:57,558 --> 00:02:59,340
+while two remain unlabelled.
+
+43
+00:02:59,790 --> 00:03:03,680
+Let's see whether each new answer helped
+the computer make better predictions.
+
+44
+00:03:04,130 --> 00:03:06,681
+We use our four separate
+checking photographs,
+
+45
+00:03:06,681 --> 00:03:08,900
+which the computer has not learned from.
+
+46
+00:03:09,350 --> 00:03:10,321
+For each photograph,
+
+47
+00:03:10,321 --> 00:03:13,720
+we measure the distance between the
+prediction and the correct answer.
+
+48
+00:03:14,170 --> 00:03:18,550
+We multiply each distance by itself,
+then find the mean of those results.
+
+49
+00:03:19,000 --> 00:03:21,604
+This gives us the mean
+squared prediction error,
+
+50
+00:03:21,604 --> 00:03:24,100
+where smaller numbers
+mean better predictions.
+
+51
+00:03:24,550 --> 00:03:29,010
+Before asking any questions, our
+error was about zero point zero nine.
+
+52
+00:03:29,460 --> 00:03:33,240
+After the first answer, it rose
+to about zero point one four.
+
+53
+00:03:33,690 --> 00:03:37,610
+After the second answer, it returned
+to about zero point zero nine.
+
+54
+00:03:38,060 --> 00:03:41,900
+After the third answer, it fell
+to about zero point zero eight.
+
+55
+00:03:42,350 --> 00:03:47,000
+Notice that learning from a correct answer
+does not guarantee immediate improvement.
+
+56
+00:03:47,450 --> 00:03:51,120
+Our rule for choosing questions
+can be written as a short formula.
+
+57
+00:03:51,570 --> 00:03:56,814
+Uncertainty distance equals the absolute
+difference between the predicted chance of
+
+58
+00:03:56,814 --> 00:03:58,330
+metal and fifty percent.
+
+59
+00:03:58,780 --> 00:04:02,808
+Absolute difference means the distance
+without considering direction,
+
+60
+00:04:02,808 --> 00:04:04,910
+and we choose the smallest distance.
+
+61
+00:04:05,360 --> 00:04:06,823
+This saves human effort,
+
+62
+00:04:06,823 --> 00:04:11,030
+but it may overlook mistakes the
+computer makes with high confidence.
+
+63
+00:04:11,480 --> 00:04:12,042
+Remember:
+
+64
+00:04:12,042 --> 00:04:16,976
+active learning helps us spend limited
+labelling time on selected examples that
+
+65
+00:04:16,976 --> 00:04:18,850
+could teach the computer more.

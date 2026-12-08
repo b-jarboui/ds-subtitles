@@ -1,0 +1,232 @@
+1
+00:00:00,800 --> 00:00:04,630
+We have now collected all our
+sales into one flat table.
+
+2
+00:00:05,080 --> 00:00:07,210
+Let's look at it. It has six rows.
+
+3
+00:00:07,660 --> 00:00:13,320
+Order one oh one, line one: North,
+book B one, two copies at ten dollars.
+
+4
+00:00:13,770 --> 00:00:19,240
+Order one oh one, line two: North,
+book B two, one copy at twenty.
+
+5
+00:00:19,690 --> 00:00:25,020
+Order one oh two, line one: South,
+book B three, one copy at fifteen.
+
+6
+00:00:25,470 --> 00:00:31,150
+Order one oh three, line one: North,
+book B two, one copy at twenty.
+
+7
+00:00:31,600 --> 00:00:37,600
+Order one oh three, line two: North,
+book B three, two copies at fifteen.
+
+8
+00:00:38,050 --> 00:00:43,910
+Order one oh four, line one: South,
+book B four, one copy at twenty-five.
+
+9
+00:00:44,360 --> 00:00:47,801
+Your manager asks: how
+many orders did we have?
+
+10
+00:00:47,801 --> 00:00:50,510
+Someone counts the rows and says six.
+
+11
+00:00:50,960 --> 00:00:54,730
+But we know there were four orders. So
+what does one row really stand for?
+
+12
+00:00:55,180 --> 00:00:59,400
+Look at order one oh one. It
+fills two rows, one for each book.
+
+13
+00:00:59,850 --> 00:01:04,540
+So one row is not one order. One
+row is one book inside one order.
+
+14
+00:01:04,990 --> 00:01:06,020
+We call this an order line.
+
+15
+00:01:06,470 --> 00:01:09,590
+What one row stands for is
+called the grain of the table.
+
+16
+00:01:10,040 --> 00:01:12,700
+The grain of our table is: one order line.
+
+17
+00:01:13,150 --> 00:01:18,260
+It is like a shop receipt. Each line on it
+is one item, not one whole shopping trip.
+
+18
+00:01:18,710 --> 00:01:22,960
+Now a second question: how do we
+point at one row, and only one?
+
+19
+00:01:23,410 --> 00:01:24,750
+Let's try the order number alone.
+
+20
+00:01:25,200 --> 00:01:30,411
+Order one oh one points at two rows.
+Order one oh three points at two rows.
+
+21
+00:01:30,411 --> 00:01:31,940
+So that does not work.
+
+22
+00:01:32,390 --> 00:01:33,340
+Let's try the book alone.
+
+23
+00:01:33,790 --> 00:01:38,061
+Book B two appears in two rows.
+Book B three appears in two rows.
+
+24
+00:01:38,061 --> 00:01:39,770
+That does not work either.
+
+25
+00:01:40,220 --> 00:01:43,660
+Now let's try two fields
+together: the order and the line.
+
+26
+00:01:44,110 --> 00:01:47,220
+One oh one and one. One oh one
+and two. One oh two and one.
+
+27
+00:01:47,670 --> 00:01:51,490
+One oh three and one. One oh three
+and two. One oh four and one.
+
+28
+00:01:51,940 --> 00:01:55,750
+Six rows, six different
+pairs. Not one pair repeats.
+
+29
+00:01:56,200 --> 00:01:59,250
+Fields that pick out exactly
+one row are called a key.
+
+30
+00:01:59,700 --> 00:02:02,340
+Our key is the order
+and the line, together.
+
+31
+00:02:02,790 --> 00:02:06,234
+Order and book are also unique
+here, but only by luck.
+
+32
+00:02:06,234 --> 00:02:09,360
+A customer could list the
+same book on two lines.
+
+33
+00:02:09,810 --> 00:02:11,962
+A key is like a seat in a theatre.
+
+34
+00:02:11,962 --> 00:02:15,380
+Row letter and seat number
+together point to one seat.
+
+35
+00:02:15,830 --> 00:02:20,790
+In short: the key must be unique.
+Unique means no two rows share it.
+
+36
+00:02:21,240 --> 00:02:25,478
+To check a key, count the rows,
+then count the different keys.
+
+37
+00:02:25,478 --> 00:02:27,460
+The two counts must be equal.
+
+38
+00:02:27,910 --> 00:02:32,270
+Here, six rows and six different
+keys. The check passes.
+
+39
+00:02:32,720 --> 00:02:35,730
+Why does this matter? Because
+every later step depends on it.
+
+40
+00:02:36,180 --> 00:02:40,428
+When we count, we must count the
+right thing. To count orders,
+
+41
+00:02:40,428 --> 00:02:45,567
+we count each order number only once:
+one oh one, one oh two, one oh three,
+
+42
+00:02:45,567 --> 00:02:46,800
+one oh four. Four.
+
+43
+00:02:47,250 --> 00:02:50,820
+When we combine tables, the key
+tells us how rows should match.
+
+44
+00:02:51,270 --> 00:02:55,240
+Here is the common trap: thinking
+the order number is the key.
+
+45
+00:02:55,690 --> 00:02:59,640
+Then every count of orders comes
+out too big: six instead of four.
+
+46
+00:03:00,090 --> 00:03:04,690
+So, before any analysis, say the
+grain out loud, and test the key.
+
+47
+00:03:05,140 --> 00:03:09,330
+Next, we will learn to pick out just
+the rows and columns a question needs.
+
+48
+00:03:09,780 --> 00:03:13,356
+In one sentence: the grain
+says what one row means,
+
+49
+00:03:13,356 --> 00:03:16,020
+and the key picks out exactly one row.

@@ -1,0 +1,294 @@
+1
+00:00:00,800 --> 00:00:05,530
+Our delivery cart knows the warehouse,
+the allowed moves and the rewards.
+
+2
+00:00:05,980 --> 00:00:08,480
+But the cart does not yet
+know which moves are best.
+
+3
+00:00:08,930 --> 00:00:12,910
+Can we find the best moves from every
+cell before the cart even starts?
+
+4
+00:00:13,360 --> 00:00:17,020
+Let's draw our four cells and
+place a zero inside each one.
+
+5
+00:00:17,470 --> 00:00:21,470
+These numbers are our first estimates of
+the best possible return from each cell.
+
+6
+00:00:21,920 --> 00:00:26,400
+Cell D stays at zero because no
+future rewards remain after delivery.
+
+7
+00:00:26,850 --> 00:00:30,690
+Imagine standing at a road where
+you can choose between two paths.
+
+8
+00:00:31,140 --> 00:00:34,160
+If you know what each path offers,
+you can choose the better one.
+
+9
+00:00:34,610 --> 00:00:37,660
+Our cart can compare its
+possible moves in the same way.
+
+10
+00:00:38,110 --> 00:00:40,441
+We calculate the reward from each move,
+
+11
+00:00:40,441 --> 00:00:43,250
+plus half the estimated
+value of the next cell.
+
+12
+00:00:43,700 --> 00:00:47,820
+Instead of finding the mean of these
+returns, we keep the largest one.
+
+13
+00:00:48,270 --> 00:00:51,490
+We repeat this process until
+the cell values stop changing.
+
+14
+00:00:51,940 --> 00:00:55,010
+Each round of calculations
+is called an iteration.
+
+15
+00:00:55,460 --> 00:01:00,035
+This method of improving the cell values
+through repeated calculations is called
+
+16
+00:01:00,035 --> 00:01:00,950
+value iteration.
+
+17
+00:01:01,400 --> 00:01:03,400
+Let's begin our first iteration.
+
+18
+00:01:03,850 --> 00:01:06,400
+We keep a copy of the old
+values beside the grid.
+
+19
+00:01:06,850 --> 00:01:10,630
+Every calculation in this
+round uses that same copy.
+
+20
+00:01:11,080 --> 00:01:15,970
+From cell A, moving right earns zero
+points and leads to a cell valued at zero.
+
+21
+00:01:16,420 --> 00:01:19,110
+Zero plus half of zero makes zero.
+
+22
+00:01:19,560 --> 00:01:24,800
+Moving down also gives zero, so
+the new value of cell A is zero.
+
+23
+00:01:25,250 --> 00:01:29,790
+In cell B, moving left gives
+zero, but moving down gives ten.
+
+24
+00:01:30,240 --> 00:01:31,820
+We keep the larger number, ten.
+
+25
+00:01:32,270 --> 00:01:36,450
+In cell C, moving up gives zero,
+but moving right gives ten.
+
+26
+00:01:36,900 --> 00:01:37,730
+We keep ten again.
+
+27
+00:01:38,180 --> 00:01:43,680
+At the end of our first iteration, the
+values are zero, ten, ten and zero.
+
+28
+00:01:44,130 --> 00:01:48,760
+Notice how the cells beside the dock
+now show the reward they can reach.
+
+29
+00:01:49,210 --> 00:01:52,400
+Let's copy these new values
+and begin our second iteration.
+
+30
+00:01:52,850 --> 00:01:57,190
+From cell A, moving right earns zero
+points and takes the cart to cell B.
+
+31
+00:01:57,640 --> 00:01:59,290
+Cell B now has a value of ten.
+
+32
+00:01:59,740 --> 00:02:01,850
+Zero plus half of ten makes five.
+
+33
+00:02:02,300 --> 00:02:05,410
+Moving down to cell C also gives five.
+
+34
+00:02:05,860 --> 00:02:09,650
+Both moves are equally good, so
+the new value of cell A is five.
+
+35
+00:02:10,100 --> 00:02:13,670
+In cells B and C, reaching
+the dock still gives ten.
+
+36
+00:02:14,120 --> 00:02:19,710
+Returning to cell A gives zero, because
+its value in our copy is still zero.
+
+37
+00:02:20,160 --> 00:02:21,950
+Both cells keep their value of ten.
+
+38
+00:02:22,400 --> 00:02:26,800
+Our second iteration ends
+with five, ten, ten and zero.
+
+39
+00:02:27,250 --> 00:02:30,620
+Let's copy these values and
+begin our third iteration.
+
+40
+00:02:31,070 --> 00:02:33,340
+From cell A, both moves still give five.
+
+41
+00:02:33,790 --> 00:02:38,060
+From cells B and C, returning to
+cell A now gives half of five.
+
+42
+00:02:38,510 --> 00:02:40,670
+Half of five is two point five.
+
+43
+00:02:41,120 --> 00:02:45,060
+Reaching the dock still gives ten,
+which is better than two point five.
+
+44
+00:02:45,510 --> 00:02:50,090
+Our third iteration ends with
+five, ten, ten and zero again.
+
+45
+00:02:50,540 --> 00:02:55,510
+Let's draw a line showing the largest
+change in any cell after each iteration.
+
+46
+00:02:55,960 --> 00:02:59,800
+The largest change falls
+from ten, to five, to zero.
+
+47
+00:03:00,250 --> 00:03:05,220
+We can run more iterations quickly and
+see that the values remain unchanged.
+
+48
+00:03:05,670 --> 00:03:08,970
+Now we can write our repeated
+calculation as a short formula.
+
+49
+00:03:09,420 --> 00:03:13,998
+New state value equals the largest of
+the estimated returns from all available
+
+50
+00:03:13,998 --> 00:03:14,350
+moves.
+
+51
+00:03:14,800 --> 00:03:20,133
+Each estimated return equals the reward
+plus the discount factor times the old next
+
+52
+00:03:20,133 --> 00:03:20,840
+cell value.
+
+53
+00:03:21,290 --> 00:03:25,751
+We use value iteration to find the best
+possible returns and the moves that achieve
+
+54
+00:03:25,751 --> 00:03:26,020
+them.
+
+55
+00:03:26,470 --> 00:03:28,600
+From cell A, either move is best.
+
+56
+00:03:29,050 --> 00:03:33,710
+From cell B, the best move is
+down, and from cell C, it is right.
+
+57
+00:03:34,160 --> 00:03:35,151
+But be careful:
+
+58
+00:03:35,151 --> 00:03:40,170
+value iteration needs to know the possible
+results and rewards of each move.
+
+59
+00:03:40,620 --> 00:03:45,465
+A cart in an unknown warehouse may need
+to learn these values through experience
+
+60
+00:03:45,465 --> 00:03:45,950
+instead.
+
+61
+00:03:46,400 --> 00:03:47,007
+Remember:
+
+62
+00:03:47,007 --> 00:03:52,671
+value iteration repeatedly compares possible
+moves until we find the best values and
+
+63
+00:03:52,671 --> 00:03:53,210
+choices.

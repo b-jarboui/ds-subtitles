@@ -1,0 +1,259 @@
+1
+00:00:00,800 --> 00:00:04,820
+So far, our alternative was "the
+machine drifted, up or down".
+
+2
+00:00:05,270 --> 00:00:08,010
+But sometimes, only one direction matters.
+
+3
+00:00:08,460 --> 00:00:11,110
+Imagine two different people
+looking at the same machine.
+
+4
+00:00:11,560 --> 00:00:16,792
+The first is the factory's inspector.
+Overfilling wastes juice and money,
+
+5
+00:00:16,792 --> 00:00:19,730
+so she only asks: is it filling too much?
+
+6
+00:00:20,180 --> 00:00:24,350
+The second works at the consumer
+office, which protects shoppers.
+
+7
+00:00:24,350 --> 00:00:28,970
+Underfilling cheats shoppers, so he
+only asks: is it filling too little?
+
+8
+00:00:29,420 --> 00:00:32,000
+Each writes their question down
+before the bottles are weighed.
+
+9
+00:00:32,450 --> 00:00:36,990
+Let's go back to the normal curve of z,
+the hill of results from a perfect machine.
+
+10
+00:00:37,440 --> 00:00:41,780
+We use the significance level from
+the last lesson: five in a hundred.
+
+11
+00:00:42,230 --> 00:00:46,650
+It is a fixed budget for false alarms. We
+decide where on the curve to spend it.
+
+12
+00:00:47,100 --> 00:00:50,040
+In a two-sided test, we
+watch both directions.
+
+13
+00:00:50,490 --> 00:00:54,180
+So we split the budget: two and
+a half percent in the right tail,
+
+14
+00:00:54,180 --> 00:00:56,450
+two and a half percent in the left tail.
+
+15
+00:00:56,900 --> 00:01:00,834
+The cut-off points are about plus
+and minus one point nine six,
+
+16
+00:01:00,834 --> 00:01:02,520
+read from the normal curve.
+
+17
+00:01:02,970 --> 00:01:06,110
+In a one-sided test, we
+watch only one direction.
+
+18
+00:01:06,560 --> 00:01:09,070
+So all five percent goes
+into that one tail.
+
+19
+00:01:09,520 --> 00:01:13,100
+The cut-off moves closer to the
+middle: about one point six four.
+
+20
+00:01:13,550 --> 00:01:17,600
+Now, our batch: z equals
+plus two, above the target.
+
+21
+00:01:18,050 --> 00:01:20,619
+For the inspector, who asks "too much?",
+
+22
+00:01:20,619 --> 00:01:23,510
+we shade only the right
+tail beyond plus two.
+
+23
+00:01:23,960 --> 00:01:26,872
+That tail holds about
+two point three percent.
+
+24
+00:01:26,872 --> 00:01:30,480
+Her one-sided p-value is about
+zero point zero two three.
+
+25
+00:01:30,930 --> 00:01:35,620
+That is below five percent, so
+she has evidence of overfilling.
+
+26
+00:01:36,070 --> 00:01:41,860
+For the consumer officer, who asks "too
+little?", only low results count as extreme.
+
+27
+00:01:41,860 --> 00:01:44,480
+So we shade everything below plus two.
+
+28
+00:01:44,930 --> 00:01:48,577
+That is almost the whole hill:
+about ninety-eight percent.
+
+29
+00:01:48,577 --> 00:01:51,280
+His p-value is about
+zero point nine eight.
+
+30
+00:01:51,730 --> 00:01:56,200
+The batch is above the target, so it
+gives no evidence at all of underfilling.
+
+31
+00:01:56,650 --> 00:02:00,709
+And for the two-sided question from
+the last lesson, both tails count:
+
+32
+00:02:00,709 --> 00:02:02,390
+about four point six percent.
+
+33
+00:02:02,840 --> 00:02:08,960
+Same data, three questions, three p-values.
+The question decides which tail counts.
+
+34
+00:02:09,410 --> 00:02:12,556
+In short: a two-sided p adds both tails.
+
+35
+00:02:12,556 --> 00:02:17,040
+A one-sided p uses only the
+tail of the chosen direction.
+
+36
+00:02:17,490 --> 00:02:20,194
+The hill is the same shape on both sides,
+
+37
+00:02:20,194 --> 00:02:23,690
+so the two-sided p is double
+the smaller one-sided p.
+
+38
+00:02:24,140 --> 00:02:28,460
+Here: two point three percent, doubled,
+is about four point six percent.
+
+39
+00:02:28,910 --> 00:02:29,874
+What is it for?
+
+40
+00:02:29,874 --> 00:02:34,820
+A one-sided test catches a drift in the
+direction you care about more easily.
+
+41
+00:02:35,270 --> 00:02:38,883
+Use it only when the other
+direction truly would not matter,
+
+42
+00:02:38,883 --> 00:02:40,930
+and say so before collecting data.
+
+43
+00:02:41,380 --> 00:02:44,880
+When in doubt, use two-sided.
+It is the usual default.
+
+44
+00:02:45,330 --> 00:02:50,390
+Here is the trap. Some people look at the
+data first, then pick the side that fits.
+
+45
+00:02:50,840 --> 00:02:52,800
+That quietly halves the p-value.
+
+46
+00:02:53,250 --> 00:02:56,720
+Picture a perfect machine.
+Whichever side its z lands on,
+
+47
+00:02:56,720 --> 00:02:59,460
+that side gets the whole
+five percent budget.
+
+48
+00:02:59,910 --> 00:03:03,160
+So alarms can come from both
+tails, five percent each.
+
+49
+00:03:03,610 --> 00:03:07,107
+The false-alarm rate doubles,
+from five to ten in a hundred,
+
+50
+00:03:07,107 --> 00:03:09,030
+while the report still says five.
+
+51
+00:03:09,480 --> 00:03:13,450
+The side must be chosen in advance,
+like the null and the alternative.
+
+52
+00:03:13,900 --> 00:03:17,170
+In the next lesson, we look
+closely at these false alarms.
+
+53
+00:03:17,620 --> 00:03:18,667
+In one sentence:
+
+54
+00:03:18,667 --> 00:03:23,115
+a one-sided test spends all its
+false-alarm budget on one direction,
+
+55
+00:03:23,115 --> 00:03:24,620
+chosen before the data.

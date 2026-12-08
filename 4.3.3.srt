@@ -1,0 +1,223 @@
+1
+00:00:00,800 --> 00:00:02,960
+Back at the booth, a
+friend has a question.
+
+2
+00:00:03,410 --> 00:00:06,120
+What is the chance that
+I win at most two tokens?
+
+3
+00:00:06,570 --> 00:00:08,740
+At most two means two or less.
+
+4
+00:00:09,190 --> 00:00:10,870
+Let's look at the bars
+from the last lesson.
+
+5
+00:00:11,320 --> 00:00:15,150
+A quarter at zero, a half
+at two, a quarter at four.
+
+6
+00:00:15,600 --> 00:00:18,400
+At most two means the
+bars at zero and at two.
+
+7
+00:00:18,850 --> 00:00:21,680
+A quarter plus a half
+makes three quarters.
+
+8
+00:00:22,130 --> 00:00:25,650
+So the chance of at most two
+tokens is three quarters.
+
+9
+00:00:26,100 --> 00:00:29,540
+Now let's ask the same question
+for every point on the line.
+
+10
+00:00:29,990 --> 00:00:33,760
+Picture a little walker moving
+along the line, from left to right.
+
+11
+00:00:34,210 --> 00:00:37,770
+The walker carries a bucket and
+collects every bar it passes.
+
+12
+00:00:38,220 --> 00:00:42,220
+Before zero, the bucket is
+empty. The total is zero.
+
+13
+00:00:42,670 --> 00:00:46,780
+At zero, it collects the first
+bar. The total is one quarter.
+
+14
+00:00:47,230 --> 00:00:52,110
+Between zero and two, there are no
+bars. The total stays at one quarter.
+
+15
+00:00:52,560 --> 00:00:56,580
+At two, it collects the big bar.
+The total jumps to three quarters.
+
+16
+00:00:57,030 --> 00:01:00,110
+Between two and four, it
+stays at three quarters.
+
+17
+00:01:00,560 --> 00:01:03,930
+At four, it collects the last
+bar. The total reaches one.
+
+18
+00:01:04,380 --> 00:01:08,260
+After four, nothing more to
+collect. It stays at one forever.
+
+19
+00:01:08,710 --> 00:01:10,740
+Let's draw this running total as a line.
+
+20
+00:01:11,190 --> 00:01:15,450
+It is flat, then jumps, then flat
+again. It looks like a staircase.
+
+21
+00:01:15,900 --> 00:01:18,880
+The staircase starts at
+zero and ends at one.
+
+22
+00:01:19,330 --> 00:01:21,460
+Cumulative means adding up as you go.
+
+23
+00:01:21,910 --> 00:01:26,120
+Distribution means the way the
+chance is spread over the payouts.
+
+24
+00:01:26,570 --> 00:01:30,540
+Function means a rule: you give it
+a point, it gives you back a number.
+
+25
+00:01:30,990 --> 00:01:35,470
+So this running total of chances is called
+the cumulative distribution function.
+
+26
+00:01:35,920 --> 00:01:40,090
+You met the same idea before, with
+cumulative frequency in data.
+
+27
+00:01:40,540 --> 00:01:42,590
+Now the short version, in one line.
+
+28
+00:01:43,040 --> 00:01:45,060
+Pick any point on the line, and call it t.
+
+29
+00:01:45,510 --> 00:01:48,530
+F of t equals the chance
+that X is at most t.
+
+30
+00:01:48,980 --> 00:01:55,040
+Read it: F at the point t is the chance
+that the payout is t tokens or less.
+
+31
+00:01:55,490 --> 00:01:57,420
+F of zero is one quarter.
+
+32
+00:01:57,870 --> 00:01:59,960
+F of two is three quarters.
+
+33
+00:02:00,410 --> 00:02:01,490
+F of four is one.
+
+34
+00:02:01,940 --> 00:02:05,603
+And F of three? The walker
+has not reached four yet.
+
+35
+00:02:05,603 --> 00:02:08,280
+So F of three is still three quarters.
+
+36
+00:02:08,730 --> 00:02:12,240
+What is it for? It answers "at
+most" questions in one look.
+
+37
+00:02:12,690 --> 00:02:17,407
+It also answers "more than" questions,
+with the complement: the opposite event,
+
+38
+00:02:17,407 --> 00:02:18,960
+from earlier in this unit.
+
+39
+00:02:19,410 --> 00:02:24,100
+More than two tokens is one minus
+three quarters, which is one quarter.
+
+40
+00:02:24,550 --> 00:02:28,080
+Later in the course, the same idea
+works for measures like time.
+
+41
+00:02:28,530 --> 00:02:31,410
+There, the staircase
+becomes a smooth curve.
+
+42
+00:02:31,860 --> 00:02:36,450
+Here is a common trap: "at most"
+and "less than" are not the same.
+
+43
+00:02:36,900 --> 00:02:40,100
+At most two includes two.
+Less than two leaves it out.
+
+44
+00:02:40,550 --> 00:02:45,420
+Less than two is only one quarter,
+because the big bar at two is not counted.
+
+45
+00:02:45,870 --> 00:02:49,500
+In the next lesson, we find the
+payout to expect in the long run.
+
+46
+00:02:49,950 --> 00:02:55,032
+In one sentence: the cumulative
+distribution function adds up the chances,
+
+47
+00:02:55,032 --> 00:02:57,230
+from the left, up to each point.

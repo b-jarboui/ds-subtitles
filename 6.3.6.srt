@@ -1,0 +1,257 @@
+1
+00:00:00,800 --> 00:00:05,530
+A new manager joins the repair shop. She
+looks at the owner's prior and frowns.
+
+2
+00:00:05,980 --> 00:00:09,970
+Why start at twenty percent? she
+asks. I would not assume anything.
+
+3
+00:00:10,420 --> 00:00:12,880
+Who is right? Both priors seem reasonable.
+
+4
+00:00:13,330 --> 00:00:15,740
+So let's try both, and
+compare the answers.
+
+5
+00:00:16,190 --> 00:00:18,279
+The owner's prior is beta two, eight.
+
+6
+00:00:18,279 --> 00:00:22,910
+As if two failures and eight passes were
+already seen. Its mean is twenty percent.
+
+7
+00:00:23,360 --> 00:00:29,272
+The manager's prior is beta one, one. As if
+only one failure and one pass were seen.
+
+8
+00:00:29,272 --> 00:00:30,750
+It is perfectly flat.
+
+9
+00:00:31,200 --> 00:00:35,710
+Flat means every rate from zero to one
+hundred percent gets the same belief.
+
+10
+00:00:36,160 --> 00:00:42,180
+Even flat is a choice. It says a rate of
+ninety percent is as believable as twenty,
+
+11
+00:00:42,180 --> 00:00:43,340
+before any data.
+
+12
+00:00:43,790 --> 00:00:48,720
+Let's draw the two priors: a blue hill
+leaning left, and a flat purple line.
+
+13
+00:00:49,170 --> 00:00:53,800
+Now both receive the same batch:
+three failures and seven passes.
+
+14
+00:00:54,250 --> 00:00:59,019
+We update by adding, as in lesson
+three: failures to the first number,
+
+15
+00:00:59,019 --> 00:01:00,450
+passes to the second.
+
+16
+00:01:00,900 --> 00:01:07,450
+Owner: two plus three is five, eight plus
+seven is fifteen. Beta five, fifteen.
+
+17
+00:01:07,900 --> 00:01:13,670
+Manager: one plus three is four, one
+plus seven is eight. Beta four, eight.
+
+18
+00:01:14,120 --> 00:01:15,870
+Let's draw the two posteriors.
+
+19
+00:01:16,320 --> 00:01:19,790
+The owner's mean is five out of
+twenty, twenty five percent.
+
+20
+00:01:20,240 --> 00:01:24,120
+The manager's mean is four out of
+twelve, about thirty three percent.
+
+21
+00:01:24,570 --> 00:01:29,036
+The owner's ninety five percent credible
+interval runs from nine to forty six
+
+22
+00:01:29,036 --> 00:01:29,500
+percent.
+
+23
+00:01:29,950 --> 00:01:32,840
+The manager's runs from
+eleven to sixty one percent.
+
+24
+00:01:33,290 --> 00:01:38,140
+The two answers are clearly different. With
+only ten parts, the prior still matters.
+
+25
+00:01:38,590 --> 00:01:43,159
+Now imagine a different, much
+bigger batch: one hundred parts,
+
+26
+00:01:43,159 --> 00:01:45,960
+of which thirty fail and seventy pass.
+
+27
+00:01:46,410 --> 00:01:50,820
+Let's go back to the two starting priors,
+and update each with this big batch.
+
+28
+00:01:51,270 --> 00:01:56,195
+Owner: two plus thirty, eight plus
+seventy. Beta thirty two, seventy eight.
+
+29
+00:01:56,195 --> 00:01:58,690
+Its mean is about twenty nine percent.
+
+30
+00:01:59,140 --> 00:02:04,367
+Manager: one plus thirty, one plus
+seventy. Beta thirty one, seventy one.
+
+31
+00:02:04,367 --> 00:02:06,730
+Its mean is about thirty percent.
+
+32
+00:02:07,180 --> 00:02:11,146
+Their ninety five percent intervals
+now overlap almost completely,
+
+33
+00:02:11,146 --> 00:02:13,670
+both roughly from twenty to forty percent.
+
+34
+00:02:14,120 --> 00:02:16,590
+The two hills have nearly merged into one.
+
+35
+00:02:17,040 --> 00:02:20,300
+With lots of data, the data
+speak louder than the prior.
+
+36
+00:02:20,750 --> 00:02:24,763
+It is like two people with different
+first guesses about a new restaurant.
+
+37
+00:02:24,763 --> 00:02:26,390
+After many visits, they agree.
+
+38
+00:02:26,840 --> 00:02:31,449
+Checking how much the answer changes when
+you change the prior is called prior
+
+39
+00:02:31,449 --> 00:02:32,690
+sensitivity analysis.
+
+40
+00:02:33,140 --> 00:02:36,860
+Sensitivity means: how strongly
+does the answer react?
+
+41
+00:02:37,310 --> 00:02:40,850
+There is no formula to learn
+here. The recipe is a habit.
+
+42
+00:02:41,300 --> 00:02:46,030
+Step one: pick two or three priors
+that a sensible person could defend.
+
+43
+00:02:46,480 --> 00:02:49,700
+Step two: update each
+one with the same data.
+
+44
+00:02:50,150 --> 00:02:54,530
+Step three: compare the posteriors
+and the decisions they lead to.
+
+45
+00:02:54,980 --> 00:02:57,760
+If the answers agree, report
+them with confidence.
+
+46
+00:02:58,210 --> 00:03:01,711
+If they disagree, say so
+honestly. You need more data,
+
+47
+00:03:01,711 --> 00:03:03,850
+or better reasons for your prior.
+
+48
+00:03:04,300 --> 00:03:07,982
+What is it for? It shows whether
+your conclusion comes from the data,
+
+49
+00:03:07,982 --> 00:03:09,530
+or from your starting belief.
+
+50
+00:03:09,980 --> 00:03:14,030
+Here is a common trap. Do not shop
+for a prior after seeing the results.
+
+51
+00:03:14,480 --> 00:03:18,061
+Choosing the prior that gives the
+answer you hoped for is cheating,
+
+52
+00:03:18,061 --> 00:03:19,290
+even if it feels small.
+
+53
+00:03:19,740 --> 00:03:22,660
+Choose and write down your priors
+before you look at the data.
+
+54
+00:03:23,110 --> 00:03:27,377
+In one sentence: rerun the analysis
+with other reasonable priors;
+
+55
+00:03:27,377 --> 00:03:31,250
+if the answer barely moves,
+the data are doing the talking.

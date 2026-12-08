@@ -1,0 +1,212 @@
+1
+00:00:00,800 --> 00:00:04,220
+The teacher wants to compare cards
+and sheets with just four students.
+
+2
+00:00:04,670 --> 00:00:07,770
+Could we keep both higher scorers
+from ending up in the same group?
+
+3
+00:00:08,220 --> 00:00:11,050
+Picture the four desks with
+their earlier quiz scores.
+
+4
+00:00:11,500 --> 00:00:12,870
+Two students scored four.
+
+5
+00:00:13,320 --> 00:00:14,560
+Two students scored eight.
+
+6
+00:00:15,010 --> 00:00:18,370
+Slide the two students who
+scored four into one box.
+
+7
+00:00:18,820 --> 00:00:21,440
+Slide the two who scored
+eight into another.
+
+8
+00:00:21,890 --> 00:00:24,540
+Each box holds a pair with
+the same starting score.
+
+9
+00:00:24,990 --> 00:00:27,570
+Start with the box for
+students who scored four.
+
+10
+00:00:28,020 --> 00:00:30,360
+Flip one fair coin for the whole pair.
+
+11
+00:00:30,810 --> 00:00:34,610
+Heads sends the first student to
+cards and the second to the sheet.
+
+12
+00:00:35,060 --> 00:00:36,670
+Tails swaps those places.
+
+13
+00:00:37,120 --> 00:00:38,940
+Do the same thing with the other box.
+
+14
+00:00:39,390 --> 00:00:44,750
+Each activity now has one student who
+started at four and one who started at eight.
+
+15
+00:00:45,200 --> 00:00:50,173
+Grouping similar students before assigning
+activities by chance inside each group is
+
+16
+00:00:50,173 --> 00:00:51,120
+called blocking.
+
+17
+00:00:51,570 --> 00:00:55,510
+Each box is a block, a group of
+students with something in common.
+
+18
+00:00:55,960 --> 00:00:59,300
+Now picture a later quiz with
+one glowing block per point.
+
+19
+00:00:59,750 --> 00:01:03,230
+Imagine the students from the first
+pair would score four with the sheet.
+
+20
+00:01:03,680 --> 00:01:07,270
+Imagine the students from the second
+pair would score eight with the sheet.
+
+21
+00:01:07,720 --> 00:01:11,430
+In our example, cards would
+add two points for any student.
+
+22
+00:01:11,880 --> 00:01:14,430
+So the cards student in
+the first pair scores six.
+
+23
+00:01:14,880 --> 00:01:17,360
+The cards student in the
+second pair scores ten.
+
+24
+00:01:17,810 --> 00:01:20,280
+The sheet student in the
+first pair scores four.
+
+25
+00:01:20,730 --> 00:01:23,150
+The sheet student in the
+second pair scores eight.
+
+26
+00:01:23,600 --> 00:01:28,000
+An average is the number of points each
+student would get if the group shared its
+
+27
+00:01:28,000 --> 00:01:28,760
+total equally.
+
+28
+00:01:29,210 --> 00:01:31,190
+Six plus ten makes sixteen.
+
+29
+00:01:31,640 --> 00:01:35,110
+Share those sixteen points between
+two students to get eight each.
+
+30
+00:01:35,560 --> 00:01:37,360
+Four plus eight makes twelve.
+
+31
+00:01:37,810 --> 00:01:41,220
+Share those twelve points between
+two students to get six each.
+
+32
+00:01:41,670 --> 00:01:45,490
+The score gap equals the cards
+average minus the sheet average.
+
+33
+00:01:45,940 --> 00:01:48,040
+Eight minus six gives two points.
+
+34
+00:01:48,490 --> 00:01:53,060
+Imagine we skipped the boxes and both
+students who started at eight happened to get
+
+35
+00:01:53,060 --> 00:01:53,390
+cards.
+
+36
+00:01:53,840 --> 00:01:58,260
+In this example, both would score ten and
+the sheet students would each score four.
+
+37
+00:01:58,710 --> 00:02:01,060
+Ten minus four would give
+a gap of six points.
+
+38
+00:02:01,510 --> 00:02:06,440
+With the boxes in place, each activity
+always gets one student from each pair.
+
+39
+00:02:06,890 --> 00:02:12,160
+In our example, even if the coins land
+differently next time, the gap stays at two.
+
+40
+00:02:12,610 --> 00:02:16,270
+An earlier quiz can give you a clue
+about how a student might score later.
+
+41
+00:02:16,720 --> 00:02:21,430
+Blocking on that clue can make the comparison
+steadier from one draw to the next.
+
+42
+00:02:21,880 --> 00:02:24,450
+It is tempting to send a
+whole box to one activity.
+
+43
+00:02:24,900 --> 00:02:28,910
+Now the two students with the same starting
+score would land on the same side.
+
+44
+00:02:29,360 --> 00:02:33,981
+Blocking keeps the groups comparable by
+making a separate random choice inside each
+
+45
+00:02:33,981 --> 00:02:35,150
+starting-score group.

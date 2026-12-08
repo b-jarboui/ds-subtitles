@@ -1,0 +1,369 @@
+1
+00:00:00,800 --> 00:00:04,990
+Imagine our small language model
+reading the sentence: the red cup fell.
+
+2
+00:00:05,440 --> 00:00:09,150
+Can the model use what it has
+read to predict the next token?
+
+3
+00:00:09,600 --> 00:00:13,880
+Let us draw our four tokens,
+each with four numbered circles.
+
+4
+00:00:14,330 --> 00:00:18,250
+We will follow fell as its numbers
+travel through a larger network.
+
+5
+00:00:18,700 --> 00:00:22,910
+Its original numbers are
+zero, zero, zero, one.
+
+6
+00:00:23,360 --> 00:00:26,676
+Imagine a student who collects
+information from classmates,
+
+7
+00:00:26,676 --> 00:00:28,980
+then thinks about that information alone.
+
+8
+00:00:29,430 --> 00:00:32,520
+Our model follows a similar
+process with each token.
+
+9
+00:00:32,970 --> 00:00:37,120
+First, the token collects information
+from other tokens through attention.
+
+10
+00:00:37,570 --> 00:00:42,100
+Then, another network processes the
+collected information inside that token.
+
+11
+00:00:42,550 --> 00:00:43,668
+Between these steps,
+
+12
+00:00:43,668 --> 00:00:47,750
+the model keeps earlier information
+and adjusts the scale of its numbers.
+
+13
+00:00:48,200 --> 00:00:53,100
+Together, these networks and calculations
+form what we call a transformer block.
+
+14
+00:00:53,550 --> 00:00:57,090
+Let us follow fell through one
+complete transformer block.
+
+15
+00:00:57,540 --> 00:01:02,940
+First, draw our two attention heads as
+parallel networks of connected circles.
+
+16
+00:01:03,390 --> 00:01:06,040
+Both heads receive the
+original vector for fell.
+
+17
+00:01:06,490 --> 00:01:09,060
+Head one collects more
+information from cup,
+
+18
+00:01:09,060 --> 00:01:11,980
+while head two collects
+more information from red.
+
+19
+00:01:12,430 --> 00:01:16,440
+Join their outputs to produce one
+vector containing four numbers.
+
+20
+00:01:16,890 --> 00:01:22,662
+The numbers are approximately zero point
+nine five one, zero point three five zero,
+
+21
+00:01:22,662 --> 00:01:24,540
+zero point three five zero.
+
+22
+00:01:24,990 --> 00:01:29,300
+The fourth number is approximately
+negative zero point zero four nine.
+
+23
+00:01:29,750 --> 00:01:32,480
+But we also want to keep information
+from the original vector.
+
+24
+00:01:32,930 --> 00:01:37,860
+Draw a connection carrying the original
+four numbers around the attention networks.
+
+25
+00:01:38,310 --> 00:01:42,250
+Add the original numbers to the attention
+output, one matching number at a time.
+
+26
+00:01:42,700 --> 00:01:46,820
+This connection that adds earlier
+information is called a residual connection.
+
+27
+00:01:47,270 --> 00:01:52,440
+Only the fourth number changes, becoming
+approximately zero point nine five one.
+
+28
+00:01:52,890 --> 00:01:57,780
+Now apply layer normalization to adjust the
+center and spread of these four numbers.
+
+29
+00:01:58,230 --> 00:02:02,820
+The resulting numbers are one,
+negative one, negative one, one.
+
+30
+00:02:03,270 --> 00:02:06,408
+Next, draw a network
+with four input circles,
+
+31
+00:02:06,408 --> 00:02:10,801
+two middle circles and four output
+circles. This is simplified:
+
+32
+00:02:10,801 --> 00:02:16,380
+in real transformers, the middle layer is
+about four times wider than the input.
+
+33
+00:02:16,830 --> 00:02:19,307
+This network processes
+one token at a time,
+
+34
+00:02:19,307 --> 00:02:22,130
+without collecting
+information from other tokens.
+
+35
+00:02:22,580 --> 00:02:27,420
+We call this a feed-forward network because
+information travels forward through its
+
+36
+00:02:27,420 --> 00:02:28,120
+connections.
+
+37
+00:02:28,570 --> 00:02:32,253
+The first middle circle receives
+one from the first input circle,
+
+38
+00:02:32,253 --> 00:02:34,180
+through a connection weighted one.
+
+39
+00:02:34,630 --> 00:02:38,800
+The second middle circle receives negative
+one from the second input circle,
+
+40
+00:02:38,800 --> 00:02:40,940
+also through a connection weighted one.
+
+41
+00:02:41,390 --> 00:02:45,370
+We now have two numbers in the middle
+circles: one and negative one.
+
+42
+00:02:45,820 --> 00:02:50,590
+Next, keep positive numbers unchanged
+and replace negative numbers with zero.
+
+43
+00:02:51,040 --> 00:02:52,704
+This rule is called ReLU,
+
+44
+00:02:52,704 --> 00:02:57,030
+a type of activation function that
+changes how a neuron responds.
+
+45
+00:02:57,480 --> 00:03:01,300
+Our two middle circles
+now contain one and zero.
+
+46
+00:03:01,750 --> 00:03:05,240
+Follow the four outgoing connections
+from the first middle circle.
+
+47
+00:03:05,690 --> 00:03:09,840
+Their weights are one, three,
+negative one, and negative three.
+
+48
+00:03:10,290 --> 00:03:13,710
+Multiply each weight by the
+incoming number, which is one.
+
+49
+00:03:14,160 --> 00:03:18,120
+The second middle circle contributes
+nothing because its number is zero.
+
+50
+00:03:18,570 --> 00:03:24,570
+Our feed-forward output therefore contains
+one, three, negative one, negative three.
+
+51
+00:03:25,020 --> 00:03:30,320
+Draw another residual connection carrying
+the earlier numbers around this network.
+
+52
+00:03:30,770 --> 00:03:35,999
+Adding the earlier vector to the new
+output gives two, two, negative two,
+
+53
+00:03:35,999 --> 00:03:36,930
+negative two.
+
+54
+00:03:37,380 --> 00:03:39,541
+Apply layer normalization again,
+
+55
+00:03:39,541 --> 00:03:43,120
+using a mean of zero and a
+standard deviation of two.
+
+56
+00:03:43,570 --> 00:03:48,380
+The final output contains one,
+one, negative one, negative one.
+
+57
+00:03:48,830 --> 00:03:52,660
+We can write our block's two
+main steps as short formulas.
+
+58
+00:03:53,110 --> 00:03:56,511
+First result: add the input
+and the attention output,
+
+59
+00:03:56,511 --> 00:03:58,500
+then apply layer normalization.
+
+60
+00:03:58,950 --> 00:04:02,877
+Block output: add the first result
+and its feed-forward output,
+
+61
+00:04:02,877 --> 00:04:04,810
+then apply layer normalization.
+
+62
+00:04:05,260 --> 00:04:10,685
+Now send the final four numbers into a
+separate prediction network with two choices:
+
+63
+00:04:10,685 --> 00:04:11,460
+down and up.
+
+64
+00:04:11,910 --> 00:04:15,050
+For down, add the first two
+numbers to get a score of two.
+
+65
+00:04:15,500 --> 00:04:19,350
+For up, add the last two numbers
+to get a score of negative two.
+
+66
+00:04:19,800 --> 00:04:23,470
+Softmax gives down approximately
+ninety-eight point two percent,
+
+67
+00:04:23,470 --> 00:04:26,050
+and up approximately
+one point eight percent.
+
+68
+00:04:26,500 --> 00:04:31,500
+Our small model predicts down, completing
+the sentence: the red cup fell down.
+
+69
+00:04:31,950 --> 00:04:34,419
+Transformer blocks help models collect,
+
+70
+00:04:34,419 --> 00:04:38,090
+combine and process information
+before making predictions.
+
+71
+00:04:38,540 --> 00:04:41,346
+Real transformers often
+contain many blocks,
+
+72
+00:04:41,346 --> 00:04:44,790
+with each block receiving
+the previous block's output.
+
+73
+00:04:45,240 --> 00:04:45,858
+Be careful:
+
+74
+00:04:45,858 --> 00:04:50,013
+passing information through a block
+does not train the model or change its
+
+75
+00:04:50,013 --> 00:04:51,080
+connection weights.
+
+76
+00:04:51,530 --> 00:04:54,987
+Remember: attention shares
+information between tokens,
+
+77
+00:04:54,987 --> 00:04:59,020
+while the feed-forward network
+processes each token separately.

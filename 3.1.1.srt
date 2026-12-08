@@ -1,0 +1,263 @@
+1
+00:00:00,800 --> 00:00:04,520
+Imagine a small bookstore with
+two shops, called North and South.
+
+2
+00:00:04,970 --> 00:00:08,330
+In January, the shops sold
+books in four orders.
+
+3
+00:00:08,780 --> 00:00:12,230
+The owner asks you a simple
+question: how much money did we make?
+
+4
+00:00:12,680 --> 00:00:17,040
+The answers sit in a file of sales, sent
+to you by the shop's cash register.
+
+5
+00:00:17,490 --> 00:00:21,090
+Let's open that file and look
+at it, exactly as it arrives.
+
+6
+00:00:21,540 --> 00:00:25,450
+It is a page of plain text. Each
+line is one row of a table.
+
+7
+00:00:25,900 --> 00:00:28,890
+Here is the first data
+line, piece by piece.
+
+8
+00:00:29,340 --> 00:00:34,991
+One oh one, comma, one, comma, North,
+comma, B one, comma, two, comma,
+
+9
+00:00:34,991 --> 00:00:37,170
+dollar ten point zero zero.
+
+10
+00:00:37,620 --> 00:00:41,640
+The commas cut the line into pieces.
+Each piece is called a field.
+
+11
+00:00:42,090 --> 00:00:46,260
+The fields line up, one under another,
+and form the columns of the table.
+
+12
+00:00:46,710 --> 00:00:52,120
+A file built this way is called a CSV
+file. CSV means comma-separated values.
+
+13
+00:00:52,570 --> 00:00:58,302
+The very top line gives a name to each
+column: order, line, store, book, copies,
+
+14
+00:00:58,302 --> 00:01:00,810
+and price. It is called the header.
+
+15
+00:01:01,260 --> 00:01:06,342
+So this row says: order one oh one,
+its first line, North shop, book B one,
+
+16
+00:01:06,342 --> 00:01:08,510
+two copies, at ten dollars each.
+
+17
+00:01:08,960 --> 00:01:13,800
+Now here is the catch. To the computer,
+the whole file is just letters and signs.
+
+18
+00:01:14,250 --> 00:01:20,353
+It does not know that ten is a number. It
+sees a dollar sign, a one, a zero, a dot,
+
+19
+00:01:20,353 --> 00:01:21,750
+and two more zeros.
+
+20
+00:01:22,200 --> 00:01:25,460
+Let's watch what happens if we try to
+add two prices while they are still text.
+
+21
+00:01:25,910 --> 00:01:28,600
+Ten dollars and twenty
+dollars should make thirty.
+
+22
+00:01:29,050 --> 00:01:33,460
+But text cannot be added. Many programs
+glue the two pieces side by side.
+
+23
+00:01:33,910 --> 00:01:39,770
+We get the text one, zero, two, zero. That
+is not thirty. It is not a price at all.
+
+24
+00:01:40,220 --> 00:01:41,493
+So, before any adding,
+
+25
+00:01:41,493 --> 00:01:45,140
+we must tell the computer what
+kind of thing each column holds.
+
+26
+00:01:45,590 --> 00:01:46,730
+That kind is called a type.
+
+27
+00:01:47,180 --> 00:01:51,860
+Here are the types we need. Order: a
+whole number. Line: a whole number.
+
+28
+00:01:52,310 --> 00:01:57,230
+Store: text. Book: text, because
+B one is a label, not an amount.
+
+29
+00:01:57,680 --> 00:02:01,077
+Copies: a whole number.
+Price: a decimal number,
+
+30
+00:02:01,077 --> 00:02:04,190
+a number that may have
+a part after the dot.
+
+31
+00:02:04,640 --> 00:02:08,500
+This list of columns, each with
+its type, is called a schema.
+
+32
+00:02:08,950 --> 00:02:11,669
+We write the schema down
+before reading the file.
+
+33
+00:02:11,669 --> 00:02:14,000
+Then the tool checks every row against it.
+
+34
+00:02:14,450 --> 00:02:17,533
+A schema is like the labels
+on the drawers of a cupboard.
+
+35
+00:02:17,533 --> 00:02:19,480
+Each drawer says what may go inside.
+
+36
+00:02:19,930 --> 00:02:23,800
+Now let's turn the text price into
+a real number, one step at a time.
+
+37
+00:02:24,250 --> 00:02:27,560
+Step one: take the text,
+dollar ten point zero zero.
+
+38
+00:02:28,010 --> 00:02:32,880
+Step two: remove the dollar sign.
+Now we have ten point zero zero.
+
+39
+00:02:33,330 --> 00:02:37,730
+Step three: read it as a decimal
+number. It becomes the number ten.
+
+40
+00:02:38,180 --> 00:02:41,450
+This turning of text into a
+typed value is called parsing.
+
+41
+00:02:41,900 --> 00:02:44,570
+Let's try the addition
+again, now with numbers.
+
+42
+00:02:45,020 --> 00:02:48,040
+Ten plus twenty makes thirty.
+That is the right answer.
+
+43
+00:02:48,490 --> 00:02:52,660
+In short: schema first,
+then parse, then calculate.
+
+44
+00:02:53,110 --> 00:02:57,281
+In everyday words: say what each
+column holds, convert the text,
+
+45
+00:02:57,281 --> 00:02:59,040
+and only then do the maths.
+
+46
+00:02:59,490 --> 00:03:04,944
+A schema is useful every time data
+arrive from outside: a file, a form,
+
+47
+00:03:04,944 --> 00:03:06,480
+or another computer.
+
+48
+00:03:06,930 --> 00:03:10,520
+It catches problems early,
+before they hide inside a total.
+
+49
+00:03:10,970 --> 00:03:13,870
+Here is a common trap. Some
+values will not parse.
+
+50
+00:03:14,320 --> 00:03:18,810
+A price typed as "ten dollars", or
+left empty, cannot become a number.
+
+51
+00:03:19,260 --> 00:03:23,150
+A good tool flags that row. It must
+not quietly turn it into zero.
+
+52
+00:03:23,600 --> 00:03:27,160
+So always count how many values
+failed to parse, and look at them.
+
+53
+00:03:27,610 --> 00:03:31,720
+Next, we will meet data that do
+not arrive as a flat table at all.
+
+54
+00:03:32,170 --> 00:03:36,641
+In one sentence: a schema tells the
+computer what each column holds,
+
+55
+00:03:36,641 --> 00:03:39,140
+so text becomes numbers you can trust.

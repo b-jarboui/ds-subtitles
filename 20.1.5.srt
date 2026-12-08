@@ -1,0 +1,299 @@
+1
+00:00:00,800 --> 00:00:05,190
+Imagine you find a campus newsletter with
+a word covered by a small piece of paper.
+
+2
+00:00:05,640 --> 00:00:08,280
+You want to know whether the
+campus pool is open today.
+
+3
+00:00:08,730 --> 00:00:11,730
+Can the words around the hidden
+word help you find the answer?
+
+4
+00:00:12,180 --> 00:00:13,750
+Let's look at our
+newsletter about the pool.
+
+5
+00:00:14,200 --> 00:00:17,140
+The complete newsletter
+says: Pool closed today.
+
+6
+00:00:17,590 --> 00:00:20,220
+Place each word on a
+separate glowing card.
+
+7
+00:00:20,670 --> 00:00:23,790
+Remember that each small piece
+of text is called a token.
+
+8
+00:00:24,240 --> 00:00:27,320
+In our example, each word is one token.
+
+9
+00:00:27,770 --> 00:00:30,540
+Cover the middle card, which
+contains the word closed.
+
+10
+00:00:30,990 --> 00:00:35,100
+Now cover the last card as well,
+leaving only the word Pool visible.
+
+11
+00:00:35,550 --> 00:00:36,900
+What word might come after Pool?
+
+12
+00:00:37,350 --> 00:00:39,540
+Perhaps opens, is or closed.
+
+13
+00:00:39,990 --> 00:00:44,178
+Draw our language model as a
+neural network: neurons in layers,
+
+14
+00:00:44,178 --> 00:00:45,840
+joined by weighted lines.
+
+15
+00:00:46,290 --> 00:00:50,760
+Send the word Pool into the network
+as numbers that represent the word.
+
+16
+00:00:51,210 --> 00:00:53,680
+Watch the numbers travel
+through the layers.
+
+17
+00:00:54,130 --> 00:00:58,960
+The network gives each possible word a
+probability, the chance that it comes next.
+
+18
+00:00:59,410 --> 00:01:04,040
+In our example, the model gives
+opens a probability of forty percent.
+
+19
+00:01:04,490 --> 00:01:06,740
+The word is receives thirty percent.
+
+20
+00:01:07,190 --> 00:01:09,900
+The word closed receives twenty percent.
+
+21
+00:01:10,350 --> 00:01:13,590
+All other possible words
+together receive ten percent.
+
+22
+00:01:14,040 --> 00:01:17,070
+With only the word Pool,
+the model prefers opens.
+
+23
+00:01:17,520 --> 00:01:20,870
+Now uncover the last card,
+which contains the word today.
+
+24
+00:01:21,320 --> 00:01:22,580
+Keep the middle card hidden.
+
+25
+00:01:23,030 --> 00:01:26,130
+You can now read Pool, a
+hidden word, and today.
+
+26
+00:01:26,580 --> 00:01:29,820
+The word today gives you another
+clue about the missing word.
+
+27
+00:01:30,270 --> 00:01:33,070
+Send both visible words into the network.
+
+28
+00:01:33,520 --> 00:01:37,600
+Watch the numbers from both words help
+the network predict the hidden word.
+
+29
+00:01:38,050 --> 00:01:41,850
+The model now gives closed a
+probability of eighty percent.
+
+30
+00:01:42,300 --> 00:01:45,120
+The word opens receives fifteen percent.
+
+31
+00:01:45,570 --> 00:01:48,960
+All other possible words
+together receive five percent.
+
+32
+00:01:49,410 --> 00:01:53,690
+The probability of closed rises from
+twenty percent to eighty percent.
+
+33
+00:01:54,140 --> 00:01:57,980
+Reveal the middle card and compare
+the prediction with the original word.
+
+34
+00:01:58,430 --> 00:02:02,760
+The original word is closed, which
+the model now considers most likely.
+
+35
+00:02:03,210 --> 00:02:08,280
+Hiding a token so the model cannot see
+its original text is called masking.
+
+36
+00:02:08,730 --> 00:02:13,554
+Learning to predict hidden tokens using
+visible tokens on both sides is called
+
+37
+00:02:13,554 --> 00:02:15,100
+masked language modeling.
+
+38
+00:02:15,550 --> 00:02:20,140
+The computer uses the original hidden word
+as the correct answer, called the target.
+
+39
+00:02:20,590 --> 00:02:24,760
+Let's try this method with our packed
+training block containing twelve tokens.
+
+40
+00:02:25,210 --> 00:02:26,681
+During this kind of training,
+
+41
+00:02:26,681 --> 00:02:30,180
+we usually select about fifteen
+percent of the tokens for prediction.
+
+42
+00:02:30,630 --> 00:02:32,990
+Multiply twelve by fifteen percent.
+
+43
+00:02:33,440 --> 00:02:37,960
+The result is one point eight, which
+means about two tokens in our small block.
+
+44
+00:02:38,410 --> 00:02:40,770
+Choose two tokens and hide their cards.
+
+45
+00:02:41,220 --> 00:02:45,830
+Send the remaining visible text and
+the hidden positions into the network.
+
+46
+00:02:46,280 --> 00:02:50,580
+The network predicts the original
+tokens at those two hidden positions.
+
+47
+00:02:51,030 --> 00:02:55,380
+The computer compares the predictions with
+the original tokens to guide learning.
+
+48
+00:02:55,830 --> 00:02:59,200
+We can write our selection
+process in one short formula.
+
+49
+00:02:59,650 --> 00:03:04,421
+Number of selected tokens equals the
+total number of tokens multiplied by the
+
+50
+00:03:04,421 --> 00:03:05,350
+selected share.
+
+51
+00:03:05,800 --> 00:03:10,626
+Use masked language modeling to teach a
+model how words relate to the words around
+
+52
+00:03:10,626 --> 00:03:10,920
+them.
+
+53
+00:03:11,370 --> 00:03:15,400
+This is useful when you want a model to
+understand the meaning of existing text.
+
+54
+00:03:15,850 --> 00:03:20,274
+But notice that our small training block
+gives the model only two prediction
+
+55
+00:03:20,274 --> 00:03:20,740
+targets.
+
+56
+00:03:21,190 --> 00:03:24,980
+Next-token prediction can provide
+eleven targets from the same block.
+
+57
+00:03:25,430 --> 00:03:29,923
+Masked language modeling also allows the
+network to use words that appear after a
+
+58
+00:03:29,923 --> 00:03:30,810
+hidden position.
+
+59
+00:03:31,260 --> 00:03:36,250
+When writing new text from left to right,
+those future words do not exist yet.
+
+60
+00:03:36,700 --> 00:03:42,374
+A model trained this way is therefore not
+naturally suited to writing text one token
+
+61
+00:03:42,374 --> 00:03:43,050
+at a time.
+
+62
+00:03:43,500 --> 00:03:44,062
+Remember:
+
+63
+00:03:44,062 --> 00:03:49,055
+masked language modeling teaches a model
+to understand text by predicting hidden
+
+64
+00:03:49,055 --> 00:03:50,490
+tokens from both sides.

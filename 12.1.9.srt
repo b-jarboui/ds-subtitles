@@ -1,0 +1,209 @@
+1
+00:00:00,800 --> 00:00:03,910
+The music app needs to make
+guesses on future renewal days.
+
+2
+00:00:04,360 --> 00:00:07,290
+How can we use old cards to see
+what making those guesses is like?
+
+3
+00:00:07,740 --> 00:00:11,170
+Put all twenty renewal cards on
+a line from January to June.
+
+4
+00:00:11,620 --> 00:00:13,980
+Mark the five test cards
+from our first split.
+
+5
+00:00:14,430 --> 00:00:16,640
+Bea's February card has a test mark.
+
+6
+00:00:17,090 --> 00:00:19,180
+Two June cards are still
+marked for training.
+
+7
+00:00:19,630 --> 00:00:24,450
+On Bea's February renewal day,
+those June renewals are months away.
+
+8
+00:00:24,900 --> 00:00:27,090
+Imagine making a guess
+about tomorrow’s weather.
+
+9
+00:00:27,540 --> 00:00:29,680
+You can only use the weather
+reports you have today.
+
+10
+00:00:30,130 --> 00:00:35,540
+Our music app faces the same problem if
+its rule can learn from later renewals.
+
+11
+00:00:35,990 --> 00:00:38,190
+Let's draw a line between April and May.
+
+12
+00:00:38,640 --> 00:00:42,600
+Put the January through April cards
+in the earlier pile on the left.
+
+13
+00:00:43,050 --> 00:00:44,710
+Count fourteen cards on the left.
+
+14
+00:00:45,160 --> 00:00:47,510
+Three of those cards show a cancellation.
+
+15
+00:00:47,960 --> 00:00:50,790
+Put the May and June cards in
+the later pile on the right.
+
+16
+00:00:51,240 --> 00:00:54,510
+That makes six cards, including
+one where someone cancelled.
+
+17
+00:00:54,960 --> 00:00:58,770
+Use the earlier pile for training
+and save the later pile for the test.
+
+18
+00:00:59,220 --> 00:01:01,780
+A split based on time is
+called a temporal split.
+
+19
+00:01:02,230 --> 00:01:06,747
+Our example uses all fourteen earlier cards
+to show the score once their answers are
+
+20
+00:01:06,747 --> 00:01:07,070
+known.
+
+21
+00:01:07,520 --> 00:01:08,471
+For a real test,
+
+22
+00:01:08,471 --> 00:01:12,570
+check that each training answer is
+known before the first test guess.
+
+23
+00:01:13,020 --> 00:01:16,650
+If the thirty days for an answer are
+still open, leave that card out for now.
+
+24
+00:01:17,100 --> 00:01:20,970
+Our rule guesses cancel below
+five hours and stay otherwise.
+
+25
+00:01:21,420 --> 00:01:23,490
+Let’s score that rule
+on the earlier cards.
+
+26
+00:01:23,940 --> 00:01:25,950
+It gets thirteen out of fourteen right.
+
+27
+00:01:26,400 --> 00:01:28,600
+Dina's March card is the one it misses.
+
+28
+00:01:29,050 --> 00:01:32,100
+Keep the rule fixed and check
+the cards in the later pile.
+
+29
+00:01:32,550 --> 00:01:37,000
+Ali played twenty-one hours before
+May and twenty hours before June.
+
+30
+00:01:37,450 --> 00:01:41,050
+The rule guesses stay on both
+renewals, and both guesses are right.
+
+31
+00:01:41,500 --> 00:01:46,250
+Dina played fourteen hours before
+May and sixteen hours before June.
+
+32
+00:01:46,700 --> 00:01:48,670
+Both stay guesses are right for Dina too.
+
+33
+00:01:49,120 --> 00:01:52,250
+Eli played eleven hours
+before his May renewal.
+
+34
+00:01:52,700 --> 00:01:55,070
+The rule guesses stay, and Eli stayed.
+
+35
+00:01:55,520 --> 00:01:58,200
+Eli played six hours
+before his June renewal.
+
+36
+00:01:58,650 --> 00:02:00,960
+The rule guesses stay, but Eli cancelled.
+
+37
+00:02:01,410 --> 00:02:04,890
+That gives us five right guesses
+out of six in the later pile.
+
+38
+00:02:05,340 --> 00:02:10,300
+Notice that Eli joined in April, but both
+of his renewal cards are in the test.
+
+39
+00:02:10,750 --> 00:02:14,170
+Eli is new to the rule because
+none of his cards are in training.
+
+40
+00:02:14,620 --> 00:02:15,392
+Here's a trap:
+
+41
+00:02:15,392 --> 00:02:19,749
+shuffling the cards can let the rule
+learn from renewals after the ones it must
+
+42
+00:02:19,749 --> 00:02:20,080
+guess.
+
+43
+00:02:20,530 --> 00:02:21,699
+For future renewals,
+
+44
+00:02:21,699 --> 00:02:26,314
+learn from earlier records with known
+answers and check the fixed rule on later
+
+45
+00:02:26,314 --> 00:02:26,840
+renewals.

@@ -1,0 +1,273 @@
+1
+00:00:00,800 --> 00:00:03,860
+What would you tell a friend who asks
+how long the trip usually takes?
+
+2
+00:00:04,310 --> 00:00:08,130
+Seven trips to class run
+from ten minutes to thirty.
+
+3
+00:00:08,580 --> 00:00:10,610
+They total one hundred and forty minutes.
+
+4
+00:00:11,060 --> 00:00:15,430
+Seven twenties make one hundred and
+forty, so an equal share is twenty.
+
+5
+00:00:15,880 --> 00:00:17,580
+That equal share is the mean.
+
+6
+00:00:18,030 --> 00:00:20,930
+Now an eighth student joins
+with a ninety-minute trip.
+
+7
+00:00:21,380 --> 00:00:23,360
+That totals two hundred
+and thirty minutes.
+
+8
+00:00:23,810 --> 00:00:26,940
+Eight thirties would be two
+hundred and forty — ten too high.
+
+9
+00:00:27,390 --> 00:00:31,470
+Trim just over a minute from each:
+the mean jumps to almost twenty-nine.
+
+10
+00:00:31,920 --> 00:00:34,400
+Yet nothing changed for
+the first seven students.
+
+11
+00:00:34,850 --> 00:00:39,110
+Can we find a typical trip one
+huge number cannot pull away?
+
+12
+00:00:39,560 --> 00:00:42,630
+Line up those seven trips
+from shortest to longest.
+
+13
+00:00:43,080 --> 00:00:46,780
+Cross off pairs from both
+ends until one or two stay.
+
+14
+00:00:47,230 --> 00:00:49,150
+Seven is odd, so one stays.
+
+15
+00:00:49,600 --> 00:00:51,260
+First, ten and thirty.
+
+16
+00:00:51,710 --> 00:00:54,140
+Next, twelve and the other thirty.
+
+17
+00:00:54,590 --> 00:00:56,370
+Then fifteen and twenty-five.
+
+18
+00:00:56,820 --> 00:01:00,600
+Eighteen stays in the middle:
+three shorter, three longer.
+
+19
+00:01:01,050 --> 00:01:04,530
+That middle number is the median
+— median just means middle.
+
+20
+00:01:04,980 --> 00:01:07,990
+Now bring back the eighth
+student, at ninety minutes.
+
+21
+00:01:08,440 --> 00:01:11,330
+Eight is even, so stop when two stay.
+
+22
+00:01:11,780 --> 00:01:13,030
+First, ten and ninety.
+
+23
+00:01:13,480 --> 00:01:15,050
+Next, twelve and thirty.
+
+24
+00:01:15,500 --> 00:01:17,480
+Then fifteen and the other thirty.
+
+25
+00:01:17,930 --> 00:01:20,300
+Two remain: eighteen and twenty-five.
+
+26
+00:01:20,750 --> 00:01:24,280
+Move minutes from twenty-five
+onto eighteen until both match.
+
+27
+00:01:24,730 --> 00:01:28,990
+Every minute one loses, the other
+gains, so they meet halfway.
+
+28
+00:01:29,440 --> 00:01:33,030
+Their gap is seven, so move
+half — three and a half.
+
+29
+00:01:33,480 --> 00:01:37,180
+Add that to eighteen: both
+meet at twenty-one and a half.
+
+30
+00:01:37,630 --> 00:01:42,170
+Eighteen plus twenty-five is forty-three,
+and half gives the same answer.
+
+31
+00:01:42,620 --> 00:01:45,300
+Why did it rise from eighteen
+to twenty-one and a half?
+
+32
+00:01:45,750 --> 00:01:50,830
+Only because adding someone shifted
+the middle, not because ninety is huge.
+
+33
+00:01:51,280 --> 00:01:54,520
+Stretch ninety to two
+hundred, with nobody new.
+
+34
+00:01:54,970 --> 00:01:59,440
+Eighteen and twenty-five still sit in
+the middle, so the median never moves.
+
+35
+00:01:59,890 --> 00:02:04,510
+Now picture our café's evening shift:
+eight waits as customers arrived.
+
+36
+00:02:04,960 --> 00:02:08,460
+Most took a few minutes, except
+fourteen when the machine jammed.
+
+37
+00:02:08,910 --> 00:02:11,730
+Order the waits from
+shortest to longest first.
+
+38
+00:02:12,180 --> 00:02:16,450
+Skip this, and you pick whoever
+arrived midway, not the middle wait.
+
+39
+00:02:16,900 --> 00:02:19,910
+Cross off pairs from both
+ends until two stay.
+
+40
+00:02:20,360 --> 00:02:21,490
+Two and fourteen.
+
+41
+00:02:21,940 --> 00:02:23,190
+Three and six.
+
+42
+00:02:23,640 --> 00:02:25,370
+Another three and five.
+
+43
+00:02:25,820 --> 00:02:28,250
+The last three, and four, remain.
+
+44
+00:02:28,700 --> 00:02:30,890
+Halfway is three and a half minutes.
+
+45
+00:02:31,340 --> 00:02:33,820
+All eight waits total forty minutes.
+
+46
+00:02:34,270 --> 00:02:37,140
+Eight fives make forty,
+so the mean is five.
+
+47
+00:02:37,590 --> 00:02:41,990
+That jam pulled the mean to five, while
+the median stayed at three and a half.
+
+48
+00:02:42,440 --> 00:02:47,090
+First order the numbers, then take
+the middle — or halfway between two.
+
+49
+00:02:47,540 --> 00:02:52,530
+Use it for waits, house prices, or pay,
+where huge numbers pull the mean up.
+
+50
+00:02:52,980 --> 00:02:56,450
+One trap: that steadiness
+can hide trouble at the ends.
+
+51
+00:02:56,900 --> 00:03:00,160
+Imagine only the fourteen-minute
+wait grows to an hour.
+
+52
+00:03:00,610 --> 00:03:02,440
+Which two waits are still in the middle?
+
+53
+00:03:02,890 --> 00:03:07,180
+Still three and four — the median
+stays at three and a half.
+
+54
+00:03:07,630 --> 00:03:09,140
+It hides that hour-long wait.
+
+55
+00:03:09,590 --> 00:03:11,410
+Match the tool to your question.
+
+56
+00:03:11,860 --> 00:03:14,410
+For the worst delay,
+check the longest wait.
+
+57
+00:03:14,860 --> 00:03:18,100
+For total waiting time,
+add all eight waits.
+
+58
+00:03:18,550 --> 00:03:22,354
+To recap: the median is the
+center of an ordered line,
+
+59
+00:03:22,354 --> 00:03:24,890
+steady even against one huge number.

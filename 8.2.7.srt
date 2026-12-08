@@ -1,0 +1,189 @@
+1
+00:00:00,800 --> 00:00:04,210
+The city adds commuters from a
+third workplace called Depot.
+
+2
+00:00:04,660 --> 00:00:09,070
+Can we compare Depot pass holders with
+people like them who went without a pass?
+
+3
+00:00:09,520 --> 00:00:12,880
+Draw a row for each of
+Central, Hill and Depot.
+
+4
+00:00:13,330 --> 00:00:19,050
+Split each row into a space for people with
+passes and a space for people without.
+
+5
+00:00:19,500 --> 00:00:21,930
+At Central, six dots go on the pass side.
+
+6
+00:00:22,380 --> 00:00:23,640
+Two go on the no-pass side.
+
+7
+00:00:24,090 --> 00:00:25,730
+At Hill, two go on the pass side.
+
+8
+00:00:26,180 --> 00:00:27,570
+Six go on the no-pass side.
+
+9
+00:00:28,020 --> 00:00:30,440
+At Depot, both dots go on the pass side.
+
+10
+00:00:30,890 --> 00:00:33,230
+Leave Depot's no-pass space empty.
+
+11
+00:00:33,680 --> 00:00:37,340
+The pass holders at Depot average
+fifty-five minutes to work.
+
+12
+00:00:37,790 --> 00:00:41,810
+Try to find the matching average
+for people at Depot without passes.
+
+13
+00:00:42,260 --> 00:00:46,170
+The empty space tells you there is
+no such average in these records.
+
+14
+00:00:46,620 --> 00:00:49,500
+Look back at Central, where
+both spaces have dots.
+
+15
+00:00:49,950 --> 00:00:52,800
+The records give you both
+sides of a comparison there.
+
+16
+00:00:53,250 --> 00:00:55,360
+Hill also gives you a group on each side.
+
+17
+00:00:55,810 --> 00:00:59,806
+We call it overlap when people like the
+ones you want to compare appear on both
+
+18
+00:00:59,806 --> 00:01:00,110
+sides.
+
+19
+00:01:00,560 --> 00:01:03,960
+Central and Hill have
+overlap. Depot has none.
+
+20
+00:01:04,410 --> 00:01:09,580
+Read the pass share at Depot as two
+with passes divided by two commuters.
+
+21
+00:01:10,030 --> 00:01:13,270
+That is every Depot commuter
+we saw, one hundred percent.
+
+22
+00:01:13,720 --> 00:01:14,900
+Now look at the whole city.
+
+23
+00:01:15,350 --> 00:01:18,590
+Ten of the eighteen commuters
+have passes, and eight do not.
+
+24
+00:01:19,040 --> 00:01:23,140
+So both groups exist across the
+city, even though one row is empty.
+
+25
+00:01:23,590 --> 00:01:27,090
+Could we borrow Hill's no-pass
+commuters to stand in for Depot?
+
+26
+00:01:27,540 --> 00:01:31,335
+Their roads and jobs may be
+different, so that would be a guess,
+
+27
+00:01:31,335 --> 00:01:32,640
+not a fair comparison.
+
+28
+00:01:33,090 --> 00:01:37,460
+The city can describe a comparison for
+Central and Hill, where it has both groups.
+
+29
+00:01:37,910 --> 00:01:41,310
+It would need more records to
+estimate an effect at Depot.
+
+30
+00:01:41,760 --> 00:01:45,670
+An empty space in a small set of
+records can also happen by chance.
+
+31
+00:01:46,120 --> 00:01:50,470
+Checking overlap tells you which people
+your answer can honestly speak about.
+
+32
+00:01:50,920 --> 00:01:56,851
+A common trap is seeing both groups across
+the city and assuming both exist in every
+
+33
+00:01:56,851 --> 00:01:57,840
+workplace row.
+
+34
+00:01:58,290 --> 00:01:58,910
+In Try it,
+
+35
+00:01:58,910 --> 00:02:03,810
+move commuter dots between pass and
+no-pass spaces and watch the counts update.
+
+36
+00:02:04,260 --> 00:02:06,120
+Find the workplace with an empty side.
+
+37
+00:02:06,570 --> 00:02:11,492
+Then move one Depot dot across and see
+which comparison becomes possible in the
+
+38
+00:02:11,492 --> 00:02:11,990
+picture.
+
+39
+00:02:12,440 --> 00:02:16,080
+Tap New data and look for
+any freshly empty spaces.
+
+40
+00:02:16,530 --> 00:02:20,926
+Overlap tells you where people like the
+ones you want to compare can be found on
+
+41
+00:02:20,926 --> 00:02:21,530
+both sides.

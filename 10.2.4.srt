@@ -1,0 +1,238 @@
+1
+00:00:00,800 --> 00:00:03,430
+Imagine you are looking at
+apartments in older buildings.
+
+2
+00:00:03,880 --> 00:00:07,860
+Can you use building age to predict
+rent when the pattern bends?
+
+3
+00:00:08,310 --> 00:00:12,280
+Place three Cedar listings on a
+chart with age along the bottom.
+
+4
+00:00:12,730 --> 00:00:15,120
+Each apartment has sixty square metres.
+
+5
+00:00:15,570 --> 00:00:17,500
+Put monthly rent up the side of the chart.
+
+6
+00:00:17,950 --> 00:00:21,560
+The new building asks one thousand
+three hundred and twenty dollars.
+
+7
+00:00:22,010 --> 00:00:25,800
+The ten-year-old building asks
+one thousand four hundred dollars.
+
+8
+00:00:26,250 --> 00:00:30,470
+The twenty-year-old building also asks
+one thousand four hundred dollars.
+
+9
+00:00:30,920 --> 00:00:33,750
+The first age step adds eighty dollars.
+
+10
+00:00:34,200 --> 00:00:36,010
+The second step adds nothing.
+
+11
+00:00:36,460 --> 00:00:40,120
+A straight line has the same
+rise in every equal step.
+
+12
+00:00:40,570 --> 00:00:44,450
+Picture a thrown ball that
+rises, slows, and turns.
+
+13
+00:00:44,900 --> 00:00:47,030
+We want a rent rule that
+can bend in that shape.
+
+14
+00:00:47,480 --> 00:00:51,050
+Count age in decades, with
+ten years in each decade.
+
+15
+00:00:51,500 --> 00:00:54,640
+The three ages become zero, one, and two.
+
+16
+00:00:55,090 --> 00:01:00,010
+Make a second column by multiplying
+each age in decades by itself.
+
+17
+00:01:00,460 --> 00:01:02,690
+Zero times zero is zero.
+
+18
+00:01:03,140 --> 00:01:04,560
+One times one is one.
+
+19
+00:01:05,010 --> 00:01:06,420
+Two times two is four.
+
+20
+00:01:06,870 --> 00:01:09,380
+A number times itself
+is called its square.
+
+21
+00:01:09,830 --> 00:01:13,430
+A column the rule uses to
+predict rent is called a feature.
+
+22
+00:01:13,880 --> 00:01:18,150
+The new feature is age squared,
+with age measured in decades.
+
+23
+00:01:18,600 --> 00:01:23,090
+For the upward part, multiply the age in
+decades by one hundred and twenty dollars.
+
+24
+00:01:23,540 --> 00:01:28,430
+For the downward part, multiply the
+squared age in decades by forty dollars.
+
+25
+00:01:28,880 --> 00:01:31,980
+Start at one thousand three
+hundred and twenty dollars.
+
+26
+00:01:32,430 --> 00:01:35,190
+At age zero, both age parts are zero.
+
+27
+00:01:35,640 --> 00:01:39,580
+At age ten, the upward part adds
+one hundred and twenty dollars.
+
+28
+00:01:40,030 --> 00:01:42,490
+The downward part subtracts forty dollars,
+
+29
+00:01:42,490 --> 00:01:44,950
+leaving one thousand four hundred dollars.
+
+30
+00:01:45,400 --> 00:01:49,860
+At age twenty, the upward part adds
+two hundred and forty dollars.
+
+31
+00:01:50,310 --> 00:01:54,555
+The downward part subtracts one hundred
+and sixty dollars because two squared is
+
+32
+00:01:54,555 --> 00:01:54,820
+four.
+
+33
+00:01:55,270 --> 00:01:58,110
+That again gives one thousand
+four hundred dollars.
+
+34
+00:01:58,560 --> 00:02:00,670
+The curve passes through the three dots.
+
+35
+00:02:01,120 --> 00:02:04,750
+This squared-age curve has the same
+shape on both sides of its top.
+
+36
+00:02:05,200 --> 00:02:09,720
+The rents match at ten and twenty years, so
+the top sits halfway between those ages.
+
+37
+00:02:10,170 --> 00:02:15,110
+Its highest prediction is one thousand four
+hundred and ten dollars at age fifteen.
+
+38
+00:02:15,560 --> 00:02:19,840
+Regression means using a rule fitted
+to the listings to predict rent.
+
+39
+00:02:20,290 --> 00:02:24,331
+Repeatedly multiplying a number by
+itself makes what we call powers,
+
+40
+00:02:24,331 --> 00:02:25,520
+such as age squared.
+
+41
+00:02:25,970 --> 00:02:30,550
+A rent rule built from age and its
+powers gives us polynomial regression.
+
+42
+00:02:31,000 --> 00:02:33,390
+Now say the rent rule in one short form.
+
+43
+00:02:33,840 --> 00:02:38,871
+Start at one thousand three hundred and
+twenty and add one hundred and twenty times
+
+44
+00:02:38,871 --> 00:02:39,780
+age in decades.
+
+45
+00:02:40,230 --> 00:02:43,980
+Then subtract forty times
+the square of age in decades.
+
+46
+00:02:44,430 --> 00:02:47,950
+Use polynomial regression when
+a straight line misses a bend.
+
+47
+00:02:48,400 --> 00:02:51,625
+At thirty years, the upward
+and downward parts cancel,
+
+48
+00:02:51,625 --> 00:02:54,850
+leaving one thousand three
+hundred and twenty dollars.
+
+49
+00:02:55,300 --> 00:02:58,050
+The fitted rule only
+saw ages through twenty.
+
+50
+00:02:58,500 --> 00:03:04,080
+A prediction beyond those ages can miss
+even when the curve fits the original dots.
+
+51
+00:03:04,530 --> 00:03:08,980
+A squared age feature lets a rent
+rule bend as building age changes.

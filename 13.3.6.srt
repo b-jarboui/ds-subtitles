@@ -1,0 +1,341 @@
+1
+00:00:00,800 --> 00:00:05,730
+Imagine our recycling facility receives
+five new items that nobody has labelled.
+
+2
+00:00:06,180 --> 00:00:09,370
+We want to prepare more examples
+for our computer to learn from.
+
+3
+00:00:09,820 --> 00:00:13,480
+But our workers do not have
+time to identify every item.
+
+4
+00:00:13,930 --> 00:00:17,610
+Could we use some everyday clues
+about plastic and metal instead?
+
+5
+00:00:18,060 --> 00:00:22,660
+Let's look at the five items and the
+observations recorded beside their photographs.
+
+6
+00:00:23,110 --> 00:00:26,350
+For each item, we know
+whether a magnet sticks to it.
+
+7
+00:00:26,800 --> 00:00:28,950
+We also know whether it bends easily.
+
+8
+00:00:29,400 --> 00:00:33,510
+Finally, we know whether its surface
+has a metallic-looking shine.
+
+9
+00:00:33,960 --> 00:00:37,580
+Imagine asking three people to
+guess each item's material.
+
+10
+00:00:38,030 --> 00:00:42,030
+The first person guesses Metal
+whenever a magnet sticks to the item.
+
+11
+00:00:42,480 --> 00:00:46,520
+The second person guesses Plastic
+whenever the item bends easily.
+
+12
+00:00:46,970 --> 00:00:51,650
+The third person guesses Metal whenever
+the surface has a metallic-looking shine.
+
+13
+00:00:52,100 --> 00:00:55,920
+Each person gives no answer when
+their particular clue is missing.
+
+14
+00:00:56,370 --> 00:01:00,622
+We can turn these three ways of guessing
+into instructions that our computer
+
+15
+00:01:00,622 --> 00:01:01,070
+follows.
+
+16
+00:01:01,520 --> 00:01:05,610
+Each instruction is called a rule, and
+each answer it gives is called a vote.
+
+17
+00:01:06,060 --> 00:01:09,940
+We combine the votes to decide which
+material label to give an item.
+
+18
+00:01:10,390 --> 00:01:14,100
+Learning from imperfect sources
+of labels, such as these rules,
+
+19
+00:01:14,100 --> 00:01:15,690
+is called weak supervision.
+
+20
+00:01:16,140 --> 00:01:19,760
+Let's see how our three rules work
+together, one photograph at a time.
+
+21
+00:01:20,210 --> 00:01:25,260
+For our first item, the magnet does not
+stick, so the first rule gives no vote.
+
+22
+00:01:25,710 --> 00:01:29,730
+The item bends easily, so the
+second rule votes Plastic.
+
+23
+00:01:30,180 --> 00:01:34,790
+Its surface has no metallic-looking
+shine, so the third rule gives no vote.
+
+24
+00:01:35,240 --> 00:01:38,230
+We have one vote for
+Plastic and none for Metal.
+
+25
+00:01:38,680 --> 00:01:42,930
+We give the item a temporary Plastic
+label, shown with a dashed outline.
+
+26
+00:01:43,380 --> 00:01:44,670
+Now look at our second item.
+
+27
+00:01:45,120 --> 00:01:46,285
+The magnet sticks,
+
+28
+00:01:46,285 --> 00:01:50,620
+but the item neither bends easily
+nor has a metallic-looking shine.
+
+29
+00:01:51,070 --> 00:01:55,210
+We get one Metal vote and no Plastic votes,
+so we give it a temporary Metal label.
+
+30
+00:01:55,660 --> 00:01:59,984
+Our third item bends easily and
+has a metallic-looking shine,
+
+31
+00:01:59,984 --> 00:02:02,110
+but the magnet does not stick.
+
+32
+00:02:02,560 --> 00:02:05,530
+One rule votes Plastic,
+while another votes Metal.
+
+33
+00:02:05,980 --> 00:02:08,784
+Neither material has more
+votes than the other,
+
+34
+00:02:08,784 --> 00:02:11,110
+so we leave this photograph unlabelled.
+
+35
+00:02:11,560 --> 00:02:15,500
+Our fourth item attracts the magnet
+and has a metallic-looking shine.
+
+36
+00:02:15,950 --> 00:02:21,150
+It does not bend easily, so we receive
+two Metal votes and no Plastic votes.
+
+37
+00:02:21,600 --> 00:02:25,670
+Both votes support Metal, so we
+give it a temporary Metal label.
+
+38
+00:02:26,120 --> 00:02:28,985
+Our fifth item has a
+metallic-looking shine,
+
+39
+00:02:28,985 --> 00:02:31,720
+but neither of the other clues is present.
+
+40
+00:02:32,170 --> 00:02:35,220
+We receive one Metal vote
+and no Plastic votes.
+
+41
+00:02:35,670 --> 00:02:38,890
+So we give the fifth photograph
+a temporary Metal label too.
+
+42
+00:02:39,340 --> 00:02:42,620
+Choosing the answer with more
+votes is called majority voting.
+
+43
+00:02:43,070 --> 00:02:45,270
+We can write our decision as a short rule.
+
+44
+00:02:45,720 --> 00:02:49,017
+Select Metal when Metal votes
+outnumber Plastic votes,
+
+45
+00:02:49,017 --> 00:02:52,680
+and select Plastic when Plastic
+votes outnumber Metal votes.
+
+46
+00:02:53,130 --> 00:02:57,239
+When the vote counts are equal,
+including when both are zero,
+
+47
+00:02:57,239 --> 00:02:58,990
+leave the item unlabelled.
+
+48
+00:02:59,440 --> 00:03:03,180
+Look at our five photographs:
+four now have temporary labels.
+
+49
+00:03:03,630 --> 00:03:06,980
+The share of photographs that
+receive a label is called coverage.
+
+50
+00:03:07,430 --> 00:03:10,268
+Coverage equals the number
+of labelled photographs,
+
+51
+00:03:10,268 --> 00:03:12,660
+divided by the total
+number of photographs.
+
+52
+00:03:13,110 --> 00:03:16,320
+Four divided by five gives
+eighty percent coverage.
+
+53
+00:03:16,770 --> 00:03:22,114
+Now imagine a worker checks all four
+temporary labels to see whether our rules were
+
+54
+00:03:22,114 --> 00:03:22,500
+right.
+
+55
+00:03:22,950 --> 00:03:25,600
+The first, second and
+fourth labels are correct.
+
+56
+00:03:26,050 --> 00:03:30,060
+But our fifth item is actually plastic
+with a metallic-looking surface.
+
+57
+00:03:30,510 --> 00:03:33,930
+The share of assigned labels that
+are correct is called accuracy.
+
+58
+00:03:34,380 --> 00:03:37,012
+Accuracy equals the
+number of correct labels,
+
+59
+00:03:37,012 --> 00:03:39,410
+divided by the number of assigned labels.
+
+60
+00:03:39,860 --> 00:03:45,545
+Three divided by four gives seventy-five
+percent accuracy among our four temporary
+
+61
+00:03:45,545 --> 00:03:46,030
+labels.
+
+62
+00:03:46,480 --> 00:03:51,728
+Weak supervision is useful when checking
+every item by hand would take too much
+
+63
+00:03:51,728 --> 00:03:52,060
+time.
+
+64
+00:03:52,510 --> 00:03:56,476
+But some plastics look metallic,
+some metals bend easily,
+
+65
+00:03:56,476 --> 00:03:59,190
+and magnets do not attract every metal.
+
+66
+00:03:59,640 --> 00:04:01,569
+Rules can make mistakes together,
+
+67
+00:04:01,569 --> 00:04:05,370
+so even several matching votes do
+not guarantee a correct answer.
+
+68
+00:04:05,820 --> 00:04:09,149
+Keep these temporary labels separate
+from human-confirmed answers,
+
+69
+00:04:09,149 --> 00:04:11,520
+and check how well a
+computer learns from them.
+
+70
+00:04:11,970 --> 00:04:12,562
+Remember:
+
+71
+00:04:12,562 --> 00:04:17,954
+weak supervision combines imperfect clues
+to create useful learning labels without
+
+72
+00:04:17,954 --> 00:04:20,650
+requiring a human to label every example.

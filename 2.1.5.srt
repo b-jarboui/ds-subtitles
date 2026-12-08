@@ -1,0 +1,314 @@
+1
+00:00:00,800 --> 00:00:04,960
+The town library wants to set a thirty-minute
+limit on its quick-visit tables.
+
+2
+00:00:05,410 --> 00:00:08,050
+What percent of visits finish
+within thirty minutes?
+
+3
+00:00:08,500 --> 00:00:12,970
+Here are our twenty-four Saturday
+visits, shown as dots on a line.
+
+4
+00:00:13,420 --> 00:00:16,010
+Each dot sits at that
+visit's time in minutes.
+
+5
+00:00:16,460 --> 00:00:18,190
+Start at zero and move right.
+
+6
+00:00:18,640 --> 00:00:21,120
+Each dot we pass adds one finished visit.
+
+7
+00:00:21,570 --> 00:00:23,950
+At five minutes, the count reaches one.
+
+8
+00:00:24,400 --> 00:00:26,290
+At eight minutes, it reaches two.
+
+9
+00:00:26,740 --> 00:00:30,700
+Two visits end at ten minutes.
+The count jumps from two to four.
+
+10
+00:00:31,150 --> 00:00:34,890
+Counting "by ten minutes" includes
+visits ending right at ten.
+
+11
+00:00:35,340 --> 00:00:37,750
+Now draw that count as
+height above the line.
+
+12
+00:00:38,200 --> 00:00:42,700
+Each dot lifts the line one step;
+two dots together make a double jump.
+
+13
+00:00:43,150 --> 00:00:46,880
+Between dots, no visits end,
+so the line stays flat.
+
+14
+00:00:47,330 --> 00:00:51,190
+It can only climb or stay
+flat—it never drops back down.
+
+15
+00:00:51,640 --> 00:00:54,480
+At the end, switch from
+counts to percentages.
+
+16
+00:00:54,930 --> 00:00:57,460
+All twenty-four visits
+make one hundred percent.
+
+17
+00:00:57,910 --> 00:01:01,200
+Half of them, twelve visits,
+sit at fifty percent.
+
+18
+00:01:01,650 --> 00:01:05,640
+Now picture splitting one hundred
+percent across our twenty-four steps.
+
+19
+00:01:06,090 --> 00:01:09,430
+If there were twenty-five steps,
+each step would be four percent.
+
+20
+00:01:09,880 --> 00:01:12,780
+Each of our steps is a
+little over four percent.
+
+21
+00:01:13,230 --> 00:01:17,240
+You now see a staircase climbing
+from zero to one hundred percent.
+
+22
+00:01:17,690 --> 00:01:19,450
+The staircase has a three-part name.
+
+23
+00:01:19,900 --> 00:01:22,440
+Empirical means it comes from real visits.
+
+24
+00:01:22,890 --> 00:01:26,360
+Because it adds visits up as
+you go, we call it cumulative.
+
+25
+00:01:26,810 --> 00:01:31,420
+And because it shows how visit lengths
+spread across time, it is a distribution.
+
+26
+00:01:31,870 --> 00:01:36,600
+Put those three parts together: an
+empirical cumulative distribution.
+
+27
+00:01:37,050 --> 00:01:38,850
+Let's call it a cumulative staircase.
+
+28
+00:01:39,300 --> 00:01:42,120
+Let's answer the librarian's
+question at thirty minutes.
+
+29
+00:01:42,570 --> 00:01:46,420
+Start at thirty, go up to the
+staircase, then across to the left.
+
+30
+00:01:46,870 --> 00:01:50,880
+Eleven of our twenty-four visits
+have ended—one step shy of half.
+
+31
+00:01:51,330 --> 00:01:54,430
+One step below fifty is
+about forty-six percent.
+
+32
+00:01:54,880 --> 00:01:58,610
+So a thirty-minute limit covers
+a little under half the visitors.
+
+33
+00:01:59,060 --> 00:02:01,200
+Now try sixty minutes, one hour.
+
+34
+00:02:01,650 --> 00:02:04,730
+Go up and across: eighteen
+visits have finished.
+
+35
+00:02:05,180 --> 00:02:07,920
+Twelve visits make half, or fifty percent.
+
+36
+00:02:08,370 --> 00:02:11,340
+Six more add another quarter,
+or twenty-five percent.
+
+37
+00:02:11,790 --> 00:02:15,992
+Half plus a quarter makes three
+quarters, or seventy-five percent,
+
+38
+00:02:15,992 --> 00:02:17,520
+finished within an hour.
+
+39
+00:02:17,970 --> 00:02:21,350
+You can also read it backward: by
+when have half the visits ended?
+
+40
+00:02:21,800 --> 00:02:25,030
+Start at fifty percent on the
+left, which is twelve visits.
+
+41
+00:02:25,480 --> 00:02:30,270
+Follow the fifty-percent line to its first
+meeting with the staircase, then go down.
+
+42
+00:02:30,720 --> 00:02:36,340
+You land at thirty-five minutes: half the
+visits lasted thirty-five minutes or less.
+
+43
+00:02:36,790 --> 00:02:37,890
+Notice the shape, too.
+
+44
+00:02:38,340 --> 00:02:42,550
+Steep climbs mark busy times when
+many visits end close together.
+
+45
+00:02:43,000 --> 00:02:46,990
+Long flat stretches show quiet
+gaps when nobody finishes.
+
+46
+00:02:47,440 --> 00:02:50,250
+Here is the short rule
+behind the staircase.
+
+47
+00:02:50,700 --> 00:02:55,680
+At any time, take the visits finished
+so far, divided by the total visits.
+
+48
+00:02:56,130 --> 00:02:58,620
+That gives the share of
+visitors done by that time.
+
+49
+00:02:59,070 --> 00:03:02,036
+Some charts write that
+share from zero to one,
+
+50
+00:03:02,036 --> 00:03:04,550
+instead of zero to one hundred percent.
+
+51
+00:03:05,000 --> 00:03:09,800
+On that scale, zero is nobody,
+fifty percent is zero point five,
+
+52
+00:03:09,800 --> 00:03:11,300
+and one is everyone.
+
+53
+00:03:11,750 --> 00:03:14,800
+Eighteen divided by twenty-four
+gives three quarters.
+
+54
+00:03:15,250 --> 00:03:20,170
+That is seventy-five percent, or zero
+point seven five on the zero-to-one scale.
+
+55
+00:03:20,620 --> 00:03:24,280
+Use this staircase whenever you need
+to set a time limit or a promise.
+
+56
+00:03:24,730 --> 00:03:28,230
+Pick a cutoff time to see what
+share of visitors it covers.
+
+57
+00:03:28,680 --> 00:03:30,990
+Or choose a share to
+find the time you need.
+
+58
+00:03:31,440 --> 00:03:33,280
+Now watch out for one common trap.
+
+59
+00:03:33,730 --> 00:03:37,090
+By ninety-five minutes,
+twenty-three visits had ended.
+
+60
+00:03:37,540 --> 00:03:42,870
+Then one student stayed until one hundred
+and sixty minutes—two hours and forty
+
+61
+00:03:42,870 --> 00:03:43,410
+minutes.
+
+62
+00:03:43,860 --> 00:03:47,590
+Between those two times, the
+staircase stays completely flat.
+
+63
+00:03:48,040 --> 00:03:51,270
+Nobody happened to finish around
+two hours on this Saturday.
+
+64
+00:03:51,720 --> 00:03:54,750
+That does not mean nobody
+ever stays for two hours.
+
+65
+00:03:55,200 --> 00:04:00,300
+With twenty-four visits, each step is
+large, and gaps can happen by chance.
+
+66
+00:04:00,750 --> 00:04:05,100
+Each visit adds a step. The height
+shows the share finished by that time.

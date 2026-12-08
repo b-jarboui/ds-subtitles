@@ -1,0 +1,296 @@
+1
+00:00:00,800 --> 00:00:05,630
+Imagine a customer wants a tea with strong
+flower smells but little roasted taste.
+
+2
+00:00:06,080 --> 00:00:09,600
+Can our smaller map help the
+customer find such a tea?
+
+3
+00:00:10,050 --> 00:00:13,620
+Here are the original twelve
+tasting scores for tea A.
+
+4
+00:00:14,070 --> 00:00:18,160
+The first six scores are one,
+three, two, two, two and two.
+
+5
+00:00:18,610 --> 00:00:20,470
+The last six scores are all three.
+
+6
+00:00:20,920 --> 00:00:23,150
+Beside tea A, place tea G.
+
+7
+00:00:23,600 --> 00:00:29,050
+Its first six scores are seven,
+nine, eight, eight, eight and eight.
+
+8
+00:00:29,500 --> 00:00:31,540
+Its last six scores are all seven.
+
+9
+00:00:31,990 --> 00:00:34,450
+Tea G has higher scores in both groups.
+
+10
+00:00:34,900 --> 00:00:38,870
+Now draw the two principal components
+we found in the earlier lessons.
+
+11
+00:00:39,320 --> 00:00:43,770
+The first direction describes the
+first six attributes changing together.
+
+12
+00:00:44,220 --> 00:00:48,660
+The second direction describes the
+last six attributes changing together.
+
+13
+00:00:49,110 --> 00:00:52,780
+But how much does each attribute
+contribute to each direction?
+
+14
+00:00:53,230 --> 00:00:56,910
+Imagine twelve small controls,
+one for each attribute.
+
+15
+00:00:57,360 --> 00:01:01,690
+For the first direction, the first six
+controls have equal positive settings.
+
+16
+00:01:02,140 --> 00:01:04,480
+The last six controls are set to zero.
+
+17
+00:01:04,930 --> 00:01:06,460
+These settings are called loadings.
+
+18
+00:01:06,910 --> 00:01:10,865
+A loading tells us how an attribute
+contributes to a principal component's
+
+19
+00:01:10,865 --> 00:01:11,400
+direction.
+
+20
+00:01:11,850 --> 00:01:15,660
+A positive loading points toward
+higher scores for that attribute.
+
+21
+00:01:16,110 --> 00:01:18,910
+A negative loading points
+toward lower scores.
+
+22
+00:01:19,360 --> 00:01:23,970
+A zero loading means that attribute
+does not contribute to the direction.
+
+23
+00:01:24,420 --> 00:01:28,090
+We choose loadings so that every
+direction arrow has a length of one.
+
+24
+00:01:28,540 --> 00:01:32,330
+This gives every direction the
+same length for a fair comparison.
+
+25
+00:01:32,780 --> 00:01:34,671
+For six equal contributions,
+
+26
+00:01:34,671 --> 00:01:38,790
+each loading is approximately
+zero point four zero eight two.
+
+27
+00:01:39,240 --> 00:01:43,810
+Notice that the loadings belong to the
+direction, not to any particular tea.
+
+28
+00:01:44,260 --> 00:01:47,750
+Now let's find where tea A sits
+along the first direction.
+
+29
+00:01:48,200 --> 00:01:52,410
+First, subtract the mean of five
+from each original tasting score.
+
+30
+00:01:52,860 --> 00:01:56,400
+The first two centered scores
+become minus four and minus two.
+
+31
+00:01:56,850 --> 00:01:59,530
+The next four centered
+scores become minus three.
+
+32
+00:01:59,980 --> 00:02:02,640
+The last six centered
+scores become minus two.
+
+33
+00:02:03,090 --> 00:02:06,920
+Each centered score tells us how
+far an attribute is from its mean.
+
+34
+00:02:07,370 --> 00:02:11,340
+To find the tea's position, multiply
+each centered score by its loading.
+
+35
+00:02:11,790 --> 00:02:16,430
+Because the first six loadings are equal,
+we can add their centered scores first.
+
+36
+00:02:16,880 --> 00:02:19,940
+Minus four plus minus two makes minus six.
+
+37
+00:02:20,390 --> 00:02:24,060
+Adding four more copies of minus
+three gives minus eighteen.
+
+38
+00:02:24,510 --> 00:02:29,954
+Multiply minus eighteen by the loading of
+approximately zero point four zero eight
+
+39
+00:02:29,954 --> 00:02:30,220
+two.
+
+40
+00:02:30,670 --> 00:02:35,670
+Using the exact loading, the result
+rounds to minus seven point three five.
+
+41
+00:02:36,120 --> 00:02:40,910
+The last six attributes contribute
+nothing because their loadings are zero.
+
+42
+00:02:41,360 --> 00:02:44,860
+This position along a principal
+component is called a component score.
+
+43
+00:02:45,310 --> 00:02:50,249
+Tea A has a negative component score because
+its first six attributes are generally
+
+44
+00:02:50,249 --> 00:02:51,320
+below their means.
+
+45
+00:02:51,770 --> 00:02:56,140
+Now use the second direction, where only
+the last six loadings are positive.
+
+46
+00:02:56,590 --> 00:02:59,870
+Adding six copies of minus
+two gives minus twelve.
+
+47
+00:03:00,320 --> 00:03:04,840
+Multiply minus twelve by the same
+loading, using its exact value.
+
+48
+00:03:05,290 --> 00:03:08,770
+The result rounds to minus
+four point nine zero.
+
+49
+00:03:09,220 --> 00:03:12,620
+Place tea A on our map using
+these two component scores.
+
+50
+00:03:13,070 --> 00:03:18,020
+Repeat the calculation for tea G, whose
+scores are above the means in both groups.
+
+51
+00:03:18,470 --> 00:03:24,130
+Tea G sits at positive seven point three
+five and positive four point nine zero.
+
+52
+00:03:24,580 --> 00:03:30,560
+Now place tea E at positive seven point
+three five and minus four point nine zero.
+
+53
+00:03:31,010 --> 00:03:36,232
+Tea E matches our customer's preference
+for strong flower smells and little roasted
+
+54
+00:03:36,232 --> 00:03:36,610
+taste.
+
+55
+00:03:37,060 --> 00:03:39,880
+We can write the calculation
+in one short formula.
+
+56
+00:03:40,330 --> 00:03:45,199
+Component score equals the sum of each
+centered attribute score multiplied by its
+
+57
+00:03:45,199 --> 00:03:45,680
+loading.
+
+58
+00:03:46,130 --> 00:03:49,140
+Use loadings to understand
+what a direction represents.
+
+59
+00:03:49,590 --> 00:03:54,360
+Use component scores to compare where
+different teas sit along that direction.
+
+60
+00:03:54,810 --> 00:03:59,110
+Be careful: a negative component
+score does not mean a tea is bad.
+
+61
+00:03:59,560 --> 00:04:03,505
+Remember: loadings describe how
+attributes form a direction,
+
+62
+00:04:03,505 --> 00:04:07,450
+while component scores locate
+each tea along that direction.

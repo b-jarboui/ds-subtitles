@@ -1,0 +1,248 @@
+1
+00:00:00,800 --> 00:00:06,530
+The desk now sorts every ticket into
+three kinds: urgent, normal, and low.
+
+2
+00:00:06,980 --> 00:00:11,745
+Each ticket is exactly one kind.
+Urgent has a chance of one fifth,
+
+3
+00:00:11,745 --> 00:00:14,200
+normal two fifths, low two fifths.
+
+4
+00:00:14,650 --> 00:00:17,860
+One fifth plus two fifths plus
+two fifths makes one whole.
+
+5
+00:00:18,310 --> 00:00:23,423
+The manager asks: in the next five
+tickets, what is the chance of one urgent,
+
+6
+00:00:23,423 --> 00:00:24,950
+two normal and two low?
+
+7
+00:00:25,400 --> 00:00:30,550
+Let's lay out five card slots again.
+Orange is urgent, blue is normal,
+
+8
+00:00:30,550 --> 00:00:31,580
+violet is low.
+
+9
+00:00:32,030 --> 00:00:36,500
+Here is one order: urgent,
+normal, normal, low, low.
+
+10
+00:00:36,950 --> 00:00:40,510
+Its chance is a product, because
+tickets do not affect each other.
+
+11
+00:00:40,960 --> 00:00:43,670
+One fifth, times two fifths four times.
+
+12
+00:00:44,120 --> 00:00:48,570
+On top, one times two times two
+times two times two makes sixteen.
+
+13
+00:00:49,020 --> 00:00:49,733
+Underneath,
+
+14
+00:00:49,733 --> 00:00:54,462
+five multiplied by itself five times
+makes three thousand one hundred and
+
+15
+00:00:54,462 --> 00:00:55,240
+twenty-five.
+
+16
+00:00:55,690 --> 00:01:00,364
+So one order has a chance of sixteen in
+three thousand one hundred and twenty-five,
+
+17
+00:01:00,364 --> 00:01:02,110
+about half of one in a hundred.
+
+18
+00:01:02,560 --> 00:01:06,360
+But the colours can sit in other
+slots. How many orders are there?
+
+19
+00:01:06,810 --> 00:01:10,580
+First, choose the slot for the
+one urgent card: five ways.
+
+20
+00:01:11,030 --> 00:01:14,596
+Then choose two of the four
+slots left for the normal cards:
+
+21
+00:01:14,596 --> 00:01:16,260
+four choose two is six ways.
+
+22
+00:01:16,710 --> 00:01:20,020
+The last two slots go to
+the low cards. Only one way.
+
+23
+00:01:20,470 --> 00:01:23,680
+Five times six times
+one makes thirty orders.
+
+24
+00:01:24,130 --> 00:01:28,180
+Each order has the same chance,
+so we add thirty equal pieces.
+
+25
+00:01:28,630 --> 00:01:32,924
+Thirty times sixteen in three thousand
+one hundred and twenty-five gives about
+
+26
+00:01:32,924 --> 00:01:34,080
+fifteen in a hundred.
+
+27
+00:01:34,530 --> 00:01:38,210
+So this exact mix happens
+about three times in twenty.
+
+28
+00:01:38,660 --> 00:01:43,366
+This model is called the multinomial
+distribution. Multi means many:
+
+29
+00:01:43,366 --> 00:01:44,750
+more than two kinds.
+
+30
+00:01:45,200 --> 00:01:48,590
+It is the binomial, grown
+from two outcomes to many.
+
+31
+00:01:49,040 --> 00:01:52,910
+It needs the number of trials,
+five, and one chance for each kind.
+
+32
+00:01:53,360 --> 00:01:56,796
+Now the short version.
+Factorial, from the last lesson,
+
+33
+00:01:56,796 --> 00:01:58,670
+means multiplying down to one.
+
+34
+00:01:59,120 --> 00:02:04,100
+The number of orders is n factorial,
+divided by the factorial of each count.
+
+35
+00:02:04,550 --> 00:02:09,973
+Here: five factorial is one hundred
+and twenty. Divide by one factorial,
+
+36
+00:02:09,973 --> 00:02:15,170
+two factorial and two factorial:
+one, two and two. That makes thirty.
+
+37
+00:02:15,620 --> 00:02:20,750
+Then multiply by each chance to the
+power of its count: one fifth once,
+
+38
+00:02:20,750 --> 00:02:22,340
+two fifths four times.
+
+39
+00:02:22,790 --> 00:02:26,450
+Read it: the number of orders,
+times the chance of one order.
+
+40
+00:02:26,900 --> 00:02:32,150
+On average, the five tickets hold
+one urgent, two normal and two low:
+
+41
+00:02:32,150 --> 00:02:33,900
+five times each chance.
+
+42
+00:02:34,350 --> 00:02:37,134
+And if you only look at
+urgent versus not urgent,
+
+43
+00:02:37,134 --> 00:02:39,520
+you get back the binomial from lesson two.
+
+44
+00:02:39,970 --> 00:02:43,010
+What is it for? Counting
+several categories at once.
+
+45
+00:02:43,460 --> 00:02:48,410
+Votes for three parties, dice faces,
+or the colours of cars passing by.
+
+46
+00:02:48,860 --> 00:02:52,630
+Here is the common trap. The
+three counts are not independent.
+
+47
+00:02:53,080 --> 00:02:54,850
+They must always add up to five.
+
+48
+00:02:55,300 --> 00:02:59,670
+So if a batch has more urgent tickets,
+it must have fewer of the other kinds.
+
+49
+00:03:00,120 --> 00:03:04,250
+If all five are urgent, normal
+and low must both be zero.
+
+50
+00:03:04,700 --> 00:03:09,150
+Treating the three counts as if they did
+not affect each other forgets this link.
+
+51
+00:03:09,600 --> 00:03:13,850
+In the next chapter, we move from counts
+to measurements, like weights and times.
+
+52
+00:03:14,300 --> 00:03:18,946
+In one sentence: the multinomial
+counts several kinds in n trials,
+
+53
+00:03:18,946 --> 00:03:21,480
+with counts that always add up to n.

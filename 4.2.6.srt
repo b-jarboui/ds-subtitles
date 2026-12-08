@@ -1,0 +1,243 @@
+1
+00:00:00,800 --> 00:00:04,680
+In our factory, call it factory A,
+ten percent of parts are faulty.
+
+2
+00:00:05,130 --> 00:00:09,730
+Last lesson, we found that a beep there
+means a fifty percent chance of a fault.
+
+3
+00:00:10,180 --> 00:00:14,310
+Now a second factory, factory
+B, buys the very same scanner.
+
+4
+00:00:14,760 --> 00:00:18,595
+Same habits: it beeps for
+ninety percent of faulty parts,
+
+5
+00:00:18,595 --> 00:00:20,680
+and ten percent of sound parts.
+
+6
+00:00:21,130 --> 00:00:25,590
+But factory B is more careful. Only
+one percent of its parts are faulty.
+
+7
+00:00:26,040 --> 00:00:31,000
+Factory B's manager asks: when our
+scanner beeps, how likely is a fault?
+
+8
+00:00:31,450 --> 00:00:37,100
+Many people would say: same scanner,
+same answer, fifty percent. Let's check.
+
+9
+00:00:37,550 --> 00:00:40,514
+One percent is small. With
+only one hundred parts,
+
+10
+00:00:40,514 --> 00:00:42,530
+we would see just one faulty part.
+
+11
+00:00:42,980 --> 00:00:46,040
+So let's picture one thousand
+parts from factory B.
+
+12
+00:00:46,490 --> 00:00:51,500
+One percent of one thousand is ten.
+So ten parts are faulty, in orange.
+
+13
+00:00:51,950 --> 00:00:55,280
+The other nine hundred and
+ninety are sound, in teal.
+
+14
+00:00:55,730 --> 00:01:00,940
+Now the beeps. Ninety percent of the ten
+faulty parts beep. That is nine parts.
+
+15
+00:01:01,390 --> 00:01:04,795
+Ten percent of the nine hundred
+and ninety sound parts beep.
+
+16
+00:01:04,795 --> 00:01:06,270
+That is ninety-nine parts.
+
+17
+00:01:06,720 --> 00:01:09,700
+Let's put a white ring
+around every beeping part.
+
+18
+00:01:10,150 --> 00:01:13,080
+Nine plus ninety-nine is
+one hundred and eight beeps.
+
+19
+00:01:13,530 --> 00:01:17,390
+Now condition on the beep. Fade
+away every part without a ring.
+
+20
+00:01:17,840 --> 00:01:21,590
+One hundred and eight ringed parts
+are left. Only nine are orange.
+
+21
+00:01:22,040 --> 00:01:24,719
+Nine out of one hundred
+and eight is one in twelve,
+
+22
+00:01:24,719 --> 00:01:27,240
+because twelve nines make
+one hundred and eight.
+
+23
+00:01:27,690 --> 00:01:29,010
+That is about eight percent.
+
+24
+00:01:29,460 --> 00:01:34,080
+So in factory B, a beep means only about
+an eight percent chance of a fault.
+
+25
+00:01:34,530 --> 00:01:37,630
+In factory A, the same
+beep meant fifty percent.
+
+26
+00:01:38,080 --> 00:01:40,780
+Same scanner, very different meaning. Why?
+
+27
+00:01:41,230 --> 00:01:45,330
+In factory B, sound parts are so many
+that their few mistakes pile up.
+
+28
+00:01:45,780 --> 00:01:49,210
+The ninety-nine false alarms
+bury the nine true alarms.
+
+29
+00:01:49,660 --> 00:01:53,300
+The share of faulty parts before
+any scan is called the base rate.
+
+30
+00:01:53,750 --> 00:01:56,220
+Base, because it is where
+we start, before any clue.
+
+31
+00:01:56,670 --> 00:02:02,950
+Factory A has a base rate of ten percent.
+Factory B has a base rate of one percent.
+
+32
+00:02:03,400 --> 00:02:07,150
+In Bayes' rule from last lesson,
+the base rate is the prior.
+
+33
+00:02:07,600 --> 00:02:11,350
+The chance of a fault given a beep is
+called the predictive value of a beep.
+
+34
+00:02:11,800 --> 00:02:15,170
+Predictive, because it tells us what
+a beep predicts about the part.
+
+35
+00:02:15,620 --> 00:02:20,253
+So the rule is: the lower the base
+rate, the lower the predictive value,
+
+36
+00:02:20,253 --> 00:02:21,990
+even with the same scanner.
+
+37
+00:02:22,440 --> 00:02:25,950
+Here is an everyday comparison:
+a smoke alarm in a kitchen.
+
+38
+00:02:26,400 --> 00:02:31,453
+Real fires are rare, and burnt toast is
+common. So most beeps come from toast,
+
+39
+00:02:31,453 --> 00:02:32,360
+not from fire.
+
+40
+00:02:32,810 --> 00:02:36,250
+This tool is for reading
+any test or alarm correctly.
+
+41
+00:02:36,700 --> 00:02:41,640
+Before trusting a positive result, always
+ask: how common is the problem here?
+
+42
+00:02:42,090 --> 00:02:43,853
+Medical tests work the same way.
+
+43
+00:02:43,853 --> 00:02:47,380
+The same test means more in a
+group where the illness is common.
+
+44
+00:02:47,830 --> 00:02:53,310
+Here is the common trap. It is called base
+rate neglect. Neglect means ignoring.
+
+45
+00:02:53,760 --> 00:02:58,550
+People look only at how good the test
+is, and forget how rare the problem is.
+
+46
+00:02:59,000 --> 00:03:02,540
+A good scanner is not enough.
+You also need the base rate.
+
+47
+00:03:02,990 --> 00:03:04,037
+In the next lesson,
+
+48
+00:03:04,037 --> 00:03:07,620
+we will add a second scanner and
+see how two clues work together.
+
+49
+00:03:08,070 --> 00:03:08,990
+In one sentence:
+
+50
+00:03:08,990 --> 00:03:13,532
+the meaning of a positive result depends
+on how common the problem was to begin
+
+51
+00:03:13,532 --> 00:03:13,820
+with.

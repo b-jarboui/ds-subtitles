@@ -1,0 +1,289 @@
+1
+00:00:00,800 --> 00:00:04,190
+Imagine two readers describe
+a book on our library website.
+
+2
+00:00:04,640 --> 00:00:07,420
+The first reader writes: slow and boring.
+
+3
+00:00:07,870 --> 00:00:10,450
+The second reader writes: slow but great.
+
+4
+00:00:10,900 --> 00:00:15,260
+Both readers use the word slow, but
+they describe different experiences.
+
+5
+00:00:15,710 --> 00:00:20,860
+Can our computer represent the word slow
+differently in these two sentences?
+
+6
+00:00:21,310 --> 00:00:24,050
+Let's return to our map of
+words from the earlier lessons.
+
+7
+00:00:24,500 --> 00:00:27,260
+We place slow at negative
+two and negative one.
+
+8
+00:00:27,710 --> 00:00:30,690
+We place boring at negative
+three and negative one.
+
+9
+00:00:31,140 --> 00:00:33,570
+And we place great at
+two and negative one.
+
+10
+00:00:34,020 --> 00:00:38,470
+Remember, these coordinates are the
+numbers we use to represent each word.
+
+11
+00:00:38,920 --> 00:00:40,570
+We call these numbers a word embedding.
+
+12
+00:00:41,020 --> 00:00:44,950
+Until now, slow has the same
+coordinates wherever the word appears.
+
+13
+00:00:45,400 --> 00:00:48,950
+But the words around slow can help us
+understand how the reader uses it.
+
+14
+00:00:49,400 --> 00:00:53,630
+Imagine that slow can borrow information
+from another word in the same sentence.
+
+15
+00:00:54,080 --> 00:00:56,950
+Let's draw the first
+sentence: slow and boring.
+
+16
+00:00:57,400 --> 00:01:02,160
+For this small example, we use boring as
+the word that gives information to slow.
+
+17
+00:01:02,610 --> 00:01:06,200
+We draw a line between slow
+and boring on our word map.
+
+18
+00:01:06,650 --> 00:01:10,340
+Imagine moving the point for
+slow halfway towards boring.
+
+19
+00:01:10,790 --> 00:01:13,950
+This new point contains
+information from both words.
+
+20
+00:01:14,400 --> 00:01:17,552
+We call this new representation
+a contextual embedding,
+
+21
+00:01:17,552 --> 00:01:19,500
+because it depends on the context.
+
+22
+00:01:19,950 --> 00:01:23,040
+Let's find the coordinates of this
+new point, one number at a time.
+
+23
+00:01:23,490 --> 00:01:26,050
+The first coordinate of
+slow is negative two.
+
+24
+00:01:26,500 --> 00:01:29,430
+The first coordinate of
+boring is negative three.
+
+25
+00:01:29,880 --> 00:01:33,810
+We add negative two and negative
+three, giving negative five.
+
+26
+00:01:34,260 --> 00:01:38,450
+We divide negative five by two,
+giving negative two point five.
+
+27
+00:01:38,900 --> 00:01:42,020
+Both words have negative one
+as their second coordinate.
+
+28
+00:01:42,470 --> 00:01:46,020
+We add negative one and negative
+one, giving negative two.
+
+29
+00:01:46,470 --> 00:01:49,800
+We divide negative two by
+two, giving negative one.
+
+30
+00:01:50,250 --> 00:01:55,020
+Our new point for slow has coordinates
+negative two point five and negative one.
+
+31
+00:01:55,470 --> 00:01:58,770
+Now let's look at the second
+sentence: slow but great.
+
+32
+00:01:59,220 --> 00:02:04,190
+We start again with the original coordinates
+of slow: negative two and negative one.
+
+33
+00:02:04,640 --> 00:02:07,310
+This time, slow receives
+information from great.
+
+34
+00:02:07,760 --> 00:02:10,430
+Great has coordinates
+two and negative one.
+
+35
+00:02:10,880 --> 00:02:14,030
+We move the point for slow
+halfway towards great.
+
+36
+00:02:14,480 --> 00:02:16,340
+Let's find the coordinates
+of this new point.
+
+37
+00:02:16,790 --> 00:02:20,380
+For the first coordinate, we
+add negative two and two.
+
+38
+00:02:20,830 --> 00:02:25,030
+The answer is zero, and zero
+divided by two is still zero.
+
+39
+00:02:25,480 --> 00:02:29,470
+For the second coordinate, we add
+negative one and negative one.
+
+40
+00:02:29,920 --> 00:02:33,010
+Negative two divided by
+two gives negative one.
+
+41
+00:02:33,460 --> 00:02:37,160
+Our new point for slow has
+coordinates zero and negative one.
+
+42
+00:02:37,610 --> 00:02:39,890
+Let's display both new
+points on the same map.
+
+43
+00:02:40,340 --> 00:02:44,390
+Both points represent slow, but they
+are two and a half steps apart.
+
+44
+00:02:44,840 --> 00:02:49,310
+The original embedding of slow
+stays the same in both cases.
+
+45
+00:02:49,760 --> 00:02:52,010
+Only the contextual embedding changes.
+
+46
+00:02:52,460 --> 00:02:55,350
+We can write our example
+rule in one short formula.
+
+47
+00:02:55,800 --> 00:03:00,690
+Each new coordinate equals half the word's
+own coordinate plus half the other word's
+
+48
+00:03:00,690 --> 00:03:01,330
+coordinate.
+
+49
+00:03:01,780 --> 00:03:03,234
+In real language models,
+
+50
+00:03:03,234 --> 00:03:07,110
+a word can receive information
+from many words in the same text.
+
+51
+00:03:07,560 --> 00:03:11,530
+Not every word needs to contribute
+the same amount of information.
+
+52
+00:03:11,980 --> 00:03:15,750
+A language model can learn how much
+information to take from each word.
+
+53
+00:03:16,200 --> 00:03:20,380
+This method is called attention, and we
+will explore it in the next chapter.
+
+54
+00:03:20,830 --> 00:03:25,582
+Contextual embeddings help computers
+understand sentences, answer questions,
+
+55
+00:03:25,582 --> 00:03:26,770
+and translate text.
+
+56
+00:03:27,220 --> 00:03:31,830
+But our halfway rule is only a small
+example of how context can change a
+
+57
+00:03:31,830 --> 00:03:32,790
+representation.
+
+58
+00:03:33,240 --> 00:03:37,680
+Mixing two words equally cannot
+capture everything a reader means.
+
+59
+00:03:38,130 --> 00:03:43,223
+A contextual embedding represents a word
+using both the word itself and the context
+
+60
+00:03:43,223 --> 00:03:44,450
+in which it appears.

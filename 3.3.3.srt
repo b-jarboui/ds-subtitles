@@ -1,0 +1,242 @@
+1
+00:00:00,800 --> 00:00:04,600
+We now have a good list: the full
+roster of one thousand students.
+
+2
+00:00:05,050 --> 00:00:06,850
+But how do we choose ten of them fairly?
+
+3
+00:00:07,300 --> 00:00:10,430
+Let's first make the problem
+tiny, so we can see everything.
+
+4
+00:00:10,880 --> 00:00:16,110
+Imagine just five students,
+called A, B, C, D and E.
+
+5
+00:00:16,560 --> 00:00:21,120
+Their trips are ten, twenty,
+thirty, forty and fifty minutes.
+
+6
+00:00:21,570 --> 00:00:25,160
+Their mean is thirty minutes.
+Let's draw it as a dashed line.
+
+7
+00:00:25,610 --> 00:00:27,310
+We want a sample of two students.
+
+8
+00:00:27,760 --> 00:00:30,470
+How many different pairs can
+we make? Let's list them all.
+
+9
+00:00:30,920 --> 00:00:34,330
+A with B. A with C. A with D. A with E.
+
+10
+00:00:34,780 --> 00:00:38,200
+B with C. B with D. B with E.
+
+11
+00:00:38,650 --> 00:00:40,720
+C with D. C with E.
+
+12
+00:00:41,170 --> 00:00:42,560
+And D with E.
+
+13
+00:00:43,010 --> 00:00:44,590
+That is ten possible pairs.
+
+14
+00:00:45,040 --> 00:00:49,790
+A fair draw gives every one of these
+ten pairs the same chance: one in ten.
+
+15
+00:00:50,240 --> 00:00:54,036
+Picture ten folded cards in
+a hat, one pair on each card.
+
+16
+00:00:54,036 --> 00:00:56,300
+You pull one card without looking.
+
+17
+00:00:56,750 --> 00:00:59,730
+This way of choosing is called
+a simple random sample.
+
+18
+00:01:00,180 --> 00:01:03,980
+Random means decided by
+chance, not by anyone's choice.
+
+19
+00:01:04,430 --> 00:01:09,060
+Simple random means every possible
+sample of that size has the same chance.
+
+20
+00:01:09,510 --> 00:01:12,630
+So each student has a fair
+chance too. Look at student A.
+
+21
+00:01:13,080 --> 00:01:17,090
+A appears in four of the ten pairs.
+So A has four chances in ten.
+
+22
+00:01:17,540 --> 00:01:21,730
+The same is true for B,
+for C, for D and for E.
+
+23
+00:01:22,180 --> 00:01:24,250
+Now let's find the mean trip of each pair.
+
+24
+00:01:24,700 --> 00:01:30,350
+A with B gives fifteen. A with E gives
+thirty. D with E gives forty-five.
+
+25
+00:01:30,800 --> 00:01:36,630
+Here are all ten pair means: fifteen,
+twenty, twenty-five, thirty, twenty-five.
+
+26
+00:01:37,080 --> 00:01:41,840
+Then thirty, thirty-five,
+thirty-five, forty and forty-five.
+
+27
+00:01:42,290 --> 00:01:46,290
+Some pairs land low, some land high.
+One pair can miss the truth by a lot.
+
+28
+00:01:46,740 --> 00:01:49,880
+Now let's stack all ten pair
+means as dots on a line.
+
+29
+00:01:50,330 --> 00:01:54,100
+They pile up around thirty,
+spread evenly on both sides.
+
+30
+00:01:54,550 --> 00:01:58,380
+Let's take the mean of all ten pair
+means. They add up to three hundred.
+
+31
+00:01:58,830 --> 00:02:01,770
+Three hundred divided by
+ten is exactly thirty.
+
+32
+00:02:02,220 --> 00:02:05,247
+This is the key idea. A
+single sample can miss.
+
+33
+00:02:05,247 --> 00:02:07,630
+But the method does not lean one way.
+
+34
+00:02:08,080 --> 00:02:12,584
+Remember, bias means missing in
+the same direction again and again.
+
+35
+00:02:12,584 --> 00:02:15,340
+A method with no bias is called unbiased.
+
+36
+00:02:15,790 --> 00:02:19,150
+Compare the parking list from the
+last lesson. It always leaned low.
+
+37
+00:02:19,600 --> 00:02:21,390
+Now back to the real university.
+
+38
+00:02:21,840 --> 00:02:24,100
+Number the roster from
+one to one thousand.
+
+39
+00:02:24,550 --> 00:02:27,560
+Let a computer draw ten
+different numbers by chance.
+
+40
+00:02:28,010 --> 00:02:33,010
+Each student now has ten chances in one
+thousand. That is one chance in one hundred.
+
+41
+00:02:33,460 --> 00:02:35,560
+Here is the idea in one line.
+
+42
+00:02:36,010 --> 00:02:41,600
+Simple random sample: every possible sample
+of the chosen size is equally likely.
+
+43
+00:02:42,050 --> 00:02:46,900
+In everyday words: let chance choose,
+and give everyone the same chance.
+
+44
+00:02:47,350 --> 00:02:51,285
+This is what it is for: it removes
+our own choices from the sample,
+
+45
+00:02:51,285 --> 00:02:52,930
+so the answer does not lean.
+
+46
+00:02:53,380 --> 00:02:58,450
+Here is a common trap. Grabbing whoever
+is near feels random, but it is not.
+
+47
+00:02:58,900 --> 00:03:03,402
+Asking the first ten students at the gate
+at eight o'clock misses everyone who
+
+48
+00:03:03,402 --> 00:03:04,210
+arrives later.
+
+49
+00:03:04,660 --> 00:03:05,779
+In the next lesson,
+
+50
+00:03:05,779 --> 00:03:09,960
+we will see how to do even better
+when the population has clear groups.
+
+51
+00:03:10,410 --> 00:03:15,918
+In one sentence: a simple random sample
+gives every possible sample the same chance,
+
+52
+00:03:15,918 --> 00:03:17,230
+so it does not lean.
